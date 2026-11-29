@@ -111,6 +111,13 @@
     "longitude": -83.05531,
     "name": "Little Caesars Arena"
   },
+  "madison-square-garden": {
+    "address": "4 Penn Plaza, New York, NY 10001, United States",
+    "appleMapsID": "I9F2B9E530F0452AC",
+    "latitude": 40.750548,
+    "longitude": -73.993558,
+    "name": "Madison Square Garden"
+  },
   "moda-center": {
     "address": "1 N Center Court St, Portland, OR 97227, United States",
     "appleMapsID": "I60D156499FCA335E",

@@ -155,11 +155,12 @@
       "address": "4 Penn Plaza, New York, NY 10001",
       "locality": "Midtown",
       "country": "United States",
-      "latitude": 40.7505,
-      "longitude": -73.9934,
+      "latitude": 40.750548,
+      "longitude": -73.993558,
       "wantToGo": true,
       "notes": "The Rangers have played at the Garden since 1926 in its various buildings, and they share this one with the NBA's Knicks. Penn Station is right underneath.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I9F2B9E530F0452AC"
     },
     {
       "id": "guide:nhl-arenas/ubs-arena",

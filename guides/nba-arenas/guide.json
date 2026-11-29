@@ -42,11 +42,12 @@
       "address": "4 Penn Plaza, New York, NY 10001",
       "locality": "Midtown",
       "country": "United States",
-      "latitude": 40.7505,
-      "longitude": -73.9934,
+      "latitude": 40.750548,
+      "longitude": -73.993558,
       "wantToGo": true,
       "notes": "The Knicks' home above Penn Station, shared with the NHL's Rangers. The seats are steep and close, and the place has a big-night feel even in midweek.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I9F2B9E530F0452AC"
     },
     {
       "id": "guide:nba-arenas/barclays-center",
