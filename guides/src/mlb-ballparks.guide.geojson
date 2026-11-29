@@ -6,12 +6,12 @@
     "status": "draft",
     "kind": "theme",
     "name": "MLB ballparks from Fenway to Dodger Stadium",
-    "description": "All 30 major league ballparks as of 2026, from Fenway and Wrigley to the Athletics' temporary home in West Sacramento, with a classic local place to eat or drink near about half of them.",
+    "description": "All 30 major league ballparks as of 2026, from Fenway and Wrigley to the Athletics' temporary home in West Sacramento.",
     "author": {
       "name": "friends of Placemoir"
     },
     "inLanguage": "en",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-11-29",
     "region": "United States and Canada",
     "countries": [
       "US",
@@ -38,6 +38,11 @@
         "id": "west",
         "name": "West"
       }
+    ],
+    "related": [
+      "nfl-stadiums",
+      "nba-arenas",
+      "nhl-arenas"
     ]
   },
   "features": [
@@ -62,25 +67,6 @@
     },
     {
       "type": "Feature",
-      "id": "cask-n-flagon",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.0979,
-          42.3475
-        ]
-      },
-      "properties": {
-        "name": "Cask'n Flagon",
-        "category": "bar",
-        "section": "northeast",
-        "notes": "The sports bar across Brookline Avenue from the back of the Green Monster, pouring since 1969. Gets loud before first pitch and stays that way after the last out.",
-        "address": "62 Brookline Ave, Boston, MA 02215",
-        "locality": "Fenway-Kenmore"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "yankee-stadium",
       "geometry": {
         "type": "Point",
@@ -96,28 +82,6 @@
         "notes": "Get in early for Monument Park behind the center-field fence, with plaques and retired numbers going back to Babe Ruth. It closes before first pitch; check the team site for the cutoff.",
         "address": "1 E 161st St, Bronx, NY 10451",
         "locality": "The Bronx"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "yankee-tavern",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -73.9252,
-          40.8273
-        ]
-      },
-      "properties": {
-        "name": "Yankee Tavern",
-        "category": "bar",
-        "section": "northeast",
-        "notes": "An old-school tavern a block from the stadium, around since the 1920s, with Yankees history on every wall and a pub menu that holds up before or after a game.",
-        "address": "72 E 161st St, Bronx, NY 10451",
-        "locality": "The Bronx",
-        "match": {
-          "skip": "No matching Apple Maps listing near this point (checked Nov 14, 2026)"
-        }
       }
     },
     {
@@ -179,25 +143,6 @@
     },
     {
       "type": "Feature",
-      "id": "primanti-bros-strip",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.9855,
-          40.4507
-        ]
-      },
-      "properties": {
-        "name": "Primanti Bros.",
-        "category": "restaurant",
-        "section": "northeast",
-        "notes": "The original Strip District counter, where the fries and coleslaw go inside the sandwich. About two miles up the river from PNC Park; expect a line on game days.",
-        "address": "46 18th St, Pittsburgh, PA 15222",
-        "locality": "Strip District"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "camden-yards",
       "geometry": {
         "type": "Point",
@@ -217,25 +162,6 @@
     },
     {
       "type": "Feature",
-      "id": "pickles-pub",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.6229,
-          39.2855
-        ]
-      },
-      "properties": {
-        "name": "Pickles Pub",
-        "category": "bar",
-        "section": "northeast",
-        "notes": "A sports bar across Washington Boulevard from the ballpark, with a back patio and a crowd in orange before every home game. The default pregame stop for Orioles fans.",
-        "address": "520 Washington Blvd, Baltimore, MD 21230",
-        "locality": "Sowebo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "nationals-park",
       "geometry": {
         "type": "Point",
@@ -251,25 +177,6 @@
         "notes": "Stay in your seat for the fourth-inning Presidents Race, with giant-headed Washington, Jefferson, Lincoln and Teddy Roosevelt sprinting down the warning track. The Anacostia riverfront is a short walk away.",
         "address": "1500 S Capitol St SE, Washington, DC 20003",
         "locality": "Navy Yard"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "bens-chili-bowl",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.0288,
-          38.9172
-        ]
-      },
-      "properties": {
-        "name": "Ben's Chili Bowl",
-        "category": "restaurant",
-        "section": "northeast",
-        "notes": "A U Street landmark since 1958 that kept serving through decades of change in the neighborhood. Order the chili half-smoke. It's about three miles north of the ballpark, a straight shot on the Green Line.",
-        "address": "1213 U St NW, Washington, DC 20009",
-        "locality": "U Street"
       }
     },
     {
@@ -332,25 +239,6 @@
     },
     {
       "type": "Feature",
-      "id": "versailles-miami",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -80.2528,
-          25.765
-        ]
-      },
-      "properties": {
-        "name": "Versailles Restaurant",
-        "category": "restaurant",
-        "section": "southeast",
-        "notes": "Miami's best-known Cuban restaurant, on Calle Ocho since 1971. Order a cafecito and a pastry at the walk-up window if you don't want a full meal of ropa vieja. About two miles from the ballpark.",
-        "address": "3555 SW 8th St, Miami, FL 33135",
-        "locality": "Little Havana"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "tropicana-field",
       "geometry": {
         "type": "Point",
@@ -384,25 +272,6 @@
         "section": "midwest",
         "notes": "Open since 1914, with ivy on the outfield brick and a center-field scoreboard still changed by hand. Look across Waveland and Sheffield for the rooftop bleachers on the apartment buildings.",
         "address": "1060 W Addison St, Chicago, IL 60613",
-        "locality": "Wrigleyville"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "murphys-bleachers",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.6543,
-          41.9484
-        ]
-      },
-      "properties": {
-        "name": "Murphy's Bleachers",
-        "category": "bar",
-        "section": "midwest",
-        "notes": "The corner bar at Sheffield and Waveland, steps from the bleacher gate. A Wrigleyville fixture that fills up hours before first pitch and empties straight into the bleachers.",
-        "address": "3655 N Sheffield Ave, Chicago, IL 60613",
         "locality": "Wrigleyville"
       }
     },
@@ -487,25 +356,6 @@
     },
     {
       "type": "Feature",
-      "id": "american-coney-island",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -83.0487,
-          42.3315
-        ]
-      },
-      "properties": {
-        "name": "American Coney Island",
-        "category": "restaurant",
-        "section": "midwest",
-        "notes": "The Detroit coney dog, with chili, mustard and onions, served since 1917 right next door to its rival, Lafayette Coney Island. About a mile south of the ballpark.",
-        "address": "114 W Lafayette Blvd, Detroit, MI 48226",
-        "locality": "Downtown Detroit"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "progressive-field",
       "geometry": {
         "type": "Point",
@@ -525,25 +375,6 @@
     },
     {
       "type": "Feature",
-      "id": "great-lakes-brewing",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.7045,
-          41.4844
-        ]
-      },
-      "properties": {
-        "name": "Great Lakes Brewing Co.",
-        "category": "brewery",
-        "section": "midwest",
-        "notes": "A brewpub since 1988 in old brick buildings next to the West Side Market, across the river from the ballpark. Order the Edmund Fitzgerald porter.",
-        "address": "2516 Market Ave, Cleveland, OH 44113",
-        "locality": "Ohio City"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "great-american-ball-park",
       "geometry": {
         "type": "Point",
@@ -559,25 +390,6 @@
         "notes": "Twin riverboat smokestacks beyond right-center shoot fireworks after Reds home runs. The Reds Hall of Fame and Museum is next to the main gate, and the Ohio River runs past the outfield.",
         "address": "100 Joe Nuxhall Way, Cincinnati, OH 45202",
         "locality": "The Banks"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "arnolds-bar-and-grill",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -84.5101,
-          39.1052
-        ]
-      },
-      "properties": {
-        "name": "Arnold's Bar and Grill",
-        "category": "bar",
-        "section": "midwest",
-        "notes": "Cincinnati's oldest tavern, open since 1861, with a covered courtyard out back. About a mile north of the ballpark.",
-        "address": "210 E 8th St, Cincinnati, OH 45202",
-        "locality": "Downtown Cincinnati"
       }
     },
     {
@@ -658,28 +470,6 @@
     },
     {
       "type": "Feature",
-      "id": "ninfas-on-navigation",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.3426,
-          29.7569
-        ]
-      },
-      "properties": {
-        "name": "The Original Ninfa's on Navigation",
-        "category": "restaurant",
-        "section": "southwest",
-        "notes": "The East End Tex-Mex restaurant Mama Ninfa Laurenzo opened in 1973, credited with putting fajitas on the map in Houston. About a mile east of the ballpark.",
-        "address": "2704 Navigation Blvd, Houston, TX 77003",
-        "locality": "Second Ward",
-        "match": {
-          "query": "The Original Ninfa's"
-        }
-      }
-    },
-    {
-      "type": "Feature",
       "id": "chase-field",
       "geometry": {
         "type": "Point",
@@ -718,25 +508,6 @@
     },
     {
       "type": "Feature",
-      "id": "wynkoop-brewing",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.9984,
-          39.7535
-        ]
-      },
-      "properties": {
-        "name": "Wynkoop Brewing Company",
-        "category": "brewery",
-        "section": "southwest",
-        "notes": "Colorado's first brewpub, opened in 1988 in an old LoDo warehouse two blocks from Coors Field. Pool tables upstairs and plenty of room for a postgame crowd.",
-        "address": "1634 18th St, Denver, CO 80202",
-        "locality": "LoDo"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "dodger-stadium",
       "geometry": {
         "type": "Point",
@@ -752,25 +523,6 @@
         "notes": "Open since 1962 in Chavez Ravine, with palm trees and the San Gabriel Mountains beyond the outfield at sunset. Have a Dodger Dog, and stay for the view from the top deck as the sun goes down.",
         "address": "1000 Vin Scully Ave, Los Angeles, CA 90012",
         "locality": "Elysian Park"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "philippe-the-original",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.2369,
-          34.0597
-        ]
-      },
-      "properties": {
-        "name": "Philippe the Original",
-        "category": "restaurant",
-        "section": "west",
-        "notes": "A 1908 deli near Union Station that claims to have invented the French dip. Order it double-dipped with a dab of the hot mustard. About a mile and a half from Dodger Stadium.",
-        "address": "1001 N Alameda St, Los Angeles, CA 90012",
-        "locality": "Chinatown"
       }
     },
     {
