@@ -29,11 +29,12 @@
       "address": "40 Bay St, Toronto, ON M5J 2X2",
       "locality": "South Core",
       "country": "Canada",
-      "latitude": 43.6435,
-      "longitude": -79.3791,
+      "latitude": 43.643432,
+      "longitude": -79.379032,
       "wantToGo": true,
       "notes": "The Maple Leafs share this arena by Union Station with the NBA's Raptors. Don't miss the Hockey Hall of Fame, a 10-minute walk up Yonge Street.",
-      "section": "Canada"
+      "section": "Canada",
+      "appleMapsID": "I3CDB00170C80544E"
     },
     {
       "id": "guide:nhl-arenas/bell-centre",
@@ -55,11 +56,12 @@
       "address": "1000 Palladium Dr, Ottawa, ON K2V 1A5",
       "locality": "Kanata",
       "country": "Canada",
-      "latitude": 45.2969,
-      "longitude": -75.9271,
+      "latitude": 45.296754,
+      "longitude": -75.927115,
       "wantToGo": true,
       "notes": "The Senators play in suburban Kanata, about 25 km west of downtown Ottawa, so plan on a drive or the game-day buses.",
-      "section": "Canada"
+      "section": "Canada",
+      "appleMapsID": "IB9997FB05F6B6AF8"
     },
     {
       "id": "guide:nhl-arenas/canada-life-centre",
@@ -68,11 +70,12 @@
       "address": "300 Portage Ave, Winnipeg, MB R3C 5S4",
       "locality": "Downtown Winnipeg",
       "country": "Canada",
-      "latitude": 49.8928,
-      "longitude": -97.1436,
+      "latitude": 49.892585,
+      "longitude": -97.143737,
       "wantToGo": true,
       "notes": "The Jets play in the NHL's smallest arena, which keeps every seat close and the building loud. It's tied into downtown Winnipeg's skywalks.",
-      "section": "Canada"
+      "section": "Canada",
+      "appleMapsID": "IC13FD1D9D08FF842"
     },
     {
       "id": "guide:nhl-arenas/scotiabank-saddledome",
@@ -81,11 +84,12 @@
       "address": "555 Saddledome Rise SE, Calgary, AB T2G 2W1",
       "locality": "Stampede Park",
       "country": "Canada",
-      "latitude": 51.0374,
-      "longitude": -114.0519,
+      "latitude": 51.037387,
+      "longitude": -114.052001,
       "wantToGo": true,
       "notes": "The Flames' saddle-shaped arena, open since 1983, is in its farewell season in 2026-27. The team moves to Scotia Place next door in fall 2027, so go while you can.",
-      "section": "Canada"
+      "section": "Canada",
+      "appleMapsID": "I348A580D7C8383B8"
     },
     {
       "id": "guide:nhl-arenas/rogers-place",
@@ -94,11 +98,12 @@
       "address": "10220 104 Ave NW, Edmonton, AB T5J 0H6",
       "locality": "Ice District",
       "country": "Canada",
-      "latitude": 53.5469,
-      "longitude": -113.4979,
+      "latitude": 53.546918,
+      "longitude": -113.497814,
       "wantToGo": true,
       "notes": "The Oilers' downtown arena, at the heart of the Ice District. LRT stations are a short walk away.",
-      "section": "Canada"
+      "section": "Canada",
+      "appleMapsID": "IEAE0518A91738DA1"
     },
     {
       "id": "guide:nhl-arenas/rogers-arena",
@@ -107,11 +112,12 @@
       "address": "800 Griffiths Way, Vancouver, BC V6B 6G1",
       "locality": "Downtown Vancouver",
       "country": "Canada",
-      "latitude": 49.2778,
-      "longitude": -123.1089,
+      "latitude": 49.278043,
+      "longitude": -123.108814,
       "wantToGo": true,
       "notes": "The Canucks' home, next to BC Place and a short walk from Gastown. Stadium-Chinatown SkyTrain station is across the street.",
-      "section": "Canada"
+      "section": "Canada",
+      "appleMapsID": "ICAF4CB6C5D17EC3C"
     },
     {
       "id": "guide:nhl-arenas/td-garden",
@@ -120,11 +126,12 @@
       "address": "100 Legends Way, Boston, MA 02114",
       "locality": "West End",
       "country": "United States",
-      "latitude": 42.3662,
-      "longitude": -71.0621,
+      "latitude": 42.366242,
+      "longitude": -71.062274,
       "wantToGo": true,
       "notes": "The Bruins share the Garden with the NBA's Celtics. It sits on top of North Station, and the Sports Museum upstairs is worth a visit.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "IA6FAA7F5908433C3"
     },
     {
       "id": "guide:nhl-arenas/keybank-center",
@@ -133,11 +140,12 @@
       "address": "1 Seymour H Knox III Plaza, Buffalo, NY 14203",
       "locality": "Canalside",
       "country": "United States",
-      "latitude": 42.875,
-      "longitude": -78.8764,
+      "latitude": 42.875036,
+      "longitude": -78.87641,
       "wantToGo": true,
       "notes": "The Sabres' arena by Buffalo's waterfront. Canalside next door turns into an outdoor rink in winter.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I2AB6CE029653F912"
     },
     {
       "id": "guide:nhl-arenas/madison-square-garden",
@@ -159,11 +167,12 @@
       "address": "2400 Hempstead Tpke, Elmont, NY 11003",
       "locality": "Elmont",
       "country": "United States",
-      "latitude": 40.7115,
-      "longitude": -73.7258,
+      "latitude": 40.711781,
+      "longitude": -73.725933,
       "wantToGo": true,
       "notes": "The Islanders' arena, opened in 2021 at Belmont Park on Long Island. It was built for hockey first, so sightlines are good. The LIRR's Elmont-UBS Arena station serves it.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I72F556013CFB278E"
     },
     {
       "id": "guide:nhl-arenas/prudential-center",
@@ -172,11 +181,12 @@
       "address": "25 Lafayette St, Newark, NJ 07102",
       "locality": "Downtown Newark",
       "country": "United States",
-      "latitude": 40.7334,
-      "longitude": -74.1711,
+      "latitude": 40.733592,
+      "longitude": -74.171072,
       "wantToGo": true,
       "notes": "The Devils' arena, a short walk from Newark Penn Station, which makes it an easy trip from Manhattan by train.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I1406B9FBA6B2D2D1"
     },
     {
       "id": "guide:nhl-arenas/xfinity-mobile-arena",
@@ -185,11 +195,12 @@
       "address": "3601 S Broad St, Philadelphia, PA 19148",
       "locality": "South Philadelphia",
       "country": "United States",
-      "latitude": 39.9012,
-      "longitude": -75.172,
+      "latitude": 39.901406,
+      "longitude": -75.171926,
       "wantToGo": true,
       "notes": "Called the Wells Fargo Center until 2025, the Flyers' arena in the South Philly sports complex is shared with the NBA's 76ers. The Broad Street Line stops out front.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I8D01ACADA7565DC3"
     },
     {
       "id": "guide:nhl-arenas/ppg-paints-arena",
@@ -198,11 +209,12 @@
       "address": "1001 Fifth Ave, Pittsburgh, PA 15219",
       "locality": "Uptown",
       "country": "United States",
-      "latitude": 40.4395,
-      "longitude": -79.9892,
+      "latitude": 40.439533,
+      "longitude": -79.989481,
       "wantToGo": true,
       "notes": "The Penguins' arena on the edge of downtown Pittsburgh. Look for the Mario Lemieux statue outside.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "IA9D02436C0C8B71D"
     },
     {
       "id": "guide:nhl-arenas/capital-one-arena",
@@ -211,11 +223,12 @@
       "address": "601 F St NW, Washington, DC 20004",
       "locality": "Chinatown",
       "country": "United States",
-      "latitude": 38.8981,
-      "longitude": -77.0209,
+      "latitude": 38.898048,
+      "longitude": -77.020906,
       "wantToGo": true,
       "notes": "The Capitals share this downtown arena with the NBA's Wizards. Gallery Place Metro is underneath, and Chinatown restaurants are right outside.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "IA8209DA6946009BC"
     },
     {
       "id": "guide:nhl-arenas/lenovo-center",
@@ -224,11 +237,12 @@
       "address": "1400 Edwards Mill Rd, Raleigh, NC 27607",
       "locality": "West Raleigh",
       "country": "United States",
-      "latitude": 35.8033,
-      "longitude": -78.722,
+      "latitude": 35.803335,
+      "longitude": -78.721907,
       "wantToGo": true,
       "notes": "The Hurricanes' arena, called PNC Arena until 2024, sits beside NC State's football stadium, and the tailgating outside is part of the experience.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I1D88A3D95A31642A"
     },
     {
       "id": "guide:nhl-arenas/amerant-bank-arena",
@@ -237,11 +251,12 @@
       "address": "1 Panther Pkwy, Sunrise, FL 33323",
       "locality": "Sunrise",
       "country": "United States",
-      "latitude": 26.1584,
-      "longitude": -80.3256,
+      "latitude": 26.15849,
+      "longitude": -80.32552,
       "wantToGo": true,
       "notes": "The Panthers play in Sunrise, west of Fort Lauderdale, next to the Sawgrass Mills outlet mall. You'll need a car.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I7ACD5314BEB31A6E"
     },
     {
       "id": "guide:nhl-arenas/benchmark-international-arena",
@@ -250,11 +265,12 @@
       "address": "401 Channelside Dr, Tampa, FL 33602",
       "locality": "Water Street",
       "country": "United States",
-      "latitude": 27.9427,
-      "longitude": -82.4518,
+      "latitude": 27.942721,
+      "longitude": -82.451878,
       "wantToGo": true,
       "notes": "Called Amalie Arena until 2025, the Lightning's home is on the Tampa Riverwalk. The Tesla coil above the ice crackles with lightning during games.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "IC52AE122A7BF0813"
     },
     {
       "id": "guide:nhl-arenas/bridgestone-arena",
@@ -263,11 +279,12 @@
       "address": "501 Broadway, Nashville, TN 37203",
       "locality": "Lower Broadway",
       "country": "United States",
-      "latitude": 36.1592,
-      "longitude": -86.7785,
+      "latitude": 36.159039,
+      "longitude": -86.778463,
       "wantToGo": true,
       "notes": "The Predators' arena sits right on Lower Broadway, so the honky-tonks are steps away. Fans throw catfish on the ice for luck.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I54ACFCE19E78C52D"
     },
     {
       "id": "guide:nhl-arenas/united-center",
@@ -276,11 +293,12 @@
       "address": "1901 W Madison St, Chicago, IL 60612",
       "locality": "Near West Side",
       "country": "United States",
-      "latitude": 41.8807,
-      "longitude": -87.6742,
+      "latitude": 41.880657,
+      "longitude": -87.674171,
       "wantToGo": true,
       "notes": "The Blackhawks share this arena with the NBA's Bulls. The anthem here is loud and fans cheer all the way through it.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I440F6F9EC262E050"
     },
     {
       "id": "guide:nhl-arenas/little-caesars-arena",
@@ -289,11 +307,12 @@
       "address": "2645 Woodward Ave, Detroit, MI 48201",
       "locality": "The District Detroit",
       "country": "United States",
-      "latitude": 42.3411,
-      "longitude": -83.0553,
+      "latitude": 42.340925,
+      "longitude": -83.05531,
       "wantToGo": true,
       "notes": "The Red Wings share this arena with the NBA's Pistons. A glass roof covers the concourse, which runs like an indoor street around the bowl.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I9B2DDCEA2A9F66BE"
     },
     {
       "id": "guide:nhl-arenas/nationwide-arena",
@@ -302,11 +321,12 @@
       "address": "200 W Nationwide Blvd, Columbus, OH 43215",
       "locality": "Arena District",
       "country": "United States",
-      "latitude": 39.9693,
-      "longitude": -83.0061,
+      "latitude": 39.96932,
+      "longitude": -83.006172,
       "wantToGo": true,
       "notes": "The Blue Jackets' arena anchors Columbus's Arena District. The cannon fires after every Blue Jackets goal.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "IF9DF048C468C6839"
     },
     {
       "id": "guide:nhl-arenas/grand-casino-arena",
@@ -315,11 +335,12 @@
       "address": "199 W Kellogg Blvd, St Paul, MN 55102",
       "locality": "Downtown St Paul",
       "country": "United States",
-      "latitude": 44.9448,
-      "longitude": -93.101,
+      "latitude": 44.944625,
+      "longitude": -93.101041,
       "wantToGo": true,
       "notes": "Called the Xcel Energy Center until 2025, the Wild's arena in downtown St. Paul is known for its hockey crowds. Jerseys from every Minnesota high school team hang on the concourse.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I8493A28AE8C2C05F"
     },
     {
       "id": "guide:nhl-arenas/enterprise-center",
@@ -328,11 +349,12 @@
       "address": "1401 Clark Ave, St. Louis, MO 63103",
       "locality": "Downtown West",
       "country": "United States",
-      "latitude": 38.6268,
-      "longitude": -90.2026,
+      "latitude": 38.626432,
+      "longitude": -90.202617,
       "wantToGo": true,
       "notes": "The Blues' downtown arena, a walk from Busch Stadium. Look for the statues of Blues greats outside.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I409F0B02247AB31"
     },
     {
       "id": "guide:nhl-arenas/ball-arena",
@@ -341,11 +363,12 @@
       "address": "1000 Chopper Cir, Denver, CO 80204",
       "locality": "Central Platte Valley",
       "country": "United States",
-      "latitude": 39.7487,
-      "longitude": -105.0077,
+      "latitude": 39.748559,
+      "longitude": -105.007796,
       "wantToGo": true,
       "notes": "Shared by the Avalanche and the NBA's Nuggets, a walk across the Platte from downtown. The light rail stops beside it.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IEC0604CB901F9AB4"
     },
     {
       "id": "guide:nhl-arenas/american-airlines-center",
@@ -354,11 +377,12 @@
       "address": "2500 Victory Ave, Dallas, TX 75219",
       "locality": "Victory Park",
       "country": "United States",
-      "latitude": 32.7905,
-      "longitude": -96.8103,
+      "latitude": 32.790525,
+      "longitude": -96.810715,
       "wantToGo": true,
       "notes": "Shared by the Stars and the NBA's Mavericks, in Victory Park just north of downtown Dallas. DART light rail stops at Victory Station next door.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IC806415AEAC05CA5"
     },
     {
       "id": "guide:nhl-arenas/delta-center",
@@ -367,11 +391,12 @@
       "address": "301 S Temple, Salt Lake City, UT 84101",
       "locality": "Downtown Salt Lake City",
       "country": "United States",
-      "latitude": 40.7683,
-      "longitude": -111.9011,
+      "latitude": 40.768249,
+      "longitude": -111.901116,
       "wantToGo": true,
       "notes": "The Utah Mammoth, in the league since 2024, share this downtown arena with the NBA's Jazz. TRAX light rail stops outside.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IAD8C521A0F5163DB"
     },
     {
       "id": "guide:nhl-arenas/t-mobile-arena",
@@ -380,11 +405,12 @@
       "address": "3780 S Las Vegas Blvd, Las Vegas, NV 89158",
       "locality": "The Strip",
       "country": "United States",
-      "latitude": 36.1029,
-      "longitude": -115.1784,
+      "latitude": 36.102723,
+      "longitude": -115.178153,
       "wantToGo": true,
       "notes": "The Golden Knights' arena sits between New York-New York and Park MGM, right off the Strip. The pregame show is pure Vegas.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I578CE4B40B3702CB"
     },
     {
       "id": "guide:nhl-arenas/crypto-com-arena",
@@ -393,11 +419,12 @@
       "address": "1111 S Figueroa St, Los Angeles, CA 90015",
       "locality": "Downtown Los Angeles",
       "country": "United States",
-      "latitude": 34.043,
-      "longitude": -118.2673,
+      "latitude": 34.043094,
+      "longitude": -118.267062,
       "wantToGo": true,
       "notes": "The Kings share this downtown arena with the NBA's Lakers. The Wayne Gretzky statue stands on Star Plaza out front.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I41C340F97AD13109"
     },
     {
       "id": "guide:nhl-arenas/honda-center",
@@ -406,11 +433,12 @@
       "address": "2695 E Katella Ave, Anaheim, CA 92806",
       "locality": "Anaheim",
       "country": "United States",
-      "latitude": 33.8078,
-      "longitude": -117.8765,
+      "latitude": 33.80784,
+      "longitude": -117.876574,
       "wantToGo": true,
       "notes": "The Ducks' arena, across the freeway from Angel Stadium. The ARTIC transit center nearby has Amtrak and Metrolink trains.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IBB631F4D5D8F3C1B"
     },
     {
       "id": "guide:nhl-arenas/sap-center",
@@ -419,11 +447,12 @@
       "address": "525 W Santa Clara St, San Jose, CA 95113",
       "locality": "Downtown San Jose",
       "country": "United States",
-      "latitude": 37.3327,
-      "longitude": -121.901,
+      "latitude": 37.33276,
+      "longitude": -121.902051,
       "wantToGo": true,
       "notes": "The Sharks' arena, nicknamed the Shark Tank. The team skates out through a giant shark's mouth. Diridon Station is across the street.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IE35002B5BC0F3096"
     },
     {
       "id": "guide:nhl-arenas/climate-pledge-arena",
@@ -432,11 +461,12 @@
       "address": "334 1st Ave N, Seattle, WA 98109",
       "locality": "Seattle Center",
       "country": "United States",
-      "latitude": 47.6221,
-      "longitude": -122.354,
+      "latitude": 47.622093,
+      "longitude": -122.354001,
       "wantToGo": true,
       "notes": "The Kraken's arena keeps the 1962 roof of the old Seattle Center Coliseum, with a new bowl dug underneath. The Space Needle is next door, and the Monorail runs from downtown.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I7C27B34FB46E31BF"
     }
   ]
 }

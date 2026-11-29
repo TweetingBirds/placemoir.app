@@ -28,11 +28,12 @@
       "address": "Abbott Rd, Orchard Park, NY 14127",
       "locality": "Orchard Park",
       "country": "United States",
-      "latitude": 42.7752,
-      "longitude": -78.788,
+      "latitude": 42.77299,
+      "longitude": -78.792233,
       "wantToGo": true,
       "notes": "The Bills' new home opened in 2026, across the road from the stadium they played in since 1973. It keeps an open-air bowl on purpose, so dress for a Buffalo winter.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I613AF672393A40BF"
     },
     {
       "id": "guide:nfl-stadiums/gillette-stadium",
@@ -41,11 +42,12 @@
       "address": "1 Patriot Pl, Foxborough, MA 02035",
       "locality": "Foxborough",
       "country": "United States",
-      "latitude": 42.0909,
-      "longitude": -71.2643,
+      "latitude": 42.090914,
+      "longitude": -71.264362,
       "wantToGo": true,
       "notes": "Home of the Patriots, about 30 miles southwest of Boston. Patriot Place around it has restaurants, shops and the team's Hall of Fame, so there's plenty to do before kickoff.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I8370D973FD04BD00"
     },
     {
       "id": "guide:nfl-stadiums/metlife-stadium",
@@ -54,11 +56,12 @@
       "address": "1 MetLife Stadium Dr, East Rutherford, NJ 07073",
       "locality": "East Rutherford",
       "country": "United States",
-      "latitude": 40.8135,
-      "longitude": -74.0745,
+      "latitude": 40.813476,
+      "longitude": -74.074352,
       "wantToGo": true,
       "notes": "Shared by the Giants and the Jets, so there's an NFL game here almost every week of the season. On game days NJ Transit runs trains from Secaucus Junction to the stadium.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "IDC8A2715FFD065A5"
     },
     {
       "id": "guide:nfl-stadiums/lincoln-financial-field",
@@ -67,11 +70,12 @@
       "address": "1 Lincoln Financial Field Way, Philadelphia, PA 19148",
       "locality": "South Philadelphia",
       "country": "United States",
-      "latitude": 39.9008,
-      "longitude": -75.1675,
+      "latitude": 39.900833,
+      "longitude": -75.167468,
       "wantToGo": true,
       "notes": "The Eagles' home in the South Philly sports complex, next to the Phillies' ballpark and the Sixers' and Flyers' arena. The Broad Street Line drops you a short walk away.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I773DE32059A03792"
     },
     {
       "id": "guide:nfl-stadiums/acrisure-stadium",
@@ -80,11 +84,12 @@
       "address": "100 Art Rooney Ave, Pittsburgh, PA 15212",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 40.4468,
-      "longitude": -80.0158,
+      "latitude": 40.446681,
+      "longitude": -80.015767,
       "wantToGo": true,
       "notes": "The Steelers' stadium on the North Shore, where the Allegheny and Monongahela meet. Walk over a bridge from downtown, or take the free T stops on the North Shore.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "IC52D20667FCEFA2B"
     },
     {
       "id": "guide:nfl-stadiums/m-and-t-bank-stadium",
@@ -93,11 +98,12 @@
       "address": "1101 Russell St, Baltimore, MD 21230",
       "locality": "Downtown Baltimore",
       "country": "United States",
-      "latitude": 39.278,
-      "longitude": -76.6227,
+      "latitude": 39.277921,
+      "longitude": -76.622772,
       "wantToGo": true,
       "notes": "The Ravens' home sits beside Camden Yards, so it's an easy walk from the Inner Harbor and the light rail.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I61F425503752AADC"
     },
     {
       "id": "guide:nfl-stadiums/northwest-stadium",
@@ -119,11 +125,12 @@
       "address": "100 Alfred Lerner Way, Cleveland, OH 44114",
       "locality": "Downtown Cleveland",
       "country": "United States",
-      "latitude": 41.5061,
-      "longitude": -81.6995,
+      "latitude": 41.505982,
+      "longitude": -81.699604,
       "wantToGo": true,
       "notes": "The Browns' lakefront stadium, next door to the Rock & Roll Hall of Fame. Wind off Lake Erie makes late-season games cold, and the Dawg Pound end zone is the loud one.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I6B733A6130B9BC4A"
     },
     {
       "id": "guide:nfl-stadiums/paycor-stadium",
@@ -132,11 +139,12 @@
       "address": "1 Paycor Stadium, Cincinnati, OH 45202",
       "locality": "Downtown Cincinnati",
       "country": "United States",
-      "latitude": 39.0955,
-      "longitude": -84.5161,
+      "latitude": 39.095397,
+      "longitude": -84.516063,
       "wantToGo": true,
       "notes": "The Bengals' home on the Ohio River, a walk from downtown and from the Reds' ballpark. Cross the Roebling Bridge from Covington for the best approach.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I57E132703322EFC7"
     },
     {
       "id": "guide:nfl-stadiums/lucas-oil-stadium",
@@ -145,11 +153,12 @@
       "address": "500 S Capitol Ave, Indianapolis, IN 46225",
       "locality": "Downtown Indianapolis",
       "country": "United States",
-      "latitude": 39.7601,
-      "longitude": -86.1639,
+      "latitude": 39.759496,
+      "longitude": -86.163926,
       "wantToGo": true,
       "notes": "The Colts play under a retractable roof and a big window wall that frames the downtown skyline. It's an easy walk from downtown hotels.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I74CAD5EFD79442C2"
     },
     {
       "id": "guide:nfl-stadiums/soldier-field",
@@ -158,11 +167,12 @@
       "address": "1410 Special Olympics Dr, Chicago, IL 60605",
       "locality": "Museum Campus",
       "country": "United States",
-      "latitude": 41.8623,
-      "longitude": -87.6167,
+      "latitude": 41.862322,
+      "longitude": -87.616589,
       "wantToGo": true,
       "notes": "The Bears' lakefront home, with the old colonnades inside a modern bowl. It's on the Museum Campus, so pair a game with the Field Museum or the Shedd Aquarium next door.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I388C2F0BC15DA3E6"
     },
     {
       "id": "guide:nfl-stadiums/ford-field",
@@ -171,11 +181,12 @@
       "address": "2000 Brush St, Detroit, MI 48226",
       "locality": "Downtown Detroit",
       "country": "United States",
-      "latitude": 42.34,
-      "longitude": -83.0456,
+      "latitude": 42.339933,
+      "longitude": -83.045527,
       "wantToGo": true,
       "notes": "The Lions' domed stadium wraps an old Hudson's warehouse, and it sits across the street from the Tigers' ballpark. Indoor football, so the weather never matters.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "IB79B5083B5778866"
     },
     {
       "id": "guide:nfl-stadiums/lambeau-field",
@@ -184,11 +195,12 @@
       "address": "1265 Lombardi Ave, Green Bay, WI 54304",
       "locality": "Green Bay",
       "country": "United States",
-      "latitude": 44.5013,
-      "longitude": -88.0622,
+      "latitude": 44.501271,
+      "longitude": -88.06222,
       "wantToGo": true,
       "notes": "The league's oldest stadium in continuous use, home of the fan-owned Packers since 1957. The Packers Hall of Fame and stadium tours run on non-game days too.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "IAD5B5B3D69452DD9"
     },
     {
       "id": "guide:nfl-stadiums/us-bank-stadium",
@@ -197,11 +209,12 @@
       "address": "401 Chicago Ave, Minneapolis, MN 55415",
       "locality": "Downtown East",
       "country": "United States",
-      "latitude": 44.9736,
-      "longitude": -93.2575,
+      "latitude": 44.973564,
+      "longitude": -93.257234,
       "wantToGo": true,
       "notes": "The Vikings' glass-roofed stadium, built steep and angular to shed snow. The light rail stops right outside.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "IC27370A190AB3222"
     },
     {
       "id": "guide:nfl-stadiums/geha-field-at-arrowhead-stadium",
@@ -210,11 +223,12 @@
       "address": "1 Arrowhead Dr, Kansas City, MO 64129",
       "locality": "Kansas City",
       "country": "United States",
-      "latitude": 39.0489,
-      "longitude": -94.4839,
+      "latitude": 39.048915,
+      "longitude": -94.484031,
       "wantToGo": true,
       "notes": "The Chiefs' home since 1972, famous for its noise and its tailgating. The parking lots open hours before kickoff and fill with barbecue smoke.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "IF0B10C4441259C2A"
     },
     {
       "id": "guide:nfl-stadiums/hard-rock-stadium",
@@ -223,11 +237,12 @@
       "address": "347 Don Shula Dr, Miami Gardens, FL 33056",
       "locality": "Miami Gardens",
       "country": "United States",
-      "latitude": 25.958,
-      "longitude": -80.2389,
+      "latitude": 25.957982,
+      "longitude": -80.238798,
       "wantToGo": true,
       "notes": "The Dolphins' home, with a canopy over the stands for shade. Early-season games are hot, so the shaded seats are worth checking for.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I8425662DC652C4FE"
     },
     {
       "id": "guide:nfl-stadiums/raymond-james-stadium",
@@ -236,11 +251,12 @@
       "address": "4201 N Dale Mabry Hwy, Tampa, FL 33607",
       "locality": "Tampa",
       "country": "United States",
-      "latitude": 27.9759,
-      "longitude": -82.5033,
+      "latitude": 27.975951,
+      "longitude": -82.503288,
       "wantToGo": true,
       "notes": "The Buccaneers' home, with the pirate ship in the north end zone that fires its cannons when the Bucs score.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I8857E0F979CD91F0"
     },
     {
       "id": "guide:nfl-stadiums/everbank-stadium",
@@ -249,11 +265,12 @@
       "address": "1 EverBank Stadium Dr, Jacksonville, FL 32202",
       "locality": "Jacksonville",
       "country": "United States",
-      "latitude": 30.3239,
-      "longitude": -81.6373,
+      "latitude": 30.323915,
+      "longitude": -81.63735,
       "wantToGo": true,
       "notes": "The Jaguars' riverside stadium is in the middle of a big renovation, so 2026 games here have a smaller crowd. The team plans to play its 2027 home games in Orlando and return to the rebuilt stadium in 2028.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I5DC733ED4E5AC17F"
     },
     {
       "id": "guide:nfl-stadiums/mercedes-benz-stadium",
@@ -262,11 +279,12 @@
       "address": "1 AMB Dr NW, Atlanta, GA 30313",
       "locality": "Downtown Atlanta",
       "country": "United States",
-      "latitude": 33.7554,
-      "longitude": -84.4008,
+      "latitude": 33.755457,
+      "longitude": -84.400859,
       "wantToGo": true,
       "notes": "The Falcons' home, with a roof that opens like a camera lens. Its low, fixed concession prices are a nice surprise for an NFL stadium.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "IF7412E72C13976B5"
     },
     {
       "id": "guide:nfl-stadiums/bank-of-america-stadium",
@@ -275,11 +293,12 @@
       "address": "800 S Mint St, Charlotte, NC 28202",
       "locality": "Uptown Charlotte",
       "country": "United States",
-      "latitude": 35.2258,
-      "longitude": -80.8528,
+      "latitude": 35.225775,
+      "longitude": -80.852793,
       "wantToGo": true,
       "notes": "The Panthers' stadium in Uptown Charlotte, a walk from hotels and the light rail. Look for the big bronze panther statues at the gates.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "IFB5CD13911CD1F58"
     },
     {
       "id": "guide:nfl-stadiums/nissan-stadium",
@@ -288,11 +307,12 @@
       "address": "1 Titans Way, Nashville, TN 37213",
       "locality": "East Bank",
       "country": "United States",
-      "latitude": 36.1665,
-      "longitude": -86.7713,
+      "latitude": 36.16645,
+      "longitude": -86.77128,
       "wantToGo": true,
       "notes": "The Titans' home across the Cumberland River from downtown. The pedestrian bridge from Broadway makes the walk over part of the fun. A new enclosed stadium next door is due in 2027, so 2026 is the last season here.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "ID5A8177648152B54"
     },
     {
       "id": "guide:nfl-stadiums/caesars-superdome",
@@ -301,11 +321,12 @@
       "address": "1500 Sugar Bowl Dr, New Orleans, LA 70112",
       "locality": "Central Business District",
       "country": "United States",
-      "latitude": 29.9511,
-      "longitude": -90.0812,
+      "latitude": 29.950984,
+      "longitude": -90.081089,
       "wantToGo": true,
       "notes": "The Saints' dome, open since 1975 and a short walk from the French Quarter. It's one of the loudest buildings in the league.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "IBEC1266714A7EF86"
     },
     {
       "id": "guide:nfl-stadiums/nrg-stadium",
@@ -327,11 +348,12 @@
       "address": "1 AT&T Way, Arlington, TX 76011",
       "locality": "Arlington",
       "country": "United States",
-      "latitude": 32.7473,
-      "longitude": -97.0945,
+      "latitude": 32.747823,
+      "longitude": -97.093306,
       "wantToGo": true,
       "notes": "The Cowboys' giant dome in Arlington, between Dallas and Fort Worth, with a video board that hangs over the whole field. Tours and art in the concourses make it worth seeing even without a game.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "ID92D41D5FB45BDC9"
     },
     {
       "id": "guide:nfl-stadiums/state-farm-stadium",
@@ -340,11 +362,12 @@
       "address": "1 Cardinals Dr, Glendale, AZ 85305",
       "locality": "Glendale",
       "country": "United States",
-      "latitude": 33.5276,
-      "longitude": -112.2626,
+      "latitude": 33.527587,
+      "longitude": -112.262549,
       "wantToGo": true,
       "notes": "The Cardinals' home has a retractable roof and a grass field that rolls outside to get the Arizona sun between games.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I7EF26017AD6DE478"
     },
     {
       "id": "guide:nfl-stadiums/empower-field-at-mile-high",
@@ -353,11 +376,12 @@
       "address": "1701 Bryant St, Denver, CO 80204",
       "locality": "Sun Valley",
       "country": "United States",
-      "latitude": 39.7439,
-      "longitude": -105.0201,
+      "latitude": 39.743907,
+      "longitude": -105.020081,
       "wantToGo": true,
       "notes": "The Broncos' stadium sits a mile above sea level, and a row of seats in the upper deck is painted to mark it. Light rail stops nearby.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I355FD6AF434A26F3"
     },
     {
       "id": "guide:nfl-stadiums/allegiant-stadium",
@@ -366,11 +390,12 @@
       "address": "3333 Al Davis Way, Las Vegas, NV 89118",
       "locality": "Las Vegas",
       "country": "United States",
-      "latitude": 36.0909,
-      "longitude": -115.1833,
+      "latitude": 36.09082,
+      "longitude": -115.183411,
       "wantToGo": true,
       "notes": "The Raiders' black dome sits just west of the south end of the Strip, so many fans walk over from the casinos. Look for the Al Davis memorial torch inside.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IAC1AA0A1547F746E"
     },
     {
       "id": "guide:nfl-stadiums/sofi-stadium",
@@ -379,11 +404,12 @@
       "address": "1001 Stadium Dr, Inglewood, CA 90301",
       "locality": "Inglewood",
       "country": "United States",
-      "latitude": 33.9535,
-      "longitude": -118.3392,
+      "latitude": 33.953399,
+      "longitude": -118.338847,
       "wantToGo": true,
       "notes": "Shared by the Rams and the Chargers, under a see-through roof with an oval video board hanging above the field. The Intuit Dome and the Kia Forum are next door.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I88BE978C7773F8C4"
     },
     {
       "id": "guide:nfl-stadiums/levis-stadium",
@@ -392,11 +418,12 @@
       "address": "4900 Marie P DeBartolo Way, Santa Clara, CA 95054",
       "locality": "Santa Clara",
       "country": "United States",
-      "latitude": 37.403,
-      "longitude": -121.97,
+      "latitude": 37.403169,
+      "longitude": -121.969796,
       "wantToGo": true,
       "notes": "The 49ers' home is in Santa Clara in Silicon Valley, about 45 miles south of San Francisco. VTA light rail stops at the stadium.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I2C4B9D3502F7FC9D"
     },
     {
       "id": "guide:nfl-stadiums/lumen-field",
@@ -405,11 +432,12 @@
       "address": "800 Occidental Ave S, Seattle, WA 98134",
       "locality": "SoDo",
       "country": "United States",
-      "latitude": 47.5952,
-      "longitude": -122.3316,
+      "latitude": 47.595167,
+      "longitude": -122.331605,
       "wantToGo": true,
       "notes": "The Seahawks' stadium, a walk from Pioneer Square and the Mariners' ballpark. Its roof traps the noise, and the crowd here has set records for it.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I536C878ADB55D8F7"
     }
   ]
 }

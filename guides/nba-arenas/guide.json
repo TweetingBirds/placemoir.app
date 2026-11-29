@@ -28,11 +28,12 @@
       "address": "100 Legends Way, Boston, MA 02114",
       "locality": "West End",
       "country": "United States",
-      "latitude": 42.3662,
-      "longitude": -71.0621,
+      "latitude": 42.366242,
+      "longitude": -71.062274,
       "wantToGo": true,
       "notes": "The Celtics share the Garden with the NHL's Bruins, so the floor goes in over the ice. The arena sits on top of North Station, so you can arrive by train.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "IA6FAA7F5908433C3"
     },
     {
       "id": "guide:nba-arenas/madison-square-garden",
@@ -54,11 +55,12 @@
       "address": "620 Atlantic Ave, Brooklyn, NY 11217",
       "locality": "Prospect Heights",
       "country": "United States",
-      "latitude": 40.6826,
-      "longitude": -73.9754,
+      "latitude": 40.682617,
+      "longitude": -73.975331,
       "wantToGo": true,
       "notes": "The Nets' arena, with its rusted steel lattice over the plaza. Atlantic Terminal, right underneath, has subway lines and the Long Island Rail Road.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "IA56C86F260D23795"
     },
     {
       "id": "guide:nba-arenas/xfinity-mobile-arena",
@@ -67,11 +69,12 @@
       "address": "3601 S Broad St, Philadelphia, PA 19148",
       "locality": "South Philadelphia",
       "country": "United States",
-      "latitude": 39.9012,
-      "longitude": -75.172,
+      "latitude": 39.901406,
+      "longitude": -75.171926,
       "wantToGo": true,
       "notes": "Called the Wells Fargo Center until 2025, the 76ers' arena in the South Philly sports complex is shared with the NHL's Flyers. The Broad Street Line stops out front.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I8D01ACADA7565DC3"
     },
     {
       "id": "guide:nba-arenas/capital-one-arena",
@@ -80,11 +83,12 @@
       "address": "601 F St NW, Washington, DC 20004",
       "locality": "Chinatown",
       "country": "United States",
-      "latitude": 38.8981,
-      "longitude": -77.0209,
+      "latitude": 38.898048,
+      "longitude": -77.020906,
       "wantToGo": true,
       "notes": "The Wizards share this downtown arena with the NHL's Capitals. Gallery Place Metro is underneath, and Chinatown restaurants are right outside.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "IA8209DA6946009BC"
     },
     {
       "id": "guide:nba-arenas/scotiabank-arena",
@@ -93,11 +97,12 @@
       "address": "40 Bay St, Toronto, ON M5J 2X2",
       "locality": "South Core",
       "country": "Canada",
-      "latitude": 43.6435,
-      "longitude": -79.3791,
+      "latitude": 43.643432,
+      "longitude": -79.379032,
       "wantToGo": true,
       "notes": "The Raptors are the league's only Canadian team. They share this arena by Union Station with the NHL's Maple Leafs, and the square outside fills with fans for big playoff games.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I3CDB00170C80544E"
     },
     {
       "id": "guide:nba-arenas/state-farm-arena",
@@ -106,11 +111,12 @@
       "address": "1 State Farm Dr, Atlanta, GA 30303",
       "locality": "Downtown Atlanta",
       "country": "United States",
-      "latitude": 33.7573,
-      "longitude": -84.3963,
+      "latitude": 33.757224,
+      "longitude": -84.39648,
       "wantToGo": true,
       "notes": "The Hawks' downtown arena, a short walk from Centennial Olympic Park. A 2018 renovation opened up the building with new bars and clubs.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I6A68191F21A0C4E"
     },
     {
       "id": "guide:nba-arenas/spectrum-center",
@@ -119,11 +125,12 @@
       "address": "333 E Trade St, Charlotte, NC 28202",
       "locality": "Uptown Charlotte",
       "country": "United States",
-      "latitude": 35.2251,
-      "longitude": -80.8392,
+      "latitude": 35.225163,
+      "longitude": -80.839262,
       "wantToGo": true,
       "notes": "The Hornets' arena in Uptown Charlotte, with the light rail stopping at its door.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I328AD37304C40BFD"
     },
     {
       "id": "guide:nba-arenas/kaseya-center",
@@ -132,11 +139,12 @@
       "address": "601 Biscayne Blvd, Miami, FL 33132",
       "locality": "Downtown Miami",
       "country": "United States",
-      "latitude": 25.7814,
-      "longitude": -80.187,
+      "latitude": 25.781362,
+      "longitude": -80.187934,
       "wantToGo": true,
       "notes": "The Heat's bayfront arena on Biscayne Bay. The free Metromover stops alongside.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "ID79E2E3EBEE5D3CE"
     },
     {
       "id": "guide:nba-arenas/kia-center",
@@ -145,11 +153,12 @@
       "address": "400 W Church St, Orlando, FL 32801",
       "locality": "Downtown Orlando",
       "country": "United States",
-      "latitude": 28.5392,
-      "longitude": -81.3839,
+      "latitude": 28.539293,
+      "longitude": -81.383956,
       "wantToGo": true,
       "notes": "The Magic's downtown arena, a world away from the theme parks to the south. The SunRail commuter train stops a few blocks away.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I45A2F502C908086C"
     },
     {
       "id": "guide:nba-arenas/fedexforum",
@@ -158,11 +167,12 @@
       "address": "191 Beale St, Memphis, TN 38103",
       "locality": "Downtown Memphis",
       "country": "United States",
-      "latitude": 35.1382,
-      "longitude": -90.0506,
+      "latitude": 35.138186,
+      "longitude": -90.050479,
       "wantToGo": true,
       "notes": "The Grizzlies play a block off Beale Street, so the blues clubs are right there before and after the game.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I4B2337524073B343"
     },
     {
       "id": "guide:nba-arenas/smoothie-king-center",
@@ -171,11 +181,12 @@
       "address": "1501 Dave Dixon Dr, New Orleans, LA 70113",
       "locality": "Central Business District",
       "country": "United States",
-      "latitude": 29.949,
-      "longitude": -90.0821,
+      "latitude": 29.949022,
+      "longitude": -90.081968,
       "wantToGo": true,
       "notes": "The Pelicans' arena next to the Superdome, about a 15-minute walk from the French Quarter.",
-      "section": "Southeast"
+      "section": "Southeast",
+      "appleMapsID": "I9ED8E197EC1C2EB6"
     },
     {
       "id": "guide:nba-arenas/united-center",
@@ -184,11 +195,12 @@
       "address": "1901 W Madison St, Chicago, IL 60612",
       "locality": "Near West Side",
       "country": "United States",
-      "latitude": 41.8807,
-      "longitude": -87.6742,
+      "latitude": 41.880657,
+      "longitude": -87.674171,
       "wantToGo": true,
       "notes": "Home of the Bulls and the NHL's Blackhawks. The Michael Jordan statue sits inside the atrium.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I440F6F9EC262E050"
     },
     {
       "id": "guide:nba-arenas/rocket-arena",
@@ -197,11 +209,12 @@
       "address": "1 Center Ct, Cleveland, OH 44115",
       "locality": "Downtown Cleveland",
       "country": "United States",
-      "latitude": 41.4965,
-      "longitude": -81.6881,
+      "latitude": 41.496654,
+      "longitude": -81.688651,
       "wantToGo": true,
       "notes": "Called Rocket Mortgage FieldHouse until 2025, the Cavaliers' arena sits next to the Guardians' ballpark in the Gateway District.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I6A3288FFA602FE0B"
     },
     {
       "id": "guide:nba-arenas/little-caesars-arena",
@@ -210,11 +223,12 @@
       "address": "2645 Woodward Ave, Detroit, MI 48201",
       "locality": "The District Detroit",
       "country": "United States",
-      "latitude": 42.3411,
-      "longitude": -83.0553,
+      "latitude": 42.340925,
+      "longitude": -83.05531,
       "wantToGo": true,
       "notes": "The Pistons share this arena with the NHL's Red Wings. A glass roof covers the concourse, which runs like an indoor street around the bowl.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I9B2DDCEA2A9F66BE"
     },
     {
       "id": "guide:nba-arenas/gainbridge-fieldhouse",
@@ -223,11 +237,12 @@
       "address": "125 S Pennsylvania St, Indianapolis, IN 46204",
       "locality": "Downtown Indianapolis",
       "country": "United States",
-      "latitude": 39.764,
-      "longitude": -86.1555,
+      "latitude": 39.764015,
+      "longitude": -86.155449,
       "wantToGo": true,
       "notes": "The Pacers' arena was built to look like an old Indiana high school fieldhouse, brick and all, and a renovation added an outdoor plaza.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "IA50A3D6F5375EB19"
     },
     {
       "id": "guide:nba-arenas/fiserv-forum",
@@ -236,11 +251,12 @@
       "address": "1111 Vel R. Phillips Ave, Milwaukee, WI 53203",
       "locality": "Deer District",
       "country": "United States",
-      "latitude": 43.0451,
-      "longitude": -87.9172,
+      "latitude": 43.045031,
+      "longitude": -87.917411,
       "wantToGo": true,
       "notes": "The Bucks' arena anchors the Deer District, a plaza with bars and restaurants that fills with fans watching outside on big nights.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "I7117D49F473F63DF"
     },
     {
       "id": "guide:nba-arenas/target-center",
@@ -249,11 +265,12 @@
       "address": "600 N 1st Ave, Minneapolis, MN 55403",
       "locality": "North Loop",
       "country": "United States",
-      "latitude": 44.9795,
-      "longitude": -93.2761,
+      "latitude": 44.979439,
+      "longitude": -93.276093,
       "wantToGo": true,
       "notes": "The Timberwolves' downtown arena, connected to the city's skyway, which is handy in a Minnesota winter. Target Field is a block away.",
-      "section": "Midwest"
+      "section": "Midwest",
+      "appleMapsID": "ID60B92824B7F059F"
     },
     {
       "id": "guide:nba-arenas/american-airlines-center",
@@ -262,11 +279,12 @@
       "address": "2500 Victory Ave, Dallas, TX 75219",
       "locality": "Victory Park",
       "country": "United States",
-      "latitude": 32.7905,
-      "longitude": -96.8103,
+      "latitude": 32.790525,
+      "longitude": -96.810715,
       "wantToGo": true,
       "notes": "Shared by the Mavericks and the NHL's Stars, in Victory Park just north of downtown Dallas. DART light rail stops at Victory Station next door.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IC806415AEAC05CA5"
     },
     {
       "id": "guide:nba-arenas/toyota-center",
@@ -275,11 +293,12 @@
       "address": "1510 Polk St, Houston, TX 77002",
       "locality": "Downtown Houston",
       "country": "United States",
-      "latitude": 29.7508,
-      "longitude": -95.3621,
+      "latitude": 29.750667,
+      "longitude": -95.362031,
       "wantToGo": true,
       "notes": "The Rockets' downtown arena, across from the George R. Brown Convention Center and a short walk from Discovery Green.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "ICF29FB2475FFA20E"
     },
     {
       "id": "guide:nba-arenas/frost-bank-center",
@@ -301,11 +320,12 @@
       "address": "100 W Reno Ave, Oklahoma City, OK 73102",
       "locality": "Downtown Oklahoma City",
       "country": "United States",
-      "latitude": 35.4634,
-      "longitude": -97.5151,
+      "latitude": 35.463537,
+      "longitude": -97.515174,
       "wantToGo": true,
       "notes": "The Thunder's downtown arena, close to Bricktown's canal and restaurants. A new arena is under construction nearby for later in the decade.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IAC64573F38745B26"
     },
     {
       "id": "guide:nba-arenas/mortgage-matchup-center",
@@ -314,11 +334,12 @@
       "address": "201 E Jefferson St, Phoenix, AZ 85004",
       "locality": "Downtown Phoenix",
       "country": "United States",
-      "latitude": 33.4457,
-      "longitude": -112.0712,
+      "latitude": 33.445882,
+      "longitude": -112.071366,
       "wantToGo": true,
       "notes": "The Suns' arena was called Footprint Center until 2025, so older signs and maps may still say that. Chase Field is two blocks away.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I84F22189726C6166"
     },
     {
       "id": "guide:nba-arenas/ball-arena",
@@ -327,11 +348,12 @@
       "address": "1000 Chopper Cir, Denver, CO 80204",
       "locality": "Central Platte Valley",
       "country": "United States",
-      "latitude": 39.7487,
-      "longitude": -105.0077,
+      "latitude": 39.748559,
+      "longitude": -105.007796,
       "wantToGo": true,
       "notes": "Shared by the Nuggets and the NHL's Avalanche, a walk across the Platte from downtown. The light rail stops beside it.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IEC0604CB901F9AB4"
     },
     {
       "id": "guide:nba-arenas/delta-center",
@@ -340,11 +362,12 @@
       "address": "301 S Temple, Salt Lake City, UT 84101",
       "locality": "Downtown Salt Lake City",
       "country": "United States",
-      "latitude": 40.7683,
-      "longitude": -111.9011,
+      "latitude": 40.768249,
+      "longitude": -111.901116,
       "wantToGo": true,
       "notes": "The Jazz share their downtown arena with the NHL's Utah Mammoth. TRAX light rail stops outside.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IAD8C521A0F5163DB"
     },
     {
       "id": "guide:nba-arenas/crypto-com-arena",
@@ -353,11 +376,12 @@
       "address": "1111 S Figueroa St, Los Angeles, CA 90015",
       "locality": "Downtown Los Angeles",
       "country": "United States",
-      "latitude": 34.043,
-      "longitude": -118.2673,
+      "latitude": 34.043094,
+      "longitude": -118.267062,
       "wantToGo": true,
       "notes": "The Lakers' home, shared with the NHL's Kings, with a row of statues of LA sports legends on Star Plaza out front. The Metro A and E lines stop at Pico station nearby.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I41C340F97AD13109"
     },
     {
       "id": "guide:nba-arenas/intuit-dome",
@@ -366,11 +390,12 @@
       "address": "3930 W Century Blvd, Inglewood, CA 90303",
       "locality": "Inglewood",
       "country": "United States",
-      "latitude": 33.945,
-      "longitude": -118.343,
+      "latitude": 33.943947,
+      "longitude": -118.341937,
       "wantToGo": true,
       "notes": "The Clippers' arena, opened in 2024, with a steep 51-row wall of seats behind one basket reserved for the loudest fans. SoFi Stadium is next door.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IDCC3B8EAEE76B88C"
     },
     {
       "id": "guide:nba-arenas/chase-center",
@@ -379,11 +404,12 @@
       "address": "1 Warriors Way, San Francisco, CA 94158",
       "locality": "Mission Bay",
       "country": "United States",
-      "latitude": 37.768,
-      "longitude": -122.3877,
+      "latitude": 37.767829,
+      "longitude": -122.387426,
       "wantToGo": true,
       "notes": "The Warriors moved here from Oakland in 2019. Thrive City, the plaza around it, has places to eat, and the Muni T line stops in front.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I8C4D1FF69BFDAFE5"
     },
     {
       "id": "guide:nba-arenas/golden-1-center",
@@ -392,11 +418,12 @@
       "address": "500 David J Stern Walk, Sacramento, CA 95814",
       "locality": "Downtown Sacramento",
       "country": "United States",
-      "latitude": 38.5802,
-      "longitude": -121.4997,
+      "latitude": 38.580207,
+      "longitude": -121.499493,
       "wantToGo": true,
       "notes": "The Kings' downtown arena, with hangar doors that open to the plaza in good weather. A purple beam shines into the sky after a Kings win.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I45A7A6FE84DA9351"
     },
     {
       "id": "guide:nba-arenas/moda-center",
@@ -405,11 +432,12 @@
       "address": "1 N Center Ct St, Portland, OR 97227",
       "locality": "Rose Quarter",
       "country": "United States",
-      "latitude": 45.5316,
-      "longitude": -122.6668,
+      "latitude": 45.531908,
+      "longitude": -122.666816,
       "wantToGo": true,
       "notes": "The Trail Blazers' arena in the Rose Quarter, across the Willamette from downtown. MAX light rail stops right outside.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I60D156499FCA335E"
     }
   ]
 }

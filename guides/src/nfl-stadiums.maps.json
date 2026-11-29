@@ -1,0 +1,198 @@
+{
+  "acrisure-stadium": {
+    "address": "100 Art Rooney Ave, Pittsburgh, PA 15212, United States",
+    "appleMapsID": "IC52D20667FCEFA2B",
+    "latitude": 40.446681,
+    "longitude": -80.015767,
+    "name": "Acrisure Stadium"
+  },
+  "allegiant-stadium": {
+    "address": "3333 Al Davis Way, Las Vegas, NV 89118, United States",
+    "appleMapsID": "IAC1AA0A1547F746E",
+    "latitude": 36.09082,
+    "longitude": -115.183411,
+    "name": "Allegiant Stadium"
+  },
+  "att-stadium": {
+    "address": "1 AT&T Way, Arlington, TX 76011, United States",
+    "appleMapsID": "ID92D41D5FB45BDC9",
+    "latitude": 32.747823,
+    "longitude": -97.093306,
+    "name": "AT&T Stadium"
+  },
+  "bank-of-america-stadium": {
+    "address": "800 S Mint St, Charlotte, NC 28202, United States",
+    "appleMapsID": "IFB5CD13911CD1F58",
+    "latitude": 35.225775,
+    "longitude": -80.852793,
+    "name": "Bank of America Stadium"
+  },
+  "caesars-superdome": {
+    "address": "1500 Sugar Bowl Dr, New Orleans, LA 70112, United States",
+    "appleMapsID": "IBEC1266714A7EF86",
+    "latitude": 29.950984,
+    "longitude": -90.081089,
+    "name": "Caesars Superdome"
+  },
+  "empower-field-at-mile-high": {
+    "address": "1701 Bryant Street, Denver, CO 80204, United States.",
+    "appleMapsID": "I355FD6AF434A26F3",
+    "latitude": 39.743907,
+    "longitude": -105.020081,
+    "name": "Empower Field at Mile High"
+  },
+  "everbank-stadium": {
+    "address": "1 EverBank Stadium Drive, Jacksonville, FL 32202, United States",
+    "appleMapsID": "I5DC733ED4E5AC17F",
+    "latitude": 30.323915,
+    "longitude": -81.63735,
+    "name": "EverBank Stadium"
+  },
+  "ford-field": {
+    "address": "2000 Brush St, Detroit, MI 48226, United States",
+    "appleMapsID": "IB79B5083B5778866",
+    "latitude": 42.339933,
+    "longitude": -83.045527,
+    "name": "Ford Field"
+  },
+  "geha-field-at-arrowhead-stadium": {
+    "address": "1 Arrowhead Dr, Kansas City, MO 64129, United States",
+    "appleMapsID": "IF0B10C4441259C2A",
+    "latitude": 39.048915,
+    "longitude": -94.484031,
+    "name": "Arrowhead Stadium"
+  },
+  "gillette-stadium": {
+    "address": "1 Patriot Pl, Foxborough, MA 02035, United States",
+    "appleMapsID": "I8370D973FD04BD00",
+    "latitude": 42.090914,
+    "longitude": -71.264362,
+    "name": "Gillette Stadium"
+  },
+  "hard-rock-stadium": {
+    "address": "347 Don Shula Dr, Miami Gardens, FL 33056, United States",
+    "appleMapsID": "I8425662DC652C4FE",
+    "latitude": 25.957982,
+    "longitude": -80.238798,
+    "name": "Hard Rock Stadium"
+  },
+  "highmark-stadium": {
+    "address": "10 Bills Plaza, Orchard Park, NY 14127, United States",
+    "appleMapsID": "I613AF672393A40BF",
+    "latitude": 42.77299,
+    "longitude": -78.792233,
+    "name": "Highmark Stadium"
+  },
+  "huntington-bank-field": {
+    "address": "100 Alfred Lerner Way, Cleveland, OH 44114, United States",
+    "appleMapsID": "I6B733A6130B9BC4A",
+    "latitude": 41.505982,
+    "longitude": -81.699604,
+    "name": "Huntington Bank Field"
+  },
+  "lambeau-field": {
+    "address": "1265 Lombardi Ave, Green Bay, WI 54304, United States",
+    "appleMapsID": "IAD5B5B3D69452DD9",
+    "latitude": 44.501271,
+    "longitude": -88.06222,
+    "name": "Lambeau Field"
+  },
+  "levis-stadium": {
+    "address": "4900 Marie P DeBartolo Way, Santa Clara, CA 95054, United States",
+    "appleMapsID": "I2C4B9D3502F7FC9D",
+    "latitude": 37.403169,
+    "longitude": -121.969796,
+    "name": "Levi's Stadium"
+  },
+  "lincoln-financial-field": {
+    "address": "1 Lincoln Financial Field Way, Philadelphia, PA 19148, United States",
+    "appleMapsID": "I773DE32059A03792",
+    "latitude": 39.900833,
+    "longitude": -75.167468,
+    "name": "Lincoln Financial Field"
+  },
+  "lucas-oil-stadium": {
+    "address": "500 S Capitol Ave, Indianapolis, IN 46225, United States",
+    "appleMapsID": "I74CAD5EFD79442C2",
+    "latitude": 39.759496,
+    "longitude": -86.163926,
+    "name": "Lucas Oil Stadium"
+  },
+  "lumen-field": {
+    "address": "800 Occidental Ave S, Seattle, WA 98134, United States",
+    "appleMapsID": "I536C878ADB55D8F7",
+    "latitude": 47.595167,
+    "longitude": -122.331605,
+    "name": "Lumen Field"
+  },
+  "m-and-t-bank-stadium": {
+    "address": "1101 Russell St, Baltimore, MD 21230, United States",
+    "appleMapsID": "I61F425503752AADC",
+    "latitude": 39.277921,
+    "longitude": -76.622772,
+    "name": "M&T Bank Stadium"
+  },
+  "mercedes-benz-stadium": {
+    "address": "1 AMB Drive NW, Atlanta, GA 30313, United States",
+    "appleMapsID": "IF7412E72C13976B5",
+    "latitude": 33.755457,
+    "longitude": -84.400859,
+    "name": "Mercedes-Benz Stadium"
+  },
+  "metlife-stadium": {
+    "address": "1 MetLife Stadium Drive, East Rutherford, NJ 07073, United States",
+    "appleMapsID": "IDC8A2715FFD065A5",
+    "latitude": 40.813476,
+    "longitude": -74.074352,
+    "name": "MetLife Stadium"
+  },
+  "nissan-stadium": {
+    "address": "1 Titans Way, Nashville, TN 37213, United States",
+    "appleMapsID": "ID5A8177648152B54",
+    "latitude": 36.16645,
+    "longitude": -86.77128,
+    "name": "Nissan Stadium"
+  },
+  "paycor-stadium": {
+    "address": "1 Paycor Stadium, Cincinnati, OH 45202, United States",
+    "appleMapsID": "I57E132703322EFC7",
+    "latitude": 39.095397,
+    "longitude": -84.516063,
+    "name": "Paycor Stadium"
+  },
+  "raymond-james-stadium": {
+    "address": "4201 N Dale Mabry Hwy, Tampa, FL 33607, United States",
+    "appleMapsID": "I8857E0F979CD91F0",
+    "latitude": 27.975951,
+    "longitude": -82.503288,
+    "name": "Raymond James Stadium"
+  },
+  "sofi-stadium": {
+    "address": "1001 S Stadium Drive, Inglewood, CA 90301, United States",
+    "appleMapsID": "I88BE978C7773F8C4",
+    "latitude": 33.953399,
+    "longitude": -118.338847,
+    "name": "SoFi Stadium"
+  },
+  "soldier-field": {
+    "address": "1410 Special Olympics Dr, Chicago, IL 60605, United States",
+    "appleMapsID": "I388C2F0BC15DA3E6",
+    "latitude": 41.862322,
+    "longitude": -87.616589,
+    "name": "Soldier Field"
+  },
+  "state-farm-stadium": {
+    "address": "1 Cardinals Dr, Glendale, AZ 85305, United States",
+    "appleMapsID": "I7EF26017AD6DE478",
+    "latitude": 33.527587,
+    "longitude": -112.262549,
+    "name": "State Farm Stadium"
+  },
+  "us-bank-stadium": {
+    "address": "401 Chicago Ave, Minneapolis, MN 55415, United States",
+    "appleMapsID": "IC27370A190AB3222",
+    "latitude": 44.973564,
+    "longitude": -93.257234,
+    "name": "U.S. Bank Stadium"
+  }
+}
