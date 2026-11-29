@@ -91,12 +91,15 @@
         "category": "stadium",
         "section": "canada",
         "notes": "The Canadiens' arena, the biggest in the NHL by capacity. It's in downtown Montréal, with Lucien-L'Allier and Bonaventure Metro stations close by.",
-        "address": "1909 Av. des Canadiens-de-Montréal, Montréal, QC H3B 5E8",
+        "address": "1909 Av. des Canadiens-de-Montréal, Montréal, QC H3B 4C9",
         "locality": "Downtown Montréal",
         "countryCode": "CA",
         "sources": [
           "nhl"
-        ]
+        ],
+        "match": {
+          "query": "Centre Bell"
+        }
       }
     },
     {
@@ -277,7 +280,10 @@
         "locality": "Midtown",
         "sources": [
           "nhl"
-        ]
+        ],
+        "match": {
+          "query": "Madison Square Garden Arena"
+        }
       }
     },
     {

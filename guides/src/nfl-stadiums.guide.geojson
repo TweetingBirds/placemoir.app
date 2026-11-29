@@ -195,7 +195,7 @@
         "category": "stadium",
         "section": "northeast",
         "notes": "The Commanders play here in suburban Maryland, east of DC, until their planned new stadium on the old RFK site in the city is built. The Morgan Boulevard Metro stop is about a mile walk away.",
-        "address": "1600 FedEx Way, Landover, MD 20785",
+        "address": "1600 Ring Rd, Landover, MD 20785",
         "locality": "Landover",
         "sources": [
           "nfl"
@@ -547,11 +547,14 @@
         "category": "stadium",
         "section": "west",
         "notes": "The Texans' home was the first NFL stadium with a retractable roof. The METRORail Red Line stops at the park.",
-        "address": "NRG Pkwy, Houston, TX 77054",
+        "address": "1 NRG Park, Houston, TX 77054",
         "locality": "NRG Park",
         "sources": [
           "nfl"
-        ]
+        ],
+        "match": {
+          "query": "Reliant Stadium"
+        }
       }
     },
     {

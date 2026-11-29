@@ -90,7 +90,10 @@
         "locality": "Midtown",
         "sources": [
           "nba"
-        ]
+        ],
+        "match": {
+          "query": "Madison Square Garden Arena"
+        }
       }
     },
     {
@@ -505,7 +508,7 @@
         "category": "stadium",
         "section": "west",
         "notes": "The Spurs' arena, about 3 miles east of downtown and the River Walk. Rideshare or a VIA bus is the easiest way there.",
-        "address": "1 AT&T Center Pkwy, San Antonio, TX 78219",
+        "address": "1 Frost Bank Center Dr, San Antonio, TX 78219",
         "locality": "East Side",
         "sources": [
           "nba"
