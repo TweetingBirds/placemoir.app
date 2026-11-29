@@ -1,0 +1,916 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "yellowstone",
+    "status": "draft",
+    "kind": "park",
+    "name": "Yellowstone from Old Faithful to the Lamar Valley",
+    "description": "Four or five days on the Grand Loop: geyser basins along the Firehole, the Grand Canyon of the Yellowstone, wildlife at dawn in Hayden and Lamar valleys, a lakeside dinner at the Lake Hotel, and gateway nights in Gardiner and West Yellowstone.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Wyoming, Montana and Idaho",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "grand-teton"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "tandl",
+        "name": "Travel + Leisure",
+        "url": "https://www.travelandleisure.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/yell/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "yellowstone-country",
+        "name": "Visit Yellowstone Country (Montana regional tourism)",
+        "url": "https://visityellowstonecountry.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "michelin",
+        "name": "MICHELIN Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "sunset",
+        "name": "Sunset",
+        "url": "https://www.sunset.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "old-faithful-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.83121,
+          44.45996
+        ]
+      },
+      "properties": {
+        "name": "Old Faithful Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The great log hotel of 1903-04, a few steps from Old Faithful, with a lobby open to the rafters and a massive stone fireplace. Open about May to mid-October. Old House rooms are the most atmospheric, and some share a bath down the hall.",
+        "address": "3200 Old Faithful Inn Rd, Yellowstone National Park, WY 82190",
+        "locality": "Old Faithful",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "afar",
+          "tandl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-yellowstone-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.40048,
+          44.54985
+        ]
+      },
+      "properties": {
+        "name": "Lake Yellowstone Hotel & Cabins",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The oldest hotel still operating in the park, a columned National Historic Landmark on the north shore of Yellowstone Lake. Only some rooms face the water, so ask for a lake view. Open mid-May to early October, with no Wi-Fi.",
+        "address": "235 Yellowstone Lake Rd, Yellowstone National Park, WY 82190",
+        "locality": "Lake Village",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "tandl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-faithful-snow-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.82944,
+          44.45669
+        ]
+      },
+      "properties": {
+        "name": "Old Faithful Snow Lodge & Cabins",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The park's newest full-service hotel, a short walk from the geyser. It also opens in winter, when the only way in is a commercial snowcoach or snowmobile; it shuts between seasons in spring and late fall.",
+        "address": "2051 Snow Lodge Ave, Yellowstone National Park, WY 82190",
+        "locality": "Old Faithful",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "tandl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mammoth-hot-springs-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.70172,
+          44.9763
+        ]
+      },
+      "properties": {
+        "name": "Mammoth Hot Springs Hotel & Cabins",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Next to the terraces and old Fort Yellowstone, and the base for a winter trip: Mammoth sits on the one park road open to cars all year. Closed for a short stretch in March and April. Some cabins come with a private hot tub.",
+        "address": "2 Mammoth Hotel Ave, Yellowstone National Park, WY 82190",
+        "locality": "Mammoth Hot Springs",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "afar",
+          "tandl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roosevelt-lodge-cabins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.41681,
+          44.91259
+        ]
+      },
+      "properties": {
+        "name": "Roosevelt Lodge Cabins",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Simple, rustic cabins near Tower Junction, the closest park lodging to Lamar Valley. Roughrider cabins share a central bathhouse; Frontier cabins have their own. Open only from early June to early September.",
+        "address": "100 Roosevelt Lodge Rd, Yellowstone National Park, WY 82190",
+        "locality": "Tower-Roosevelt",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "tandl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "canyon-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.48992,
+          44.73369
+        ]
+      },
+      "properties": {
+        "name": "Canyon Lodge & Cabins",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "More than 500 rooms and cabins in the pines near the Grand Canyon of the Yellowstone, and the most central base in the park. Hayden Valley is a short drive south for early wildlife watching. Open mid-May to late October.",
+        "address": "41 Clover Ln, Yellowstone National Park, WY 82190",
+        "locality": "Canyon Village",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "afar",
+          "tandl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "madison-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.8613,
+          44.64542
+        ]
+      },
+      "properties": {
+        "name": "Madison Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A large campground near where the Gibbon and Firehole rivers meet, between Old Faithful and West Yellowstone. Open about early May to mid-October. Book on Recreation.gov, where sites open six months ahead and fill fast.",
+        "address": "Grand Loop Rd, Madison Junction, Yellowstone National Park, WY 82190",
+        "locality": "Madison",
+        "sources": [
+          "nps",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "absaroka-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.7053,
+          45.0331
+        ]
+      },
+      "properties": {
+        "name": "Absaroka Lodge",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A simple, friendly motel right on the Yellowstone River, two blocks from the North Entrance; every room has a balcony over the water. It stays open all year, and so does the road from here into the park, so it works as a winter base too.",
+        "address": "310 Scott St W, Gardiner, MT 59030",
+        "locality": "Gardiner",
+        "sources": [
+          "frommers",
+          "yellowstone-country"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sage-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.72799,
+          45.35685
+        ]
+      },
+      "properties": {
+        "name": "Sage Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A luxury resort with three MICHELIN Keys on the Yellowstone River in Paradise Valley, about 35 minutes north of the North Entrance. A splurge that pairs well with days in Mammoth and Lamar Valley.",
+        "address": "55 Sage Lodge Dr, Pray, MT 59065",
+        "locality": "Paradise Valley",
+        "sources": [
+          "official",
+          "michelin",
+          "tandl",
+          "sunset"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "three-bear-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.10236,
+          44.65877
+        ]
+      },
+      "properties": {
+        "name": "Three Bear Lodge",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A West Yellowstone standby since 1932, two blocks from the West Entrance, with its own restaurant, a pool and a hot tub. Breakfast is included while the restaurant is open, roughly May to mid-October and mid-December to mid-March.",
+        "address": "217 Yellowstone Ave, West Yellowstone, MT 59758",
+        "locality": "West Yellowstone",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-faithful-inn-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.83121,
+          44.45996
+        ]
+      },
+      "properties": {
+        "name": "Old Faithful Inn Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Dinner under the Inn's log beams. Breakfast and lunch are walk-in; dinner needs a reservation, which park lodging and campground guests can make ahead and day visitors can make the same day at the host stand. Open about May to mid-October.",
+        "address": "3200 Old Faithful Inn Rd, Yellowstone National Park, WY 82190",
+        "locality": "Old Faithful",
+        "match": {
+          "query": "Old Faithful Inn Dining Room"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-hotel-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.40048,
+          44.54985
+        ]
+      },
+      "properties": {
+        "name": "Lake Hotel Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The park's most refined dining room, looking out over Yellowstone Lake. Dinner needs a reservation, bookable ahead only by park lodging and campground guests; breakfast and lunch are walk-in. Start with a drink in the sunroom.",
+        "address": "235 Yellowstone Lake Rd, Yellowstone National Park, WY 82190",
+        "locality": "Lake Village",
+        "match": {
+          "query": "Lake Hotel Dining Room"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mammoth-hotel-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.70225,
+          44.97602
+        ]
+      },
+      "properties": {
+        "name": "Mammoth Hotel Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The one park dining room you can drive to in winter. In summer it's first come, first served; from November into early March, dinner needs a reservation.",
+        "address": "305A Albright Ave, Yellowstone National Park, WY 82190",
+        "locality": "Mammoth Hot Springs",
+        "match": {
+          "query": "Mammoth Hotel Dining Room"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roosevelt-lodge-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.41681,
+          44.91259
+        ]
+      },
+      "properties": {
+        "name": "Roosevelt Lodge Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Hearty American food in the rustic log lodge near Tower Junction, first come, first served, early June to early September. Wait for a table on the rocking-chair porch; the corral next door runs horseback rides and Old West cookouts.",
+        "address": "100 Roosevelt Lodge Rd, Yellowstone National Park, WY 82190",
+        "locality": "Tower-Roosevelt",
+        "match": {
+          "query": "Roosevelt Lodge Dining Room"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "madison-crossing-lounge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.09961,
+          44.66054
+        ]
+      },
+      "properties": {
+        "name": "Madison Crossing Lounge",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Dinner and cocktails in West Yellowstone's first schoolhouse: bison, elk, trout and steaks, with a long whiskey list. It takes reservations only from December through March, and closes for a stretch each spring and late fall.",
+        "address": "121 Madison Ave, West Yellowstone, MT 59758",
+        "locality": "West Yellowstone",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors",
+          "yellowstone-country"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tumbleweed-bookstore-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.70691,
+          45.03378
+        ]
+      },
+      "properties": {
+        "name": "Tumbleweed Bookstore & Cafe",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A small shop for new and used books that doubles as Gardiner's early coffee stop: espresso, baked goods and sandwiches to carry into the park for lunch, plus a field guide for the drive.",
+        "address": "501 Scott St W, Gardiner, MT 59030",
+        "locality": "Gardiner",
+        "sources": [
+          "frommers",
+          "yellowstone-country"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-corral",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.71071,
+          45.03482
+        ]
+      },
+      "properties": {
+        "name": "The Corral",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Gardiner's long-running burger stand, formerly Helen's Corral, known for elk and bison burgers made with local, often organic ingredients. Seating is mostly outdoors and lines form at dinnertime, so bring a jacket.",
+        "address": "711 Scott St W, Gardiner, MT 59030",
+        "locality": "Gardiner",
+        "match": {
+          "query": "The Corral Gardiner"
+        },
+        "sources": [
+          "frommers",
+          "afar",
+          "yellowstone-country"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-faithful",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.82815,
+          44.46046
+        ]
+      },
+      "properties": {
+        "name": "Old Faithful",
+        "category": "landmark",
+        "section": "see",
+        "notes": "One of six geysers rangers predict. Get the next eruption time at the visitor education center, the lodges or the NPS app, then walk the Upper Geyser Basin boardwalks in between. Predictions pause when the visitor center is closed.",
+        "address": "Geyser View Ave, Yellowstone National Park, WY 82190",
+        "locality": "Old Faithful",
+        "match": {
+          "query": "Old Faithful Geyser"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-prismatic-spring",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.83819,
+          44.52505
+        ]
+      },
+      "properties": {
+        "name": "Grand Prismatic Spring",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Yellowstone's largest hot spring, 200 to 330 feet across, on a boardwalk beside steaming Excelsior Geyser Crater. Parking is tight at busy times. For the view from above, take the Fairy Falls trail to the overlook.",
+        "address": "Midway Geyser Basin, Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "Midway Geyser Basin",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "norris-geyser-basin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.70363,
+          44.72649
+        ]
+      },
+      "properties": {
+        "name": "Norris Geyser Basin",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park's hottest and most changeable thermal area, home to Steamboat, the world's tallest geyser. Walk both parts: bare, steaming Porcelain Basin and the wooded Back Basin loop.",
+        "address": "Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "Norris",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west-thumb-geyser-basin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.57329,
+          44.41579
+        ]
+      },
+      "properties": {
+        "name": "West Thumb Geyser Basin",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Hot springs right on the shore of Yellowstone Lake, some of them under the water. A short boardwalk loop. The roads to it usually open in mid-May.",
+        "address": "Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "West Thumb",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mammoth-hot-springs-terraces",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.7046,
+          44.97012
+        ]
+      },
+      "properties": {
+        "name": "Mammoth Hot Springs Terraces",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Travertine terraces that keep changing shape, with boardwalks up from the village and the one-mile Upper Terrace Drive in summer. Elk often graze around Mammoth; stay at least 25 yards away.",
+        "address": "Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "Mammoth Hot Springs",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "albright-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.69953,
+          44.97637
+        ]
+      },
+      "properties": {
+        "name": "Albright Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Open all year in a former Army officers' quarters at Fort Yellowstone: rangers, trail and bear updates, and exhibits on park history and wildlife. Walk the fort's red-roofed buildings after.",
+        "address": "2 Officers Row, Yellowstone National Park, WY 82190",
+        "locality": "Mammoth Hot Springs",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "artist-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.47912,
+          44.72113
+        ]
+      },
+      "properties": {
+        "name": "Artist Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The classic view of the 308-foot Lower Falls framed by yellow canyon walls, on South Rim Drive. For the falls from above, drive North Rim Drive to the Brink of the Lower Falls and Lookout Point.",
+        "address": "South Rim Dr, Yellowstone National Park, WY 82190",
+        "locality": "Canyon Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hayden-valley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.48771,
+          44.679
+        ]
+      },
+      "properties": {
+        "name": "Hayden Valley",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Open river valley between Canyon and Lake: bison herds in spring, early summer and the August rut, grizzlies and black bears in spring and early summer, coyotes almost always. Use the pullouts and keep 100 yards from bears and wolves.",
+        "address": "Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "Hayden Valley",
+        "match": {
+          "skip": "A valley along the road, not a single place; pinned at Alum Creek"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lamar-valley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.26882,
+          44.91449
+        ]
+      },
+      "properties": {
+        "name": "Lamar Valley",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Summer range for bison and elk, and the park's best-known place to watch for wolves. The road from Gardiner through Lamar to Cooke City is the only one open to cars all year. Bring binoculars and come early.",
+        "address": "Northeast Entrance Rd, Yellowstone National Park, WY 82190",
+        "locality": "Lamar Valley",
+        "match": {
+          "skip": "A valley along the road, not a single place"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tower-fall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.38672,
+          44.89214
+        ]
+      },
+      "properties": {
+        "name": "Tower Fall",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "Tower Creek drops 132 feet between volcanic pinnacles, a short walk from the store. Thomas Moran's painting of it helped make the case for the park. The road south over Dunraven Pass opens late, usually in late May.",
+        "address": "Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "Tower-Roosevelt",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roosevelt-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.70871,
+          45.02949
+        ]
+      },
+      "properties": {
+        "name": "Roosevelt Arch",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The stone arch at the North Entrance, built in 1903 when visitors arrived by railroad, with Theodore Roosevelt at the cornerstone ceremony. Look for the cornerstone; the road into the park here stays open all year.",
+        "address": "N Entrance Rd, Gardiner, MT 59030",
+        "locality": "Gardiner",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fairy-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.83259,
+          44.51552
+        ]
+      },
+      "properties": {
+        "name": "Fairy Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A relatively flat out-and-back to 200-foot Fairy Falls, with a short side climb to the Grand Prismatic Overlook. Start from the Fairy Falls lot just south of Midway Geyser Basin.",
+        "address": "Fairy Falls Trailhead, Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "Midway Geyser Basin",
+        "match": {
+          "query": "Fairy Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "observation-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.82751,
+          44.46222
+        ]
+      },
+      "properties": {
+        "name": "Observation Point",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Switchbacks from the Old Faithful boardwalks up to a view over the whole Upper Geyser Basin. Time it so you're on top for an Old Faithful eruption.",
+        "address": "Upper Geyser Basin, Yellowstone National Park, WY 82190",
+        "locality": "Old Faithful",
+        "match": {
+          "query": "Observation Point Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lone-star-geyser",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.80451,
+          44.44441
+        ]
+      },
+      "properties": {
+        "name": "Lone Star Geyser",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 5.4-mile out-and-back on an old service road beside the Firehole River to a cone geyser that erupts about every three hours. The trailhead is just east of Kepler Cascades; if you see an eruption, report the time at the visitor center.",
+        "address": "Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "Old Faithful",
+        "match": {
+          "query": "Lone Star Geyser Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-washburn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.45339,
+          44.78488
+        ]
+      },
+      "properties": {
+        "name": "Mount Washburn",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 6-mile round trip from Dunraven Pass to the 10,219-foot summit and its fire lookout, with exhibits inside. The pass road usually opens in late May; rangers advise against this hike in September and October, when grizzlies frequent the slopes.",
+        "address": "Dunraven Pass, Grand Loop Rd, Yellowstone National Park, WY 82190",
+        "locality": "Canyon Village",
+        "match": {
+          "query": "Dunraven Pass Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "storm-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.32748,
+          44.55959
+        ]
+      },
+      "properties": {
+        "name": "Storm Point",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2.3-mile loop past Indian Pond and through forest to a rocky point on Yellowstone Lake; look for marmots in the rocks near the point. Close to Fishing Bridge.",
+        "address": "East Entrance Rd, Yellowstone National Park, WY 82190",
+        "locality": "Fishing Bridge",
+        "match": {
+          "query": "Storm Point Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trout-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.12312,
+          44.89913
+        ]
+      },
+      "properties": {
+        "name": "Trout Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.2-mile loop that climbs about 150 feet through Douglas fir to a small lake in the park's northeast corner. Easy to add to a morning in Lamar Valley, and the road is open all year.",
+        "address": "Northeast Entrance Rd, Yellowstone National Park, WY 82190",
+        "locality": "Lamar Valley",
+        "match": {
+          "query": "Trout Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

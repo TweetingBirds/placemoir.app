@@ -1,0 +1,915 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "grand-teton",
+    "status": "draft",
+    "kind": "park",
+    "name": "Grand Teton from Jenny Lake to Oxbow Bend",
+    "description": "Three days under the Teton Range in Wyoming: the boat across Jenny Lake to Hidden Falls, sunrise at Schwabacher Landing and the Mormon Row barns, a lakeside dinner at Jackson Lake Lodge, and evenings in Jackson and Teton Village.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Wyoming",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "yellowstone"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/grte/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "cnt",
+        "name": "Condé Nast Traveler",
+        "url": "https://www.cntraveler.com"
+      },
+      {
+        "id": "hha",
+        "name": "Historic Hotels of America",
+        "url": "https://www.historichotels.org"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "infatuation",
+        "name": "The Infatuation",
+        "url": "https://www.theinfatuation.com"
+      },
+      {
+        "id": "jh-news-guide",
+        "name": "Jackson Hole News&Guide",
+        "url": "https://www.jhnewsandguide.com"
+      },
+      {
+        "id": "jh-chamber",
+        "name": "Jackson Hole Chamber of Commerce",
+        "url": "https://www.jacksonholechamber.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "jackson-lake-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.57751,
+          43.87748
+        ]
+      },
+      "properties": {
+        "name": "Jackson Lake Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The park's full-service resort hotel near Jackson Lake Junction, with 385 rooms split between the main lodge and cottages a few minutes' walk away. Open mid-May to early October; rooms book on a rolling 12-month window, so reserve summer dates early.",
+        "address": "101 Jackson Lake Lodge Rd, Moran, WY 83013",
+        "locality": "Jackson Lake",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jenny-lake-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.72477,
+          43.78275
+        ]
+      },
+      "properties": {
+        "name": "Jenny Lake Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A small cluster of log cabins in the woods between Jenny and String Lakes, open late May to early October. The Signature Stay rate includes breakfast and a five-course dinner, and the String Lake trails are a short walk away.",
+        "address": "Jenny Lake Rd, Moose, WY 83012",
+        "locality": "Jenny Lake",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "signal-mountain-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.61138,
+          43.84337
+        ]
+      },
+      "properties": {
+        "name": "Signal Mountain Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Cabins, motel rooms and lakefront apartments with kitchenettes on the shore of Jackson Lake, open early May to mid-October. Ask for a lakefront unit if you want the Tetons out the window.",
+        "address": "1 Inner Park Rd, Moran, WY 83013",
+        "locality": "Signal Mountain",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colter-bay-village",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.63495,
+          43.90415
+        ]
+      },
+      "properties": {
+        "name": "Colter Bay Village",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Log cabins and canvas tent cabins near the Jackson Lake marina, the park's most family-friendly base. Cabins open late May to late September and book on a rolling 12-month window.",
+        "address": "Colter Bay Village Rd, Moran, WY 83013",
+        "locality": "Colter Bay",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jenny-lake-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.71939,
+          43.75526
+        ]
+      },
+      "properties": {
+        "name": "Jenny Lake Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A tents-only campground of about 50 sites in the trees by the Jenny Lake visitor area, open roughly May to late September. Every site is reserved on Recreation.gov, up to six months out, and the stay limit is seven nights.",
+        "address": "Jenny Lake Campground Rd, Moose, WY 83012",
+        "locality": "Jenny Lake",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "four-seasons-jackson-hole",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.82612,
+          43.58881
+        ]
+      },
+      "properties": {
+        "name": "Four Seasons Resort and Residences Jackson Hole",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Luxury at the foot of the lifts at Jackson Hole Mountain Resort. In summer it's a quiet base for the south end of the park via the Moose-Wilson Road.",
+        "address": "7680 Granite Loop Rd, Teton Village, WY 83025",
+        "locality": "Teton Village",
+        "sources": [
+          "frommers",
+          "cnt"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hotel-jackson",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.76364,
+          43.48066
+        ]
+      },
+      "properties": {
+        "name": "Hotel Jackson",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A modern boutique hotel a block off Jackson's Town Square, with the Mediterranean restaurant FIGS downstairs. Town Square restaurants are steps away.",
+        "address": "120 N Glenwood St, Jackson, WY 83001",
+        "locality": "Jackson",
+        "sources": [
+          "frommers",
+          "cnt"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-wort-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.76364,
+          43.47995
+        ]
+      },
+      "properties": {
+        "name": "The Wort Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Jackson's landmark hotel, open since 1941, with Western-themed rooms and the Silver Dollar Bar, whose 1950 bar top holds more than 2,000 silver dollars. The bar books live music, so ask for a quieter room if you turn in early.",
+        "address": "50 N Glenwood St, Jackson, WY 83001",
+        "locality": "Jackson",
+        "sources": [
+          "hha",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mural-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.57751,
+          43.87748
+        ]
+      },
+      "properties": {
+        "name": "The Mural Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Jackson Lake Lodge's dining room, where every table looks out at the Tetons and painted panels of an 1837 fur-trade rendezvous line the walls. Book dinner ahead in summer and aim for sunset.",
+        "address": "101 Jackson Lake Lodge Rd, Moran, WY 83013",
+        "locality": "Jackson Lake",
+        "match": {
+          "query": "Mural Room Jackson Lake Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jenny-lake-lodge-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.72477,
+          43.78275
+        ]
+      },
+      "properties": {
+        "name": "The Dining Room at Jenny Lake Lodge",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The park's special-occasion dinner: a five-course prix fixe in a log dining room, June to early October. Dinner reservations are required, so book as soon as you know your dates.",
+        "address": "Jenny Lake Rd, Moose, WY 83012",
+        "locality": "Jenny Lake",
+        "match": {
+          "query": "Jenny Lake Lodge Dining Room"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-peaks-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.61138,
+          43.84337
+        ]
+      },
+      "properties": {
+        "name": "The Peaks Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Signal Mountain Lodge's sit-down restaurant, with windows over Jackson Lake. The lodge's casual Trapper Grill is the fallback when it's full.",
+        "address": "1 Inner Park Rd, Moran, WY 83013",
+        "locality": "Signal Mountain",
+        "match": {
+          "query": "The Peaks Restaurant Signal Mountain Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dornans",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.71149,
+          43.65676
+        ]
+      },
+      "properties": {
+        "name": "Dornans",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-run spot by the Moose entrance with a pizza and pasta kitchen, a summer chuckwagon and a deck facing the peaks. It closes for part of the off-season, so check before you go.",
+        "address": "12170 Dornan Rd, Moose, WY 83012",
+        "locality": "Moose",
+        "sources": [
+          "fodors",
+          "infatuation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "snake-river-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.76088,
+          43.47953
+        ]
+      },
+      "properties": {
+        "name": "Snake River Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A long-running fine-dining room a few steps from Town Square, with game, steaks and fish and a big wine cellar. It's where Jackson books birthdays and anniversaries, so reserve well ahead in summer.",
+        "address": "84 E Broadway Ave, Jackson, WY 83001",
+        "locality": "Jackson",
+        "sources": [
+          "frommers",
+          "infatuation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cafe-genevieve",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.76001,
+          43.47965
+        ]
+      },
+      "properties": {
+        "name": "Café Genevieve",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Home-style breakfast and lunch in a historic log cabin a block east of Town Square. Seating is walk-in only, so come early on weekends; hours are shorter off-season.",
+        "address": "135 E Broadway Ave, Jackson, WY 83001",
+        "locality": "Jackson",
+        "sources": [
+          "frommers",
+          "infatuation"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bin-22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.76515,
+          43.47953
+        ]
+      },
+      "properties": {
+        "name": "Bin 22",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A wine shop and bar serving Spanish- and Italian-style small plates. Good for a relaxed dinner, or grab a bottle and picnic supplies on the way out.",
+        "address": "200 W Broadway Ave, Jackson, WY 83001",
+        "locality": "Jackson",
+        "sources": [
+          "frommers",
+          "infatuation",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "persephone-bakery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.75984,
+          43.47965
+        ]
+      },
+      "properties": {
+        "name": "Persephone Bakery",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "Jackson's favorite bakery and cafe, for pastries, coffee and breakfast before the drive into the park. There's a second cafe at Westbank, on the way to Teton Village.",
+        "address": "145 E Broadway Ave, Jackson, WY 83001",
+        "locality": "Jackson",
+        "sources": [
+          "infatuation",
+          "jh-news-guide"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "il-villaggio-osteria",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.8272,
+          43.58767
+        ]
+      },
+      "properties": {
+        "name": "Il Villaggio Osteria",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "House-made pasta, pizza and Italian wine at Hotel Terra, slopeside in Teton Village. Book ahead for dinner in ski season and summer.",
+        "address": "3335 W Village Dr, Teton Village, WY 83025",
+        "locality": "Teton Village",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mangy-moose",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.82756,
+          43.58743
+        ]
+      },
+      "properties": {
+        "name": "Mangy Moose",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Teton Village's big saloon and restaurant since 1967, with live music on its stage. Come for après-ski or a casual dinner after a day on the Moose-Wilson Road.",
+        "address": "3295 Village Dr, Teton Village, WY 83025",
+        "locality": "Teton Village",
+        "sources": [
+          "frommers",
+          "fodors",
+          "jh-chamber"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "craig-thomas-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.71861,
+          43.65338
+        ]
+      },
+      "properties": {
+        "name": "Craig Thomas Discovery & Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main visitor center at Moose, with rangers, exhibits and boat permits. It's closed from November to mid-April; in winter, call the park for trip help.",
+        "address": "100 Discovery Way, Moose, WY 83012",
+        "locality": "Moose",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jenny-lake-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.72237,
+          43.75152
+        ]
+      },
+      "properties": {
+        "name": "Jenny Lake Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The hub for Jenny Lake hikes and the boat shuttle, open mid-May to mid-October. The lot fills by mid-morning in summer; arrive before 9 a.m.",
+        "address": "403 S Jenny Lake Dr, Moose, WY 83012",
+        "locality": "Jenny Lake",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colter-bay-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.6437,
+          43.90317
+        ]
+      },
+      "properties": {
+        "name": "Colter Bay Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Rangers and trail advice on the shore of Jackson Lake, open early May through September. Start the Heron Pond and Swan Lake loop from here.",
+        "address": "640 Cottonwood Way, Moran, WY 83013",
+        "locality": "Colter Bay",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mormon-row",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.66498,
+          43.66069
+        ]
+      },
+      "properties": {
+        "name": "Mormon Row Historic District",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Homesteaders' barns and houses on a dirt lane east of Blacktail Butte, including the much-photographed Moulton barns. New parking, paths and restrooms are being built through 2027, so some buildings may be fenced off. Come at sunrise for light on the peaks.",
+        "address": "Antelope Flats Rd, Kelly, WY 83011",
+        "locality": "Antelope Flats",
+        "match": {
+          "query": "Mormon Row"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "menors-ferry",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.71247,
+          43.65908
+        ]
+      },
+      "properties": {
+        "name": "Menor's Ferry",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A short, flat path past Bill Menor's cabin and store to a replica of the ferry that crossed the Snake River before the bridge came. Turn off just north of the Moose entrance, where a new roundabout means delays of about 20 minutes from May to mid-November 2027.",
+        "address": "Menors Ferry Rd, Moose, WY 83012",
+        "locality": "Moose",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chapel-of-the-transfiguration",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.71539,
+          43.66017
+        ]
+      },
+      "properties": {
+        "name": "Chapel of the Transfiguration",
+        "category": "place-of-worship",
+        "section": "see",
+        "notes": "A small log chapel near Menor's Ferry whose altar window frames the Grand Teton. It is still a working house of worship, so step in quietly.",
+        "address": "Menors Ferry Rd, Moose, WY 83012",
+        "locality": "Moose",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "schwabacher-landing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.67076,
+          43.7115
+        ]
+      },
+      "properties": {
+        "name": "Schwabacher Landing",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A quiet side channel of the Snake River where beaver ponds mirror the Tetons on still mornings. The road down closes seasonally; watch for moose along the path.",
+        "address": "Schwabacher Rd, Moose, WY 83012",
+        "locality": "Moose",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "snake-river-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.62376,
+          43.75374
+        ]
+      },
+      "properties": {
+        "name": "Snake River Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The highway pullout near where Ansel Adams photographed the Snake River curving below the Tetons. Trees have grown since, but the view is still one of the park's best.",
+        "address": "US-89, Moose, WY 83012",
+        "locality": "Moose",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oxbow-bend",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.548,
+          43.86623
+        ]
+      },
+      "properties": {
+        "name": "Oxbow Bend",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A slow curve of the Snake River with Mount Moran reflected in it on calm days, on the highway east of Jackson Lake Junction. Bring binoculars for moose, otters and pelicans.",
+        "address": "US-89, Moran, WY 83013",
+        "locality": "Moran",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "signal-mountain-summit-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.56706,
+          43.84938
+        ]
+      },
+      "properties": {
+        "name": "Signal Mountain Summit Road",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A narrow, winding paved road that climbs about 800 feet to overlooks across the valley and Jackson Lake. No trailers or RVs, and it's closed in winter.",
+        "address": "Signal Mountain Summit Rd, Moran, WY 83013",
+        "locality": "Signal Mountain",
+        "match": {
+          "query": "Signal Mountain Summit"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hidden-falls-inspiration-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.72575,
+          43.75182
+        ]
+      },
+      "properties": {
+        "name": "Hidden Falls and Inspiration Point",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's classic short hike, to a waterfall tucked in the trees and a rocky viewpoint above the lake. The boat shuttle across Jenny Lake saves about 2 miles each way; it runs from mid-May through September and charges a fee.",
+        "address": "South Jenny Lake, Moose, WY 83012",
+        "locality": "Jenny Lake",
+        "match": {
+          "query": "Jenny Lake Boat Dock"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cascade-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.74855,
+          43.76715
+        ]
+      },
+      "properties": {
+        "name": "Cascade Canyon",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Keep going past Inspiration Point into a glacier-carved canyon along Cascade Creek, with the Grand Teton overhead. Turn around wherever you like. Snow can linger on the trail into July.",
+        "address": "Jenny Lake West Shore, Moose, WY 83012",
+        "locality": "Jenny Lake",
+        "match": {
+          "query": "Cascade Canyon Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jenny-lake-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.72542,
+          43.75155
+        ]
+      },
+      "properties": {
+        "name": "Jenny Lake Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 7-mile rolling walk all the way around the lake, between the shore and the glacial moraine, past the side trails to Hidden Falls and Inspiration Point. The Teton Park Road is closed to cars here from November through April.",
+        "address": "South Jenny Lake, Moose, WY 83012",
+        "locality": "Jenny Lake",
+        "match": {
+          "query": "Jenny Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "string-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.73159,
+          43.78901
+        ]
+      },
+      "properties": {
+        "name": "String Lake and Leigh Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Easy trails from one trailhead: a loop of almost 4 miles around String Lake, or a nearly flat walk of under a mile north to Leigh Lake. Both are good for families; parking gets tight by midday in summer.",
+        "address": "String Lake Rd, Moose, WY 83012",
+        "locality": "Jenny Lake",
+        "match": {
+          "query": "Leigh Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "surprise-and-amphitheater-lakes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.74156,
+          43.73459
+        ]
+      },
+      "properties": {
+        "name": "Surprise and Amphitheater Lakes",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep, all-day climb of about 3,000 feet to two alpine lakes below Disappointment Peak. Best from midsummer into fall; start early to beat afternoon thunderstorms.",
+        "address": "Lupine Meadows Rd, Moose, WY 83012",
+        "locality": "Lupine Meadows",
+        "match": {
+          "query": "Lupine Meadows Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "phelps-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.77367,
+          43.62657
+        ]
+      },
+      "properties": {
+        "name": "Phelps Lake Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A loop of about 6 miles from the Laurance S. Rockefeller Preserve around a lake below Death Canyon. The lot holds only 50 cars. Until June 19, 2027, roadwork closes the Moose-Wilson Road from Moose, so come from the Teton Village end.",
+        "address": "9001 Moose-Wilson Rd, Moose, WY 83012",
+        "locality": "Laurance S. Rockefeller Preserve",
+        "match": {
+          "query": "Laurance S. Rockefeller Preserve"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "heron-pond-swan-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.64151,
+          43.90109
+        ]
+      },
+      "properties": {
+        "name": "Heron Pond and Swan Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy, mostly level 3-mile loop from the trailhead just south of the Colter Bay visitor center to two ponds busy with birds and other wildlife. A good evening walk.",
+        "address": "Colter Bay Village Rd, Moran, WY 83013",
+        "locality": "Colter Bay",
+        "match": {
+          "query": "Hermitage Point Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

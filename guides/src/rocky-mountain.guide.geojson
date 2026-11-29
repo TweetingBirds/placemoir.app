@@ -1,0 +1,858 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "rocky-mountain",
+    "status": "draft",
+    "kind": "park",
+    "name": "Rocky Mountain from Bear Lake to the Kawuneeche Valley",
+    "description": "Three days in Colorado's high country: alpine lakes above Bear Lake, a summer drive over Trail Ridge Road to the tundra, elk and moose in the meadows, and dinner in Estes Park or Grand Lake on either side of the Continental Divide.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Colorado",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "great-sand-dunes"
+    ],
+    "sources": [
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/romo/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "visit-estes-park",
+        "name": "Visit Estes Park (official tourism board)",
+        "url": "https://www.visitestespark.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "the-stanley-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.51923,
+          40.38286
+        ]
+      },
+      "properties": {
+        "name": "The Stanley Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The white 1909 hotel on the hill above town, with several restaurants and bars on the grounds. There is no lodging inside the park, so this is the classic splurge on the east side; the Fall River and Beaver Meadows entrances are a short drive.",
+        "address": "333 E Wonderview Ave, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "ids": {
+          "wikidata": "Q7766239"
+        },
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boulder-brook-on-fall-river",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.55668,
+          40.3871
+        ]
+      },
+      "properties": {
+        "name": "Boulder Brook on Fall River",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Quiet riverfront suites among the pines on the road to the Fall River Entrance. Good for couples who want to be first through the gate in the morning, before timed entry kicks in.",
+        "address": "1900 Fall River Rd, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ymca-of-the-rockies-estes-park-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.56645,
+          40.341
+        ]
+      },
+      "properties": {
+        "name": "YMCA of the Rockies Estes Park Center",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A big family-friendly campus of lodge rooms and cabins south of town, a short drive from the Beaver Meadows Entrance and Bear Lake Road. Book early for summer weekends.",
+        "address": "2515 Tunnel Rd, Estes Park, CO 80511",
+        "locality": "Estes Park",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-lake-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.825,
+          40.2575
+        ]
+      },
+      "properties": {
+        "name": "Grand Lake Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A historic lodge with cabins above Grand Lake, minutes from the Grand Lake Entrance and the Kawuneeche Visitor Center. The main lodge is a summer operation; in winter only some bungalows open, so check dates.",
+        "address": "15500 US-34, Grand Lake, CO 80447",
+        "locality": "Grand Lake",
+        "ids": {
+          "wikidata": "Q5594733"
+        },
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moraine-park-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.60449,
+          40.36022
+        ]
+      },
+      "properties": {
+        "name": "Moraine Park Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's largest campground, beside the Moraine Park meadow. Summer sites must be reserved on Recreation.gov, opening six months ahead; it's the one campground left open in winter, first come, first served.",
+        "address": "Moraine Park Campground, Bear Lake Rd, Estes Park, CO 80517",
+        "locality": "Bear Lake Road",
+        "ids": {
+          "wikidata": "Q63565912"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-basin-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.59505,
+          40.32828
+        ]
+      },
+      "properties": {
+        "name": "Glacier Basin Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A summer, reservation-only campground on Bear Lake Road. The free Moraine Park shuttle stops here and the Park & Ride hub for Bear Lake buses is close by; shuttles run late May to mid-October.",
+        "address": "Glacier Basin Campground, Bear Lake Rd, Estes Park, CO 80517",
+        "locality": "Bear Lake Road",
+        "ids": {
+          "wikidata": "Q63565910"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "timber-creek-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.85208,
+          40.3785
+        ]
+      },
+      "properties": {
+        "name": "Timber Creek Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The only campground on the west side, in the Kawuneeche Valley. It closed partway through the 2026 season for sewer repairs and is expected back for the 2027 summer season; summer sites need a reservation, so check Recreation.gov before planning on it.",
+        "address": "Timber Creek Campground, Trail Ridge Rd, Grand Lake, CO 80447",
+        "locality": "Kawuneeche Valley",
+        "ids": {
+          "wikidata": "Q63438297"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trail-ridge-store",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.75393,
+          40.44125
+        ]
+      },
+      "properties": {
+        "name": "Trail Ridge Store",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "The only food inside the park: a small cafe and gift shop next to the Alpine Visitor Center at 11,796 feet. Open in summer only, roughly late May to early October; bring a warm layer even in July.",
+        "address": "Alpine Visitor Center, Trail Ridge Rd, Estes Park, CO 80517",
+        "locality": "Trail Ridge Road",
+        "match": {
+          "query": "Trail Ridge Store"
+        },
+        "sources": [
+          "concessioner",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-rock-inn-mountain-tavern",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5539,
+          40.36133
+        ]
+      },
+      "properties": {
+        "name": "The Rock Inn Mountain Tavern",
+        "category": "bar",
+        "section": "eat",
+        "notes": "A tavern in a building from 1937, with a calendar of live music. It opens at 4 p.m., so it's an after-hike stop rather than lunch.",
+        "address": "1675 CO-66, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "match": {
+          "query": "The Rock Inn"
+        },
+        "sources": [
+          "frommers",
+          "visit-estes-park"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sagebrush-bbq-and-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.81792,
+          40.25138
+        ]
+      },
+      "properties": {
+        "name": "Sagebrush BBQ & Grill",
+        "category": "barbecue",
+        "section": "eat",
+        "notes": "Grand Lake's barbecue joint on the main street. A filling stop after coming over Trail Ridge Road or a day of moose-spotting in the Kawuneeche Valley.",
+        "address": "1101 Grand Ave, Grand Lake, CO 80447",
+        "locality": "Grand Lake",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beaver-meadows-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.56097,
+          40.36623
+        ]
+      },
+      "properties": {
+        "name": "Beaver Meadows Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The main year-round visitor center, a 1967 building by a Frank Lloyd Wright fellow, now a National Historic Landmark. Rangers and exhibits, with the east-side Wilderness Office for backcountry permits next door.",
+        "address": "1000 US Hwy 36, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "ids": {
+          "wikidata": "Q4878135"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kawuneeche-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.83272,
+          40.26682
+        ]
+      },
+      "properties": {
+        "name": "Kawuneeche Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The west side's year-round visitor center just north of Grand Lake, with exhibits, a nature store and the west side's wilderness permit desk. Ask here about moose sightings and Trail Ridge Road.",
+        "address": "16018 US Hwy 34, Grand Lake, CO 80447",
+        "locality": "Grand Lake",
+        "ids": {
+          "wikidata": "Q63438641"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alpine-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.75452,
+          40.44103
+        ]
+      },
+      "properties": {
+        "name": "Alpine Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The highest visitor center in the National Park System, at 11,796 feet on Fall River Pass. Open only in summer while Trail Ridge Road is through; it's cold and windy up here, and altitude hits some visitors hard.",
+        "address": "Trail Ridge Rd, Estes Park, CO 80517",
+        "locality": "Trail Ridge Road",
+        "ids": {
+          "wikidata": "Q4735531"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trail-ridge-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.6328,
+          40.3878
+        ]
+      },
+      "properties": {
+        "name": "Trail Ridge Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The 48-mile crossing between Estes Park and Grand Lake, climbing to 12,183 feet. It's closed to through travel in winter, usually reopening the last week of May; from late May to mid-October a timed entry reservation is needed to enter 9 a.m.-2 p.m.",
+        "address": "Trail Ridge Rd, Estes Park, CO 80517",
+        "locality": "Trail Ridge Road",
+        "ids": {
+          "wikidata": "Q1411684"
+        },
+        "match": {
+          "skip": "A road, not a single place; pinned at Many Parks Curve"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-fall-river-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.65815,
+          40.41365
+        ]
+      },
+      "properties": {
+        "name": "Old Fall River Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park's first road to the tundra: 9.4 miles of one-way, uphill gravel from Endovalley to the Alpine Visitor Center. Open to cars from early July to early October; no vehicles over 25 feet or trailers.",
+        "address": "Old Fall River Rd, Estes Park, CO 80517",
+        "locality": "Trail Ridge Road",
+        "ids": {
+          "wikidata": "Q5432091"
+        },
+        "match": {
+          "skip": "A road, not a single place; pinned at Endovalley where it starts"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rainbow-curve",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.66352,
+          40.40039
+        ]
+      },
+      "properties": {
+        "name": "Rainbow Curve",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A pullout right at treeline with a wide view down over Horseshoe Park, the Alluvial Fan and the Mummy Range. It's above the winter closure at Many Parks Curve, so it's a summer stop; please don't feed the chipmunks.",
+        "address": "Trail Ridge Rd, Estes Park, CO 80517",
+        "locality": "Trail Ridge Road",
+        "ids": {
+          "wikidata": "Q98245680"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "forest-canyon-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.71388,
+          40.39577
+        ]
+      },
+      "properties": {
+        "name": "Forest Canyon Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A five-minute paved walk across the tundra at 11,716 feet to a view into a deep glacier-carved valley. Stay on the path: tundra plants take decades to recover from trampling.",
+        "address": "Trail Ridge Rd, Estes Park, CO 80517",
+        "locality": "Trail Ridge Road",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sheep-lakes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.61891,
+          40.4046
+        ]
+      },
+      "properties": {
+        "name": "Sheep Lakes",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Ponds in Horseshoe Park where bighorn sheep come down to a natural mineral lick. From mid-April through August, don't stop in the marked crossing zone and stay on roads and trails.",
+        "address": "US-34, Estes Park, CO 80517",
+        "locality": "Horseshoe Park",
+        "ids": {
+          "wikidata": "Q70299929"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moraine-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.59038,
+          40.35822
+        ]
+      },
+      "properties": {
+        "name": "Moraine Park",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A broad glacial meadow off Bear Lake Road, a golf course and resort until the park restored it. In September and October it's the place to watch the elk rut; off-trail walking is closed evenings and mornings then.",
+        "address": "Bear Lake Rd, Estes Park, CO 80517",
+        "locality": "Bear Lake Road",
+        "match": {
+          "skip": "A meadow, not a single place; pinned at the meadow off Bear Lake Road"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "holzwarth-historic-site",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.86135,
+          40.3725
+        ]
+      },
+      "properties": {
+        "name": "Holzwarth Historic Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A one-mile round-trip walk across the Kawuneeche Valley to the cabins of a family ranch and trout lodge that ran from the 1910s to the 1970s. The grounds are open all year; the cabins open in summer.",
+        "address": "Holzwarth Historic Site, Trail Ridge Rd, Grand Lake, CO 80447",
+        "locality": "Kawuneeche Valley",
+        "ids": {
+          "wikidata": "Q5887283"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bear-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.64572,
+          40.31194
+        ]
+      },
+      "properties": {
+        "name": "Bear Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Start for Nymph, Dream and Emerald Lakes and the short loop around Bear Lake itself. The lot fills early; from late May to mid-October you need a Timed Entry + Bear Lake Road reservation 5 a.m.-6 p.m., or ride the free shuttle.",
+        "address": "Bear Lake Rd, Estes Park, CO 80517",
+        "locality": "Bear Lake Road",
+        "ids": {
+          "wikidata": "Q4876470"
+        },
+        "match": {
+          "query": "Bear Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-gorge-trailhead",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.64008,
+          40.31058
+        ]
+      },
+      "properties": {
+        "name": "Glacier Gorge Trailhead",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The way to Alberta Falls and Mills Lake. The Bear Lake shuttle stops here from late May to mid-October. Late in the year expect ice; the park advises traction devices.",
+        "address": "Bear Lake Rd, Estes Park, CO 80517",
+        "locality": "Bear Lake Road",
+        "match": {
+          "query": "Glacier Gorge Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sprague-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.60806,
+          40.32058
+        ]
+      },
+      "properties": {
+        "name": "Sprague Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 0.7-mile loop around a lake with views of the Continental Divide, open year-round. Good for an early morning or a walk with kids.",
+        "address": "Bear Lake Rd, Estes Park, CO 80517",
+        "locality": "Bear Lake Road",
+        "ids": {
+          "wikidata": "Q7353692"
+        },
+        "match": {
+          "query": "Sprague Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cub-lake-trailhead",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.6157,
+          40.3557
+        ]
+      },
+      "properties": {
+        "name": "Cub Lake Trailhead",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A trail from the edge of Moraine Park up to Cub Lake. It sits inside the Bear Lake Road corridor, so summer daytime visits need the Bear Lake Road reservation, or the Moraine Park shuttle.",
+        "address": "Fern Lake Rd, Estes Park, CO 80517",
+        "locality": "Bear Lake Road",
+        "match": {
+          "query": "Cub Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alluvial-fan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.63225,
+          40.40982
+        ]
+      },
+      "properties": {
+        "name": "Alluvial Fan",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A boulder field and cascade left by the 1982 Lawn Lake dam flood. The rebuilt trail is fully accessible and crosses the Roaring River on a footbridge; the aspens in Endovalley are a fall highlight.",
+        "address": "Endovalley Rd, Estes Park, CO 80517",
+        "locality": "Horseshoe Park",
+        "match": {
+          "query": "Alluvial Fan Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gem-lake-trailhead",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5134,
+          40.3962
+        ]
+      },
+      "properties": {
+        "name": "Lumpy Ridge Trailhead",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's back door just north of Estes Park, for Gem Lake and the granite of Lumpy Ridge. It counts as the park: during timed entry season, display your printed reservation on the dashboard.",
+        "address": "Lumpy Ridge Rd, Estes Park, CO 80517",
+        "locality": "Lumpy Ridge",
+        "match": {
+          "query": "Lumpy Ridge Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wild-basin-trailhead",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5665,
+          40.2083
+        ]
+      },
+      "properties": {
+        "name": "Wild Basin Trailhead",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The quieter southeast corner of the park, with trails to waterfalls and lakes. Arrive early; from late May to mid-October you still need timed entry to arrive between 9 a.m. and 2 p.m.",
+        "address": "Wild Basin Rd, Allenspark, CO 80510",
+        "locality": "Wild Basin",
+        "match": {
+          "query": "Wild Basin Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "longs-peak-trailhead",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.55669,
+          40.27179
+        ]
+      },
+      "properties": {
+        "name": "Longs Peak Trailhead",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Start for the Keyhole Route up Longs Peak, the park's highest summit. The peak is in winter conditions most of the year; read the park's Longs Peak conditions report before you go.",
+        "address": "Longs Peak Rd, Estes Park, CO 80517",
+        "locality": "Longs Peak",
+        "ids": {
+          "wikidata": "Q99518188"
+        },
+        "match": {
+          "query": "Longs Peak Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tundra-communities-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.73279,
+          40.41176
+        ]
+      },
+      "properties": {
+        "name": "Tundra Communities Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short paved climb from Rock Cut at 12,110 feet onto the alpine tundra. The air is thin, so go slowly; stay on the trail, as the area around it is a tundra closure.",
+        "address": "Rock Cut, Trail Ridge Rd, Estes Park, CO 80517",
+        "locality": "Trail Ridge Road",
+        "ids": {
+          "wikidata": "Q87837411"
+        },
+        "match": {
+          "query": "Rock Cut"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colorado-river-trailhead",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.84883,
+          40.4011
+        ]
+      },
+      "properties": {
+        "name": "Colorado River Trailhead",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Walk north up the Kawuneeche Valley along the headwaters of the Colorado River. This is where Trail Ridge Road closes on the west side in winter.",
+        "address": "Trail Ridge Rd, Grand Lake, CO 80447",
+        "locality": "Kawuneeche Valley",
+        "match": {
+          "query": "Colorado River Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "east-inlet-trailhead",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.79989,
+          40.23942
+        ]
+      },
+      "properties": {
+        "name": "East Inlet Trailhead",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "On the east end of Grand Lake, outside the main gate, and the way to Adams Falls. It counts as the park: during timed entry season, display your printed reservation on the dashboard.",
+        "address": "W Portal Rd, Grand Lake, CO 80447",
+        "locality": "Grand Lake",
+        "match": {
+          "query": "East Inlet Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,978 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "banff",
+    "status": "draft",
+    "kind": "park",
+    "name": "Banff from Lake Louise to the Icefields Parkway",
+    "description": "Three days in Canada's first national park: a soak at the Upper Hot Springs, the shuttle to Moraine Lake and Lake Louise, a climb to the Lake Agnes Tea House, and a long drive north past Peyto Lake and Bow Lake on the Icefields Parkway.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alberta",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "jasper"
+    ],
+    "sources": [
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "michelin",
+        "name": "MICHELIN Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "avenue",
+        "name": "Avenue Calgary",
+        "url": "https://www.avenuecalgary.com"
+      },
+      {
+        "id": "cnt",
+        "name": "Condé Nast Traveler",
+        "url": "https://www.cntraveler.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "cangeo",
+        "name": "Canadian Geographic",
+        "url": "https://canadiangeographic.ca"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/ab/banff",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      },
+      {
+        "id": "bllt",
+        "name": "Banff & Lake Louise Tourism",
+        "url": "https://www.banfflakelouise.com"
+      },
+      {
+        "id": "travel-alberta",
+        "name": "Travel Alberta",
+        "url": "https://www.travelalberta.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fairmont-banff-springs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.5623,
+          51.16423
+        ]
+      },
+      "properties": {
+        "name": "Fairmont Banff Springs",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The railway-era castle above the meeting of the Bow and Spray rivers, with golf, a big spa and several restaurants. Worth a walk through even if you sleep elsewhere; Bow Falls is just below.",
+        "address": "405 Spray Ave, Banff, AB T1L 1J4",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "afar",
+          "michelin",
+          "avenue"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fairmont-chateau-lake-louise",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.21671,
+          51.41758
+        ]
+      },
+      "properties": {
+        "name": "Fairmont Chateau Lake Louise",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The big hotel at the foot of Lake Louise, looking straight down the water to Victoria Glacier. Staying here puts the lakeshore trails at your door and spares you the hunt for a parking spot.",
+        "address": "111 Lake Louise Dr, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "sources": [
+          "afar",
+          "michelin"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moraine-lake-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.1822,
+          51.3268
+        ]
+      },
+      "properties": {
+        "name": "Moraine Lake Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Rooms and cabins on the shore of Moraine Lake, open from early June to early October. Registered guests are the only private drivers allowed on Moraine Lake Road; the lodge emails access details before you arrive. No RVs.",
+        "address": "1 Moraine Lake Rd, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "sources": [
+          "afar",
+          "cnt",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "post-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.18142,
+          51.4264
+        ]
+      },
+      "properties": {
+        "name": "Post Hotel & Spa",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A small luxury hotel with a spa in Lake Louise village, a few minutes' drive below the lake. Its dining room is one of the most praised in the park, so book dinner when you book the room.",
+        "address": "200 Pipestone Rd, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "sources": [
+          "michelin",
+          "afar",
+          "avenue"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-lodge-at-bow-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.46599,
+          51.67892
+        ]
+      },
+      "properties": {
+        "name": "The Lodge at Bow Lake",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The red-roofed lodge on the shore of Bow Lake, renovated and reopened under a new name. Open daily late May to mid-October and Thursday to Monday from late January to early April, at the start of the Bow Glacier Falls walk, 36 km up the parkway with no cell service.",
+        "address": "Icefields Pkwy, Lake Louise, AB T0L 1E0",
+        "locality": "Icefields Parkway",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Lodge at Bow Lake"
+        },
+        "sources": [
+          "michelin",
+          "cangeo",
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tunnel-mountain-village-ii",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.541,
+          51.1875
+        ]
+      },
+      "properties": {
+        "name": "Tunnel Mountain Village II Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's year-round campground, 2.5 km from town, with powered sites, showers, oTENTiks in three seasons and Roam buses into Banff. It isn't set up for tent camping in summer, so tenters should book elsewhere then. Reserve ahead.",
+        "address": "Tunnel Mountain Rd, Banff, AB T1L 1B3",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "match": {
+          "query": "Tunnel Mountain Village 2 Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-louise-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.179,
+          51.416
+        ]
+      },
+      "properties": {
+        "name": "Lake Louise Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A campground by the Bow River in Lake Louise village. The hard-sided loop with power is open all year; tents use the separate fenced loop in summer, because of bears. Every site is reservable.",
+        "address": "131 Fairview Rd, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sky-bistro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.57497,
+          51.14457
+        ]
+      },
+      "properties": {
+        "name": "Sky Bistro",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A restaurant at the top of the Banff Gondola on Sulphur Mountain, with windows over the Bow Valley. You ride the gondola up to eat here, so time dinner for the light and book a table.",
+        "address": "100 Mountain Ave, Banff, AB T1L 1J3",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sky Bistro Banff Gondola"
+        },
+        "sources": [
+          "timeout",
+          "bllt",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-grizzly-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.571,
+          51.177
+        ]
+      },
+      "properties": {
+        "name": "The Grizzly House",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An old-Banff fondue house from the 1960s, dark and woody, where you cook your own meats at the table. More fun than refined, and a good choice for a group. Call ahead for a table.",
+        "address": "207 Banff Ave, Banff, AB T1L 1B4",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "timeout",
+          "avenue",
+          "bllt"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-maple-leaf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.5706,
+          51.1758
+        ]
+      },
+      "properties": {
+        "name": "The Maple Leaf",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A lodge-style dining room on Banff Avenue built around Canadian ingredients: Alberta beef and bison, seafood and a long wine list. It serves brunch, lunch and dinner every day.",
+        "address": "137 Banff Ave, Banff, AB T1L 1C8",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "timeout",
+          "bllt",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nourish-bistro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.57243,
+          51.17738
+        ]
+      },
+      "properties": {
+        "name": "Nourish Bistro",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Banff's vegetarian restaurant, with dishes borrowed from kitchens around the world. A welcome change in a town full of steakhouses; it's a short walk off Banff Avenue on Bear Street.",
+        "address": "211 Bear St, Banff, AB T1L 1A8",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "timeout",
+          "avenue"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "magpie-and-stump",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.57218,
+          51.17652
+        ]
+      },
+      "properties": {
+        "name": "Magpie & Stump",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A casual Mexican restaurant a block off Banff Avenue, on Caribou Street. Relaxed enough for families coming straight off the trail, and a fair-priced dinner by Banff standards.",
+        "address": "203 Caribou St, Banff, AB T1L 1C3",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "timeout",
+          "avenue"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wild-flour-bakery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.57264,
+          51.17715
+        ]
+      },
+      "properties": {
+        "name": "Wild Flour Bakery",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "A bakery and coffee bar in the courtyard on Bear Street, open daily. Pick up breakfast and a sandwich for the trail before the early bus or shuttle.",
+        "address": "211 Bear St, Banff, AB T1L 1A8",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "avenue",
+          "bllt"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "juniper-bistro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.58832,
+          51.18735
+        ]
+      },
+      "properties": {
+        "name": "Juniper Bistro",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The restaurant at the Juniper Hotel, on the slope just outside town with a wide view over the Bow Valley and Mount Rundle. Brunch on a clear morning is the time to come.",
+        "address": "1 Juniper Way, Banff, AB T1L 1E1",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "avenue",
+          "bllt",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-agnes-tea-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.244,
+          51.4162
+        ]
+      },
+      "properties": {
+        "name": "Lake Agnes Tea House",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A tea house beside Lake Agnes that you can only reach on foot: plan on one to two hours up from the Lake Louise shoreline. Open early June to early October for loose-leaf tea and food baked each day; carry water, since there is none to drink up there.",
+        "address": "Lake Agnes Trail, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "sources": [
+          "afar",
+          "bllt",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fairview-bar-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.2188,
+          51.41748
+        ]
+      },
+      "properties": {
+        "name": "Fairview Bar & Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dining room at the Chateau, with tall windows onto the lake. It serves dinner daily and is the nicest meal within walking distance of the shoreline; book well ahead in summer.",
+        "address": "111 Lake Louise Dr, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "match": {
+          "query": "Fairview Bar & Restaurant Fairmont Chateau Lake Louise"
+        },
+        "sources": [
+          "bllt",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "banff-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.57023,
+          51.17797
+        ]
+      },
+      "properties": {
+        "name": "Banff Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's desk in the middle of town: passes, trail and road reports, and backcountry permits. Open every day but Christmas, with longer hours in summer. Banff & Lake Louise Tourism shares the building.",
+        "address": "224 Banff Ave, Banff, AB T1L 1B3",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cave-and-basin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.59102,
+          51.16917
+        ]
+      },
+      "properties": {
+        "name": "Cave and Basin National Historic Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The warm spring in a cave where Canada's national parks began, with exhibits and boardwalks over the outflow. Open daily mid-May to mid-October and Thursday to Monday the rest of the year. The Marsh Trail starts here.",
+        "address": "311 Cave Ave, Banff, AB T1L 1K2",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "banff-park-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.57194,
+          51.17389
+        ]
+      },
+      "properties": {
+        "name": "Banff Park Museum National Historic Site",
+        "category": "museum",
+        "section": "see",
+        "notes": "A heritage museum at the river end of Banff Avenue, packed with vintage natural history specimens, thousands of them. Allow half an hour. It opens Thursday to Monday from mid-May to mid-October and closes in winter.",
+        "address": "91 Banff Ave, Banff, AB T1L 1K2",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "banff-upper-hot-springs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.56097,
+          51.15112
+        ]
+      },
+      "properties": {
+        "name": "Banff Upper Hot Springs",
+        "category": "spa",
+        "section": "see",
+        "notes": "A hot pool on the side of Sulphur Mountain, run by Parks Canada and open daily into the evening. There are no reservations; pay at the door. Roam Route 1 from downtown beats the small, paid parking lots.",
+        "address": "Mountain Ave, Banff, AB T1L 1K2",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-minnewanka",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.496,
+          51.2525
+        ]
+      },
+      "properties": {
+        "name": "Lake Minnewanka",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A long lake 10 km from town, with a shoreline trail to the bridge over Stewart Canyon and a loop road past Two Jack and Johnson lakes. Roam Route 6 runs here in summer; the western part of the loop road closes from November to May.",
+        "address": "Lake Minnewanka Rd, Banff, AB T1L 1K2",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lake Minnewanka Day Use Area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bow-valley-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.915,
+          51.267
+        ]
+      },
+      "properties": {
+        "name": "Bow Valley Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The slow road between Banff and Lake Louise, past Johnston Canyon and Castle Mountain. From March 1 to June 25 the 17-km stretch east of Johnston Canyon Campground is closed overnight to give wildlife room.",
+        "address": "Hwy 1A, Banff, AB T1L 1K2",
+        "locality": "Bow Valley",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A highway, not a single place; pinned at Castle Junction"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-louise-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.18019,
+          51.425
+        ]
+      },
+      "properties": {
+        "name": "Lake Louise Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's office next to Samson Mall in Lake Louise village, for trail reports, bear warnings and passes. Open year-round except Christmas, a little later in summer.",
+        "address": "201 Village Rd, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-louise-lakeshore",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.218,
+          51.4166
+        ]
+      },
+      "properties": {
+        "name": "Lake Louise Lakeshore",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The famous turquoise lake under Victoria Glacier. From mid-May to mid-October, reserved Parks Canada shuttles run here from the Park and Ride at the ski resort, and Roam buses come from Banff; the paid lakeshore lot is usually full.",
+        "address": "Lake Louise Dr, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lake Louise"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moraine-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.1825,
+          51.327
+        ]
+      },
+      "properties": {
+        "name": "Moraine Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The lake under the Valley of the Ten Peaks. Its road is closed to private cars all year: come on a reserved Parks Canada shuttle (June to mid-October) or with a licensed transit or tour operator. Shuttle seats sell out, so book early.",
+        "address": "Moraine Lake Rd, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "match": {
+          "query": "Moraine Lake"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "icefields-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.20424,
+          51.44231
+        ]
+      },
+      "properties": {
+        "name": "Icefields Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Highway 93 North, 232 km from Lake Louise to Jasper along the Continental Divide. There is no cell service and few services; fill up, download maps and check 511 Alberta before leaving. A park pass is required.",
+        "address": "Icefields Pkwy, Lake Louise, AB T0L 1E0",
+        "locality": "Icefields Parkway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A highway, not a single place; pinned at its junction with Highway 1"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "peyto-lake-viewpoint",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.49869,
+          51.71679
+        ]
+      },
+      "properties": {
+        "name": "Peyto Lake Viewpoint",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A platform high above the milky-blue lake at Bow Summit, about 40 km north of Lake Louise. A 0.6-km trail climbs from the lot, and a 0.3-km barrier-free path starts at the upper lot, open to accessible vehicles and buses.",
+        "address": "Icefields Pkwy, Lake Louise, AB T0L 1E0",
+        "locality": "Icefields Parkway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Peyto Lake Viewpoint"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "johnston-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.8396,
+          51.2454
+        ]
+      },
+      "properties": {
+        "name": "Johnston Canyon",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Narrow railed walkways run through the canyon to the Lower and Upper Falls. The trail and main lot are closed for rock work until mid-December 2026; the Upper Falls and Ink Pots stay open from the Moose Meadows trailhead.",
+        "address": "Johnston Canyon Day-use Area, Bow Valley Pkwy, Banff, AB T1L 1K2",
+        "locality": "Bow Valley",
+        "countryCode": "CA",
+        "match": {
+          "query": "Johnston Canyon Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tunnel-mountain-summit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.562,
+          51.1732
+        ]
+      },
+      "properties": {
+        "name": "Tunnel Mountain Summit Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Switchbacks from the edge of town to a low summit over Banff, the Bow Valley and Mount Rundle: 2.3 km each way, about two hours. Walk from downtown; the lower lot on the Banff Centre campus charges for parking.",
+        "address": "St. Julien Rd, Banff, AB T1L 1H5",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "match": {
+          "query": "Tunnel Mountain Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sulphur-mountain-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.56,
+          51.1508
+        ]
+      },
+      "properties": {
+        "name": "Sulphur Mountain Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steady 4.8-km climb from the Upper Hot Springs lot to the gondola summit and a ridgetop boardwalk with views all round. Allow about four hours; a soak at the bottom is the reward.",
+        "address": "Mountain Ave, Banff, AB T1L 1K2",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sulphur Mountain Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-agnes-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.21936,
+          51.41745
+        ]
+      },
+      "properties": {
+        "name": "Lake Agnes Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.9-km climb from the Lake Louise shore to Lake Agnes and its tea house. Fit hikers can continue up the Big Beehive for a view straight down on the lake. Ride the shuttle in summer; avalanche risk makes it a mid-June to mid-October hike.",
+        "address": "Lake Louise Lakeshore, Lake Louise Dr, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lake Agnes Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "plain-of-six-glaciers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.219,
+          51.417
+        ]
+      },
+      "properties": {
+        "name": "Plain of Six Glaciers Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Past the end of Lake Louise and up toward the glaciers to a seasonal tea house, 5.9 km each way. Link it to Lake Agnes on the Highline Trail for a full-day loop of about 14 km. Avalanche terrain: not advised from mid-October to mid-June.",
+        "address": "Lake Louise Lakeshore, Lake Louise Dr, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "match": {
+          "query": "Plain of Six Glaciers Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "larch-valley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.184,
+          51.3255
+        ]
+      },
+      "properties": {
+        "name": "Larch Valley Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A climb from Moraine Lake into larch forest and meadows facing the Ten Peaks: 4.5 km and 570 m up. Reach the trailhead by shuttle. Avalanche risk makes it a mid-June to mid-October hike; check trail conditions first.",
+        "address": "Moraine Lake, Moraine Lake Rd, Lake Louise, AB T0L 1E0",
+        "locality": "Lake Louise",
+        "countryCode": "CA",
+        "match": {
+          "query": "Larch Valley Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bow-glacier-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.465,
+          51.6785
+        ]
+      },
+      "properties": {
+        "name": "Bow Glacier Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Along the shore of Bow Lake and up to the waterfall where the Bow River starts, 3.8 km each way with little climbing. Park near the Lodge at Bow Lake; the lots fill on summer days.",
+        "address": "Bow Lake, Icefields Pkwy, Lake Louise, AB T0L 1E0",
+        "locality": "Icefields Parkway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Bow Glacier Falls Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parker-ridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.11614,
+          52.19166
+        ]
+      },
+      "properties": {
+        "name": "Parker Ridge Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Switchbacks up from the parkway to a ridge looking down on the Saskatchewan Glacier, 2.7 km and about 300 m up. It's near the park's north edge, 9 km south of the Columbia Icefield centre.",
+        "address": "Icefields Pkwy, Lake Louise, AB T0L 1E0",
+        "locality": "Icefields Parkway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Parker Ridge Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}
