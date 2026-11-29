@@ -153,6 +153,20 @@
     "longitude": -86.77128,
     "name": "Nissan Stadium"
   },
+  "northwest-stadium": {
+    "address": "1600 Ring Rd, Landover, MD 20785, United States",
+    "appleMapsID": "I158C32E6CE891432",
+    "latitude": 38.907695,
+    "longitude": -76.864498,
+    "name": "Northwest Stadium"
+  },
+  "nrg-stadium": {
+    "address": "1 NRG Park, Houston, TX 77054, United States",
+    "appleMapsID": "IA3B540894FB226EC",
+    "latitude": 29.684828,
+    "longitude": -95.410895,
+    "name": "Reliant Stadium"
+  },
   "paycor-stadium": {
     "address": "1 Paycor Stadium, Cincinnati, OH 45202, United States",
     "appleMapsID": "I57E132703322EFC7",

@@ -43,11 +43,12 @@
       "address": "1909 Av. des Canadiens-de-Montréal, Montréal, QC H3B 4C9",
       "locality": "Downtown Montréal",
       "country": "Canada",
-      "latitude": 45.4961,
-      "longitude": -73.5693,
+      "latitude": 45.49597,
+      "longitude": -73.569195,
       "wantToGo": true,
       "notes": "The Canadiens' arena, the biggest in the NHL by capacity. It's in downtown Montréal, with Lucien-L'Allier and Bonaventure Metro stations close by.",
-      "section": "Canada"
+      "section": "Canada",
+      "appleMapsID": "IE9228250891C20AF"
     },
     {
       "id": "guide:nhl-arenas/canadian-tire-centre",
@@ -151,7 +152,7 @@
       "id": "guide:nhl-arenas/madison-square-garden",
       "name": "Madison Square Garden",
       "category": "attraction",
-      "address": "4 Pennsylvania Plaza, New York, NY 10001",
+      "address": "4 Penn Plaza, New York, NY 10001",
       "locality": "Midtown",
       "country": "United States",
       "latitude": 40.7505,

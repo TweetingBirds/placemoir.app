@@ -112,11 +112,12 @@
       "address": "1600 Ring Rd, Landover, MD 20785",
       "locality": "Landover",
       "country": "United States",
-      "latitude": 38.9076,
-      "longitude": -76.8645,
+      "latitude": 38.907695,
+      "longitude": -76.864498,
       "wantToGo": true,
       "notes": "The Commanders play here in suburban Maryland, east of DC, until their planned new stadium on the old RFK site in the city is built. The Morgan Boulevard Metro stop is about a mile walk away.",
-      "section": "Northeast"
+      "section": "Northeast",
+      "appleMapsID": "I158C32E6CE891432"
     },
     {
       "id": "guide:nfl-stadiums/huntington-bank-field",
@@ -335,11 +336,12 @@
       "address": "1 NRG Park, Houston, TX 77054",
       "locality": "NRG Park",
       "country": "United States",
-      "latitude": 29.6847,
-      "longitude": -95.4107,
+      "latitude": 29.684828,
+      "longitude": -95.410895,
       "wantToGo": true,
       "notes": "The Texans' home was the first NFL stadium with a retractable roof. The METRORail Red Line stops at the park.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "IA3B540894FB226EC"
     },
     {
       "id": "guide:nfl-stadiums/att-stadium",

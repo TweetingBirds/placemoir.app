@@ -39,7 +39,7 @@
       "id": "guide:nba-arenas/madison-square-garden",
       "name": "Madison Square Garden",
       "category": "attraction",
-      "address": "4 Pennsylvania Plaza, New York, NY 10001",
+      "address": "4 Penn Plaza, New York, NY 10001",
       "locality": "Midtown",
       "country": "United States",
       "latitude": 40.7505,
@@ -307,11 +307,12 @@
       "address": "1 Frost Bank Center Dr, San Antonio, TX 78219",
       "locality": "East Side",
       "country": "United States",
-      "latitude": 29.427,
-      "longitude": -98.4375,
+      "latitude": 29.427121,
+      "longitude": -98.437637,
       "wantToGo": true,
       "notes": "The Spurs' arena, about 3 miles east of downtown and the River Walk. Rideshare or a VIA bus is the easiest way there.",
-      "section": "West"
+      "section": "West",
+      "appleMapsID": "I91AB0D53E0390EC6"
     },
     {
       "id": "guide:nba-arenas/paycom-center",
