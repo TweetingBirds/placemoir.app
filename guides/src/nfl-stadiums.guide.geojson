@@ -1,0 +1,712 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "nfl-stadiums",
+    "status": "draft",
+    "kind": "theme",
+    "name": "NFL stadiums from Lambeau Field to SoFi",
+    "description": "All 30 stadiums where the NFL's 32 teams play at home in 2026, from Lambeau Field and Arrowhead to the Bills' new Highmark Stadium.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "United States",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "northeast",
+        "name": "Northeast"
+      },
+      {
+        "id": "midwest",
+        "name": "Midwest"
+      },
+      {
+        "id": "southeast",
+        "name": "Southeast"
+      },
+      {
+        "id": "west",
+        "name": "West"
+      }
+    ],
+    "related": [
+      "mlb-ballparks",
+      "nba-arenas",
+      "nhl-arenas"
+    ],
+    "sources": [
+      {
+        "id": "nfl",
+        "name": "NFL",
+        "url": "https://www.nfl.com/"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "highmark-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.788,
+          42.7752
+        ]
+      },
+      "properties": {
+        "name": "Highmark Stadium",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Bills' new home opened in 2026, across the road from the stadium they played in since 1973. It keeps an open-air bowl on purpose, so dress for a Buffalo winter.",
+        "address": "Abbott Rd, Orchard Park, NY 14127",
+        "locality": "Orchard Park",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gillette-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.2643,
+          42.0909
+        ]
+      },
+      "properties": {
+        "name": "Gillette Stadium",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "Home of the Patriots, about 30 miles southwest of Boston. Patriot Place around it has restaurants, shops and the team's Hall of Fame, so there's plenty to do before kickoff.",
+        "address": "1 Patriot Pl, Foxborough, MA 02035",
+        "locality": "Foxborough",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "metlife-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0745,
+          40.8135
+        ]
+      },
+      "properties": {
+        "name": "MetLife Stadium",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "Shared by the Giants and the Jets, so there's an NFL game here almost every week of the season. On game days NJ Transit runs trains from Secaucus Junction to the stadium.",
+        "address": "1 MetLife Stadium Dr, East Rutherford, NJ 07073",
+        "locality": "East Rutherford",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lincoln-financial-field",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1675,
+          39.9008
+        ]
+      },
+      "properties": {
+        "name": "Lincoln Financial Field",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Eagles' home in the South Philly sports complex, next to the Phillies' ballpark and the Sixers' and Flyers' arena. The Broad Street Line drops you a short walk away.",
+        "address": "1 Lincoln Financial Field Way, Philadelphia, PA 19148",
+        "locality": "South Philadelphia",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acrisure-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0158,
+          40.4468
+        ]
+      },
+      "properties": {
+        "name": "Acrisure Stadium",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Steelers' stadium on the North Shore, where the Allegheny and Monongahela meet. Walk over a bridge from downtown, or take the free T stops on the North Shore.",
+        "address": "100 Art Rooney Ave, Pittsburgh, PA 15212",
+        "locality": "North Shore",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "m-and-t-bank-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6227,
+          39.278
+        ]
+      },
+      "properties": {
+        "name": "M&T Bank Stadium",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Ravens' home sits beside Camden Yards, so it's an easy walk from the Inner Harbor and the light rail.",
+        "address": "1101 Russell St, Baltimore, MD 21230",
+        "locality": "Downtown Baltimore",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "northwest-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8645,
+          38.9076
+        ]
+      },
+      "properties": {
+        "name": "Northwest Stadium",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Commanders play here in suburban Maryland, east of DC, until their planned new stadium on the old RFK site in the city is built. The Morgan Boulevard Metro stop is about a mile walk away.",
+        "address": "1600 FedEx Way, Landover, MD 20785",
+        "locality": "Landover",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "huntington-bank-field",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6995,
+          41.5061
+        ]
+      },
+      "properties": {
+        "name": "Huntington Bank Field",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Browns' lakefront stadium, next door to the Rock & Roll Hall of Fame. Wind off Lake Erie makes late-season games cold, and the Dawg Pound end zone is the loud one.",
+        "address": "100 Alfred Lerner Way, Cleveland, OH 44114",
+        "locality": "Downtown Cleveland",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paycor-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5161,
+          39.0955
+        ]
+      },
+      "properties": {
+        "name": "Paycor Stadium",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Bengals' home on the Ohio River, a walk from downtown and from the Reds' ballpark. Cross the Roebling Bridge from Covington for the best approach.",
+        "address": "1 Paycor Stadium, Cincinnati, OH 45202",
+        "locality": "Downtown Cincinnati",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lucas-oil-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1639,
+          39.7601
+        ]
+      },
+      "properties": {
+        "name": "Lucas Oil Stadium",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Colts play under a retractable roof and a big window wall that frames the downtown skyline. It's an easy walk from downtown hotels.",
+        "address": "500 S Capitol Ave, Indianapolis, IN 46225",
+        "locality": "Downtown Indianapolis",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "soldier-field",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6167,
+          41.8623
+        ]
+      },
+      "properties": {
+        "name": "Soldier Field",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Bears' lakefront home, with the old colonnades inside a modern bowl. It's on the Museum Campus, so pair a game with the Field Museum or the Shedd Aquarium next door.",
+        "address": "1410 Special Olympics Dr, Chicago, IL 60605",
+        "locality": "Museum Campus",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ford-field",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0456,
+          42.34
+        ]
+      },
+      "properties": {
+        "name": "Ford Field",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Lions' domed stadium wraps an old Hudson's warehouse, and it sits across the street from the Tigers' ballpark. Indoor football, so the weather never matters.",
+        "address": "2000 Brush St, Detroit, MI 48226",
+        "locality": "Downtown Detroit",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lambeau-field",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.0622,
+          44.5013
+        ]
+      },
+      "properties": {
+        "name": "Lambeau Field",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The league's oldest stadium in continuous use, home of the fan-owned Packers since 1957. The Packers Hall of Fame and stadium tours run on non-game days too.",
+        "address": "1265 Lombardi Ave, Green Bay, WI 54304",
+        "locality": "Green Bay",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us-bank-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2575,
+          44.9736
+        ]
+      },
+      "properties": {
+        "name": "U.S. Bank Stadium",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Vikings' glass-roofed stadium, built steep and angular to shed snow. The light rail stops right outside.",
+        "address": "401 Chicago Ave, Minneapolis, MN 55415",
+        "locality": "Downtown East",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "geha-field-at-arrowhead-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.4839,
+          39.0489
+        ]
+      },
+      "properties": {
+        "name": "GEHA Field at Arrowhead Stadium",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Chiefs' home since 1972, famous for its noise and its tailgating. The parking lots open hours before kickoff and fill with barbecue smoke.",
+        "address": "1 Arrowhead Dr, Kansas City, MO 64129",
+        "locality": "Kansas City",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hard-rock-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.2389,
+          25.958
+        ]
+      },
+      "properties": {
+        "name": "Hard Rock Stadium",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Dolphins' home, with a canopy over the stands for shade. Early-season games are hot, so the shaded seats are worth checking for.",
+        "address": "347 Don Shula Dr, Miami Gardens, FL 33056",
+        "locality": "Miami Gardens",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raymond-james-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5033,
+          27.9759
+        ]
+      },
+      "properties": {
+        "name": "Raymond James Stadium",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Buccaneers' home, with the pirate ship in the north end zone that fires its cannons when the Bucs score.",
+        "address": "4201 N Dale Mabry Hwy, Tampa, FL 33607",
+        "locality": "Tampa",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "everbank-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6373,
+          30.3239
+        ]
+      },
+      "properties": {
+        "name": "EverBank Stadium",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Jaguars' riverside stadium is in the middle of a big renovation, so 2026 games here have a smaller crowd. The team plans to play its 2027 home games in Orlando and return to the rebuilt stadium in 2028.",
+        "address": "1 EverBank Stadium Dr, Jacksonville, FL 32202",
+        "locality": "Jacksonville",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mercedes-benz-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4008,
+          33.7554
+        ]
+      },
+      "properties": {
+        "name": "Mercedes-Benz Stadium",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Falcons' home, with a roof that opens like a camera lens. Its low, fixed concession prices are a nice surprise for an NFL stadium.",
+        "address": "1 AMB Dr NW, Atlanta, GA 30313",
+        "locality": "Downtown Atlanta",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bank-of-america-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8528,
+          35.2258
+        ]
+      },
+      "properties": {
+        "name": "Bank of America Stadium",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Panthers' stadium in Uptown Charlotte, a walk from hotels and the light rail. Look for the big bronze panther statues at the gates.",
+        "address": "800 S Mint St, Charlotte, NC 28202",
+        "locality": "Uptown Charlotte",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nissan-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7713,
+          36.1665
+        ]
+      },
+      "properties": {
+        "name": "Nissan Stadium",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Titans' home across the Cumberland River from downtown. The pedestrian bridge from Broadway makes the walk over part of the fun. A new enclosed stadium next door is due in 2027, so 2026 is the last season here.",
+        "address": "1 Titans Way, Nashville, TN 37213",
+        "locality": "East Bank",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "caesars-superdome",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0812,
+          29.9511
+        ]
+      },
+      "properties": {
+        "name": "Caesars Superdome",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Saints' dome, open since 1975 and a short walk from the French Quarter. It's one of the loudest buildings in the league.",
+        "address": "1500 Sugar Bowl Dr, New Orleans, LA 70112",
+        "locality": "Central Business District",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nrg-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.4107,
+          29.6847
+        ]
+      },
+      "properties": {
+        "name": "NRG Stadium",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Texans' home was the first NFL stadium with a retractable roof. The METRORail Red Line stops at the park.",
+        "address": "NRG Pkwy, Houston, TX 77054",
+        "locality": "NRG Park",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "att-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0945,
+          32.7473
+        ]
+      },
+      "properties": {
+        "name": "AT&T Stadium",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Cowboys' giant dome in Arlington, between Dallas and Fort Worth, with a video board that hangs over the whole field. Tours and art in the concourses make it worth seeing even without a game.",
+        "address": "1 AT&T Way, Arlington, TX 76011",
+        "locality": "Arlington",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "state-farm-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.2626,
+          33.5276
+        ]
+      },
+      "properties": {
+        "name": "State Farm Stadium",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Cardinals' home has a retractable roof and a grass field that rolls outside to get the Arizona sun between games.",
+        "address": "1 Cardinals Dr, Glendale, AZ 85305",
+        "locality": "Glendale",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "empower-field-at-mile-high",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.0201,
+          39.7439
+        ]
+      },
+      "properties": {
+        "name": "Empower Field at Mile High",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Broncos' stadium sits a mile above sea level, and a row of seats in the upper deck is painted to mark it. Light rail stops nearby.",
+        "address": "1701 Bryant St, Denver, CO 80204",
+        "locality": "Sun Valley",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "allegiant-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.1833,
+          36.0909
+        ]
+      },
+      "properties": {
+        "name": "Allegiant Stadium",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Raiders' black dome sits just west of the south end of the Strip, so many fans walk over from the casinos. Look for the Al Davis memorial torch inside.",
+        "address": "3333 Al Davis Way, Las Vegas, NV 89118",
+        "locality": "Las Vegas",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sofi-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3392,
+          33.9535
+        ]
+      },
+      "properties": {
+        "name": "SoFi Stadium",
+        "category": "stadium",
+        "section": "west",
+        "notes": "Shared by the Rams and the Chargers, under a see-through roof with an oval video board hanging above the field. The Intuit Dome and the Kia Forum are next door.",
+        "address": "1001 Stadium Dr, Inglewood, CA 90301",
+        "locality": "Inglewood",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "levis-stadium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.97,
+          37.403
+        ]
+      },
+      "properties": {
+        "name": "Levi's Stadium",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The 49ers' home is in Santa Clara in Silicon Valley, about 45 miles south of San Francisco. VTA light rail stops at the stadium.",
+        "address": "4900 Marie P DeBartolo Way, Santa Clara, CA 95054",
+        "locality": "Santa Clara",
+        "sources": [
+          "nfl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lumen-field",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3316,
+          47.5952
+        ]
+      },
+      "properties": {
+        "name": "Lumen Field",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Seahawks' stadium, a walk from Pioneer Square and the Mariners' ballpark. Its roof traps the noise, and the crowd here has set records for it.",
+        "address": "800 Occidental Ave S, Seattle, WA 98134",
+        "locality": "SoDo",
+        "sources": [
+          "nfl"
+        ]
+      }
+    }
+  ]
+}

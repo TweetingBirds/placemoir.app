@@ -1,0 +1,714 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "nba-arenas",
+    "status": "draft",
+    "kind": "theme",
+    "name": "NBA arenas from the Garden to Chase Center",
+    "description": "All 30 NBA arenas for the 2026-27 season, from Madison Square Garden to the Clippers' Intuit Dome. Many are shared with an NHL team, and each note says so.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "United States and Canada",
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "northeast",
+        "name": "Northeast"
+      },
+      {
+        "id": "midwest",
+        "name": "Midwest"
+      },
+      {
+        "id": "southeast",
+        "name": "Southeast"
+      },
+      {
+        "id": "west",
+        "name": "West"
+      }
+    ],
+    "related": [
+      "mlb-ballparks",
+      "nfl-stadiums",
+      "nhl-arenas"
+    ],
+    "sources": [
+      {
+        "id": "nba",
+        "name": "NBA",
+        "url": "https://www.nba.com/"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "td-garden",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0621,
+          42.3662
+        ]
+      },
+      "properties": {
+        "name": "TD Garden",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Celtics share the Garden with the NHL's Bruins, so the floor goes in over the ice. The arena sits on top of North Station, so you can arrive by train.",
+        "address": "100 Legends Way, Boston, MA 02114",
+        "locality": "West End",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "madison-square-garden",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9934,
+          40.7505
+        ]
+      },
+      "properties": {
+        "name": "Madison Square Garden",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Knicks' home above Penn Station, shared with the NHL's Rangers. The seats are steep and close, and the place has a big-night feel even in midweek.",
+        "address": "4 Pennsylvania Plaza, New York, NY 10001",
+        "locality": "Midtown",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "barclays-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9754,
+          40.6826
+        ]
+      },
+      "properties": {
+        "name": "Barclays Center",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Nets' arena, with its rusted steel lattice over the plaza. Atlantic Terminal, right underneath, has subway lines and the Long Island Rail Road.",
+        "address": "620 Atlantic Ave, Brooklyn, NY 11217",
+        "locality": "Prospect Heights",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "xfinity-mobile-arena",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.172,
+          39.9012
+        ]
+      },
+      "properties": {
+        "name": "Xfinity Mobile Arena",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "Called the Wells Fargo Center until 2025, the 76ers' arena in the South Philly sports complex is shared with the NHL's Flyers. The Broad Street Line stops out front.",
+        "address": "3601 S Broad St, Philadelphia, PA 19148",
+        "locality": "South Philadelphia",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capital-one-arena",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0209,
+          38.8981
+        ]
+      },
+      "properties": {
+        "name": "Capital One Arena",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Wizards share this downtown arena with the NHL's Capitals. Gallery Place Metro is underneath, and Chinatown restaurants are right outside.",
+        "address": "601 F St NW, Washington, DC 20004",
+        "locality": "Chinatown",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "scotiabank-arena",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3791,
+          43.6435
+        ]
+      },
+      "properties": {
+        "name": "Scotiabank Arena",
+        "category": "stadium",
+        "section": "northeast",
+        "notes": "The Raptors are the league's only Canadian team. They share this arena by Union Station with the NHL's Maple Leafs, and the square outside fills with fans for big playoff games.",
+        "address": "40 Bay St, Toronto, ON M5J 2X2",
+        "locality": "South Core",
+        "countryCode": "CA",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "state-farm-arena",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3963,
+          33.7573
+        ]
+      },
+      "properties": {
+        "name": "State Farm Arena",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Hawks' downtown arena, a short walk from Centennial Olympic Park. A 2018 renovation opened up the building with new bars and clubs.",
+        "address": "1 State Farm Dr, Atlanta, GA 30303",
+        "locality": "Downtown Atlanta",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spectrum-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8392,
+          35.2251
+        ]
+      },
+      "properties": {
+        "name": "Spectrum Center",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Hornets' arena in Uptown Charlotte, with the light rail stopping at its door.",
+        "address": "333 E Trade St, Charlotte, NC 28202",
+        "locality": "Uptown Charlotte",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kaseya-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.187,
+          25.7814
+        ]
+      },
+      "properties": {
+        "name": "Kaseya Center",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Heat's bayfront arena on Biscayne Bay. The free Metromover stops alongside.",
+        "address": "601 Biscayne Blvd, Miami, FL 33132",
+        "locality": "Downtown Miami",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kia-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3839,
+          28.5392
+        ]
+      },
+      "properties": {
+        "name": "Kia Center",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Magic's downtown arena, a world away from the theme parks to the south. The SunRail commuter train stops a few blocks away.",
+        "address": "400 W Church St, Orlando, FL 32801",
+        "locality": "Downtown Orlando",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fedexforum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0506,
+          35.1382
+        ]
+      },
+      "properties": {
+        "name": "FedExForum",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Grizzlies play a block off Beale Street, so the blues clubs are right there before and after the game.",
+        "address": "191 Beale St, Memphis, TN 38103",
+        "locality": "Downtown Memphis",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "smoothie-king-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0821,
+          29.949
+        ]
+      },
+      "properties": {
+        "name": "Smoothie King Center",
+        "category": "stadium",
+        "section": "southeast",
+        "notes": "The Pelicans' arena next to the Superdome, about a 15-minute walk from the French Quarter.",
+        "address": "1501 Dave Dixon Dr, New Orleans, LA 70113",
+        "locality": "Central Business District",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "united-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6742,
+          41.8807
+        ]
+      },
+      "properties": {
+        "name": "United Center",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "Home of the Bulls and the NHL's Blackhawks. The Michael Jordan statue sits inside the atrium.",
+        "address": "1901 W Madison St, Chicago, IL 60612",
+        "locality": "Near West Side",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rocket-arena",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6881,
+          41.4965
+        ]
+      },
+      "properties": {
+        "name": "Rocket Arena",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "Called Rocket Mortgage FieldHouse until 2025, the Cavaliers' arena sits next to the Guardians' ballpark in the Gateway District.",
+        "address": "1 Center Ct, Cleveland, OH 44115",
+        "locality": "Downtown Cleveland",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "little-caesars-arena",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.0553,
+          42.3411
+        ]
+      },
+      "properties": {
+        "name": "Little Caesars Arena",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Pistons share this arena with the NHL's Red Wings. A glass roof covers the concourse, which runs like an indoor street around the bowl.",
+        "address": "2645 Woodward Ave, Detroit, MI 48201",
+        "locality": "The District Detroit",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gainbridge-fieldhouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1555,
+          39.764
+        ]
+      },
+      "properties": {
+        "name": "Gainbridge Fieldhouse",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Pacers' arena was built to look like an old Indiana high school fieldhouse, brick and all, and a renovation added an outdoor plaza.",
+        "address": "125 S Pennsylvania St, Indianapolis, IN 46204",
+        "locality": "Downtown Indianapolis",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fiserv-forum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.9172,
+          43.0451
+        ]
+      },
+      "properties": {
+        "name": "Fiserv Forum",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Bucks' arena anchors the Deer District, a plaza with bars and restaurants that fills with fans watching outside on big nights.",
+        "address": "1111 Vel R. Phillips Ave, Milwaukee, WI 53203",
+        "locality": "Deer District",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "target-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2761,
+          44.9795
+        ]
+      },
+      "properties": {
+        "name": "Target Center",
+        "category": "stadium",
+        "section": "midwest",
+        "notes": "The Timberwolves' downtown arena, connected to the city's skyway, which is handy in a Minnesota winter. Target Field is a block away.",
+        "address": "600 N 1st Ave, Minneapolis, MN 55403",
+        "locality": "North Loop",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "american-airlines-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.8103,
+          32.7905
+        ]
+      },
+      "properties": {
+        "name": "American Airlines Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "Shared by the Mavericks and the NHL's Stars, in Victory Park just north of downtown Dallas. DART light rail stops at Victory Station next door.",
+        "address": "2500 Victory Ave, Dallas, TX 75219",
+        "locality": "Victory Park",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "toyota-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3621,
+          29.7508
+        ]
+      },
+      "properties": {
+        "name": "Toyota Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Rockets' downtown arena, across from the George R. Brown Convention Center and a short walk from Discovery Green.",
+        "address": "1510 Polk St, Houston, TX 77002",
+        "locality": "Downtown Houston",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frost-bank-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.4375,
+          29.427
+        ]
+      },
+      "properties": {
+        "name": "Frost Bank Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Spurs' arena, about 3 miles east of downtown and the River Walk. Rideshare or a VIA bus is the easiest way there.",
+        "address": "1 AT&T Center Pkwy, San Antonio, TX 78219",
+        "locality": "East Side",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paycom-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.5151,
+          35.4634
+        ]
+      },
+      "properties": {
+        "name": "Paycom Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Thunder's downtown arena, close to Bricktown's canal and restaurants. A new arena is under construction nearby for later in the decade.",
+        "address": "100 W Reno Ave, Oklahoma City, OK 73102",
+        "locality": "Downtown Oklahoma City",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mortgage-matchup-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0712,
+          33.4457
+        ]
+      },
+      "properties": {
+        "name": "Mortgage Matchup Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Suns' arena was called Footprint Center until 2025, so older signs and maps may still say that. Chase Field is two blocks away.",
+        "address": "201 E Jefferson St, Phoenix, AZ 85004",
+        "locality": "Downtown Phoenix",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ball-arena",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.0077,
+          39.7487
+        ]
+      },
+      "properties": {
+        "name": "Ball Arena",
+        "category": "stadium",
+        "section": "west",
+        "notes": "Shared by the Nuggets and the NHL's Avalanche, a walk across the Platte from downtown. The light rail stops beside it.",
+        "address": "1000 Chopper Cir, Denver, CO 80204",
+        "locality": "Central Platte Valley",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "delta-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9011,
+          40.7683
+        ]
+      },
+      "properties": {
+        "name": "Delta Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Jazz share their downtown arena with the NHL's Utah Mammoth. TRAX light rail stops outside.",
+        "address": "301 S Temple, Salt Lake City, UT 84101",
+        "locality": "Downtown Salt Lake City",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crypto-com-arena",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2673,
+          34.043
+        ]
+      },
+      "properties": {
+        "name": "Crypto.com Arena",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Lakers' home, shared with the NHL's Kings, with a row of statues of LA sports legends on Star Plaza out front. The Metro A and E lines stop at Pico station nearby.",
+        "address": "1111 S Figueroa St, Los Angeles, CA 90015",
+        "locality": "Downtown Los Angeles",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "intuit-dome",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.343,
+          33.945
+        ]
+      },
+      "properties": {
+        "name": "Intuit Dome",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Clippers' arena, opened in 2024, with a steep 51-row wall of seats behind one basket reserved for the loudest fans. SoFi Stadium is next door.",
+        "address": "3930 W Century Blvd, Inglewood, CA 90303",
+        "locality": "Inglewood",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chase-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3877,
+          37.768
+        ]
+      },
+      "properties": {
+        "name": "Chase Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Warriors moved here from Oakland in 2019. Thrive City, the plaza around it, has places to eat, and the Muni T line stops in front.",
+        "address": "1 Warriors Way, San Francisco, CA 94158",
+        "locality": "Mission Bay",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "golden-1-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.4997,
+          38.5802
+        ]
+      },
+      "properties": {
+        "name": "Golden 1 Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Kings' downtown arena, with hangar doors that open to the plaza in good weather. A purple beam shines into the sky after a Kings win.",
+        "address": "500 David J Stern Walk, Sacramento, CA 95814",
+        "locality": "Downtown Sacramento",
+        "sources": [
+          "nba"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moda-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6668,
+          45.5316
+        ]
+      },
+      "properties": {
+        "name": "Moda Center",
+        "category": "stadium",
+        "section": "west",
+        "notes": "The Trail Blazers' arena in the Rose Quarter, across the Willamette from downtown. MAX light rail stops right outside.",
+        "address": "1 N Center Ct St, Portland, OR 97227",
+        "locality": "Rose Quarter",
+        "sources": [
+          "nba"
+        ]
+      }
+    }
+  ]
+}
