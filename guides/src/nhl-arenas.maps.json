@@ -1,0 +1,226 @@
+{
+  "amerant-bank-arena": {
+    "address": "1 Panther Parkway, Sunrise, FL 33323, United States",
+    "appleMapsID": "I7ACD5314BEB31A6E",
+    "latitude": 26.15849,
+    "longitude": -80.32552,
+    "name": "Amerant Bank Arena"
+  },
+  "american-airlines-center": {
+    "address": "2500 Victory Ave, Dallas, TX 75219, United States",
+    "appleMapsID": "IC806415AEAC05CA5",
+    "latitude": 32.790525,
+    "longitude": -96.810715,
+    "name": "American Airlines Center"
+  },
+  "ball-arena": {
+    "address": "1000 Chopper Cir, Denver, CO 80204, United States",
+    "appleMapsID": "IEC0604CB901F9AB4",
+    "latitude": 39.748559,
+    "longitude": -105.007796,
+    "name": "Ball Arena"
+  },
+  "bell-centre": {
+    "address": "1909 Av des Canadiens-de-Montréal, Montréal QC H3B 4C9, Canada",
+    "appleMapsID": "IE9228250891C20AF",
+    "latitude": 45.49597,
+    "longitude": -73.569195,
+    "name": "Centre Bell"
+  },
+  "benchmark-international-arena": {
+    "address": "401 Channelside Dr, Tampa, FL 33602, United States",
+    "appleMapsID": "IC52AE122A7BF0813",
+    "latitude": 27.942721,
+    "longitude": -82.451878,
+    "name": "Benchmark International Arena"
+  },
+  "bridgestone-arena": {
+    "address": "501 Broadway, Nashville, TN 37203, United States",
+    "appleMapsID": "I54ACFCE19E78C52D",
+    "latitude": 36.159039,
+    "longitude": -86.778463,
+    "name": "Bridgestone Arena"
+  },
+  "canada-life-centre": {
+    "address": "300 Portage Ave, Winnipeg MB R3C 5S4, Canada",
+    "appleMapsID": "IC13FD1D9D08FF842",
+    "latitude": 49.892585,
+    "longitude": -97.143737,
+    "name": "Canada Life Centre"
+  },
+  "canadian-tire-centre": {
+    "address": "1000 Palladium Dr, Kanata ON K2V 1A4, Canada",
+    "appleMapsID": "IB9997FB05F6B6AF8",
+    "latitude": 45.296754,
+    "longitude": -75.927115,
+    "name": "Canadian Tire Centre"
+  },
+  "capital-one-arena": {
+    "address": "601 F St NW, Washington, DC 20004, United States",
+    "appleMapsID": "IA8209DA6946009BC",
+    "latitude": 38.898048,
+    "longitude": -77.020906,
+    "name": "Capital One Arena"
+  },
+  "climate-pledge-arena": {
+    "address": "334 First Ave N, Seattle, WA 98109, United States",
+    "appleMapsID": "I7C27B34FB46E31BF",
+    "latitude": 47.622093,
+    "longitude": -122.354001,
+    "name": "Climate Pledge Arena"
+  },
+  "crypto-com-arena": {
+    "address": "1111 S Figueroa Street, Los Angeles, CA 90015, United States",
+    "appleMapsID": "I41C340F97AD13109",
+    "latitude": 34.043094,
+    "longitude": -118.267062,
+    "name": "Crypto.com Arena"
+  },
+  "delta-center": {
+    "address": "301 W South Temple, Salt Lake City, UT 84101, United States",
+    "appleMapsID": "IAD8C521A0F5163DB",
+    "latitude": 40.768249,
+    "longitude": -111.901116,
+    "name": "Delta Center"
+  },
+  "enterprise-center": {
+    "address": "1401 Clark Ave, St. Louis, MO 63103, United States",
+    "appleMapsID": "I409F0B02247AB31",
+    "latitude": 38.626432,
+    "longitude": -90.202617,
+    "name": "Enterprise Center"
+  },
+  "grand-casino-arena": {
+    "address": "199 W Kellogg Blvd, Saint Paul, MN 55102, United States",
+    "appleMapsID": "I8493A28AE8C2C05F",
+    "latitude": 44.944625,
+    "longitude": -93.101041,
+    "name": "Grand Casino Arena"
+  },
+  "honda-center": {
+    "address": "2695 E Katella Ave, Anaheim, CA 92806, United States",
+    "appleMapsID": "IBB631F4D5D8F3C1B",
+    "latitude": 33.80784,
+    "longitude": -117.876574,
+    "name": "Honda Center"
+  },
+  "keybank-center": {
+    "address": "1 Seymour H Knox III Plaza, Buffalo, NY 14203, United States",
+    "appleMapsID": "I2AB6CE029653F912",
+    "latitude": 42.875036,
+    "longitude": -78.87641,
+    "name": "KeyBank Center"
+  },
+  "lenovo-center": {
+    "address": "1400 Edwards Mill Rd, Raleigh, NC 27607, United States",
+    "appleMapsID": "I1D88A3D95A31642A",
+    "latitude": 35.803335,
+    "longitude": -78.721907,
+    "name": "Lenovo Center"
+  },
+  "little-caesars-arena": {
+    "address": "2645 Woodward Ave, Detroit, MI 48201, United States",
+    "appleMapsID": "I9B2DDCEA2A9F66BE",
+    "latitude": 42.340925,
+    "longitude": -83.05531,
+    "name": "Little Caesars Arena"
+  },
+  "madison-square-garden": {
+    "address": "4 Penn Plaza, New York, NY 10001, United States",
+    "appleMapsID": "I9F2B9E530F0452AC",
+    "latitude": 40.750548,
+    "longitude": -73.993558,
+    "name": "Madison Square Garden"
+  },
+  "nationwide-arena": {
+    "address": "200 W Nationwide Blvd, Columbus, OH 43215, United States",
+    "appleMapsID": "IF9DF048C468C6839",
+    "latitude": 39.96932,
+    "longitude": -83.006172,
+    "name": "Nationwide Arena"
+  },
+  "ppg-paints-arena": {
+    "address": "1001 5th Ave, Pittsburgh, PA 15219, United States",
+    "appleMapsID": "IA9D02436C0C8B71D",
+    "latitude": 40.439533,
+    "longitude": -79.989481,
+    "name": "PPG Paints Arena"
+  },
+  "prudential-center": {
+    "address": "25 Lafayette St, Newark, NJ 07102, United States",
+    "appleMapsID": "I1406B9FBA6B2D2D1",
+    "latitude": 40.733592,
+    "longitude": -74.171072,
+    "name": "Prudential Center"
+  },
+  "rogers-arena": {
+    "address": "800 Griffiths Way, Vancouver BC V6B 6G1, Canada",
+    "appleMapsID": "ICAF4CB6C5D17EC3C",
+    "latitude": 49.278043,
+    "longitude": -123.108814,
+    "name": "Rogers Arena"
+  },
+  "rogers-place": {
+    "address": "10220 104 Ave NW, Edmonton AB T5J 0H6, Canada",
+    "appleMapsID": "IEAE0518A91738DA1",
+    "latitude": 53.546918,
+    "longitude": -113.497814,
+    "name": "Rogers Place"
+  },
+  "sap-center": {
+    "address": "525 W Santa Clara St, San Jose, CA 95113, United States",
+    "appleMapsID": "IE35002B5BC0F3096",
+    "latitude": 37.33276,
+    "longitude": -121.902051,
+    "name": "SAP Center"
+  },
+  "scotiabank-arena": {
+    "address": "40 Bay St, Toronto ON M5J 2L2, Canada",
+    "appleMapsID": "I3CDB00170C80544E",
+    "latitude": 43.643432,
+    "longitude": -79.379032,
+    "name": "Scotiabank Arena"
+  },
+  "scotiabank-saddledome": {
+    "address": "555 Saddledome Rise SE, Calgary AB T2G 2W1, Canada",
+    "appleMapsID": "I348A580D7C8383B8",
+    "latitude": 51.037387,
+    "longitude": -114.052001,
+    "name": "Scotiabank Saddledome"
+  },
+  "t-mobile-arena": {
+    "address": "3780 S Las Vegas Blvd, Las Vegas, NV 89109, United States",
+    "appleMapsID": "I578CE4B40B3702CB",
+    "latitude": 36.102723,
+    "longitude": -115.178153,
+    "name": "T-Mobile Arena"
+  },
+  "td-garden": {
+    "address": "100 Legends Way, Boston, MA 02114, United States",
+    "appleMapsID": "IA6FAA7F5908433C3",
+    "latitude": 42.366242,
+    "longitude": -71.062274,
+    "name": "TD Garden"
+  },
+  "ubs-arena": {
+    "address": "2400 Hempstead Turnpike, Elmont, NY 11003, United States",
+    "appleMapsID": "I72F556013CFB278E",
+    "latitude": 40.711781,
+    "longitude": -73.725933,
+    "name": "UBS Arena"
+  },
+  "united-center": {
+    "address": "1901 W Madison St, Chicago, IL 60612, United States",
+    "appleMapsID": "I440F6F9EC262E050",
+    "latitude": 41.880657,
+    "longitude": -87.674171,
+    "name": "United Center"
+  },
+  "xfinity-mobile-arena": {
+    "address": "3601 S Broad St, Philadelphia, PA 19148, United States",
+    "appleMapsID": "I8D01ACADA7565DC3",
+    "latitude": 39.901406,
+    "longitude": -75.171926,
+    "name": "Xfinity Mobile Arena"
+  }
+}

@@ -1,14 +1,14 @@
 {
   "format": "placemoir-library",
   "formatVersion": 1,
-  "exportedAt": "2026-11-14",
+  "exportedAt": "2026-11-29",
   "generator": "Placemoir Field Guides",
   "guide": {
     "slug": "mlb-ballparks",
     "title": "MLB ballparks from Fenway to Dodger Stadium",
     "author": "friends of Placemoir",
     "language": "en",
-    "summary": "All 30 major league ballparks as of 2026, from Fenway and Wrigley to the Athletics' temporary home in West Sacramento, with a classic local place to eat or drink near about half of them.",
+    "summary": "All 30 major league ballparks as of 2026, from Fenway and Wrigley to the Athletics' temporary home in West Sacramento.",
     "sections": [
       "Northeast",
       "Southeast",
@@ -16,7 +16,7 @@
       "Southwest",
       "West"
     ],
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-11-29",
     "url": "https://placemoir.app/guides/mlb-ballparks/",
     "kind": "theme",
     "region": "United States and Canada"
@@ -37,20 +37,6 @@
       "appleMapsID": "I9DB342A7B1DB6672"
     },
     {
-      "id": "guide:mlb-ballparks/cask-n-flagon",
-      "name": "Cask'n Flagon",
-      "category": "bar",
-      "address": "62 Brookline Ave, Boston, MA 02215",
-      "locality": "Fenway-Kenmore",
-      "country": "United States",
-      "latitude": 42.347307,
-      "longitude": -71.098141,
-      "wantToGo": true,
-      "notes": "The sports bar across Brookline Avenue from the back of the Green Monster, pouring since 1969. Gets loud before first pitch and stays that way after the last out.",
-      "section": "Northeast",
-      "appleMapsID": "IDDBC42281B66F136"
-    },
-    {
       "id": "guide:mlb-ballparks/yankee-stadium",
       "name": "Yankee Stadium",
       "category": "attraction",
@@ -63,19 +49,6 @@
       "notes": "Get in early for Monument Park behind the center-field fence, with plaques and retired numbers going back to Babe Ruth. It closes before first pitch; check the team site for the cutoff.",
       "section": "Northeast",
       "appleMapsID": "IC57FD8682B4BD4F"
-    },
-    {
-      "id": "guide:mlb-ballparks/yankee-tavern",
-      "name": "Yankee Tavern",
-      "category": "bar",
-      "address": "72 E 161st St, Bronx, NY 10451",
-      "locality": "The Bronx",
-      "country": "United States",
-      "latitude": 40.8273,
-      "longitude": -73.9252,
-      "wantToGo": true,
-      "notes": "An old-school tavern a block from the stadium, around since the 1920s, with Yankees history on every wall and a pub menu that holds up before or after a game.",
-      "section": "Northeast"
     },
     {
       "id": "guide:mlb-ballparks/citi-field",
@@ -120,20 +93,6 @@
       "appleMapsID": "I85B24CA189F66EB8"
     },
     {
-      "id": "guide:mlb-ballparks/primanti-bros-strip",
-      "name": "Primanti Bros.",
-      "category": "restaurant",
-      "address": "46 18th St, Pittsburgh, PA 15222",
-      "locality": "Strip District",
-      "country": "United States",
-      "latitude": 40.450719,
-      "longitude": -79.985581,
-      "wantToGo": true,
-      "notes": "The original Strip District counter, where the fries and coleslaw go inside the sandwich. About two miles up the river from PNC Park; expect a line on game days.",
-      "section": "Northeast",
-      "appleMapsID": "IC1C9B68C185F734A"
-    },
-    {
       "id": "guide:mlb-ballparks/camden-yards",
       "name": "Oriole Park at Camden Yards",
       "category": "attraction",
@@ -148,20 +107,6 @@
       "appleMapsID": "I74E681546C1A4CB1"
     },
     {
-      "id": "guide:mlb-ballparks/pickles-pub",
-      "name": "Pickles Pub",
-      "category": "bar",
-      "address": "520 Washington Blvd, Baltimore, MD 21230",
-      "locality": "Sowebo",
-      "country": "United States",
-      "latitude": 39.285508,
-      "longitude": -76.62295,
-      "wantToGo": true,
-      "notes": "A sports bar across Washington Boulevard from the ballpark, with a back patio and a crowd in orange before every home game. The default pregame stop for Orioles fans.",
-      "section": "Northeast",
-      "appleMapsID": "IE2BECF1D2721D4C2"
-    },
-    {
       "id": "guide:mlb-ballparks/nationals-park",
       "name": "Nationals Park",
       "category": "attraction",
@@ -174,20 +119,6 @@
       "notes": "Stay in your seat for the fourth-inning Presidents Race, with giant-headed Washington, Jefferson, Lincoln and Teddy Roosevelt sprinting down the warning track. The Anacostia riverfront is a short walk away.",
       "section": "Northeast",
       "appleMapsID": "IE3E22353E898C02E"
-    },
-    {
-      "id": "guide:mlb-ballparks/bens-chili-bowl",
-      "name": "Ben's Chili Bowl",
-      "category": "restaurant",
-      "address": "1213 U St NW, Washington, DC 20009",
-      "locality": "U Street",
-      "country": "United States",
-      "latitude": 38.917189,
-      "longitude": -77.028743,
-      "wantToGo": true,
-      "notes": "A U Street landmark since 1958 that kept serving through decades of change in the neighborhood. Order the chili half-smoke. It's about three miles north of the ballpark, a straight shot on the Green Line.",
-      "section": "Northeast",
-      "appleMapsID": "IDE99580BE9C44822"
     },
     {
       "id": "guide:mlb-ballparks/rogers-centre",
@@ -232,20 +163,6 @@
       "appleMapsID": "IA96DD4A08E81A6D3"
     },
     {
-      "id": "guide:mlb-ballparks/versailles-miami",
-      "name": "Versailles Restaurant",
-      "category": "restaurant",
-      "address": "3555 SW 8th St, Miami, FL 33135",
-      "locality": "Little Havana",
-      "country": "United States",
-      "latitude": 25.764967,
-      "longitude": -80.25282,
-      "wantToGo": true,
-      "notes": "Miami's best-known Cuban restaurant, on Calle Ocho since 1971. Order a cafecito and a pastry at the walk-up window if you don't want a full meal of ropa vieja. About two miles from the ballpark.",
-      "section": "Southeast",
-      "appleMapsID": "I1DBC11E30B63F77"
-    },
-    {
       "id": "guide:mlb-ballparks/tropicana-field",
       "name": "Tropicana Field",
       "category": "attraction",
@@ -272,20 +189,6 @@
       "notes": "Open since 1914, with ivy on the outfield brick and a center-field scoreboard still changed by hand. Look across Waveland and Sheffield for the rooftop bleachers on the apartment buildings.",
       "section": "Midwest",
       "appleMapsID": "IE175B1C48A249082"
-    },
-    {
-      "id": "guide:mlb-ballparks/murphys-bleachers",
-      "name": "Murphy's Bleachers",
-      "category": "bar",
-      "address": "3655 N Sheffield Ave, Chicago, IL 60613",
-      "locality": "Wrigleyville",
-      "country": "United States",
-      "latitude": 41.948923,
-      "longitude": -87.654179,
-      "wantToGo": true,
-      "notes": "The corner bar at Sheffield and Waveland, steps from the bleacher gate. A Wrigleyville fixture that fills up hours before first pitch and empties straight into the bleachers.",
-      "section": "Midwest",
-      "appleMapsID": "IB7767517AF177781"
     },
     {
       "id": "guide:mlb-ballparks/rate-field",
@@ -344,20 +247,6 @@
       "appleMapsID": "IB301C7E12E939DBE"
     },
     {
-      "id": "guide:mlb-ballparks/american-coney-island",
-      "name": "American Coney Island",
-      "category": "restaurant",
-      "address": "114 W Lafayette Blvd, Detroit, MI 48226",
-      "locality": "Downtown Detroit",
-      "country": "United States",
-      "latitude": 42.331559,
-      "longitude": -83.048619,
-      "wantToGo": true,
-      "notes": "The Detroit coney dog, with chili, mustard and onions, served since 1917 right next door to its rival, Lafayette Coney Island. About a mile south of the ballpark.",
-      "section": "Midwest",
-      "appleMapsID": "I1B68AB2DA0A83EFD"
-    },
-    {
       "id": "guide:mlb-ballparks/progressive-field",
       "name": "Progressive Field",
       "category": "attraction",
@@ -372,20 +261,6 @@
       "appleMapsID": "IEE334205AA35BF76"
     },
     {
-      "id": "guide:mlb-ballparks/great-lakes-brewing",
-      "name": "Great Lakes Brewing Co.",
-      "category": "bar",
-      "address": "2516 Market Ave, Cleveland, OH 44113",
-      "locality": "Ohio City",
-      "country": "United States",
-      "latitude": 41.484424,
-      "longitude": -81.704339,
-      "wantToGo": true,
-      "notes": "A brewpub since 1988 in old brick buildings next to the West Side Market, across the river from the ballpark. Order the Edmund Fitzgerald porter.",
-      "section": "Midwest",
-      "appleMapsID": "ID0E64D21248B94E4"
-    },
-    {
       "id": "guide:mlb-ballparks/great-american-ball-park",
       "name": "Great American Ball Park",
       "category": "attraction",
@@ -398,20 +273,6 @@
       "notes": "Twin riverboat smokestacks beyond right-center shoot fireworks after Reds home runs. The Reds Hall of Fame and Museum is next to the main gate, and the Ohio River runs past the outfield.",
       "section": "Midwest",
       "appleMapsID": "I8D60B3CD6E7D5971"
-    },
-    {
-      "id": "guide:mlb-ballparks/arnolds-bar-and-grill",
-      "name": "Arnold's Bar and Grill",
-      "category": "bar",
-      "address": "210 E 8th St, Cincinnati, OH 45202",
-      "locality": "Downtown Cincinnati",
-      "country": "United States",
-      "latitude": 39.105095,
-      "longitude": -84.510104,
-      "wantToGo": true,
-      "notes": "Cincinnati's oldest tavern, open since 1861, with a covered courtyard out back. About a mile north of the ballpark.",
-      "section": "Midwest",
-      "appleMapsID": "IC9020018CC16CC2B"
     },
     {
       "id": "guide:mlb-ballparks/busch-stadium",
@@ -470,20 +331,6 @@
       "appleMapsID": "IF61FFD06C05AA9E4"
     },
     {
-      "id": "guide:mlb-ballparks/ninfas-on-navigation",
-      "name": "The Original Ninfa's on Navigation",
-      "category": "restaurant",
-      "address": "2704 Navigation Blvd, Houston, TX 77003",
-      "locality": "Second Ward",
-      "country": "United States",
-      "latitude": 29.756945,
-      "longitude": -95.342542,
-      "wantToGo": true,
-      "notes": "The East End Tex-Mex restaurant Mama Ninfa Laurenzo opened in 1973, credited with putting fajitas on the map in Houston. About a mile east of the ballpark.",
-      "section": "Southwest",
-      "appleMapsID": "I1568C12D77565DAB"
-    },
-    {
       "id": "guide:mlb-ballparks/chase-field",
       "name": "Chase Field",
       "category": "attraction",
@@ -512,20 +359,6 @@
       "appleMapsID": "I9614832ACD05FD99"
     },
     {
-      "id": "guide:mlb-ballparks/wynkoop-brewing",
-      "name": "Wynkoop Brewing Company",
-      "category": "bar",
-      "address": "1634 18th St, Denver, CO 80202",
-      "locality": "LoDo",
-      "country": "United States",
-      "latitude": 39.753503,
-      "longitude": -104.998606,
-      "wantToGo": true,
-      "notes": "Colorado's first brewpub, opened in 1988 in an old LoDo warehouse two blocks from Coors Field. Pool tables upstairs and plenty of room for a postgame crowd.",
-      "section": "Southwest",
-      "appleMapsID": "I5F2681BBA82BB89B"
-    },
-    {
       "id": "guide:mlb-ballparks/dodger-stadium",
       "name": "Dodger Stadium",
       "category": "attraction",
@@ -538,20 +371,6 @@
       "notes": "Open since 1962 in Chavez Ravine, with palm trees and the San Gabriel Mountains beyond the outfield at sunset. Have a Dodger Dog, and stay for the view from the top deck as the sun goes down.",
       "section": "West",
       "appleMapsID": "IEF9F7C11119158BE"
-    },
-    {
-      "id": "guide:mlb-ballparks/philippe-the-original",
-      "name": "Philippe the Original",
-      "category": "restaurant",
-      "address": "1001 N Alameda St, Los Angeles, CA 90012",
-      "locality": "Chinatown",
-      "country": "United States",
-      "latitude": 34.059699,
-      "longitude": -118.237052,
-      "wantToGo": true,
-      "notes": "A 1908 deli near Union Station that claims to have invented the French dip. Order it double-dipped with a dab of the hot mustard. About a mile and a half from Dodger Stadium.",
-      "section": "West",
-      "appleMapsID": "IC11C26771140E089"
     },
     {
       "id": "guide:mlb-ballparks/angel-stadium",

@@ -1,0 +1,212 @@
+{
+  "american-airlines-center": {
+    "address": "2500 Victory Ave, Dallas, TX 75219, United States",
+    "appleMapsID": "IC806415AEAC05CA5",
+    "latitude": 32.790525,
+    "longitude": -96.810715,
+    "name": "American Airlines Center"
+  },
+  "ball-arena": {
+    "address": "1000 Chopper Cir, Denver, CO 80204, United States",
+    "appleMapsID": "IEC0604CB901F9AB4",
+    "latitude": 39.748559,
+    "longitude": -105.007796,
+    "name": "Ball Arena"
+  },
+  "barclays-center": {
+    "address": "620 Atlantic Ave, Brooklyn, NY 11217, United States",
+    "appleMapsID": "IA56C86F260D23795",
+    "latitude": 40.682617,
+    "longitude": -73.975331,
+    "name": "Barclays Center"
+  },
+  "capital-one-arena": {
+    "address": "601 F St NW, Washington, DC 20004, United States",
+    "appleMapsID": "IA8209DA6946009BC",
+    "latitude": 38.898048,
+    "longitude": -77.020906,
+    "name": "Capital One Arena"
+  },
+  "chase-center": {
+    "address": "1 Warriors Way, San Francisco, CA 94158, United States",
+    "appleMapsID": "I8C4D1FF69BFDAFE5",
+    "latitude": 37.767829,
+    "longitude": -122.387426,
+    "name": "Chase Center"
+  },
+  "crypto-com-arena": {
+    "address": "1111 S Figueroa Street, Los Angeles, CA 90015, United States",
+    "appleMapsID": "I41C340F97AD13109",
+    "latitude": 34.043094,
+    "longitude": -118.267062,
+    "name": "Crypto.com Arena"
+  },
+  "delta-center": {
+    "address": "301 W South Temple, Salt Lake City, UT 84101, United States",
+    "appleMapsID": "IAD8C521A0F5163DB",
+    "latitude": 40.768249,
+    "longitude": -111.901116,
+    "name": "Delta Center"
+  },
+  "fedexforum": {
+    "address": "191 Beale St, Memphis, TN 38103, United States",
+    "appleMapsID": "I4B2337524073B343",
+    "latitude": 35.138186,
+    "longitude": -90.050479,
+    "name": "FedExForum"
+  },
+  "fiserv-forum": {
+    "address": "1111 Vel R Phillips Ave, Milwaukee, WI 53203, United States",
+    "appleMapsID": "I7117D49F473F63DF",
+    "latitude": 43.045031,
+    "longitude": -87.917411,
+    "name": "Fiserv Forum"
+  },
+  "frost-bank-center": {
+    "address": "1 Frost Bank Center Dr, San Antonio, TX 78219, United States",
+    "appleMapsID": "I91AB0D53E0390EC6",
+    "latitude": 29.427121,
+    "longitude": -98.437637,
+    "name": "Frost Bank Center"
+  },
+  "gainbridge-fieldhouse": {
+    "address": "125 S Pennsylvania St, Indianapolis, IN 46204, United States",
+    "appleMapsID": "IA50A3D6F5375EB19",
+    "latitude": 39.764015,
+    "longitude": -86.155449,
+    "name": "Gainbridge Fieldhouse"
+  },
+  "golden-1-center": {
+    "address": "500 David J Stern Walk, Sacramento, CA 95814, United States",
+    "appleMapsID": "I45A7A6FE84DA9351",
+    "latitude": 38.580207,
+    "longitude": -121.499493,
+    "name": "Golden 1 Center"
+  },
+  "intuit-dome": {
+    "address": "3930 W Century Blvd, Inglewood, CA 90303, United States",
+    "appleMapsID": "IDCC3B8EAEE76B88C",
+    "latitude": 33.943947,
+    "longitude": -118.341937,
+    "name": "Intuit Dome"
+  },
+  "kaseya-center": {
+    "address": "601 Biscayne Blvd, Miami, FL 33132, United States",
+    "appleMapsID": "ID79E2E3EBEE5D3CE",
+    "latitude": 25.781362,
+    "longitude": -80.187934,
+    "name": "Kaseya Center"
+  },
+  "kia-center": {
+    "address": "400 W Church St, Orlando, FL 32801, United States",
+    "appleMapsID": "I45A2F502C908086C",
+    "latitude": 28.539293,
+    "longitude": -81.383956,
+    "name": "Kia Center"
+  },
+  "little-caesars-arena": {
+    "address": "2645 Woodward Ave, Detroit, MI 48201, United States",
+    "appleMapsID": "I9B2DDCEA2A9F66BE",
+    "latitude": 42.340925,
+    "longitude": -83.05531,
+    "name": "Little Caesars Arena"
+  },
+  "madison-square-garden": {
+    "address": "4 Penn Plaza, New York, NY 10001, United States",
+    "appleMapsID": "I9F2B9E530F0452AC",
+    "latitude": 40.750548,
+    "longitude": -73.993558,
+    "name": "Madison Square Garden"
+  },
+  "moda-center": {
+    "address": "1 N Center Court St, Portland, OR 97227, United States",
+    "appleMapsID": "I60D156499FCA335E",
+    "latitude": 45.531908,
+    "longitude": -122.666816,
+    "name": "Moda Center"
+  },
+  "mortgage-matchup-center": {
+    "address": "201 E Jefferson St, Phoenix, AZ 85004, United States",
+    "appleMapsID": "I84F22189726C6166",
+    "latitude": 33.445882,
+    "longitude": -112.071366,
+    "name": "Mortgage Matchup Center"
+  },
+  "paycom-center": {
+    "address": "100 W Reno Ave, Oklahoma City, OK 73102, United States",
+    "appleMapsID": "IAC64573F38745B26",
+    "latitude": 35.463537,
+    "longitude": -97.515174,
+    "name": "Paycom Center"
+  },
+  "rocket-arena": {
+    "address": "1 Center Ct, Cleveland, OH 44115, United States",
+    "appleMapsID": "I6A3288FFA602FE0B",
+    "latitude": 41.496654,
+    "longitude": -81.688651,
+    "name": "Rocket Arena"
+  },
+  "scotiabank-arena": {
+    "address": "40 Bay St, Toronto ON M5J 2L2, Canada",
+    "appleMapsID": "I3CDB00170C80544E",
+    "latitude": 43.643432,
+    "longitude": -79.379032,
+    "name": "Scotiabank Arena"
+  },
+  "smoothie-king-center": {
+    "address": "1501 Dave Dixon Dr, New Orleans, LA 70113, United States",
+    "appleMapsID": "I9ED8E197EC1C2EB6",
+    "latitude": 29.949022,
+    "longitude": -90.081968,
+    "name": "Smoothie King Center"
+  },
+  "spectrum-center": {
+    "address": "333 E Trade St, Charlotte, NC 28202, United States",
+    "appleMapsID": "I328AD37304C40BFD",
+    "latitude": 35.225163,
+    "longitude": -80.839262,
+    "name": "Spectrum Center"
+  },
+  "state-farm-arena": {
+    "address": "1 State Farm Dr, Atlanta, GA 30303, United States",
+    "appleMapsID": "I6A68191F21A0C4E",
+    "latitude": 33.757224,
+    "longitude": -84.39648,
+    "name": "State Farm Arena"
+  },
+  "target-center": {
+    "address": "600 1st Avenue North, Minneapolis, MN 55403, United States",
+    "appleMapsID": "ID60B92824B7F059F",
+    "latitude": 44.979439,
+    "longitude": -93.276093,
+    "name": "Target Center"
+  },
+  "td-garden": {
+    "address": "100 Legends Way, Boston, MA 02114, United States",
+    "appleMapsID": "IA6FAA7F5908433C3",
+    "latitude": 42.366242,
+    "longitude": -71.062274,
+    "name": "TD Garden"
+  },
+  "toyota-center": {
+    "address": "1510 Polk St, Houston, TX 77002, United States",
+    "appleMapsID": "ICF29FB2475FFA20E",
+    "latitude": 29.750667,
+    "longitude": -95.362031,
+    "name": "Toyota Center"
+  },
+  "united-center": {
+    "address": "1901 W Madison St, Chicago, IL 60612, United States",
+    "appleMapsID": "I440F6F9EC262E050",
+    "latitude": 41.880657,
+    "longitude": -87.674171,
+    "name": "United Center"
+  },
+  "xfinity-mobile-arena": {
+    "address": "3601 S Broad St, Philadelphia, PA 19148, United States",
+    "appleMapsID": "I8D01ACADA7565DC3",
+    "latitude": 39.901406,
+    "longitude": -75.171926,
+    "name": "Xfinity Mobile Arena"
+  }
+}
