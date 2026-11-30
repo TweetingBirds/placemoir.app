@@ -1038,8 +1038,15 @@ def simplify(name, city):
 
 
 def similarity(a, b, city=()):
-    """How alike two names are, 0 to 1, ignoring "the" and the guide's city."""
+    """How alike two names are, 0 to 1, ignoring "the" and the guide's city.
+
+    A place named only with the guide's own words (the Gateway Arch in the gateway-arch guide)
+    would have nothing left once those words go, so then both names keep them.
+    """
+    a_raw, b_raw = a, b
     a, b = simplify(a, city), simplify(b, city)
+    if not a or not b:
+        a, b = simplify(a_raw, ()), simplify(b_raw, ())
     if a and b and (a in b or b in a):
         return 1.0
     return difflib.SequenceMatcher(None, a, b).ratio()
