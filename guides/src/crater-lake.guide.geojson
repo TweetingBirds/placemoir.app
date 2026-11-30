@@ -169,8 +169,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.99584,
-          42.70414
+          -121.9956,
+          42.7042
         ]
       },
       "properties": {
@@ -178,7 +178,7 @@
         "category": "inn",
         "section": "stay",
         "notes": "A restored mid-century motor court on the Wood River in Fort Klamath, open all year, with rooms, suites and a few campsites, plus an organic grocery and espresso bar. Adults only: no kids, groups or pets.",
-        "address": "52851 Highway 62, Fort Klamath, OR 97626",
+        "address": "52851 Oregon Hwy 62, Fort Klamath, 97626",
         "locality": "Fort Klamath",
         "sources": [
           "official",
@@ -293,8 +293,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.446,
-          42.9069
+          -122.4449,
+          42.9072
         ]
       },
       "properties": {
@@ -302,7 +302,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A historic roadside cafe at Union Creek on the west approach, cooking home-style food since the 1920s and best known for its pies, baked daily. Open 9 am to 5 pm. It's cash-free, so bring a card.",
-        "address": "56484 Highway 62, Prospect, OR 97536",
+        "address": "56484 Crater Lake Hwy, Prospect, OR 97536",
         "locality": "Union Creek",
         "sources": [
           "fodors",
@@ -318,7 +318,7 @@
         "type": "Point",
         "coordinates": [
           -122.1343,
-          42.89687
+          42.8969
         ]
       },
       "properties": {
@@ -330,7 +330,10 @@
         "locality": "Park Headquarters",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Steel Information Center"
+        }
       }
     },
     {

@@ -268,8 +268,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.56315,
-          40.53612
+          -121.5631,
+          40.5362
         ]
       },
       "properties": {
@@ -277,7 +277,7 @@
         "category": "museum",
         "section": "see",
         "notes": "A 1927 stone museum B.F. Loomis built for his daughter, still showing his photographs of Lassen Peak erupting, plus ranger information. Open in summer only; ranger programs meet in Loomis Plaza next door.",
-        "address": "29489 Lassen National Park Hwy, Shingletown, CA 96088",
+        "address": "43 Lassen Volcanic National Park Hwy, Shingletown, CA 96088",
         "locality": "Manzanita Lake",
         "sources": [
           "nps"

@@ -148,7 +148,10 @@
         "locality": "Newhalem",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple lists only the campground's trails"
+        }
       }
     },
     {
@@ -173,7 +176,10 @@
           "seattle-times",
           "sunset",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listings are 12 km away"
+        }
       }
     },
     {
@@ -530,7 +536,7 @@
         "address": "Gorge Powerhouse, Newhalem, WA 98283",
         "locality": "Newhalem",
         "match": {
-          "query": "Ladder Creek Falls Trail"
+          "query": "Ladder Falls Trail"
         },
         "sources": [
           "nps"
@@ -680,7 +686,7 @@
         "address": "Stehekin Valley Rd, Stehekin, WA 98852",
         "locality": "Stehekin",
         "match": {
-          "query": "Rainbow Loop Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"

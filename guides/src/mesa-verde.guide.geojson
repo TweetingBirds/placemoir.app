@@ -193,8 +193,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -108.49379,
-          37.25823
+          -108.4937,
+          37.2583
         ]
       },
       "properties": {
@@ -202,10 +202,10 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The park's sit-down restaurant at Far View Lodge, hung with Native American art, with wide views and a menu built on regional ingredients. Dinner runs mid-April to mid-October; book a table, though walk-ins are seated when there is room.",
-        "address": "1 Navajo Hill, Mesa Verde National Park, CO 81330",
+        "address": "34879 US-160 W, Mancos, CO 81328",
         "locality": "Far View",
         "match": {
-          "query": "Metate Room Restaurant"
+          "query": "Metate Room at Far View Lodge"
         },
         "sources": [
           "concessioner",
@@ -236,7 +236,10 @@
           "concessioner",
           "frommers",
           "mesa-verde-country"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is at the park's postal address, 19 km away"
+        }
       }
     },
     {
@@ -245,8 +248,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -108.28399,
-          37.34794
+          -108.2826,
+          37.3482
         ]
       },
       "properties": {
@@ -254,7 +257,7 @@
         "category": "brewery",
         "section": "eat",
         "notes": "Small-batch beer and wood-fired pizza on the edge of Mancos, with a patio facing the La Plata Mountains and live music every weekend. Closed Monday and Tuesday; it opens in the afternoon the rest of the week.",
-        "address": "484 Hwy 160 E Frontage Rd, Mancos, CO 81328",
+        "address": "484 Highway 160 E Frontage Rd, Mancos, CO 81328",
         "locality": "Mancos",
         "sources": [
           "colorado-com",
@@ -294,8 +297,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -108.408,
-          37.33576
+          -108.4079,
+          37.3357
         ]
       },
       "properties": {
@@ -303,7 +306,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "Stop here first, just off Highway 160 before the entrance gate, for maps, exhibits and rangers' advice on road and trail conditions. Open daily except Thanksgiving, Christmas and New Year's Day; in snowy winters it lends free snowshoes, picked up before noon.",
-        "address": "34840 Highway 160, Mancos, CO 81328",
+        "address": "37620 US-160, Mancos, CO 81328",
         "locality": "Park entrance",
         "sources": [
           "nps"
@@ -328,7 +331,7 @@
         "address": "Main Park Rd, Mesa Verde National Park, CO 81330",
         "locality": "Park road",
         "match": {
-          "query": "Park Point Overlook"
+          "skip": "Overlook; Apple has no listing"
         },
         "sources": [
           "nps"

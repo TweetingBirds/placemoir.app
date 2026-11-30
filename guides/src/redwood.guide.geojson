@@ -275,8 +275,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.18297,
-          41.75094
+          -124.1828,
+          41.7511
         ]
       },
       "properties": {
@@ -284,7 +284,7 @@
         "category": "cafe",
         "section": "eat",
         "notes": "A Crescent City café on Highway 101, handy for a big breakfast, coffee or a sit-down meal on the way to or from the groves. Its website was down when we checked, so call ahead for hours.",
-        "address": "575 US-101, Crescent City, CA 95531",
+        "address": "575 US Highway 101 S, Crescent City, CA 95531",
         "locality": "Crescent City",
         "sources": [
           "frommers",
@@ -488,8 +488,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.08658,
-          41.55454
+          -124.0859,
+          41.5543
         ]
       },
       "properties": {
@@ -501,7 +501,10 @@
         "locality": "Redwood National Park",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Klamath Overlook"
+        }
       }
     },
     {
@@ -626,7 +629,7 @@
         "address": "US-101, Crescent City, CA 95531",
         "locality": "Del Norte Coast Redwoods State Park",
         "match": {
-          "query": "Damnation Creek Trailhead"
+          "query": "Damnation Creek Trail Trailhead"
         },
         "sources": [
           "nps",
@@ -652,7 +655,7 @@
         "address": "Enderts Beach Rd, Crescent City, CA 95531",
         "locality": "Redwood National Park",
         "match": {
-          "query": "Enderts Beach Trailhead"
+          "skip": "Natural feature; Apple lists only Enderts Beach Rd"
         },
         "sources": [
           "nps"

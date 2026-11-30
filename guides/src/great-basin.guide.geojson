@@ -124,7 +124,10 @@
           "gb-tourism",
           "official",
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -183,8 +186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -114.21976,
-          39.00547
+          -114.2198,
+          39.0056
         ]
       },
       "properties": {
@@ -192,13 +195,16 @@
         "category": "cafe",
         "section": "eat",
         "notes": "The only restaurant inside the park, at the Lehman Caves Visitor Center, open for the summer season, April through October. In winter there is no food in the park and Baker's options are thin, so bring lunch. The park is choosing a new operator; call (775) 234-7200 for hours.",
-        "address": "5500 NV-488, Baker, NV 89311",
+        "address": "100 Great Basin National Park, Baker, NV 89311",
         "locality": "Lehman Caves",
         "sources": [
           "nps",
           "frommers",
           "fodors"
-        ]
+        ],
+        "match": {
+          "query": "Great Basin Café"
+        }
       }
     },
     {
@@ -233,7 +239,7 @@
         "type": "Point",
         "coordinates": [
           -114.2199,
-          39.00569
+          39.0057
         ]
       },
       "properties": {
@@ -241,7 +247,7 @@
         "category": "attraction",
         "section": "see",
         "notes": "Nevada's longest cave, seen only on ranger tours of up to 20 people that often sell out; book on Recreation.gov up to 30 days ahead. Check in 15 minutes early, leave bags in the car and bring a jacket, as it stays about 52°F. Card payments only.",
-        "address": "5500 NV-488, Baker, NV 89311",
+        "address": "100 Great Basin National Park, Baker, NV 89311",
         "locality": "Lehman Caves",
         "ids": {
           "wikidata": "Q25416611"
@@ -370,7 +376,10 @@
         "locality": "Lehman Caves",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -391,7 +400,7 @@
         "address": "Bristlecone Trailhead, Wheeler Peak Scenic Dr, Baker, NV 89311",
         "locality": "Wheeler Peak",
         "match": {
-          "query": "Bristlecone Trailhead"
+          "query": "Bristlecone Pine Grove Interpretive Trail"
         },
         "sources": [
           "nps"
@@ -416,7 +425,7 @@
         "address": "Bristlecone Trailhead, Wheeler Peak Scenic Dr, Baker, NV 89311",
         "locality": "Wheeler Peak",
         "match": {
-          "query": "Bristlecone Trailhead"
+          "skip": "Starts at the Bristlecone trailhead; no Apple listing for the loop"
         },
         "sources": [
           "nps"

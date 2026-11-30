@@ -476,8 +476,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.10213,
-          32.22378
+          -111.1013,
+          32.2232
         ]
       },
       "properties": {
@@ -485,10 +485,10 @@
         "category": "viewpoint",
         "section": "see",
         "notes": "The park service's pick for west-side sunsets, in county-run Tucson Mountain Park on the drive between downtown and the west district. The lot at the top closes just after sunset. The road is steep and winding; vehicles over 25 feet are not advised.",
-        "address": "Gates Pass Rd, Tucson, AZ 85745",
+        "address": "7799 W Gates Pass Rd, Tucson, AZ 85745",
         "locality": "Tucson Mountain Park",
         "match": {
-          "query": "Gates Pass Scenic Overlook"
+          "query": "Gates Pass Scenic Lookout"
         },
         "sources": [
           "nps"

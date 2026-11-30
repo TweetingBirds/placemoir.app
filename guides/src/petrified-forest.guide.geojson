@@ -142,7 +142,10 @@
         "sources": [
           "nps",
           "fodors"
-        ]
+        ],
+        "match": {
+          "skip": "Apple lists only the Painted Desert Oasis store next door"
+        }
       }
     },
     {
@@ -151,8 +154,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.15937,
-          34.90167
+          -110.1596,
+          34.9016
         ]
       },
       "properties": {
@@ -165,7 +168,10 @@
         "sources": [
           "arizona-highways",
           "visit-arizona"
-        ]
+        ],
+        "match": {
+          "query": "Romo's Cafe"
+        }
       }
     },
     {
@@ -186,7 +192,7 @@
         "address": "I-40 Exit 311, Petrified Forest, AZ 86028",
         "locality": "Painted Desert",
         "match": {
-          "query": "Painted Desert Visitor Center"
+          "query": "Petrified Forest National Park Visitor Center"
         },
         "sources": [
           "nps"
@@ -258,7 +264,7 @@
         "address": "Petrified Forest Rd, Petrified Forest National Park, AZ 86028",
         "locality": "Painted Desert",
         "match": {
-          "query": "Route 66 Pullout"
+          "skip": "Apple has no listing for the pullout"
         },
         "sources": [
           "nps"
@@ -284,7 +290,10 @@
         "locality": "Puerco River",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -359,8 +368,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.86576,
-          34.81518
+          -109.8658,
+          34.8152
         ]
       },
       "properties": {
@@ -368,7 +377,7 @@
         "category": "museum",
         "section": "see",
         "notes": "The south visitor center: fossil exhibits with skeletons of prehistoric animals, backcountry permits and trail guides; the park film plays in the gift shop. Paleontologists work in the Demo Lab Thursday to Saturday, 9 to noon and 1 to 4; call to confirm before you go.",
-        "address": "6618 Petrified Forest Rd, Holbrook, AZ 86025",
+        "address": "1 Main Park Rd, Saint Johns, AZ 86028",
         "locality": "Rainbow Forest",
         "sources": [
           "nps"
