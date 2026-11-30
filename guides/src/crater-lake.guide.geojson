@@ -576,7 +576,7 @@
         "address": "Pinnacles Rd, Crater Lake, OR 97604",
         "locality": "East Rim Drive",
         "match": {
-          "query": "Pinnacles Overlook"
+          "skip": "Natural feature; Apple's search sometimes returns Pinnacles Overlook in South Dakota"
         },
         "sources": [
           "nps"
