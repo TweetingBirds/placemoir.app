@@ -397,7 +397,7 @@
         "address": "1215 IN-49, Porter, IN 46304",
         "locality": "Porter",
         "match": {
-          "query": "Indiana Dunes Visitor Center"
+          "skip": "Apple lists only the Indiana Dunes Tourism office in the same building"
         },
         "sources": [
           "nps"
