@@ -84,7 +84,7 @@
         "address": "Willow Flat Rd, Moab, UT 84532",
         "locality": "Island in the Sky",
         "match": {
-          "query": "Willow Flat Campground"
+          "skip": "Apple's search returns Willow Beach, AZ; no listing for Willow Flat Campground"
         },
         "sources": [
           "nps"

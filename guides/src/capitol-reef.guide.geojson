@@ -570,7 +570,7 @@
         "address": "UT-24, Torrey, UT 84775",
         "locality": "Grand Wash",
         "match": {
-          "query": "Grand Wash"
+          "skip": "Apple's search for Grand Wash returns Arizona; trailhead pinned on UT-24"
         },
         "sources": [
           "nps"
@@ -620,7 +620,7 @@
         "address": "UT-24, Torrey, UT 84775",
         "locality": "Fruita",
         "match": {
-          "query": "Chimney Rock Trailhead"
+          "skip": "Apple's search returns Chimney Rock in Virginia; trailhead pinned on UT-24"
         },
         "sources": [
           "nps"
