@@ -1,0 +1,177 @@
+{
+  "arizona-inn": {
+    "address": "2200 E Elm St, Tucson, AZ 85719, United States",
+    "appleMapsID": "I2DCBE7705E1A37B",
+    "latitude": 32.242419,
+    "longitude": -110.9395,
+    "name": "Arizona Inn"
+  },
+  "barrio-bread": {
+    "address": "18 S Eastbourne Ave, Tucson, AZ 85716, United States",
+    "appleMapsID": "IA34F47B800D912A8",
+    "latitude": 32.220876,
+    "longitude": -110.927894,
+    "name": "Barrio Bread"
+  },
+  "desert-discovery-trail": {
+    "address": "Desert Discovery Trail, Tucson, AZ 85743, United States",
+    "appleMapsID": "I720490D235ED1B07",
+    "latitude": 32.262554,
+    "longitude": -111.210566,
+    "name": "Discovery Trailhead"
+  },
+  "douglas-spring-trail": {
+    "address": "14306 E Speedway Blvd, Tucson, AZ 85748, United States",
+    "appleMapsID": "I34E220AB2B65860D",
+    "latitude": 32.235156,
+    "longitude": -110.686795,
+    "name": "Douglas Spring Trailhead"
+  },
+  "el-charro-cafe": {
+    "address": "311 N Court Ave, Tucson, AZ 85701, United States",
+    "appleMapsID": "I62DDB6B0183E69AB",
+    "latitude": 32.225702,
+    "longitude": -110.974597,
+    "name": "El Charro Cafe"
+  },
+  "el-guero-canelo": {
+    "address": "5201 S 12th Ave, Tucson, AZ 85706, United States",
+    "appleMapsID": "I42D17E27FB1EBD83",
+    "latitude": 32.15761,
+    "longitude": -110.977194,
+    "name": "El Guero Canelo"
+  },
+  "el-minuto-cafe": {
+    "address": "354 S Main Ave, Tucson, AZ 85701, United States",
+    "appleMapsID": "I18B62C3E2E8D37F1",
+    "latitude": 32.216572,
+    "longitude": -110.97466,
+    "name": "El Minuto Cafe"
+  },
+  "freeman-homestead-trail": {
+    "address": "Freeman Homestead Trail, Tucson, AZ 85747, United States",
+    "appleMapsID": "I4E26F0079956B655",
+    "latitude": 32.165205,
+    "longitude": -110.726023,
+    "name": "Freeman Homestead Trailhead"
+  },
+  "gates-pass": {
+    "address": "7799 W Gates Pass Rd, Tucson, AZ 85745, United States",
+    "appleMapsID": "IC9917BCFA1280DAE",
+    "latitude": 32.223187,
+    "longitude": -111.101266,
+    "name": "Gates Pass Scenic Lookout"
+  },
+  "hacienda-del-sol": {
+    "address": "5501 N Hacienda del Sol Rd, Tucson, AZ 85718, United States",
+    "appleMapsID": "I3A06885292DD0485",
+    "latitude": 32.307029,
+    "longitude": -110.914625,
+    "name": "Hacienda Del Sol Guest Ranch Resort"
+  },
+  "hotel-congress": {
+    "address": "311 E Congress St, Tucson, AZ 85701, United States",
+    "appleMapsID": "IF80BCEF804B435B3",
+    "latitude": 32.222254,
+    "longitude": -110.966647,
+    "name": "Hotel Congress"
+  },
+  "javelina-rocks": {
+    "address": "Cactus Forest Dr, Tucson, AZ 85730, United States",
+    "appleMapsID": "IA0E503A30B0B3D52",
+    "latitude": 32.174256,
+    "longitude": -110.71812,
+    "name": "Javelina Rocks"
+  },
+  "king-canyon-gould-mine": {
+    "address": "Tucson, AZ 85743, United States",
+    "appleMapsID": "I2C9AA27FFE943A76",
+    "latitude": 32.247093,
+    "longitude": -111.16707,
+    "name": "King Canyon Trailhead"
+  },
+  "kingfisher": {
+    "address": "2564 E Grant Rd, Tucson, AZ 85716, United States",
+    "appleMapsID": "IAD09B1AC22191D2F",
+    "latitude": 32.249939,
+    "longitude": -110.933613,
+    "name": "Kingfisher Bar & Grill"
+  },
+  "loma-verde-loop": {
+    "address": "Loma Verde Trail, Tucson, AZ 85730, United States",
+    "appleMapsID": "IE154F705C31CE68E",
+    "latitude": 32.20343,
+    "longitude": -110.70985,
+    "name": "Loma Verde"
+  },
+  "red-hills-visitor-center": {
+    "address": "2700 N Kinney Rd, Tucson, AZ 85743, United States",
+    "appleMapsID": "IF3DE1E51CFAF1341",
+    "latitude": 32.254482,
+    "longitude": -111.197318,
+    "name": "Red Hills Visitor Center"
+  },
+  "rincon-mountain-visitor-center": {
+    "address": "3693 S Old Spanish Trail, Tucson, AZ 85730, United States",
+    "appleMapsID": "I9A13309DBED497AE",
+    "latitude": 32.180168,
+    "longitude": -110.736183,
+    "name": "Rincon Mountain Visitor Center"
+  },
+  "saguaro-corners": {
+    "address": "3750 S Old Spanish Trail, Tucson, AZ 85730, United States",
+    "appleMapsID": "I714AA7619B747A35",
+    "latitude": 32.177698,
+    "longitude": -110.738524,
+    "name": "Saguaro Corners Restaurant & Bar"
+  },
+  "seis-kitchen": {
+    "address": "130 S Avenida del Convento, Unit 100, Tucson, AZ 85745, United States",
+    "appleMapsID": "IA633EDAB7AAF4DF9",
+    "latitude": 32.219831,
+    "longitude": -110.985523,
+    "name": "Seis Kitchen"
+  },
+  "signal-hill-petroglyphs": {
+    "address": "Pima County, AZ, United States",
+    "appleMapsID": "I61218636DD9B7E64",
+    "latitude": 32.29218,
+    "longitude": -111.20808,
+    "name": "Signal Hill"
+  },
+  "tanque-verde-ranch": {
+    "address": "14301 E Speedway Blvd, Tucson, AZ 85748, United States",
+    "appleMapsID": "I809E87ECBC21C5BD",
+    "latitude": 32.242015,
+    "longitude": -110.684027,
+    "name": "Tanque Verde Ranch"
+  },
+  "tanque-verde-ridge-trail": {
+    "address": "Tanque Verde Ridge Trail, Tucson, AZ 85748, United States",
+    "appleMapsID": "IAD5B65B6FF78D55B",
+    "latitude": 32.165581,
+    "longitude": -110.723923,
+    "name": "Tanque Verde Ridge Trailhead"
+  },
+  "tito-and-pep": {
+    "address": "4122 E Speedway Blvd, Midtown Tucson, AZ 85712, United States",
+    "appleMapsID": "IF92A348EDA2BC35F",
+    "latitude": 32.236007,
+    "longitude": -110.904623,
+    "name": "Tito & Pep"
+  },
+  "wasson-peak": {
+    "address": "Sendero Esperanza Trail, Tucson, AZ 85743, United States",
+    "appleMapsID": "I788CF801578C4A87",
+    "latitude": 32.284651,
+    "longitude": -111.167227,
+    "name": "Sendero Esperanza Trailhead"
+  },
+  "white-stallion-ranch": {
+    "address": "9251 W Twin Peaks Rd, Tucson, AZ 85743, United States",
+    "appleMapsID": "I8F88C254734222AE",
+    "latitude": 32.372559,
+    "longitude": -111.16515,
+    "name": "White Stallion Ranch"
+  }
+}

@@ -28,11 +28,12 @@
       "address": "570 Rim Village Dr, Crater Lake, OR 97604",
       "locality": "Rim Village",
       "country": "United States",
-      "latitude": 42.90983,
-      "longitude": -122.14093,
+      "latitude": 42.909861,
+      "longitude": -122.140905,
       "wantToGo": true,
       "notes": "The 1915 lodge right on the caldera rim, rebuilt in the 1990s around its stone and timber character, with 71 rooms. It usually opens mid-May and closes in early October. In-park rooms are often gone months ahead, so book as soon as you know your dates.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3CAB932382C4775E"
     },
     {
       "id": "guide:crater-lake/cabins-at-mazama-village",
@@ -41,11 +42,12 @@
       "address": "Mazama Village, Crater Lake, OR 97604",
       "locality": "Mazama Village",
       "country": "United States",
-      "latitude": 42.86539,
-      "longitude": -122.1665,
+      "latitude": 42.867468,
+      "longitude": -122.166885,
       "wantToGo": true,
       "notes": "Simple cabins in the pines seven miles south of Rim Village, with two queen beds and a private bath; no phone, TV or air conditioning. Usually open late May through September (May 8 to October 4 in 2026). Check in at the Mazama Village Store next door.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC83F07F876FDAD3B"
     },
     {
       "id": "guide:crater-lake/mazama-campground",
@@ -54,11 +56,12 @@
       "address": "Mazama Village, Crater Lake, OR 97604",
       "locality": "Mazama Village",
       "country": "United States",
-      "latitude": 42.86677,
-      "longitude": -122.16242,
+      "latitude": 42.865815,
+      "longitude": -122.162791,
       "wantToGo": true,
       "notes": "The park's big summer campground, with 214 sites, showers and some hookups. Early in the season it is first come, first served; from July it is booked through Recreation.gov. The camper store next door sells groceries, firewood and gas.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3AE5F9EA8E1ED9B8"
     },
     {
       "id": "guide:crater-lake/jos-motel",
@@ -67,11 +70,12 @@
       "address": "52851 Oregon Hwy 62, Fort Klamath, 97626",
       "locality": "Fort Klamath",
       "country": "United States",
-      "latitude": 42.7042,
-      "longitude": -121.9956,
+      "latitude": 42.70418,
+      "longitude": -121.995615,
       "wantToGo": true,
       "notes": "A restored mid-century motor court on the Wood River in Fort Klamath, open all year, with rooms, suites and a few campsites, plus an organic grocery and espresso bar. Adults only: no kids, groups or pets.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IEDAC9B07EBC17F45"
     },
     {
       "id": "guide:crater-lake/aspen-inn",
@@ -80,11 +84,12 @@
       "address": "52250 Highway 62, Fort Klamath, OR 97626",
       "locality": "Fort Klamath",
       "country": "United States",
-      "latitude": 42.70088,
-      "longitude": -121.9913,
+      "latitude": 42.700467,
+      "longitude": -121.991825,
       "wantToGo": true,
       "notes": "Cozy cabins and rooms by the Wood River in Fort Klamath, about seven miles south of the park. Dogs are welcome here, unlike at Jo's down the road, so it is the pick if you travel with one.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IACECB8AED75C2464"
     },
     {
       "id": "guide:crater-lake/crater-lake-lodge-dining-room",
@@ -93,11 +98,12 @@
       "address": "570 Rim Village Dr, Crater Lake, OR 97604",
       "locality": "Rim Village",
       "country": "United States",
-      "latitude": 42.90983,
-      "longitude": -122.14093,
+      "latitude": 42.909861,
+      "longitude": -122.140905,
       "wantToGo": true,
       "notes": "The lodge's dining room, open to anyone in the park for breakfast, lunch and dinner while the lodge is open. Book dinner up to a week ahead; between meals, drinks and small plates are served in the Great Hall and on the terrace.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I3CAB932382C4775E"
     },
     {
       "id": "guide:crater-lake/rim-village-cafe",
@@ -106,11 +112,12 @@
       "address": "Rim Village Dr, Crater Lake, OR 97604",
       "locality": "Rim Village",
       "country": "United States",
-      "latitude": 42.91109,
-      "longitude": -122.14676,
+      "latitude": 42.911194,
+      "longitude": -122.146683,
       "wantToGo": true,
       "notes": "Grab-and-go sandwiches, salads and snacks next to the lodge, and the one place to eat in the park all year. In winter the upstairs seating looks out over the snowy rim. It closes when snow shuts the road up to Rim Village.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I92DB4AE6B5C7D9F5"
     },
     {
       "id": "guide:crater-lake/annie-creek-restaurant",
@@ -119,11 +126,12 @@
       "address": "Mazama Village, Crater Lake, OR 97604",
       "locality": "Mazama Village",
       "country": "United States",
-      "latitude": 42.86747,
-      "longitude": -122.168,
+      "latitude": 42.867429,
+      "longitude": -122.167974,
       "wantToGo": true,
       "notes": "A casual, family-friendly spot in Mazama Village for sandwiches, soups and pizza, with local beer and wine. Summer only; the ice cream shop is next to the camper store.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDD2366B1E2139507"
     },
     {
       "id": "guide:crater-lake/beckies-cafe",
@@ -132,11 +140,12 @@
       "address": "56484 Crater Lake Hwy, Prospect, OR 97536",
       "locality": "Union Creek",
       "country": "United States",
-      "latitude": 42.9072,
-      "longitude": -122.4449,
+      "latitude": 42.907203,
+      "longitude": -122.444889,
       "wantToGo": true,
       "notes": "A historic roadside cafe at Union Creek on the west approach, cooking home-style food since the 1920s and best known for its pies, baked daily. Open 9 am to 5 pm. It's cash-free, so bring a card.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "ID56A1C14345C3584"
     },
     {
       "id": "guide:crater-lake/steel-visitor-center",
@@ -145,11 +154,12 @@
       "address": "Munson Valley Rd, Crater Lake, OR 97604",
       "locality": "Park Headquarters",
       "country": "United States",
-      "latitude": 42.8969,
-      "longitude": -122.1343,
+      "latitude": 42.896856,
+      "longitude": -122.13428,
       "wantToGo": true,
       "notes": "The park's main visitor center at headquarters, reopened after a long renovation and open all year (closed December 25). Ask here about road status. Backpacking permits are self-serve at the ranger station around the clock.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I700FEEA63DFB1204"
     },
     {
       "id": "guide:crater-lake/rim-village",
@@ -184,11 +194,12 @@
       "address": "East Rim Dr, Crater Lake, OR 97604",
       "locality": "East Rim Drive",
       "country": "United States",
-      "latitude": 42.91412,
-      "longitude": -122.07134,
+      "latitude": 42.914079,
+      "longitude": -122.071286,
       "wantToGo": true,
       "notes": "One of the best views of Phantom Ship, a jagged island 170 feet tall, the remnant of an early volcanic cone swallowed as Mount Mazama grew. East Rim Drive is the last section to open, so this one is usually reachable only from July into October.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ICF7B2E5A1C8B8AFF"
     },
     {
       "id": "guide:crater-lake/cloudcap-overlook",
@@ -197,11 +208,12 @@
       "address": "Cloudcap Rd, Crater Lake, OR 97604",
       "locality": "East Rim Drive",
       "country": "United States",
-      "latitude": 42.93476,
-      "longitude": -122.04858,
+      "latitude": 42.93477,
+      "longitude": -122.048582,
       "wantToGo": true,
       "notes": "The highest paved overlook in the park, at the end of a short spur off East Rim Drive near the Mount Scott trailhead. It opens and closes with East Rim Drive.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I7482C7DCEB1FCCA9"
     },
     {
       "id": "guide:crater-lake/watchman-peak",
@@ -210,11 +222,12 @@
       "address": "Watchman Overlook, West Rim Dr, Crater Lake, OR 97604",
       "locality": "West Rim Drive",
       "country": "United States",
-      "latitude": 42.9449,
-      "longitude": -122.17015,
+      "latitude": 42.945939,
+      "longitude": -122.169128,
       "wantToGo": true,
       "notes": "A 1.6-mile round trip climbing 420 feet to a fire lookout with views all the way around the lake and beyond. Very crowded at sunset, so come early for a parking spot at Watchman Overlook.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I2C161E52D90D89B8"
     },
     {
       "id": "guide:crater-lake/garfield-peak",
@@ -223,11 +236,12 @@
       "address": "Rim Village Dr, Crater Lake, OR 97604",
       "locality": "Rim Village",
       "country": "United States",
-      "latitude": 42.90965,
-      "longitude": -122.14031,
+      "latitude": 42.909636,
+      "longitude": -122.140235,
       "wantToGo": true,
       "notes": "From behind Crater Lake Lodge, switchbacks climb about 1,000 feet in 1.8 miles to a summit over the lake. It starts in Rim Village, so no Rim Drive needed.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IB23A5B6DB440B2D8"
     },
     {
       "id": "guide:crater-lake/mount-scott",
@@ -236,11 +250,12 @@
       "address": "East Rim Dr, Crater Lake, OR 97604",
       "locality": "East Rim Drive",
       "country": "United States",
-      "latitude": 42.92909,
-      "longitude": -122.02992,
+      "latitude": 42.929069,
+      "longitude": -122.029996,
       "wantToGo": true,
       "notes": "The park's highest peak at 8,929 feet, and the only place in the park where you can see the whole lake at once. A 4.4-mile round trip with 1,250 feet of climbing, on East Rim Drive, so plan it for mid-summer.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IDD716E2EEFDF13CF"
     },
     {
       "id": "guide:crater-lake/discovery-point",
@@ -249,11 +264,12 @@
       "address": "West Rim Dr, Crater Lake, OR 97604",
       "locality": "West Rim Drive",
       "country": "United States",
-      "latitude": 42.92063,
-      "longitude": -122.16269,
+      "latitude": 42.920603,
+      "longitude": -122.162731,
       "wantToGo": true,
       "notes": "An easy 2-mile round trip along the west rim from Rim Village through old, wind-shaped trees. Walk out from the village, or park at Discovery Point and walk back.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IF779750CB16FAE9B"
     },
     {
       "id": "guide:crater-lake/plaikni-falls",
@@ -262,11 +278,12 @@
       "address": "Pinnacles Rd, Crater Lake, OR 97604",
       "locality": "East Rim Drive",
       "country": "United States",
-      "latitude": 42.90186,
-      "longitude": -122.06074,
+      "latitude": 42.901801,
+      "longitude": -122.060709,
       "wantToGo": true,
       "notes": "A flat 2-mile walk through forest to a snowmelt waterfall with summer wildflowers; most of it suits all-terrain wheelchairs. Parking is small. Pinnacles Road has been closed to cars for construction, so check conditions before you go.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I7A225B4D9A12F99C"
     },
     {
       "id": "guide:crater-lake/pinnacles",
@@ -288,8 +305,8 @@
       "address": "East Rim Dr, Crater Lake, OR 97604",
       "locality": "Park Headquarters",
       "country": "United States",
-      "latitude": 42.89617,
-      "longitude": -122.13344,
+      "latitude": 42.893476,
+      "longitude": -122.132532,
       "wantToGo": true,
       "notes": "A half-mile loop around a spring-fed meadow near headquarters, home to over 200 kinds of wildflowers in summer. Grab the self-guiding brochure at the trailhead.",
       "section": "Hike"
@@ -301,11 +318,12 @@
       "address": "Munson Valley Rd, Crater Lake, OR 97604",
       "locality": "Munson Valley",
       "country": "United States",
-      "latitude": 42.86677,
-      "longitude": -122.14561,
+      "latitude": 42.866811,
+      "longitude": -122.145638,
       "wantToGo": true,
       "notes": "A flat 1.1-mile loop through old-growth forest to views over a canyon of ash spires, between Mazama Village and headquarters. Resurfaced for all-terrain wheelchairs, and leashed pets are welcome.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I6FC3B8E4E94791FB"
     }
   ]
 }

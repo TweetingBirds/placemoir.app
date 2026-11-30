@@ -28,11 +28,12 @@
       "address": "14423 Chester Warner Valley Rd, Chester, CA 96020",
       "locality": "Warner Valley",
       "country": "United States",
-      "latitude": 40.4437,
-      "longitude": -121.40403,
+      "latitude": 40.444179,
+      "longitude": -121.403807,
       "wantToGo": true,
       "notes": "The park's only lodge, a historic ranch at the end of the Warner Valley road with lodge rooms, cabins and bungalows, and three meals a day in the rate. Open about early June to mid-October. Not staying? Reserve a meal and walk in from the Warner Valley trailhead; ranch parking is for guests.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IAF08C10B875293A6"
     },
     {
       "id": "guide:lassen-volcanic/manzanita-lake-camping-cabins",
@@ -41,11 +42,12 @@
       "address": "39489 Hwy 44 E, Shingletown, CA 96088",
       "locality": "Manzanita Lake",
       "country": "United States",
-      "latitude": 40.53041,
-      "longitude": -121.56345,
+      "latitude": 40.530852,
+      "longitude": -121.562192,
       "wantToGo": true,
       "notes": "Twenty rustic cabins (one-room, two-room and bunkhouse) plus glamping tents in their own loop of Manzanita Lake Campground, with propane heat but no power. The 2027 season runs late May to mid-October. Bring your own bedding; book on Recreation.gov.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF04870F38343E21B"
     },
     {
       "id": "guide:lassen-volcanic/manzanita-lake-campground",
@@ -54,11 +56,12 @@
       "address": "Lassen National Park Hwy, Shingletown, CA 96088",
       "locality": "Manzanita Lake",
       "country": "United States",
-      "latitude": 40.52785,
-      "longitude": -121.56319,
+      "latitude": 40.528135,
+      "longitude": -121.562671,
       "wantToGo": true,
       "notes": "The park's biggest campground, 179 sites by the lake near the northwest entrance, with the camper store, showers and laundry steps away. Full service runs late May to early October, then two loops stay open for dry camping until snow. Reservations are required.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I663B89D53A8ABCCA"
     },
     {
       "id": "guide:lassen-volcanic/highlands-ranch-resort",
@@ -67,11 +70,12 @@
       "address": "41515 State Hwy 36 E, Mill Creek, CA 96061",
       "locality": "Mill Creek",
       "country": "United States",
-      "latitude": 40.35878,
-      "longitude": -121.49328,
+      "latitude": 40.359074,
+      "longitude": -121.493967,
       "wantToGo": true,
       "notes": "Seven cottages with gas fireplaces on a big meadow estate along Highway 36, a short drive from the southwest entrance, with a restaurant and bar in the lodge. In winter the lodge and restaurant open Thursday to Sunday only, so plan dinner around that.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8AFB3664D03DEF61"
     },
     {
       "id": "guide:lassen-volcanic/lassen-cafe-and-gift",
@@ -80,11 +84,12 @@
       "address": "21820 Lassen National Park Hwy, Mineral, CA 96063",
       "locality": "Southwest Area",
       "country": "United States",
-      "latitude": 40.43778,
-      "longitude": -121.53384,
+      "latitude": 40.437761,
+      "longitude": -121.534002,
       "wantToGo": true,
       "notes": "The café inside the Kohm Yah-mah-nee Visitor Center: soups, salads, sandwiches, espresso and soft-serve, with a patio facing the peaks and a fireplace indoors. In the off-season it opens Friday to Sunday, 9:30 am to 4 pm, and closes on Thanksgiving and Christmas.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I16A5244B022A02AB"
     },
     {
       "id": "guide:lassen-volcanic/manzanita-lake-camper-store",
@@ -93,11 +98,12 @@
       "address": "39489 Hwy 44 E, Shingletown, CA 96088",
       "locality": "Manzanita Lake",
       "country": "United States",
-      "latitude": 40.53088,
-      "longitude": -121.5622,
+      "latitude": 40.531012,
+      "longitude": -121.561883,
       "wantToGo": true,
       "notes": "Groceries, deli sandwiches and hot food at the campground entrance, plus showers, laundry, kayak rentals and the park's only gas pump. Open daily 8 am to 8 pm from late May to mid-October. Fuel is scarce around the park, so fill up before you arrive.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4FAA647692BFD4"
     },
     {
       "id": "guide:lassen-volcanic/kopper-kettle-cafe",
@@ -106,11 +112,12 @@
       "address": "243 Main St, Chester, CA 96020",
       "locality": "Chester",
       "country": "United States",
-      "latitude": 40.3075,
-      "longitude": -121.2303,
+      "latitude": 40.308481,
+      "longitude": -121.229931,
       "wantToGo": true,
       "notes": "A Main Street diner in Chester for a big breakfast, a burger or a sandwich before the drive up to Warner Valley. It's a small local place, so call ahead in the off-season.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IFF5F18E931B47327"
     },
     {
       "id": "guide:lassen-volcanic/kohm-yah-mah-nee-visitor-center",
@@ -119,11 +126,12 @@
       "address": "21820 Lassen National Park Hwy, Mineral, CA 96063",
       "locality": "Southwest Area",
       "country": "United States",
-      "latitude": 40.43778,
-      "longitude": -121.53384,
+      "latitude": 40.437753,
+      "longitude": -121.533844,
       "wantToGo": true,
       "notes": "The park's year-round visitor center at the southwest entrance, with rangers, exhibits, a bookstore, a café and free Wi-Fi. In winter it opens Friday to Sunday and holidays, 9:30 am to 4:30 pm. The plowed road ends here in snow season.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I52C3BD5FE6338F7"
     },
     {
       "id": "guide:lassen-volcanic/loomis-museum",
@@ -132,11 +140,12 @@
       "address": "43 Lassen Volcanic National Park Hwy, Shingletown, CA 96088",
       "locality": "Manzanita Lake",
       "country": "United States",
-      "latitude": 40.5362,
-      "longitude": -121.5631,
+      "latitude": 40.536177,
+      "longitude": -121.563108,
       "wantToGo": true,
       "notes": "A 1927 stone museum B.F. Loomis built for his daughter, still showing his photographs of Lassen Peak erupting, plus ranger information. Open in summer only; ranger programs meet in Loomis Plaza next door.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I4F5D19EDEA03437E"
     },
     {
       "id": "guide:lassen-volcanic/lassen-park-highway",
@@ -158,11 +167,12 @@
       "address": "Lassen National Park Hwy, Mineral, CA 96063",
       "locality": "Southwest Area",
       "country": "United States",
-      "latitude": 40.44987,
-      "longitude": -121.53444,
+      "latitude": 40.44967,
+      "longitude": -121.534442,
       "wantToGo": true,
       "notes": "The easiest hydrothermal area to reach: a short sidewalk from the roadside lot to steaming vents and a bubbling mudpot, at the heart of an ancient, eroded volcano. In winter it's a 2-mile round trip on snowshoes or skis up the closed road from the visitor center.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I983B22929E86AF79"
     },
     {
       "id": "guide:lassen-volcanic/lake-helen",
@@ -171,11 +181,12 @@
       "address": "Lassen National Park Hwy, Mineral, CA 96063",
       "locality": "Lassen Peak",
       "country": "United States",
-      "latitude": 40.46694,
-      "longitude": -121.50862,
+      "latitude": 40.466941,
+      "longitude": -121.508617,
       "wantToGo": true,
       "notes": "A deep alpine lake right below Lassen Peak, often still icy in midsummer and a mirror for the mountain on calm days. A small picnic area on the southeast shore has tables and vault toilets but no drinking water.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I3D744807BBC22F22"
     },
     {
       "id": "guide:lassen-volcanic/devastated-area",
@@ -184,11 +195,12 @@
       "address": "Lassen National Park Hwy, Shingletown, CA 96088",
       "locality": "Devastated Area",
       "country": "United States",
-      "latitude": 40.51591,
-      "longitude": -121.46482,
+      "latitude": 40.515912,
+      "longitude": -121.464823,
       "wantToGo": true,
       "notes": "A half-mile, wheelchair-accessible loop with signs telling the story of Lassen Peak's 1915 blast, which stripped this slope bare; forest has since grown back over much of it. Picnic tables and vault toilets at the lot.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I76F2C9CB4E7FDC3"
     },
     {
       "id": "guide:lassen-volcanic/bumpass-hell",
@@ -197,11 +209,12 @@
       "address": "Bumpass Hell Trailhead, Lassen National Park Hwy, Mineral, CA 96063",
       "locality": "Southwest Area",
       "country": "United States",
-      "latitude": 40.46617,
-      "longitude": -121.51401,
+      "latitude": 40.466066,
+      "longitude": -121.514068,
       "wantToGo": true,
       "notes": "About 3 miles round trip to a boardwalk through a steaming hydrothermal basin. It stays closed while snow lingers and usually opens in early July; check trail conditions first. The lot is small and often full from mid-morning, and the boardwalk is in full sun.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I41C6CBC15FDAC400"
     },
     {
       "id": "guide:lassen-volcanic/lassen-peak-trail",
@@ -210,11 +223,12 @@
       "address": "Lassen Peak Trailhead, Lassen National Park Hwy, Mineral, CA 96063",
       "locality": "Lassen Peak",
       "country": "United States",
-      "latitude": 40.47485,
-      "longitude": -121.50582,
+      "latitude": 40.474799,
+      "longitude": -121.505686,
       "wantToGo": true,
       "notes": "A steep 5-mile round trip up switchbacks to the 10,457-foot summit of one of the largest lava-dome volcanoes on Earth. Snow can linger all summer; bring poles and stay on the trail, since cutting switchbacks sets off rockfall.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE04D993D8362AFE9"
     },
     {
       "id": "guide:lassen-volcanic/kings-creek-falls",
@@ -223,11 +237,12 @@
       "address": "Kings Creek Falls Trailhead, Lassen National Park Hwy, Mineral, CA 96063",
       "locality": "Kings Creek",
       "country": "United States",
-      "latitude": 40.46062,
-      "longitude": -121.45936,
+      "latitude": 40.460536,
+      "longitude": -121.459249,
       "wantToGo": true,
       "notes": "A 2.3-mile loop to a 30-foot waterfall, much of it sun-exposed, with a steep stone staircase on the Cascades section that is uphill only. Parts burned in the 2021 Dixie Fire, so watch for falling snags. Parking is limited; come early.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I54D4B571F5E3B356"
     },
     {
       "id": "guide:lassen-volcanic/manzanita-lake-loop",
@@ -236,11 +251,12 @@
       "address": "Loomis Plaza, Lassen National Park Hwy, Shingletown, CA 96088",
       "locality": "Manzanita Lake",
       "country": "United States",
-      "latitude": 40.53576,
-      "longitude": -121.56309,
+      "latitude": 40.535928,
+      "longitude": -121.562816,
       "wantToGo": true,
       "notes": "An easy 1.8-mile loop around the lake, good for wildlife watching, with swimming, paddling and fishing along the way. The Manzanita Lake area stays reachable all year, so this is the loop to walk (or snowshoe) when the rest of the highway is closed.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IDA37D6C09D115137"
     },
     {
       "id": "guide:lassen-volcanic/cinder-cone-trail",
@@ -249,8 +265,8 @@
       "address": "Butte Lake Rd, Old Station, CA 96071",
       "locality": "Butte Lake",
       "country": "United States",
-      "latitude": 40.56379,
-      "longitude": -121.30221,
+      "latitude": 40.561501,
+      "longitude": -121.305819,
       "wantToGo": true,
       "notes": "A 4-mile round trip from Butte Lake to the rim of a cinder cone that erupted in the 1660s, with views of the Painted Dunes and Lassen Peak. The cone is steep and sun-exposed; wear high-top boots. Butte Lake Road is 6 miles of dirt and isn't maintained in winter.",
       "section": "Hike"
@@ -262,11 +278,12 @@
       "address": "Warner Valley Rd, Chester, CA 96020",
       "locality": "Warner Valley",
       "country": "United States",
-      "latitude": 40.44187,
-      "longitude": -121.39391,
+      "latitude": 40.44203,
+      "longitude": -121.39361,
       "wantToGo": true,
       "notes": "A 3-mile round trip with a 200-foot climb to a lake heated to about 125°F by vents below, with mudpots on its southeast shore. Start from the lot west of Warner Valley Campground. The road in is dirt for the last miles and open about June to October.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I36552BFF948490EC"
     },
     {
       "id": "guide:lassen-volcanic/mill-creek-falls",
@@ -275,11 +292,12 @@
       "address": "Kohm Yah-mah-nee Visitor Center, Lassen National Park Hwy, Mineral, CA 96063",
       "locality": "Southwest Area",
       "country": "United States",
-      "latitude": 40.43778,
-      "longitude": -121.53299,
+      "latitude": 40.437279,
+      "longitude": -121.532938,
       "wantToGo": true,
       "notes": "A 3.8-mile round trip to the park's tallest waterfall, 75 feet, starting behind the amphitheater by the visitor center lot. It climbs and dips through burned forest with creek crossings. The trailhead is at the plowed lot, so you can reach it in snow season, but bring snowshoes.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IFD713C877EC5F57F"
     }
   ]
 }

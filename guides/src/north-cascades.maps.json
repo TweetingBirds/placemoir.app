@@ -1,0 +1,152 @@
+{
+  "buckner-orchard": {
+    "address": "Buckner Orchard Rd, Stehekin, WA 98852, United States",
+    "latitude": 48.337549,
+    "longitude": -120.702837,
+    "name": "Buckner Orchard Rd"
+  },
+  "cascade-pass-trail": {
+    "address": "Cascade Pass Trail, Marblemount, WA 98267, United States",
+    "appleMapsID": "IDE2BA209C61AC846",
+    "latitude": 48.475212,
+    "longitude": -121.07514,
+    "name": "Cascade Pass Trail"
+  },
+  "colonial-creek-campground": {
+    "address": "75695 SR-20, Deming, WA 98244, United States",
+    "appleMapsID": "I5B8426446F62C4BE",
+    "latitude": 48.690343,
+    "longitude": -121.098299,
+    "name": "Colonial Creek North Campground"
+  },
+  "diablo-lake-overlook": {
+    "address": "N Cascades Hwy, Rockport, WA 98283, United States",
+    "appleMapsID": "I3367C2B1010554F8",
+    "latitude": 48.71001,
+    "longitude": -121.098042,
+    "name": "Diablo Lake Overlook"
+  },
+  "freestone-inn": {
+    "address": "31 Early Winters Dr, Mazama, WA 98833, United States",
+    "appleMapsID": "I49A3EAF2B06F4CAD",
+    "latitude": 48.596294,
+    "longitude": -120.440415,
+    "name": "Freestone Inn"
+  },
+  "golden-west-visitor-center": {
+    "address": "Imus Loop Trail, Leavenworth, WA 98826, United States",
+    "appleMapsID": "IE4C35E7BD59681E4",
+    "latitude": 48.308358,
+    "longitude": -120.656368,
+    "name": "Golden West Visitor Center"
+  },
+  "gorge-creek-falls": {
+    "address": "SR-20, Acme, WA 98220, United States",
+    "appleMapsID": "I4DEDE35F6E6EE6CE",
+    "latitude": 48.701516,
+    "longitude": -121.210401,
+    "name": "Gorge Creek Falls"
+  },
+  "ladder-creek-falls": {
+    "address": "Ladder Falls Trail, Acme, WA 98220, United States",
+    "latitude": 48.675658,
+    "longitude": -121.239835,
+    "name": "Ladder Falls Trail"
+  },
+  "mazama-store": {
+    "address": "50 Lost River Rd, Mazama, WA 98833, United States",
+    "appleMapsID": "IA49153EF5477E7B7",
+    "latitude": 48.593361,
+    "longitude": -120.405792,
+    "name": "The Mazama Store"
+  },
+  "north-cascades-visitor-center": {
+    "address": "Sterling Miller Overlook Trail, Acme, WA 98220, United States",
+    "appleMapsID": "IE1714E5873FBF780",
+    "latitude": 48.6663,
+    "longitude": -121.266745,
+    "name": "North Cascades Visitor Center"
+  },
+  "old-schoolhouse-brewery": {
+    "address": "155 Riverside Ave, Winthrop, WA 98862, United States",
+    "appleMapsID": "I13F2696DDBAF0AAE",
+    "latitude": 48.478263,
+    "longitude": -120.186368,
+    "name": "Old Schoolhouse Brewery"
+  },
+  "rocking-horse-bakery": {
+    "address": "265 Riverside Ave, Winthrop, WA 98862, United States",
+    "appleMapsID": "I1548DEA0FADA8866",
+    "latitude": 48.476901,
+    "longitude": -120.183605,
+    "name": "Rocking Horse Bakery"
+  },
+  "ross-dam-trail": {
+    "address": "Ross Dam Trail, Acme, WA 98220, United States",
+    "latitude": 48.729163,
+    "longitude": -121.063132,
+    "name": "Ross Dam Trail"
+  },
+  "ross-lake-resort": {
+    "address": "503 Diablo St, Rockport, WA 98283, United States",
+    "appleMapsID": "I8D2493E24091AEC8",
+    "latitude": 48.739232,
+    "longitude": -121.06082,
+    "name": "Ross Lake Resort"
+  },
+  "sourdough-mountain-trail": {
+    "address": "Deming, WA 98244, United States",
+    "appleMapsID": "IF13C25B7321E652A",
+    "latitude": 48.717654,
+    "longitude": -121.145291,
+    "name": "Sourdough Mountain Trailhead"
+  },
+  "stehekin-pastry-company": {
+    "address": "Morse Dr, Leavenworth, WA 98826, United States",
+    "appleMapsID": "I767DE4A04B552AE1",
+    "latitude": 48.323452,
+    "longitude": -120.685276,
+    "name": "Stehekin Pastry Company"
+  },
+  "sun-mountain-dining-room": {
+    "address": "604 Patterson Lake Rd, Winthrop, WA 98862, United States",
+    "appleMapsID": "I9999D04EB51EB5C6",
+    "latitude": 48.477672,
+    "longitude": -120.256616,
+    "name": "Sun Mountain Lodge"
+  },
+  "sun-mountain-lodge": {
+    "address": "604 Patterson Lake Rd, Winthrop, WA 98862, United States",
+    "appleMapsID": "I9999D04EB51EB5C6",
+    "latitude": 48.477672,
+    "longitude": -120.256616,
+    "name": "Sun Mountain Lodge"
+  },
+  "thunder-creek-trail": {
+    "address": "Thunder Creek Trail, Acme, WA 98220, United States",
+    "latitude": 48.678359,
+    "longitude": -121.079696,
+    "name": "Thunder Creek Trail"
+  },
+  "thunder-knob-trail": {
+    "address": "Deming, WA 98244, United States",
+    "appleMapsID": "I9F1AE542046D0784",
+    "latitude": 48.691047,
+    "longitude": -121.099784,
+    "name": "Thunder Knob Trailhead"
+  },
+  "trail-of-the-cedars": {
+    "address": "Ladder Creek Ln, Acme, WA 98220, United States",
+    "appleMapsID": "IC0A4A6F3B03F6DD7",
+    "latitude": 48.672635,
+    "longitude": -121.246608,
+    "name": "Trail of the Cedars Trailhead"
+  },
+  "wilderness-information-center": {
+    "address": "7280 Ranger Station Rd, Marblemount, WA 98267, United States",
+    "appleMapsID": "ID219F955C75B3A81",
+    "latitude": 48.538371,
+    "longitude": -121.448144,
+    "name": "Wilderness Information Center"
+  }
+}

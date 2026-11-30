@@ -28,11 +28,12 @@
       "address": "115 S Baker Ave, Baker, NV 89311",
       "locality": "Baker",
       "country": "United States",
-      "latitude": 39.01363,
-      "longitude": -114.12301,
+      "latitude": 39.010978,
+      "longitude": -114.123267,
       "wantToGo": true,
       "notes": "A small motel in Baker, about 5 miles from the park, with its own general store for coffee, groceries, maps and outdoor gear. Both close for December and reopen January 1, so winter visitors should book elsewhere for that month.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I510C2E9C51031483"
     },
     {
       "id": "guide:great-basin/border-inn",
@@ -54,11 +55,12 @@
       "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
       "locality": "Lehman Caves",
       "country": "United States",
-      "latitude": 39.01655,
-      "longitude": -114.23963,
+      "latitude": 39.01737,
+      "longitude": -114.23798,
       "wantToGo": true,
       "notes": "The one park campground open all year, by the creek near the bottom of the Scenic Drive, with a few pull-through sites for RVs. Book on Recreation.gov. There is no drinking water, so fill up at the Lehman Caves Visitor Center.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I35569C3847AB9B6"
     },
     {
       "id": "guide:great-basin/wheeler-peak-campground",
@@ -67,11 +69,12 @@
       "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
       "locality": "Wheeler Peak",
       "country": "United States",
-      "latitude": 39.01068,
-      "longitude": -114.30272,
+      "latitude": 39.010806,
+      "longitude": -114.302493,
       "wantToGo": true,
       "notes": "The highest campground, at the end of the Scenic Drive and a short walk from the Bristlecone Trailhead. Reserve on Recreation.gov and bring all your water. Snow can close it as early as September; fall campers should watch the forecast and have a backup.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I74CA17E5B27958A4"
     },
     {
       "id": "guide:great-basin/great-basin-cafe",
@@ -80,11 +83,12 @@
       "address": "100 Great Basin National Park, Baker, NV 89311",
       "locality": "Lehman Caves",
       "country": "United States",
-      "latitude": 39.0056,
-      "longitude": -114.2198,
+      "latitude": 39.005597,
+      "longitude": -114.219848,
       "wantToGo": true,
       "notes": "The only restaurant inside the park, at the Lehman Caves Visitor Center, open for the summer season, April through October. In winter there is no food in the park and Baker's options are thin, so bring lunch. The park is choosing a new operator; call (775) 234-7200 for hours.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I88C382524564C710"
     },
     {
       "id": "guide:great-basin/487-grill",
@@ -93,11 +97,12 @@
       "address": "120 Baker Ave, Baker, NV 89311",
       "locality": "Baker",
       "country": "United States",
-      "latitude": 39.0151,
-      "longitude": -114.123,
+      "latitude": 39.013312,
+      "longitude": -114.123279,
       "wantToGo": true,
       "notes": "A build-your-own burger spot at the Whispering Elms in Baker, with more than 30 toppings and breakfast served all day. It opens spring through fall on a short schedule that changes, so check its hours before you count on dinner.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IA8BC54E5148A5DB9"
     },
     {
       "id": "guide:great-basin/lehman-caves",
@@ -106,11 +111,12 @@
       "address": "100 Great Basin National Park, Baker, NV 89311",
       "locality": "Lehman Caves",
       "country": "United States",
-      "latitude": 39.0057,
-      "longitude": -114.2199,
+      "latitude": 39.005691,
+      "longitude": -114.219904,
       "wantToGo": true,
       "notes": "Nevada's longest cave, seen only on ranger tours of up to 20 people that often sell out; book on Recreation.gov up to 30 days ahead. Check in 15 minutes early, leave bags in the car and bring a jacket, as it stays about 52°F. Card payments only.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I9A454C00E749EE6B"
     },
     {
       "id": "guide:great-basin/great-basin-visitor-center",
@@ -119,11 +125,12 @@
       "address": "NV-487, Baker, NV 89311",
       "locality": "Baker",
       "country": "United States",
-      "latitude": 39.01521,
+      "latitude": 39.015205,
       "longitude": -114.12657,
       "wantToGo": true,
       "notes": "The first stop, just north of Baker on Highway 487, with exhibits on the region's life zones and a piece of Prometheus, the ancient bristlecone cut down in 1964. Ask the rangers about roads and snow before you drive up.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB80BAEAC2FC8765C"
     },
     {
       "id": "guide:great-basin/wheeler-peak-scenic-drive",
@@ -145,11 +152,12 @@
       "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
       "locality": "Wheeler Peak",
       "country": "United States",
-      "latitude": 39.02036,
-      "longitude": -114.27475,
+      "latitude": 39.020342,
+      "longitude": -114.274764,
       "wantToGo": true,
       "notes": "A big pullout on the Scenic Drive facing the Wheeler Cirque, with vault toilets and plenty of parking. The park lists it among its best stargazing spots. It sits past the winter gate, so come between about Memorial Day and late October.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID7969D478F7DD9FF"
     },
     {
       "id": "guide:great-basin/wheeler-peak-overlook",
@@ -158,11 +166,12 @@
       "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
       "locality": "Wheeler Peak",
       "country": "United States",
-      "latitude": 39.02663,
-      "longitude": -114.28649,
+      "latitude": 39.027062,
+      "longitude": -114.286666,
       "wantToGo": true,
       "notes": "A small roadside pullout with viewing scopes and the park's best look at 13,063-foot Wheeler Peak, the second-highest point in Nevada. Stop on the way up while the light is on the mountain's face.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I5C3A7EE1CFB9F99E"
     },
     {
       "id": "guide:great-basin/astronomy-amphitheater",
@@ -184,8 +193,8 @@
       "address": "Bristlecone Trailhead, Wheeler Peak Scenic Dr, Baker, NV 89311",
       "locality": "Wheeler Peak",
       "country": "United States",
-      "latitude": 39.01036,
-      "longitude": -114.30718,
+      "latitude": 39.00078,
+      "longitude": -114.304927,
       "wantToGo": true,
       "notes": "A 2.8-mile round trip with about 600 feet of climbing to a signed interpretive loop among bristlecone pines thousands of years old. The trail starts near 10,000 feet; go slow, and turn back if a storm builds.",
       "section": "Hike"
@@ -210,11 +219,12 @@
       "address": "Summit Trailhead, Wheeler Peak Scenic Dr, Baker, NV 89311",
       "locality": "Wheeler Peak",
       "country": "United States",
-      "latitude": 39.01715,
-      "longitude": -114.30328,
+      "latitude": 39.017202,
+      "longitude": -114.303255,
       "wantToGo": true,
       "notes": "The hardest day hike in the park: 8.6 miles round trip and 3,100 feet of climbing to the 13,063-foot top. Past the saddle you are above treeline and exposed to lightning, so start at dawn and plan to be down by early afternoon.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I3CE27885CAEC4D45"
     },
     {
       "id": "guide:great-basin/lehman-creek-trail",
@@ -223,11 +233,12 @@
       "address": "Upper Lehman Creek Campground, Wheeler Peak Scenic Dr, Baker, NV 89311",
       "locality": "Lehman Caves",
       "country": "United States",
-      "latitude": 39.01306,
-      "longitude": -114.24862,
+      "latitude": 39.013034,
+      "longitude": -114.253912,
       "wantToGo": true,
       "notes": "A 6.4-mile round trip with about 2,000 feet of climbing, from Upper Lehman Creek Campground up to Wheeler Peak Campground. In winter it is the way up to the high country, and the Lehman Caves Visitor Center lends snowshoes for free.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "ICBCFFB6A4A73174D"
     },
     {
       "id": "guide:great-basin/lexington-arch",
@@ -236,8 +247,8 @@
       "address": "Lexington Arch Rd, Garrison, UT 84728",
       "locality": "Lexington Canyon",
       "country": "United States",
-      "latitude": 38.84396,
-      "longitude": -114.20821,
+      "latitude": 38.846303,
+      "longitude": -114.186145,
       "wantToGo": true,
       "notes": "A limestone arch nearly 200 feet tall in the park's far south, 5.6 miles round trip through old burn with little shade. The BLM dirt road off Utah 21 is badly washed out; take high-clearance 4WD and expect to park about a mile short of the trailhead. Leashed dogs are allowed here.",
       "section": "Hike"

@@ -1,0 +1,134 @@
+{
+  "boiling-springs-lake": {
+    "address": "14077–14085 Chester Warner Valley Rd, Chester, CA 96020, United States",
+    "appleMapsID": "I36552BFF948490EC",
+    "latitude": 40.44203,
+    "longitude": -121.39361,
+    "name": "Warner Valley Trailhead"
+  },
+  "bumpass-hell": {
+    "address": "Shingletown, CA 96088, United States",
+    "appleMapsID": "I41C6CBC15FDAC400",
+    "latitude": 40.466066,
+    "longitude": -121.514068,
+    "name": "Bumpass Hell Trailhead"
+  },
+  "cinder-cone-trail": {
+    "address": "Cinder Cone Trail, Susanville, CA 96130, United States",
+    "latitude": 40.561501,
+    "longitude": -121.305819,
+    "name": "Cinder Cone Trail"
+  },
+  "devastated-area": {
+    "address": "Devastated Area Interpretive Trail, Shingletown, CA 96088, United States",
+    "appleMapsID": "I76F2C9CB4E7FDC3",
+    "latitude": 40.515912,
+    "longitude": -121.464823,
+    "name": "Devastated Area Picnic Area"
+  },
+  "drakesbad-guest-ranch": {
+    "address": "14423 Chester Warner Valley Rd, Chester, CA 96020, United States",
+    "appleMapsID": "IAF08C10B875293A6",
+    "latitude": 40.444179,
+    "longitude": -121.403807,
+    "name": "Drakesbad Guest Ranch"
+  },
+  "highlands-ranch-resort": {
+    "address": "41515 State Hwy 36 E, Mill Creek, CA 96061, United States",
+    "appleMapsID": "I8AFB3664D03DEF61",
+    "latitude": 40.359074,
+    "longitude": -121.493967,
+    "name": "Highlands Ranch Resort"
+  },
+  "kings-creek-falls": {
+    "address": "Lassen Volcanic National Park Hwy, Shingletown, CA 96088, United States",
+    "appleMapsID": "I54D4B571F5E3B356",
+    "latitude": 40.460536,
+    "longitude": -121.459249,
+    "name": "Kings Creek Falls Trailhead"
+  },
+  "kohm-yah-mah-nee-visitor-center": {
+    "address": "Lassen Volcanic National Park Hwy, Mill Creek, CA 96061, United States",
+    "appleMapsID": "I52C3BD5FE6338F7",
+    "latitude": 40.437753,
+    "longitude": -121.533844,
+    "name": "Kohm Yah-mah-nee Visitor Center"
+  },
+  "kopper-kettle-cafe": {
+    "address": "243 Main St, Chester, CA 96020, United States",
+    "appleMapsID": "IFF5F18E931B47327",
+    "latitude": 40.308481,
+    "longitude": -121.229931,
+    "name": "Kopper Kettle Cafe"
+  },
+  "lake-helen": {
+    "address": "Lassen Volcanic National Park Hwy, Shingletown, CA 96088, United States",
+    "appleMapsID": "I3D744807BBC22F22",
+    "latitude": 40.466941,
+    "longitude": -121.508617,
+    "name": "Lake Helen Picnic Area"
+  },
+  "lassen-cafe-and-gift": {
+    "address": "21820 Lassen Peak Hwy, Mineral, CA 96063, United States",
+    "appleMapsID": "I16A5244B022A02AB",
+    "latitude": 40.437761,
+    "longitude": -121.534002,
+    "name": "Lassen Café & Gift"
+  },
+  "lassen-peak-trail": {
+    "address": "42205 Lassen Volcanic National Park Hwy, Shingletown, CA 96071, United States",
+    "appleMapsID": "IE04D993D8362AFE9",
+    "latitude": 40.474799,
+    "longitude": -121.505686,
+    "name": "Lassen Peak Trailhead"
+  },
+  "loomis-museum": {
+    "address": "43 Lassen Volcanic National Park Hwy, Shingletown, CA 96088, United States",
+    "appleMapsID": "I4F5D19EDEA03437E",
+    "latitude": 40.536177,
+    "longitude": -121.563108,
+    "name": "Loomis Museum"
+  },
+  "manzanita-lake-camper-store": {
+    "address": "Manzanita Campground Access Rd, Shingletown, CA 96088, United States",
+    "appleMapsID": "I4FAA647692BFD4",
+    "latitude": 40.531012,
+    "longitude": -121.561883,
+    "name": "Manzanita Lake Camper Store Parking"
+  },
+  "manzanita-lake-campground": {
+    "address": "Shingletown, CA 96088, United States",
+    "appleMapsID": "I663B89D53A8ABCCA",
+    "latitude": 40.528135,
+    "longitude": -121.562671,
+    "name": "Manzanita Lake Campground"
+  },
+  "manzanita-lake-camping-cabins": {
+    "address": "Manzanita Campground Loop A, Shingletown, CA 96088, United States",
+    "appleMapsID": "IF04870F38343E21B",
+    "latitude": 40.530852,
+    "longitude": -121.562192,
+    "name": "Manzanita Lake Camping Cabins"
+  },
+  "manzanita-lake-loop": {
+    "address": "Manzanita Lake Trail, Shingletown, CA 96088, United States",
+    "appleMapsID": "IDA37D6C09D115137",
+    "latitude": 40.535928,
+    "longitude": -121.562816,
+    "name": "Manzanita Lake Trail"
+  },
+  "mill-creek-falls": {
+    "address": "Mill Creek Falls Trail, Mill Creek, CA 96061, United States",
+    "appleMapsID": "IFD713C877EC5F57F",
+    "latitude": 40.437279,
+    "longitude": -121.532938,
+    "name": "Mill Creek Falls Trailhead"
+  },
+  "sulphur-works": {
+    "address": "Lassen Volcanic National Park Hwy, Shingletown, CA 96088, United States",
+    "appleMapsID": "I983B22929E86AF79",
+    "latitude": 40.44967,
+    "longitude": -121.534442,
+    "name": "Sulphur Works"
+  }
+}

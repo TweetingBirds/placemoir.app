@@ -28,11 +28,12 @@
       "address": "1 Navajo Hill, Mesa Verde National Park, CO 81330",
       "locality": "Far View",
       "country": "United States",
-      "latitude": 37.25823,
-      "longitude": -108.49379,
+      "latitude": 37.258206,
+      "longitude": -108.493761,
       "wantToGo": true,
       "notes": "The only lodging inside the park, 15 miles up the park road, with private balconies on all 150 rooms and no cell service. Open mid-April to mid-October; ask for a Kiva Deluxe View room for the widest outlook.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I7F15B0F03483BB87"
     },
     {
       "id": "guide:mesa-verde/morefield-campground",
@@ -41,11 +42,12 @@
       "address": "Morefield Campground, Mesa Verde National Park, CO 81330",
       "locality": "Morefield Canyon",
       "country": "United States",
-      "latitude": 37.30207,
-      "longitude": -108.419,
+      "latitude": 37.302364,
+      "longitude": -108.418922,
       "wantToGo": true,
       "notes": "A big campground in an oak-filled canyon four miles past the entrance, with a store, showers, laundry and gas nearby. Open late April to mid-October. Reservations are recommended for the 15 full-hookup RV sites and accepted, not required, for the rest.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I932ADF8E8FA7DF38"
     },
     {
       "id": "guide:mesa-verde/mesa-verde-motel",
@@ -54,11 +56,12 @@
       "address": "191 W Railroad Ave, Mancos, CO 81328",
       "locality": "Mancos",
       "country": "United States",
-      "latitude": 37.34721,
-      "longitude": -108.29022,
+      "latitude": 37.347083,
+      "longitude": -108.289974,
       "wantToGo": true,
       "notes": "A remodeled roadside motel in Mancos, seven miles from the park, run by two couples who renovated it in a playful retro style. Millie's, its own coffee shop and lounge, covers breakfast before the drive up.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE1AE642E0F53B9EA"
     },
     {
       "id": "guide:mesa-verde/strater-hotel",
@@ -67,11 +70,12 @@
       "address": "699 Main Ave, Durango, CO 81301",
       "locality": "Durango",
       "country": "United States",
-      "latitude": 37.2712,
-      "longitude": -107.88151,
+      "latitude": 37.271079,
+      "longitude": -107.881858,
       "wantToGo": true,
       "notes": "Durango's red-brick Victorian landmark, open since 1887, with 88 rooms furnished in walnut antiques and the Diamond Belle Saloon downstairs. About 35 miles east of the park entrance, so it suits a trip that also takes in the San Juans.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE402FF455285E33A"
     },
     {
       "id": "guide:mesa-verde/metate-room",
@@ -80,11 +84,12 @@
       "address": "34879 US-160 W, Mancos, CO 81328",
       "locality": "Far View",
       "country": "United States",
-      "latitude": 37.2583,
-      "longitude": -108.4937,
+      "latitude": 37.258261,
+      "longitude": -108.493743,
       "wantToGo": true,
       "notes": "The park's sit-down restaurant at Far View Lodge, hung with Native American art, with wide views and a menu built on regional ingredients. Dinner runs mid-April to mid-October; book a table, though walk-ins are seated when there is room.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I489781793BD12877"
     },
     {
       "id": "guide:mesa-verde/spruce-tree-terrace-cafe",
@@ -106,11 +111,12 @@
       "address": "484 Highway 160 E Frontage Rd, Mancos, CO 81328",
       "locality": "Mancos",
       "country": "United States",
-      "latitude": 37.3482,
-      "longitude": -108.2826,
+      "latitude": 37.348239,
+      "longitude": -108.282632,
       "wantToGo": true,
       "notes": "Small-batch beer and wood-fired pizza on the edge of Mancos, with a patio facing the La Plata Mountains and live music every weekend. Closed Monday and Tuesday; it opens in the afternoon the rest of the week.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IC51440D746FDA076"
     },
     {
       "id": "guide:mesa-verde/wildedge-brewing",
@@ -119,11 +125,12 @@
       "address": "111 N Market St, Cortez, CO 81321",
       "locality": "Cortez",
       "country": "United States",
-      "latitude": 37.34985,
-      "longitude": -108.58528,
+      "latitude": 37.349966,
+      "longitude": -108.585586,
       "wantToGo": true,
       "notes": "A brewery in a converted warehouse a block off Cortez's Main Street, opened in 2017, with a tap list that changes often. Order at the bar; a good stop on the way back from the park.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IEE3E9EA869EF8A2D"
     },
     {
       "id": "guide:mesa-verde/mesa-verde-visitor-research-center",
@@ -132,11 +139,12 @@
       "address": "37620 US-160, Mancos, CO 81328",
       "locality": "Park entrance",
       "country": "United States",
-      "latitude": 37.3357,
-      "longitude": -108.4079,
+      "latitude": 37.33574,
+      "longitude": -108.407947,
       "wantToGo": true,
       "notes": "Stop here first, just off Highway 160 before the entrance gate, for maps, exhibits and rangers' advice on road and trail conditions. Open daily except Thanksgiving, Christmas and New Year's Day; in snowy winters it lends free snowshoes, picked up before noon.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB844C4541664B1EC"
     },
     {
       "id": "guide:mesa-verde/park-point",
@@ -158,11 +166,12 @@
       "address": "Chapin Mesa, Mesa Verde National Park, CO 81330",
       "locality": "Chapin Mesa",
       "country": "United States",
-      "latitude": 37.1846,
-      "longitude": -108.48826,
+      "latitude": 37.184065,
+      "longitude": -108.487728,
       "wantToGo": true,
       "notes": "One of the best-preserved cliff dwellings, seen year-round from overlooks by the museum. The dwelling itself has been closed since 2015 for rockfall danger, and the museum is closed for renovation until late spring 2027.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I6744A3673E02205F"
     },
     {
       "id": "guide:mesa-verde/mesa-top-loop",
@@ -184,11 +193,12 @@
       "address": "Cliff Palace Loop, Mesa Verde National Park, CO 81330",
       "locality": "Chapin Mesa",
       "country": "United States",
-      "latitude": 37.16689,
-      "longitude": -108.47369,
+      "latitude": 37.166891,
+      "longitude": -108.473689,
       "wantToGo": true,
       "notes": "The largest known cliff dwelling in North America, built 1190–1280. View it from the overlook any time, or join the ranger tour (four ladders, about 45 minutes), sold only through Recreation.gov from 14 days ahead. Tours run about May to late October.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IAAF2813FDE65016A"
     },
     {
       "id": "guide:mesa-verde/balcony-house",
@@ -197,8 +207,8 @@
       "address": "Cliff Palace Loop, Mesa Verde National Park, CO 81330",
       "locality": "Chapin Mesa",
       "country": "United States",
-      "latitude": 37.16166,
-      "longitude": -108.46453,
+      "latitude": 37.162402,
+      "longitude": -108.464615,
       "wantToGo": true,
       "notes": "The park's most adventurous tour: a 32-foot ladder, a crawl through a narrow tunnel and a climb up an open cliff face. Tickets come only from Recreation.gov, May to late October; bring a screenshot, as there is no signal at the site.",
       "section": "See"
@@ -223,8 +233,8 @@
       "address": "Spruce Tree House Overlook, Mesa Verde National Park, CO 81330",
       "locality": "Chapin Mesa",
       "country": "United States",
-      "latitude": 37.1844,
-      "longitude": -108.488,
+      "latitude": 37.183657,
+      "longitude": -108.487574,
       "wantToGo": true,
       "notes": "A rugged 2.4-mile loop under the rim of Spruce Canyon, with tight squeezes and stone stairs to a big petroglyph panel, then a scramble up the cliff to the mesa top. The park says to hike it counterclockwise.",
       "section": "Hike"
@@ -236,11 +246,12 @@
       "address": "Cliff Palace Loop, Mesa Verde National Park, CO 81330",
       "locality": "Chapin Mesa",
       "country": "United States",
-      "latitude": 37.16833,
-      "longitude": -108.46639,
+      "latitude": 37.167564,
+      "longitude": -108.469949,
       "wantToGo": true,
       "notes": "An easy, level 1.2-mile walk through pinyon and juniper to three overlooks, and the only place to see Balcony House without a tour ticket. The trailhead is half a mile past Balcony House on the Cliff Palace Loop.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I6C7314F0560B32BC"
     },
     {
       "id": "guide:mesa-verde/point-lookout-trail",
@@ -249,11 +260,12 @@
       "address": "Morefield Campground, Mesa Verde National Park, CO 81330",
       "locality": "Morefield Canyon",
       "country": "United States",
-      "latitude": 37.31222,
-      "longitude": -108.42,
+      "latitude": 37.307098,
+      "longitude": -108.420146,
       "wantToGo": true,
       "notes": "Steep switchbacks from Morefield climb to the top of the landmark butte above the entrance, 2.2 miles round trip, with views of the San Juan and La Plata Mountains. Go early in summer to beat afternoon storms.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I7F981C8D14610A61"
     },
     {
       "id": "guide:mesa-verde/prater-ridge-trail",
@@ -262,8 +274,8 @@
       "address": "Morefield Campground, Mesa Verde National Park, CO 81330",
       "locality": "Morefield Canyon",
       "country": "United States",
-      "latitude": 37.2995,
-      "longitude": -108.4215,
+      "latitude": 37.296308,
+      "longitude": -108.427514,
       "wantToGo": true,
       "notes": "The park's longest day hike: a 1.1-mile climb from Morefield, then a choice of loops along the ridge, up to 7.8 miles in all. The north loop follows the mesa edge high above the Montezuma Valley.",
       "section": "Hike"
@@ -275,8 +287,8 @@
       "address": "Wetherill Mesa Rd, Mesa Verde National Park, CO 81330",
       "locality": "Wetherill Mesa",
       "country": "United States",
-      "latitude": 37.19534,
-      "longitude": -108.53828,
+      "latitude": 37.195797,
+      "longitude": -108.537389,
       "wantToGo": true,
       "notes": "A paved five-mile loop from the Wetherill kiosk past the Badger House villages and overlooks of Long House and Kodak House, open to bikes and leashed dogs, late May to October only. The 2000 fire left no shade, so bring plenty of water.",
       "section": "Hike"
