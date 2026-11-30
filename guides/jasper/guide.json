@@ -93,8 +93,8 @@
       "address": "Columbia Icefield Discovery Centre, Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
       "locality": "Columbia Icefield",
       "country": "Canada",
-      "latitude": 52.22034,
-      "longitude": -117.22419,
+      "latitude": 52.2203,
+      "longitude": -117.2241,
       "wantToGo": true,
       "notes": "Rooms on the third floor of the Icefield Discovery Centre, looking across the road at the Athabasca Glacier, an hour south of Jasper. Open from early May to mid-October. Nothing else is nearby, so plan on eating here.",
       "section": "Stay"
@@ -327,8 +327,8 @@
       "address": "Columbia Icefield Discovery Centre, Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
       "locality": "Columbia Icefield",
       "country": "Canada",
-      "latitude": 52.22034,
-      "longitude": -117.22419,
+      "latitude": 52.2204,
+      "longitude": -117.2242,
       "wantToGo": true,
       "notes": "The stop across from the Athabasca Glacier, about 100 km south of town. The Parks Canada desk opens mid-May to late September. Pursuit runs its glacier and Skywalk tours from here; never walk onto the ice on your own.",
       "section": "See"
@@ -418,8 +418,8 @@
       "address": "Maligne Lake Rd, Jasper, AB T0E 1E0",
       "locality": "Maligne Lake",
       "country": "Canada",
-      "latitude": 52.72586,
-      "longitude": -117.6452,
+      "latitude": 52.7261,
+      "longitude": -117.6449,
       "wantToGo": true,
       "notes": "An old fire road climbs 500 m to the site of a former lookout with a view down the length of Maligne Lake; 10.4 km return. The alpine meadows beyond are best from late July, once the snow is gone.",
       "section": "Hike"

@@ -133,8 +133,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.06659,
-          44.38006
+          -68.0664,
+          44.3803
         ]
       },
       "properties": {
@@ -142,7 +142,7 @@
         "category": "campground",
         "section": "stay",
         "notes": "The only campground in the mainland part of the park, about three miles from Winter Harbor on the Schoodic Peninsula. Open late May to Columbus Day, reservations online only.",
-        "address": "54 Farview Dr, Winter Harbor, ME 04693",
+        "address": "54 Fairview Dr, Winter Harbor, ME 04693",
         "locality": "Schoodic Peninsula",
         "sources": [
           "nps"
@@ -257,8 +257,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.25333,
-          44.3202
+          -68.2536,
+          44.3205
         ]
       },
       "properties": {
@@ -266,7 +266,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The park's one restaurant, serving tea and popovers on the lawn above Jordan Pond as it has since the 1890s. Open mid-May to late October; tables fill on summer afternoons, so come early or walk the pond first.",
-        "address": "2928 Park Loop Rd, Seal Harbor, ME 04675",
+        "address": "2928 Jordan Pond Rd, Mount Desert, ME 04675",
         "locality": "Jordan Pond",
         "sources": [
           "concessioner",
@@ -306,8 +306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.20527,
-          44.3873
+          -68.2054,
+          44.3868
         ]
       },
       "properties": {
@@ -315,7 +315,7 @@
         "category": "cafe",
         "section": "eat",
         "notes": "An eclectic, casual breakfast spot on a side street in downtown Bar Harbor, serving from 6:30 am to 1 pm with seats inside and out. Go early, before the park traffic starts, and check hours before a trip outside summer.",
-        "address": "14 1/2 Mount Desert St, Bar Harbor, ME 04609",
+        "address": "14 1/2 Mt Desert St, Bar Harbor, ME 04609",
         "locality": "Bar Harbor",
         "sources": [
           "frommers",
@@ -569,7 +569,7 @@
         "type": "Point",
         "coordinates": [
           -68.3373,
-          44.22211
+          44.222
         ]
       },
       "properties": {
@@ -577,11 +577,14 @@
         "category": "landmark",
         "section": "see",
         "notes": "The lighthouse at the island's southwest corner. The tower isn't open, but a short path and stairs lead to a cliff viewpoint. The lot holds only 27 cars and roadside parking is banned, so avoid sunset.",
-        "address": "Lighthouse Rd, Tremont, ME 04653",
+        "address": "116 Lighthouse Rd, Southwest Harbor, ME 04679",
         "locality": "Mount Desert Island",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Bass Harbor Head Lighthouse"
+        }
       }
     },
     {
@@ -687,8 +690,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.18408,
-          44.32997
+          -68.1898,
+          44.3107
         ]
       },
       "properties": {
@@ -762,8 +765,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.25047,
-          44.34108
+          -68.2505,
+          44.3411
         ]
       },
       "properties": {
@@ -771,10 +774,10 @@
         "category": "trailhead",
         "section": "hike",
         "notes": "A short, steep 1.5-mile hike to the North and South Bubbles above Jordan Pond and to Bubble Rock, the big boulder on the edge. Granite ledges get slick in the wet.",
-        "address": "Bubbles Divide Parking, Park Loop Rd, Bar Harbor, ME 04609",
+        "address": "2890–2892 Jordan Pond Rd, Mount Desert, ME 04660",
         "locality": "Mount Desert Island",
         "match": {
-          "query": "Bubbles Divide Trailhead"
+          "query": "Bubbles Divide Trail Trailhead"
         },
         "sources": [
           "nps"

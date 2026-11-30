@@ -280,8 +280,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.5539,
-          40.36133
+          -105.5537,
+          40.3617
         ]
       },
       "properties": {
@@ -289,7 +289,7 @@
         "category": "bar",
         "section": "eat",
         "notes": "A tavern in a building from 1937, with a calendar of live music. It opens at 4 p.m., so it's an after-hike stop rather than lunch.",
-        "address": "1675 CO-66, Estes Park, CO 80517",
+        "address": "1675 SH-66, Estes Park, CO 80517",
         "locality": "Estes Park",
         "match": {
           "query": "The Rock Inn"
@@ -330,8 +330,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.51532,
-          40.38136
+          -105.5154,
+          40.3812
         ]
       },
       "properties": {
@@ -339,7 +339,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A breakfast and lunch spot near the Stanley Hotel. Big plates before an early start on the trails.",
-        "address": "453 E Wonderview Ave, Estes Park, CO 80517",
+        "address": "457 E Wonder View Ave, Ste C, Estes Park, CO 80517",
         "locality": "Estes Park",
         "sources": [
           "visit-estes-park",
@@ -377,8 +377,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.50442,
-          40.36919
+          -105.5047,
+          40.369
         ]
       },
       "properties": {
@@ -386,7 +386,7 @@
         "category": "brewery",
         "section": "eat",
         "notes": "A small local brewery with a patio and visiting food trucks. Good for a pint after a day on the east side.",
-        "address": "531 S Saint Vrain Ave, Estes Park, CO 80517",
+        "address": "531 S St Vrain Ave, Estes Park, CO 80517",
         "locality": "Estes Park",
         "sources": [
           "visit-estes-park",
@@ -424,8 +424,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.56097,
-          40.36623
+          -105.561,
+          40.3662
         ]
       },
       "properties": {
@@ -433,7 +433,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "The main year-round visitor center, a 1967 building by a Frank Lloyd Wright fellow, now a National Historic Landmark. Rangers and exhibits, with the east-side Wilderness Office for backcountry permits next door.",
-        "address": "1000 US Hwy 36, Estes Park, CO 80517",
+        "address": "1000 US-36, Estes Park, CO 80517",
         "locality": "Estes Park",
         "ids": {
           "wikidata": "Q4878135"
@@ -901,7 +901,7 @@
           "wikidata": "Q87837411"
         },
         "match": {
-          "query": "Rock Cut"
+          "skip": "No Apple listing for the trail at Rock Cut"
         },
         "sources": [
           "nps"

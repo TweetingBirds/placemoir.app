@@ -213,8 +213,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.22419,
-          52.22034
+          -117.2241,
+          52.2203
         ]
       },
       "properties": {
@@ -229,7 +229,10 @@
           "official",
           "fodors",
           "travel-alberta"
-        ]
+        ],
+        "match": {
+          "query": "Glacier View Inn"
+        }
       }
     },
     {
@@ -528,7 +531,10 @@
         },
         "sources": [
           "official"
-        ]
+        ],
+        "match": {
+          "query": "Jasper Yellowhead Museum"
+        }
       }
     },
     {
@@ -579,7 +585,7 @@
           "wikidata": "Q110471893"
         },
         "match": {
-          "query": "Pyramid Island"
+          "skip": "Apple returns Pyramid Island in Antarctica; pinned at the Pyramid Lake footbridge"
         },
         "sources": [
           "parks-canada"
@@ -608,7 +614,7 @@
           "wikidata": "Q429646"
         },
         "match": {
-          "query": "Maligne Lake Boathouse"
+          "skip": "Apple lists only the lake's center; pinned at the boathouse"
         },
         "sources": [
           "parks-canada",
@@ -674,8 +680,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.22419,
-          52.22034
+          -117.2242,
+          52.2204
         ]
       },
       "properties": {
@@ -689,7 +695,10 @@
         "sources": [
           "parks-canada",
           "official"
-        ]
+        ],
+        "match": {
+          "query": "Columbia Icefield Glacier Adventure"
+        }
       }
     },
     {
@@ -849,8 +858,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.6452,
-          52.72586
+          -117.6449,
+          52.7261
         ]
       },
       "properties": {
@@ -862,7 +871,7 @@
         "locality": "Maligne Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Bald Hills Trailhead"
+          "query": "Bald Hill Trail"
         },
         "sources": [
           "parks-canada"
@@ -914,7 +923,7 @@
         "locality": "Columbia Icefield",
         "countryCode": "CA",
         "match": {
-          "query": "Toe of the Athabasca Glacier Trail"
+          "skip": "No Apple listing for the Toe of the Glacier trail"
         },
         "sources": [
           "parks-canada"

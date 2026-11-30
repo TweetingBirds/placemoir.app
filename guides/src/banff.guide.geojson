@@ -352,8 +352,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.57243,
-          51.17738
+          -115.5726,
+          51.1774
         ]
       },
       "properties": {
@@ -361,7 +361,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "Banff's vegetarian restaurant, with dishes borrowed from kitchens around the world. A welcome change in a town full of steakhouses; it's a short walk off Banff Avenue on Bear Street.",
-        "address": "211 Bear St, Banff, AB T1L 1A8",
+        "address": "110-211 Bear St, Banff AB T1L 1A8",
         "locality": "Banff",
         "countryCode": "CA",
         "sources": [
@@ -400,8 +400,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.57264,
-          51.17715
+          -115.5727,
+          51.1771
         ]
       },
       "properties": {
@@ -409,7 +409,7 @@
         "category": "bakery",
         "section": "eat",
         "notes": "A bakery and coffee bar in the courtyard on Bear Street, open daily. Pick up breakfast and a sandwich for the trail before the early bus or shuttle.",
-        "address": "211 Bear St, Banff, AB T1L 1A8",
+        "address": "101-211 Bear St, Banff AB T1L 1B4",
         "locality": "Banff",
         "countryCode": "CA",
         "sources": [
@@ -606,7 +606,7 @@
         "locality": "Banff",
         "countryCode": "CA",
         "match": {
-          "query": "Lake Minnewanka Day Use Area"
+          "skip": "Apple lists only the lake's center; pinned at the day-use area"
         },
         "sources": [
           "parks-canada"
@@ -772,8 +772,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.8396,
-          51.2454
+          -115.8402,
+          51.246
         ]
       },
       "properties": {
@@ -785,7 +785,7 @@
         "locality": "Bow Valley",
         "countryCode": "CA",
         "match": {
-          "query": "Johnston Canyon Trailhead"
+          "query": "Johnston Canyon Hiking Trail"
         },
         "sources": [
           "parks-canada"
@@ -837,7 +837,7 @@
         "locality": "Banff",
         "countryCode": "CA",
         "match": {
-          "query": "Sulphur Mountain Trailhead"
+          "skip": "Apple lists only the summit; trail starts at the Upper Hot Springs lot"
         },
         "sources": [
           "parks-canada"
@@ -863,7 +863,7 @@
         "locality": "Lake Louise",
         "countryCode": "CA",
         "match": {
-          "query": "Lake Agnes Trailhead"
+          "skip": "Trail from Lake Louise; Apple lists only the lake"
         },
         "sources": [
           "parks-canada"
@@ -889,7 +889,7 @@
         "locality": "Lake Louise",
         "countryCode": "CA",
         "match": {
-          "query": "Plain of Six Glaciers Trailhead"
+          "skip": "Trail from Lake Louise; Apple lists only the teahouse 4.5 km up"
         },
         "sources": [
           "parks-canada"
@@ -915,7 +915,7 @@
         "locality": "Lake Louise",
         "countryCode": "CA",
         "match": {
-          "query": "Larch Valley Trailhead"
+          "skip": "No Apple listing for the trail at Moraine Lake"
         },
         "sources": [
           "parks-canada"
@@ -928,8 +928,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.465,
-          51.6785
+          -116.4984,
+          51.6526
         ]
       },
       "properties": {
@@ -941,7 +941,7 @@
         "locality": "Icefields Parkway",
         "countryCode": "CA",
         "match": {
-          "query": "Bow Glacier Falls Trailhead"
+          "query": "Bow Glacier Falls"
         },
         "sources": [
           "parks-canada"

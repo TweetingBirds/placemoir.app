@@ -754,7 +754,7 @@
         "address": "South Jenny Lake, Moose, WY 83012",
         "locality": "Jenny Lake",
         "match": {
-          "query": "Jenny Lake Boat Dock"
+          "skip": "Reached by boat or trail across Jenny Lake; no Apple listing"
         },
         "sources": [
           "nps"
@@ -767,8 +767,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.74855,
-          43.76715
+          -110.785,
+          43.7637
         ]
       },
       "properties": {
@@ -792,8 +792,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.72542,
-          43.75155
+          -110.7243,
+          43.7504
         ]
       },
       "properties": {
@@ -804,7 +804,7 @@
         "address": "South Jenny Lake, Moose, WY 83012",
         "locality": "Jenny Lake",
         "match": {
-          "query": "Jenny Lake Trailhead"
+          "query": "Jenny Lake Loop Trail Trailhead"
         },
         "sources": [
           "nps"
@@ -892,8 +892,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.64151,
-          43.90109
+          -110.642,
+          43.9011
         ]
       },
       "properties": {
@@ -904,7 +904,7 @@
         "address": "Colter Bay Village Rd, Moran, WY 83013",
         "locality": "Colter Bay",
         "match": {
-          "query": "Hermitage Point Trailhead"
+          "query": "Hermitage Point Trail Trailhead"
         },
         "sources": [
           "nps"

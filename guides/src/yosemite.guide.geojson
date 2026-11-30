@@ -276,8 +276,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.63591,
-          37.47275
+          -119.6348,
+          37.4735
         ]
       },
       "properties": {
@@ -285,13 +285,16 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A big forest resort just outside the South Entrance, with pools, a spa and dining on site. Handy for the Mariposa Grove and Wawona; pick it for the south end of the park rather than as a Valley base.",
-        "address": "1122 Highway 41, Fish Camp, CA 93623",
+        "address": "1122 CA-41, Fish Camp, CA 93623",
         "locality": "Fish Camp",
         "sources": [
           "official",
           "frommers",
           "afar"
-        ]
+        ],
+        "match": {
+          "query": "Tenaya Lodge at Yosemite"
+        }
       }
     },
     {
@@ -429,8 +432,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -120.22973,
-          37.83911
+          -120.2298,
+          37.8391
         ]
       },
       "properties": {
@@ -438,7 +441,7 @@
         "category": "bar",
         "section": "eat",
         "notes": "A granite building from before 1852 on Highway 120 in Groveland, the Iron Door Saloon since 1937, with pub food and live music on many weekends. A good stop on the drive to the Big Oak Flat entrance.",
-        "address": "18761 State Hwy 120, Groveland, CA 95321",
+        "address": "18761 Main St, Groveland, CA 95321",
         "locality": "Groveland",
         "sources": [
           "frommers",
@@ -660,8 +663,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.55779,
-          37.73283
+          -119.5306,
+          37.7263
         ]
       },
       "properties": {
@@ -672,7 +675,7 @@
         "address": "Happy Isles, Yosemite Valley, CA 95389",
         "locality": "Yosemite Valley",
         "match": {
-          "query": "Mist Trail Trailhead"
+          "query": "Mist Trail"
         },
         "sources": [
           "nps"
@@ -697,7 +700,7 @@
         "address": "Happy Isles, Yosemite Valley, CA 95389",
         "locality": "Yosemite Valley",
         "match": {
-          "query": "Half Dome Trailhead"
+          "skip": "Apple lists only the summit; the hike starts at Happy Isles"
         },
         "sources": [
           "nps"
@@ -710,8 +713,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.60325,
-          37.74277
+          -119.6033,
+          37.7427
         ]
       },
       "properties": {
@@ -722,7 +725,7 @@
         "address": "Camp 4, Northside Dr, Yosemite Valley, CA 95389",
         "locality": "Yosemite Valley",
         "match": {
-          "query": "Yosemite Falls Trailhead"
+          "query": "Upper Yosemite Fall Trailhead"
         },
         "sources": [
           "nps"
@@ -885,8 +888,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.78906,
-          37.94841
+          -119.7655,
+          37.9663
         ]
       },
       "properties": {
@@ -897,7 +900,7 @@
         "address": "Hetch Hetchy Rd, Yosemite National Park, CA 95389",
         "locality": "Hetch Hetchy",
         "match": {
-          "query": "Wapama Falls Trailhead"
+          "query": "Wapama Falls"
         },
         "sources": [
           "nps"

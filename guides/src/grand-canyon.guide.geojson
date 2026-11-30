@@ -303,8 +303,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.14019,
-          36.05685
+          -112.1404,
+          36.0569
         ]
       },
       "properties": {
@@ -312,7 +312,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "Steaks and Arizona-sourced plates in Bright Angel Lodge, right on the rim, with local beer and wine. A more relaxed dinner than El Tovar; book a table online, since dinner reservations are strongly recommended.",
-        "address": "9 North Village Loop Dr, Grand Canyon, AZ 86023",
+        "address": "10 Albright Street, Grand Canyon, AZ 86023",
         "locality": "Grand Canyon Village",
         "match": {
           "query": "Arizona Steakhouse Grand Canyon"
@@ -423,8 +423,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.11755,
-          36.06608
+          -112.1176,
+          36.0661
         ]
       },
       "properties": {
@@ -436,7 +436,10 @@
         "locality": "Grand Canyon Village",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Yavapai Museum of Geology"
+        }
       }
     },
     {
@@ -445,8 +448,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.13567,
-          36.05766
+          -112.1356,
+          36.0576
         ]
       },
       "properties": {
@@ -454,7 +457,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "A ranger information desk in the historic district, with exhibits on what life has been like for people who lived and worked on the South Rim.",
-        "address": "100 S Entrance Rd, Grand Canyon, AZ 86023",
+        "address": "2 El Tovar Rd, Grand Canyon, AZ 86046",
         "locality": "Grand Canyon Village",
         "sources": [
           "nps"
@@ -599,8 +602,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.86613,
-          36.01324
+          -111.8674,
+          36.0136
         ]
       },
       "properties": {
@@ -611,7 +614,7 @@
         "address": "Desert View Dr, Grand Canyon, AZ 86023",
         "locality": "Desert View Drive",
         "match": {
-          "query": "Tusayan Museum and Ruin"
+          "query": "Tusayan Ruin and Museum"
         },
         "sources": [
           "nps"
