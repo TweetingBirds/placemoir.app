@@ -28,11 +28,12 @@
       "address": "999 N 2nd St, St. Louis, MO 63102",
       "locality": "Downtown St. Louis",
       "country": "United States",
-      "latitude": 38.63338,
-      "longitude": -90.18452,
+      "latitude": 38.633857,
+      "longitude": -90.184808,
       "wantToGo": true,
       "notes": "The downtown luxury pick, on the river about half a mile north of the Arch. The spa's relaxation lounge and the eighth-floor Sky Terrace pool both look out over the Arch and the Mississippi. Ramsay's Kitchen is the hotel restaurant.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC5F9B58CECEBA662"
     },
     {
       "id": "guide:gateway-arch/st-louis-union-station-hotel",
@@ -41,11 +42,12 @@
       "address": "1820 Market St, St. Louis, MO 63103",
       "locality": "Downtown St. Louis",
       "country": "United States",
-      "latitude": 38.62931,
-      "longitude": -90.2067,
+      "latitude": 38.629242,
+      "longitude": -90.207405,
       "wantToGo": true,
       "notes": "Sleep in the 1894 train station, a National Historic Landmark a few minutes west of the Arch. Have a drink in the Grand Hall, where a 3D light show plays across the 65-foot ceiling, and catch the fire and light show on the lake out back.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I5DE5ECBA5E775F0"
     },
     {
       "id": "guide:gateway-arch/chase-park-plaza",
@@ -54,11 +56,12 @@
       "address": "212 N Kingshighway Blvd, St. Louis, MO 63108",
       "locality": "Central West End",
       "country": "United States",
-      "latitude": 38.6441,
-      "longitude": -90.2638,
+      "latitude": 38.644181,
+      "longitude": -90.263817,
       "wantToGo": true,
       "notes": "The grand 1922 Chase Hotel, joined to the Art Deco Park Plaza tower, by Forest Park in the Central West End. It has its own cinema and an outdoor pool, handy for an evening in after a day downtown.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I41E5B5818038518B"
     },
     {
       "id": "guide:gateway-arch/indo",
@@ -67,11 +70,12 @@
       "address": "1641 Tower Grove Ave, St. Louis, MO 63110",
       "locality": "Botanical Heights",
       "country": "United States",
-      "latitude": 38.61952,
-      "longitude": -90.25587,
+      "latitude": 38.61941,
+      "longitude": -90.256071,
       "wantToGo": true,
       "notes": "Nick Bognar's first restaurant, opened in 2019, cooking Thai and Japanese flavors together, with a menu that keeps changing. Dinner only and closed Mondays; book ahead, or come Tuesday to Thursday at 5 for the early happy hour.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I2F2F083D1A4C3C68"
     },
     {
       "id": "guide:gateway-arch/sado",
@@ -80,11 +84,12 @@
       "address": "5201 Shaw Ave, St. Louis, MO 63110",
       "locality": "The Hill",
       "country": "United States",
-      "latitude": 38.61798,
-      "longitude": -90.27246,
+      "latitude": 38.618091,
+      "longitude": -90.272657,
       "wantToGo": true,
       "notes": "The splurge: Nick Bognar's sushi restaurant on the Hill, which helped make him a 2026 Beard finalist for Best Chef: Midwest. Dinner Tuesday to Sunday. Reserve ahead, and look at Pavilion, the tiny omakase counter inside.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF751882F778C034E"
     },
     {
       "id": "guide:gateway-arch/little-fox",
@@ -93,11 +98,12 @@
       "address": "2800 Shenandoah Ave, St. Louis, MO 63104",
       "locality": "Fox Park",
       "country": "United States",
-      "latitude": 38.60811,
-      "longitude": -90.22712,
+      "latitude": 38.607994,
+      "longitude": -90.227232,
       "wantToGo": true,
       "notes": "A neighborhood bistro in Fox Park with seasonal dishes, indoor tables and a patio. Dinner Monday to Saturday, and brunch on weekends with the last seating at 1 pm.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IA6C07FA08BC6DB4E"
     },
     {
       "id": "guide:gateway-arch/balkan-treat-box",
@@ -106,11 +112,12 @@
       "address": "8103 Big Bend Blvd, Webster Groves, MO 63119",
       "locality": "Webster Groves",
       "country": "United States",
-      "latitude": 38.59204,
-      "longitude": -90.33789,
+      "latitude": 38.592069,
+      "longitude": -90.337896,
       "wantToGo": true,
       "notes": "Loryn Nalic won the 2026 James Beard Award for Best Chef: Midwest at this counter-service spot in Webster Groves. Order the wood-fired pide or the cevapi. Open every day, 11 am to 8 pm.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF86E8CA6285627C2"
     },
     {
       "id": "guide:gateway-arch/louie",
@@ -119,11 +126,12 @@
       "address": "706 De Mun Ave, Clayton, MO 63105",
       "locality": "DeMun",
       "country": "United States",
-      "latitude": 38.6384,
-      "longitude": -90.3076,
+      "latitude": 38.638378,
+      "longitude": -90.307639,
       "wantToGo": true,
       "notes": "An Italian dinner spot in the DeMun neighborhood, a 2026 Beard finalist for Outstanding Hospitality. Book on OpenTable or by phone; patio tables and walk-ins are first come. Free parking in the lot just south.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDB9E0CFA6CBAFF3E"
     },
     {
       "id": "guide:gateway-arch/gateway-arch",
@@ -145,11 +153,12 @@
       "address": "Gateway Arch Visitor Center, St. Louis, MO 63102",
       "locality": "Gateway Arch grounds",
       "country": "United States",
-      "latitude": 38.62503,
-      "longitude": -90.18656,
+      "latitude": 38.624975,
+      "longitude": -90.18677,
       "wantToGo": true,
       "notes": "The free museum under the Arch tells St. Louis's story from 1764 to 1965 in six galleries. Enter on the west side, facing the Old Courthouse. Open 9 am to 6 pm; closed Thanksgiving, Christmas and New Year's Day.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IBEA64747569F7912"
     },
     {
       "id": "guide:gateway-arch/old-courthouse",
@@ -158,11 +167,12 @@
       "address": "11 N 4th St, St. Louis, MO 63102",
       "locality": "Downtown St. Louis",
       "country": "United States",
-      "latitude": 38.6258,
-      "longitude": -90.1893,
+      "latitude": 38.625626,
+      "longitude": -90.189289,
       "wantToGo": true,
       "notes": "Reopened in May 2025 after a five-year renovation, with four new galleries and two restored courtrooms. Dred and Harriet Scott sued for their freedom here. Free, open 9 am to 5 pm; a ranger tour starts most days at 2:15.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I2153F237AAD5D8D8"
     },
     {
       "id": "guide:gateway-arch/luther-ely-smith-square",
@@ -197,11 +207,12 @@
       "address": "185 W Trendley Ave, East St. Louis, IL 62201",
       "locality": "East St. Louis",
       "country": "United States",
-      "latitude": 38.62169,
-      "longitude": -90.17076,
+      "latitude": 38.622344,
+      "longitude": -90.175476,
       "wantToGo": true,
       "notes": "Cross the river to Illinois for the view of the Arch with the skyline behind it. The Mississippi River Overlook is an accessible platform just over 43 feet tall with lit railings, good after dark. Open 7 am to 10 pm. GPS often misroutes here, so aim for the Casino Queen first.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE40DC9724A37639A"
     },
     {
       "id": "guide:gateway-arch/arch-grounds-walk",
@@ -249,11 +260,12 @@
       "address": "Chain of Rocks Park, St. Louis, MO 63137",
       "locality": "North St. Louis",
       "country": "United States",
-      "latitude": 38.761,
-      "longitude": -90.1805,
+      "latitude": 38.760542,
+      "longitude": -90.176404,
       "wantToGo": true,
       "notes": "The historic bridge at the north end of the Riverfront Trail, for walking or biking out over the Mississippi. Start from Chain of Rocks Park on the Missouri side, open 7 am to 30 minutes after sunset; the Illinois end has no access for now.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IDC18EBCFD4DB6391"
     }
   ]
 }

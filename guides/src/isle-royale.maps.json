@@ -1,0 +1,104 @@
+{
+  "bella-vista-motel": {
+    "address": "180 Sixth St, Copper Harbor, MI 49918, United States",
+    "appleMapsID": "I632E48C6096AB883",
+    "latitude": 47.469791,
+    "longitude": -87.892752,
+    "name": "The Bella Vista Motel"
+  },
+  "grace-creek-overlook": {
+    "address": "Feldtmann Lake Trail, Eagle Harbor, MI, United States",
+    "appleMapsID": "I6C7A495539AF3CB8",
+    "latitude": 47.914074,
+    "longitude": -89.156471,
+    "name": "Trailhead"
+  },
+  "harbor-haus": {
+    "address": "77 Brockway Ave, Copper Harbor, MI 49918, United States",
+    "appleMapsID": "IB7B1F6C3AA324117",
+    "latitude": 47.469542,
+    "longitude": -87.885835,
+    "name": "Harbor Haus"
+  },
+  "houghton-visitor-center": {
+    "address": "800 E Lakeshore Dr, Houghton, MI 49931, United States",
+    "appleMapsID": "ID2C0B3DF8921420",
+    "latitude": 47.122936,
+    "longitude": -88.563677,
+    "name": "Isle Royale National Park"
+  },
+  "lookout-louise": {
+    "address": "Lookout Louise Access Trail, Houghton, MI, United States",
+    "latitude": 48.163576,
+    "longitude": -88.48219,
+    "name": "Lookout Louise Access Trail"
+  },
+  "raspberry-island": {
+    "address": "Keweenaw County, MI, United States",
+    "appleMapsID": "IFC51ADE60959DFDB",
+    "latitude": 48.140332,
+    "longitude": -88.477289,
+    "name": "Raspberry Island"
+  },
+  "rock-harbor-campground": {
+    "address": "Tobin Harbor Trail, Houghton, MI, United States",
+    "appleMapsID": "I31ADD5A3943C30F2",
+    "latitude": 48.14577,
+    "longitude": -88.488767,
+    "name": "Rock Harbor Campground"
+  },
+  "rock-harbor-lighthouse": {
+    "address": "Edisen Fsihery Trail, Houghton, MI, United States",
+    "appleMapsID": "IC3C152C445B1839C",
+    "latitude": 48.089808,
+    "longitude": -88.579369,
+    "name": "Rock Harbor Lighthouse"
+  },
+  "rock-harbor-lodge": {
+    "address": "Stoll Trail, Houghton, MI, United States",
+    "appleMapsID": "I33893A15F180B63B",
+    "latitude": 48.145387,
+    "longitude": -88.483329,
+    "name": "Rock Harbor Lodge"
+  },
+  "rock-harbor-visitor-center": {
+    "address": "Rock Harbor Trail, Houghton, MI, United States",
+    "appleMapsID": "IDADE71C39A6D423C",
+    "latitude": 48.145938,
+    "longitude": -88.486188,
+    "name": "Rock Harbor Visitor Center"
+  },
+  "roys-pasties": {
+    "address": "305 W Lakeshore Dr, Houghton, MI 49931, United States",
+    "appleMapsID": "I8BBC12B2DE6A8978",
+    "latitude": 47.121465,
+    "longitude": -88.577319,
+    "name": "Roy's Pasties & Bakery"
+  },
+  "stoll-trail": {
+    "address": "Stoll Trail, Houghton, MI, United States",
+    "latitude": 48.146068,
+    "longitude": -88.483105,
+    "name": "Stoll Trail"
+  },
+  "washington-creek-campground": {
+    "address": "Feldtmann Lake Trail, Eagle Harbor, MI, United States",
+    "appleMapsID": "IDB8AC81A11A82237",
+    "latitude": 47.916217,
+    "longitude": -89.154574,
+    "name": "Washington Creek Campground"
+  },
+  "windigo-nature-trail": {
+    "address": "Windigo Nature Trail, Eagle Harbor, MI, United States",
+    "latitude": 47.908925,
+    "longitude": -89.155052,
+    "name": "Windigo Nature Trail"
+  },
+  "windigo-visitor-center": {
+    "address": "Windigo Nature Trail, Eagle Harbor, MI, United States",
+    "appleMapsID": "I37A9BC50E8891967",
+    "latitude": 47.911805,
+    "longitude": -89.157143,
+    "name": "Windigo Visitor Center"
+  }
+}

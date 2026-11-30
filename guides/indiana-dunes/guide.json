@@ -28,11 +28,12 @@
       "address": "1 Golf Wood Rd, Beverly Shores, IN 46301",
       "locality": "Beverly Shores",
       "country": "United States",
-      "latitude": 41.67196,
-      "longitude": -86.98378,
+      "latitude": 41.671966,
+      "longitude": -86.983786,
       "wantToGo": true,
       "notes": "The national park's campground: two loops of wooded sites with showers but no hookups, open April 1 to November 1. Every site must be booked on Recreation.gov, and bookings for the next season open each November 15. The Beverly Shores South Shore stop is a quarter mile away.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8D54840AD6CAC6E4"
     },
     {
       "id": "guide:indiana-dunes/indiana-dunes-state-park-campground",
@@ -41,11 +42,12 @@
       "address": "1600 N 25 E, Chesterton, IN 46304",
       "locality": "Indiana Dunes State Park",
       "country": "United States",
-      "latitude": 41.659,
-      "longitude": -87.047,
+      "latitude": 41.661469,
+      "longitude": -87.040013,
       "wantToGo": true,
       "notes": "The state park's campground, run by Indiana DNR, with 140 sites on 50-amp electric, close to the beach and the big dune trails. Book early for summer. State park fees are separate: national park passes don't work here.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IBBB8C3CBB9C7B4F7"
     },
     {
       "id": "guide:indiana-dunes/cypress-log-cabin",
@@ -67,11 +69,12 @@
       "address": "123 N 4th St, Chesterton, IN 46304",
       "locality": "Chesterton",
       "country": "United States",
-      "latitude": 41.6119,
-      "longitude": -87.05563,
+      "latitude": 41.611425,
+      "longitude": -87.055283,
       "wantToGo": true,
       "notes": "A bed and breakfast in an old freight station in downtown Chesterton, filled with railroad antiques, with some rooms in restored train cars. It's a treat for rail fans, and downtown restaurants and shops are a short walk.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I643D26E4811EC071"
     },
     {
       "id": "guide:indiana-dunes/spring-house-inn",
@@ -80,11 +83,12 @@
       "address": "303 N Mineral Springs Rd, Porter, IN 46304",
       "locality": "Porter",
       "country": "United States",
-      "latitude": 41.61971,
-      "longitude": -87.08668,
+      "latitude": 41.619442,
+      "longitude": -87.085316,
       "wantToGo": true,
       "notes": "A hotel in the woods in Porter, on the same road as the Bailly-Chellberg and Cowles Bog trailheads. Hot breakfast is included, and every room looks onto the trees rather than the highway.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I2CCBA20B15E0D1F3"
     },
     {
       "id": "guide:indiana-dunes/brewery-lodge",
@@ -93,11 +97,12 @@
       "address": "5727 N 600 W, Michigan City, IN 46360",
       "locality": "Michigan City",
       "country": "United States",
-      "latitude": 41.69068,
-      "longitude": -86.81627,
+      "latitude": 41.693192,
+      "longitude": -86.814147,
       "wantToGo": true,
       "notes": "Twelve suites on more than 40 wooded acres outside Michigan City, with ponds, streams and a supper club in the main house that is open to the public. Walk-ins are welcome for dinner, but reserve on weekends.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF13D78A572500B19"
     },
     {
       "id": "guide:indiana-dunes/wagners-ribs",
@@ -106,11 +111,12 @@
       "address": "361 Wagner Rd, Porter, IN 46304",
       "locality": "Porter",
       "country": "United States",
-      "latitude": 41.61779,
-      "longitude": -87.07686,
+      "latitude": 41.618359,
+      "longitude": -87.076638,
       "wantToGo": true,
       "notes": "A family barbecue house in Porter since 1988, known above all for its oak-smoked ribs. You must be 21 to eat inside, so families should plan on carryout for a picnic in the park.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I2DDAF887F94FDA41"
     },
     {
       "id": "guide:indiana-dunes/lucrezia-cafe",
@@ -119,11 +125,12 @@
       "address": "428 S Calumet Rd, Chesterton, IN 46304",
       "locality": "Chesterton",
       "country": "United States",
-      "latitude": 41.60743,
-      "longitude": -87.05176,
+      "latitude": 41.606848,
+      "longitude": -87.05191,
       "wantToGo": true,
       "notes": "Northern Italian cooking from scratch on a corner of downtown Chesterton, open daily for lunch and dinner, with a patio in warm weather. Seating is first come, first served (no reservations), so arrive early on Friday and Saturday nights.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I9CC8AE3E1AC89D98"
     },
     {
       "id": "guide:indiana-dunes/18th-street-brewery-miller",
@@ -132,11 +139,12 @@
       "address": "5725 Miller Ave, Gary, IN 46403",
       "locality": "Miller Beach",
       "country": "United States",
-      "latitude": 41.59932,
-      "longitude": -87.26884,
+      "latitude": 41.599061,
+      "longitude": -87.267264,
       "wantToGo": true,
       "notes": "A taproom and cocktail bar in Gary's lakeside Miller Beach neighborhood, a short walk from the Miller South Shore stop and a short drive from Miller Woods. Food comes from the Brasserie next door. Families can sit in the front room; it's closed Tuesdays.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IA1D0AA5B5AE44600"
     },
     {
       "id": "guide:indiana-dunes/zorn-brew-works",
@@ -145,11 +153,12 @@
       "address": "605 E 9th St, Michigan City, IN 46360",
       "locality": "Michigan City",
       "country": "United States",
-      "latitude": 41.7146,
-      "longitude": -86.89225,
+      "latitude": 41.714429,
+      "longitude": -86.891557,
       "wantToGo": true,
       "notes": "A Michigan City brewery that revives a name first brewed in town in 1871, with a taproom and food. Open daily from 11 am to 11 pm, and live music is on its calendar; check the lineup if you want a quieter night.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IFFBBA14680956207"
     },
     {
       "id": "guide:indiana-dunes/dunes-pavilion",
@@ -158,11 +167,12 @@
       "address": "1600 N 25 E, Chesterton, IN 46304",
       "locality": "Indiana Dunes State Park",
       "country": "United States",
-      "latitude": 41.6627,
-      "longitude": -87.0636,
+      "latitude": 41.662313,
+      "longitude": -87.063452,
       "wantToGo": true,
       "notes": "The restored 1930 pavilion on the state park beach has a café, a rooftop bar and grill, and an ice cream window. It's seasonal, so off-season call or check its hours before you count on lunch; state park entry is a separate fee.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IFF463DA885EDB13A"
     },
     {
       "id": "guide:indiana-dunes/indiana-dunes-visitor-center",
@@ -184,11 +194,12 @@
       "address": "376 N County Line Rd, Gary, IN 46403",
       "locality": "West Beach",
       "country": "United States",
-      "latitude": 41.62293,
-      "longitude": -87.20775,
+      "latitude": 41.625534,
+      "longitude": -87.207849,
       "wantToGo": true,
       "notes": "The park's biggest beach lot, with about 600 spaces, year-round restrooms and summer showers. Lifeguards may not be on duty, and rip currents are real on Lake Michigan, so check the beach forecast. Open 6 am to 9 pm; in summer the kiosk sells passes, card only.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I6E6C1E80D42474B8"
     },
     {
       "id": "guide:indiana-dunes/century-of-progress-homes",
@@ -210,11 +221,12 @@
       "address": "Mineral Springs Rd, Porter, IN 46304",
       "locality": "Porter",
       "country": "United States",
-      "latitude": 41.62468,
-      "longitude": -87.0895,
+      "latitude": 41.624716,
+      "longitude": -87.089451,
       "wantToGo": true,
       "notes": "A fur trader's homestead from the 1820s, now a National Historic Landmark, and a Swedish family's farm a short walk away through the woods. The lot north of US-20 has restrooms and water. Trail sections nearby may close for Marquette Greenway work; check alerts.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I7187522C3E199035"
     },
     {
       "id": "guide:indiana-dunes/portage-lakefront",
@@ -223,8 +235,8 @@
       "address": "100 Riverwalk Rd, Portage, IN 46368",
       "locality": "Portage",
       "country": "United States",
-      "latitude": 41.63099,
-      "longitude": -87.17838,
+      "latitude": 41.625815,
+      "longitude": -87.177248,
       "wantToGo": true,
       "notes": "A beach and pier walk at the mouth of Burns Waterway, with a pavilion that has restrooms and a seasonal snack bar. Part of the riverwalk along Burns Waterway is closed by erosion, but you can still reach the pier. Hours are cut to 8 am to 9 pm for now, and the gates lock at 9.",
       "section": "See"
@@ -236,11 +248,12 @@
       "address": "1600 N 25 E, Chesterton, IN 46304",
       "locality": "Indiana Dunes State Park",
       "country": "United States",
-      "latitude": 41.65382,
-      "longitude": -87.06255,
+      "latitude": 41.661469,
+      "longitude": -87.040013,
       "wantToGo": true,
       "notes": "Indiana's state park, founded in 1925 and run by Indiana DNR, sits inside the national park at the north end of IN-49, with over three miles of beach and dunes nearly 200 feet high. It has its own entry fee, and dogs aren't allowed on its beach.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IBBB8C3CBB9C7B4F7"
     },
     {
       "id": "guide:indiana-dunes/dune-succession-trail",
@@ -249,11 +262,12 @@
       "address": "376 N County Line Rd, Gary, IN 46403",
       "locality": "West Beach",
       "country": "United States",
-      "latitude": 41.62293,
-      "longitude": -87.20775,
+      "latitude": 41.622484,
+      "longitude": -87.20826,
       "wantToGo": true,
       "notes": "A 0.9-mile loop from the West Beach lot that climbs more than 270 stairs to a viewpoint over the lake and dunes. For a longer walk, add the Long Lake loop. The lot closes at 9 pm.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE5A52D09518361C6"
     },
     {
       "id": "guide:indiana-dunes/three-dune-challenge",
@@ -275,8 +289,8 @@
       "address": "1450 N Mineral Springs Rd, Dune Acres, IN 46304",
       "locality": "Porter",
       "country": "United States",
-      "latitude": 41.64519,
-      "longitude": -87.08463,
+      "latitude": 41.636765,
+      "longitude": -87.094816,
       "wantToGo": true,
       "notes": "A 4.7-mile hike through ponds, marshes and black oak savanna to a beach, in a National Natural Landmark named for ecologist Henry Cowles. Steep dune climbs make it rugged, and there's no water at the trailhead. Turn in at the gravel road before the Dune Acres guardhouse.",
       "section": "Hike"
@@ -288,11 +302,12 @@
       "address": "100 N Lake St, Gary, IN 46403",
       "locality": "Miller Beach",
       "country": "United States",
-      "latitude": 41.60647,
-      "longitude": -87.26853,
+      "latitude": 41.606274,
+      "longitude": -87.268975,
       "wantToGo": true,
       "notes": "A 3.4-mile beach trail from the Paul H. Douglas Center through rare black oak savanna and open dunes to the beach. Walk single file: poison ivy lines the path. The center has exhibits and live animals and is closed Mondays and Tuesdays.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I73C70FB71EBCA22"
     },
     {
       "id": "guide:indiana-dunes/great-marsh-trail",
@@ -301,11 +316,12 @@
       "address": "Broadway Ave, Beverly Shores, IN 46301",
       "locality": "Beverly Shores",
       "country": "United States",
-      "latitude": 41.67483,
-      "longitude": -86.98661,
+      "latitude": 41.674763,
+      "longitude": -86.986717,
       "wantToGo": true,
       "notes": "A flat 1.3-mile walk beside the largest wetland in the Lake Michigan watershed, best for ducks, herons and beaver in spring and fall. It's often muddy and has no restrooms. A short paved path from the north lot leads to an accessible overlook.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I92B0060419BD2775"
     },
     {
       "id": "guide:indiana-dunes/mount-baldy-beach-trail",
@@ -314,11 +330,12 @@
       "address": "101 Rice St, Michigan City, IN 46360",
       "locality": "Michigan City",
       "country": "United States",
-      "latitude": 41.70685,
-      "longitude": -86.92991,
+      "latitude": 41.70894,
+      "longitude": -86.933233,
       "wantToGo": true,
       "notes": "A short, steep path down loose sand to the beach below Mount Baldy, a dune that is always on the move. The summit is open only on ranger-led hikes. The only way back is uphill, so leave big coolers in the car.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IF7DE3BD901231348"
     },
     {
       "id": "guide:indiana-dunes/dune-ridge-trail",
@@ -327,8 +344,8 @@
       "address": "E State Park Rd, Beverly Shores, IN 46301",
       "locality": "Beverly Shores",
       "country": "United States",
-      "latitude": 41.67736,
-      "longitude": -87.00895,
+      "latitude": 41.67583,
+      "longitude": -87.007582,
       "wantToGo": true,
       "notes": "A 0.7-mile lollipop loop from the Kemil Beach lot up a wooded dune with views over the wetlands to the south. Pair it with Kemil Beach, the one park beach open around the clock. The lot fills quickly on summer weekends.",
       "section": "Hike"

@@ -1,0 +1,91 @@
+{
+  "cold-brook-canyon-trail": {
+    "address": "Cold Brook Canyon Trail, Hot Springs, SD 57747, United States",
+    "appleMapsID": "ID7397E5BF75FD13B",
+    "latitude": 43.53542,
+    "longitude": -103.497964,
+    "name": "Cold Brook Canyon Trail Trailhead"
+  },
+  "elk-mountain-campground": {
+    "address": "26611 US Highway 385, Hot Springs, SD 57747, United States",
+    "appleMapsID": "I879B469B1475DF74",
+    "latitude": 43.55653,
+    "longitude": -103.478325,
+    "name": "Elk Mountain Campground"
+  },
+  "elk-mountain-nature-trail": {
+    "address": "Custer County, SD, United States",
+    "appleMapsID": "IFC803DCE057CCFFC",
+    "latitude": 43.56033,
+    "longitude": -103.49115,
+    "name": "Elk Mountain"
+  },
+  "mammoth-site": {
+    "address": "1800 US 18 Bypass, Hot Springs, SD 57747, United States",
+    "appleMapsID": "I432482303172F145",
+    "latitude": 43.424925,
+    "longitude": -103.4831,
+    "name": "The Mammoth Site"
+  },
+  "prairie-vista-trail": {
+    "address": "Prairie Vista Trail, Hot Springs, SD 57747, United States",
+    "latitude": 43.558728,
+    "longitude": -103.478087,
+    "name": "Prairie Vista Trail"
+  },
+  "purple-pie-place": {
+    "address": "19 Mt Rushmore Rd, Custer, SD 57730, United States",
+    "appleMapsID": "I8F7F2556710FD5E4",
+    "latitude": 43.764665,
+    "longitude": -103.607479,
+    "name": "Purple Pie Place"
+  },
+  "rankin-ridge-nature-trail": {
+    "address": "Rankin Ridge Trail, Custer, SD 57730, United States",
+    "appleMapsID": "I8ABF7D05223D4E5D",
+    "latitude": 43.622806,
+    "longitude": -103.485822,
+    "name": "Rankin Ridge Trail Trailhead"
+  },
+  "skogen-kitchen": {
+    "address": "29 N 5th St, Custer, SD 57730, United States",
+    "appleMapsID": "I83FDE6B1B641D0BB",
+    "latitude": 43.766815,
+    "longitude": -103.600886,
+    "name": "Skogen Kitchen"
+  },
+  "state-game-lodge": {
+    "address": "13389 US-16A, Custer, SD 57730, United States",
+    "appleMapsID": "IF4BF666D883956DF",
+    "latitude": 43.76452,
+    "longitude": -103.381113,
+    "name": "State Game Lodge"
+  },
+  "sylvan-lake": {
+    "address": "Custer County, SD, United States",
+    "latitude": 43.84518,
+    "longitude": -103.561955,
+    "name": "Sylvan Lake"
+  },
+  "sylvan-lake-lodge": {
+    "address": "24572 US Hwy 87, Custer, SD 57730, United States",
+    "appleMapsID": "I724EAC7D78684810",
+    "latitude": 43.844854,
+    "longitude": -103.566665,
+    "name": "Sylvan Lake Lodge"
+  },
+  "wind-cave-canyon-trail": {
+    "address": "Wind Cave Canyon Trail, Hot Springs, SD 57747, United States",
+    "appleMapsID": "I72EAA10259BE3AE7",
+    "latitude": 43.554159,
+    "longitude": -103.459228,
+    "name": "Wind Cave Canyon Trail Trailhead"
+  },
+  "wind-cave-visitor-center": {
+    "address": "26611 US Highway 385, Hot Springs, SD 57747, United States",
+    "appleMapsID": "I8DF9ACDAB661A39",
+    "latitude": 43.556495,
+    "longitude": -103.478261,
+    "name": "Wind Cave Visitor Center"
+  }
+}

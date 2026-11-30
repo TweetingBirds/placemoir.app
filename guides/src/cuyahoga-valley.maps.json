@@ -1,0 +1,163 @@
+{
+  "beaver-marsh": {
+    "address": "3801 Riverview Rd, Akron, OH 44313, United States",
+    "appleMapsID": "IBB361077FFBB74DD",
+    "latitude": 41.184271,
+    "longitude": -81.582603,
+    "name": "Beaver Marsh"
+  },
+  "blue-hen-falls": {
+    "address": "Blue Hen Falls-Buckeye Trail, Hudson, OH 44236, United States",
+    "appleMapsID": "IDE5CDC2637012528",
+    "latitude": 41.262351,
+    "longitude": -81.561097,
+    "name": "Blue Hen Falls Trailhead"
+  },
+  "boston-mill-visitor-center": {
+    "address": "6947 Riverview Rd, Peninsula, OH 44264, United States",
+    "appleMapsID": "I8EE8D1895F4E89E8",
+    "latitude": 41.262596,
+    "longitude": -81.560307,
+    "name": "Boston Mill Visitor Center"
+  },
+  "brandywine-falls": {
+    "address": "8176 Brandywine Rd, Northfield, OH 44067, United States",
+    "appleMapsID": "I1E7C19C6E95F1034",
+    "latitude": 41.276346,
+    "longitude": -81.540301,
+    "name": "Brandywine Falls"
+  },
+  "brandywine-gorge-loop": {
+    "address": "Sagamore Hills, OH 44067, United States",
+    "appleMapsID": "IEF2BFEA3203D4BCE",
+    "latitude": 41.276448,
+    "longitude": -81.540232,
+    "name": "Brandywine Falls Trailhead"
+  },
+  "canal-exploration-center": {
+    "address": "7104 Canal Rd, Cleveland, OH 44125, United States",
+    "appleMapsID": "IAC0A51FD47C81A20",
+    "latitude": 41.372582,
+    "longitude": -81.613029,
+    "name": "Canal Exploration Center"
+  },
+  "cuyahoga-valley-scenic-railroad": {
+    "address": "7900 Old Rockside Rd, Independence, OH 44131, United States",
+    "appleMapsID": "IA4AA98D1AE2E4F20",
+    "latitude": 41.394184,
+    "longitude": -81.630985,
+    "name": "Cuyahoga Valley Scenic Railroad"
+  },
+  "everett-covered-bridge": {
+    "address": "2370 Everett Rd, Peninsula, OH 44264, United States",
+    "appleMapsID": "I1CDE45E82665F9B7",
+    "latitude": 41.204058,
+    "longitude": -81.583512,
+    "name": "Everett Covered Bridge"
+  },
+  "fishers-cafe-and-pub": {
+    "address": "1607 Main St, Ste 303, Peninsula, OH 44264, United States",
+    "appleMapsID": "ID61B5E9310D169D3",
+    "latitude": 41.240936,
+    "longitude": -81.548719,
+    "name": "Fisher's Cafe & Pub"
+  },
+  "green-valley-brewing": {
+    "address": "53 Milford Rd, Hudson, OH 44236, United States",
+    "appleMapsID": "I45A08181D4CF6785",
+    "latitude": 41.23765,
+    "longitude": -81.446241,
+    "name": "Green Valley Brewing"
+  },
+  "hale-farm-and-village": {
+    "address": "2686 Oak Hill Rd, Bath, OH 44210, United States",
+    "appleMapsID": "IFFBC7EDFB739C778",
+    "latitude": 41.192795,
+    "longitude": -81.594119,
+    "name": "Hale Farm & Village"
+  },
+  "inn-at-brandywine-falls": {
+    "address": "8230 Brandywine Rd, Northfield, OH 44067, United States",
+    "appleMapsID": "ID2638F49113A8D97",
+    "latitude": 41.278018,
+    "longitude": -81.538625,
+    "name": "The Inn at Brandywine Falls"
+  },
+  "kendall-lake": {
+    "address": "Lake Trail, Peninsula, OH 44264, United States",
+    "appleMapsID": "IC9DE3B7E2E43D08D",
+    "latitude": 41.217307,
+    "longitude": -81.524777,
+    "name": "Kendall Lake Trailhead"
+  },
+  "ledges-trail": {
+    "address": "900 Truxell Rd, Peninsula, OH 44264, United States",
+    "appleMapsID": "IF274F5C7877AA269",
+    "latitude": 41.223669,
+    "longitude": -81.510581,
+    "name": "Ledges Trailhead"
+  },
+  "peninsula-coffee-house": {
+    "address": "1653 Main St, Peninsula, OH 44264, United States",
+    "appleMapsID": "I88702FAC99763D5F",
+    "latitude": 41.241447,
+    "longitude": -81.550417,
+    "name": "Peninsula Coffee House And Market"
+  },
+  "plateau-trail": {
+    "address": "Peninsula, OH 44264, United States",
+    "appleMapsID": "IB19140EDA2B79D82",
+    "latitude": 41.21971,
+    "longitude": -81.576102,
+    "name": "Oak Hill Trailhead"
+  },
+  "salt-run-trail": {
+    "address": "5465 Quick Rd, Peninsula, OH 44264, United States",
+    "appleMapsID": "I915441A833E08FF",
+    "latitude": 41.214211,
+    "longitude": -81.53102,
+    "name": "Pine Hollow Trailhead"
+  },
+  "sarahs-vineyard": {
+    "address": "1204 W Steels Corners Rd, Cuyahoga Falls, OH 44223, United States",
+    "appleMapsID": "IF56D615629DC22D8",
+    "latitude": 41.179155,
+    "longitude": -81.552334,
+    "name": "Sarah's Vineyard"
+  },
+  "stan-hywet-hall": {
+    "address": "714 N Portage Path, Akron, OH 44303, United States",
+    "appleMapsID": "I3999F9D5758ABDCB",
+    "latitude": 41.118807,
+    "longitude": -81.551238,
+    "name": "Stan Hywet Hall & Gardens"
+  },
+  "stanford-trail": {
+    "address": "6093 Stanford Rd, Peninsula, OH 44264, United States",
+    "appleMapsID": "IDC9317153294F804",
+    "latitude": 41.271055,
+    "longitude": -81.555959,
+    "name": "Stanford House Trailhead"
+  },
+  "towpath-trail": {
+    "address": "Peninsula, OH 44264, United States",
+    "appleMapsID": "IBD651E61225095A7",
+    "latitude": 41.243144,
+    "longitude": -81.550374,
+    "name": "Lock 29 Trailhead"
+  },
+  "valley-overlook": {
+    "address": "4451 Akron Peninsula Rd, Peninsula, OH 44264, United States",
+    "appleMapsID": "IE9360AAB4B0FF534",
+    "latitude": 41.202111,
+    "longitude": -81.56342,
+    "name": "Valley Overlook"
+  },
+  "winking-lizard-peninsula": {
+    "address": "1615 Main St, Peninsula, OH 44264, United States",
+    "appleMapsID": "I102B26AF9A59D3EC",
+    "latitude": 41.241455,
+    "longitude": -81.549111,
+    "name": "Winking Lizard Tavern"
+  }
+}

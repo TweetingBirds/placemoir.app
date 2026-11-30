@@ -1,0 +1,103 @@
+{
+  "ben-reifel-visitor-center": {
+    "address": "20695 SD-240, Interior, SD 57750, United States",
+    "appleMapsID": "IF7A9FA852EF7958A",
+    "latitude": 43.749093,
+    "longitude": -101.941644,
+    "name": "Ben Reifel Visitor Center"
+  },
+  "big-badlands-overlook": {
+    "address": "Philip, SD 57567, United States",
+    "appleMapsID": "IA6EAE12BA000E96E",
+    "latitude": 43.784771,
+    "longitude": -101.899852,
+    "name": "Big Badlands Overlook"
+  },
+  "castle-trail": {
+    "address": "Castle Trail, Philip, SD 57567, United States",
+    "latitude": 43.766422,
+    "longitude": -101.944982,
+    "name": "Castle Trail"
+  },
+  "cedar-pass-campground": {
+    "address": "20681 SD-240, Long Valley, SD 57750, United States",
+    "appleMapsID": "I440D620B1B1B0CAA",
+    "latitude": 43.747817,
+    "longitude": -101.945163,
+    "name": "Cedar Pass Campground"
+  },
+  "cedar-pass-lodge": {
+    "address": "20681 South Dakota Highway 240, Interior, SD 57750, United States",
+    "appleMapsID": "I4DCD95F605830C93",
+    "latitude": 43.747862,
+    "longitude": -101.945163,
+    "name": "Cedar Pass Lodge"
+  },
+  "cliff-shelf-nature-trail": {
+    "address": "Interior, SD 57750, United States",
+    "appleMapsID": "IB8C7F509DCE0506E",
+    "latitude": 43.75041,
+    "longitude": -101.93116,
+    "name": "Cliff Shelf Nature Trail Trailhead"
+  },
+  "door-trail": {
+    "address": "Door Trail, Interior, SD 57750, United States",
+    "latitude": 43.76424,
+    "longitude": -101.925939,
+    "name": "Door Trail"
+  },
+  "fossil-exhibit-trail": {
+    "address": "Fossil Exhibit Trail, Interior, SD 57750, United States",
+    "latitude": 43.772058,
+    "longitude": -102.003667,
+    "name": "Fossil Exhibit Trail"
+  },
+  "pinnacles-overlook": {
+    "address": "Wall, SD 57790, United States",
+    "appleMapsID": "I89369CD67ABB64A8",
+    "latitude": 43.86925,
+    "longitude": -102.234606,
+    "name": "Pinnacles Overlook"
+  },
+  "saddle-pass-trail": {
+    "address": "Saddle Pass Trail, Interior, SD 57750, United States",
+    "latitude": 43.760002,
+    "longitude": -101.973152,
+    "name": "Saddle Pass Trail"
+  },
+  "sage-creek-campground": {
+    "address": "Scenic, SD 57780, United States",
+    "appleMapsID": "I2D74F967E1717108",
+    "latitude": 43.894062,
+    "longitude": -102.41389,
+    "name": "Sage Creek Campground"
+  },
+  "sheep-mountain-table": {
+    "address": "Sheep Mountain Rd, Scenic, SD 57780, United States",
+    "appleMapsID": "IC289FC4356EEAB03",
+    "latitude": 43.692639,
+    "longitude": -102.579139,
+    "name": "Sheep Mountain Table Overlook"
+  },
+  "wall-drug-cafe": {
+    "address": "510 Main St, Wall, SD 57790, United States",
+    "appleMapsID": "IAE7B8E4AA04D730A",
+    "latitude": 43.992845,
+    "longitude": -102.24142,
+    "name": "Wall Drug"
+  },
+  "white-river-visitor-center": {
+    "address": "2734 Indian Route 2, Porcupine, SD 57772, United States",
+    "appleMapsID": "IFC9C79B5BA7B7046",
+    "latitude": 43.51161,
+    "longitude": -102.496473,
+    "name": "White River Visitor Center"
+  },
+  "yellow-mounds-overlook": {
+    "address": "SD-240, Interior, SD 57750, United States",
+    "appleMapsID": "ID589B9506AE0B739",
+    "latitude": 43.843345,
+    "longitude": -102.194567,
+    "name": "Yellow Mounds Overlook"
+  }
+}

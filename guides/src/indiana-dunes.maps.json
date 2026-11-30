@@ -1,0 +1,139 @@
+{
+  "18th-street-brewery-miller": {
+    "address": "5725 Miller Ave, Gary, IN 46403, United States",
+    "appleMapsID": "IA1D0AA5B5AE44600",
+    "latitude": 41.599061,
+    "longitude": -87.267264,
+    "name": "18th Street Brewery"
+  },
+  "bailly-homestead-chellberg-farm": {
+    "address": "Bailley/Chellberg Trails, Chesterton, IN 46304, United States",
+    "appleMapsID": "I7187522C3E199035",
+    "latitude": 41.624716,
+    "longitude": -87.089451,
+    "name": "Bailly-Chellberg Lot (Main) Trailhead"
+  },
+  "brewery-lodge": {
+    "address": "5727 N 600 W, Michigan City, IN 46360, United States",
+    "appleMapsID": "IF13D78A572500B19",
+    "latitude": 41.693192,
+    "longitude": -86.814147,
+    "name": "The Brewery Lodge & Supper Club"
+  },
+  "cowles-bog-trail": {
+    "address": "Cowles Bog Trail, Portage, IN 46368, United States",
+    "latitude": 41.636765,
+    "longitude": -87.094816,
+    "name": "Cowles Bog Trail"
+  },
+  "dune-ridge-trail": {
+    "address": "Dune Ridge Trail, Chesterton, IN 46304, United States",
+    "latitude": 41.67583,
+    "longitude": -87.007582,
+    "name": "Dune Ridge Trail"
+  },
+  "dune-succession-trail": {
+    "address": "Gary, IN 46403, United States",
+    "appleMapsID": "IE5A52D09518361C6",
+    "latitude": 41.622484,
+    "longitude": -87.20826,
+    "name": "Dune Succession Trail"
+  },
+  "dunes-pavilion": {
+    "address": "1600 N 25 E, Chesterton, IN 46304, United States",
+    "appleMapsID": "IFF463DA885EDB13A",
+    "latitude": 41.662313,
+    "longitude": -87.063452,
+    "name": "Jonna's Beach Cafe and Bar"
+  },
+  "dunewood-campground": {
+    "address": "Dunewood Dr, Beverly Shores, IN 46301, United States",
+    "appleMapsID": "I8D54840AD6CAC6E4",
+    "latitude": 41.671966,
+    "longitude": -86.983786,
+    "name": "Dunewood Campground"
+  },
+  "great-marsh-trail": {
+    "address": "Beverly Shores, IN, United States",
+    "appleMapsID": "I92B0060419BD2775",
+    "latitude": 41.674763,
+    "longitude": -86.986717,
+    "name": "Great Marsh Trail"
+  },
+  "indiana-dunes-state-park": {
+    "address": "1600 N 25 E, Chesterton, IN 46304, United States",
+    "appleMapsID": "IBBB8C3CBB9C7B4F7",
+    "latitude": 41.661469,
+    "longitude": -87.040013,
+    "name": "Indiana Dunes State Park"
+  },
+  "indiana-dunes-state-park-campground": {
+    "address": "1600 N 25 E, Chesterton, IN 46304, United States",
+    "appleMapsID": "IBBB8C3CBB9C7B4F7",
+    "latitude": 41.661469,
+    "longitude": -87.040013,
+    "name": "Indiana Dunes State Park"
+  },
+  "lucrezia-cafe": {
+    "address": "428 S Calumet Rd, Chesterton, IN 46304, United States",
+    "appleMapsID": "I9CC8AE3E1AC89D98",
+    "latitude": 41.606848,
+    "longitude": -87.05191,
+    "name": "Lucrezia"
+  },
+  "mount-baldy-beach-trail": {
+    "address": "Michigan City, IN 46360, United States",
+    "appleMapsID": "IF7DE3BD901231348",
+    "latitude": 41.70894,
+    "longitude": -86.933233,
+    "name": "Mount Baldy Beach"
+  },
+  "paul-h-douglas-trail": {
+    "address": "100 N Lake St, Gary, IN 46403, United States",
+    "appleMapsID": "I73C70FB71EBCA22",
+    "latitude": 41.606274,
+    "longitude": -87.268975,
+    "name": "Paul H. Douglas Center for Environmental Education"
+  },
+  "portage-lakefront": {
+    "address": "Portage Lakefront and Riverwalk Trail, Portage, IN 46368, United States",
+    "latitude": 41.625815,
+    "longitude": -87.177248,
+    "name": "Portage Lakefront and Riverwalk Trail"
+  },
+  "rileys-railhouse": {
+    "address": "123 N Fourth St, Chesterton, IN 46304, United States",
+    "appleMapsID": "I643D26E4811EC071",
+    "latitude": 41.611425,
+    "longitude": -87.055283,
+    "name": "Riley's Railhouse"
+  },
+  "spring-house-inn": {
+    "address": "303 N Mineral Springs Rd, Porter, IN 46304, United States",
+    "appleMapsID": "I2CCBA20B15E0D1F3",
+    "latitude": 41.619442,
+    "longitude": -87.085316,
+    "name": "Spring House Inn"
+  },
+  "wagners-ribs": {
+    "address": "361 Wagner Rd, Porter, IN 46304, United States",
+    "appleMapsID": "I2DDAF887F94FDA41",
+    "latitude": 41.618359,
+    "longitude": -87.076638,
+    "name": "Wagner's"
+  },
+  "west-beach": {
+    "address": "376 N. County Line Rd, Gary, IN 46403, United States",
+    "appleMapsID": "I6E6C1E80D42474B8",
+    "latitude": 41.625534,
+    "longitude": -87.207849,
+    "name": "West Beach"
+  },
+  "zorn-brew-works": {
+    "address": "605 E Ninth St, Michigan City, IN 46360, United States",
+    "appleMapsID": "IFFBBA14680956207",
+    "latitude": 41.714429,
+    "longitude": -86.891557,
+    "name": "Zorn Brew Works"
+  }
+}

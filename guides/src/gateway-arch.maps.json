@@ -1,0 +1,86 @@
+{
+  "balkan-treat-box": {
+    "address": "8103 Big Bend Blvd, Webster Groves, MO 63119, United States",
+    "appleMapsID": "IF86E8CA6285627C2",
+    "latitude": 38.592069,
+    "longitude": -90.337896,
+    "name": "Balkan Treat Box"
+  },
+  "chase-park-plaza": {
+    "address": "212 N Kingshighway Blvd, St. Louis, MO 63108, United States",
+    "appleMapsID": "I41E5B5818038518B",
+    "latitude": 38.644181,
+    "longitude": -90.263817,
+    "name": "The Royal Sonesta Chase Park Plaza St. Louis"
+  },
+  "four-seasons-st-louis": {
+    "address": "999 N Second St, St. Louis, MO 63102, United States",
+    "appleMapsID": "IC5F9B58CECEBA662",
+    "latitude": 38.633857,
+    "longitude": -90.184808,
+    "name": "Four Seasons Hotel St. Louis"
+  },
+  "indo": {
+    "address": "1641D Tower Grove Ave, Saint Louis, MO 63110, United States",
+    "appleMapsID": "I2F2F083D1A4C3C68",
+    "latitude": 38.61941,
+    "longitude": -90.256071,
+    "name": "INDO"
+  },
+  "little-fox": {
+    "address": "2800 Shenandoah Ave, Saint Louis, MO 63104, United States",
+    "appleMapsID": "IA6C07FA08BC6DB4E",
+    "latitude": 38.607994,
+    "longitude": -90.227232,
+    "name": "Little Fox"
+  },
+  "louie": {
+    "address": "706 De Mun Ave, Clayton, MO 63105, United States",
+    "appleMapsID": "IDB9E0CFA6CBAFF3E",
+    "latitude": 38.638378,
+    "longitude": -90.307639,
+    "name": "Louie"
+  },
+  "malcolm-w-martin-memorial-park": {
+    "address": "185 W Trendley Ave, East Saint Louis, IL 62201, United States",
+    "appleMapsID": "IE40DC9724A37639A",
+    "latitude": 38.622344,
+    "longitude": -90.175476,
+    "name": "Malcolm W Martin Memorial Park"
+  },
+  "museum-at-the-gateway-arch": {
+    "address": "61–67 N Leonor K Sullivan Blvd, Saint Louis, MO 63102, United States",
+    "appleMapsID": "IBEA64747569F7912",
+    "latitude": 38.624975,
+    "longitude": -90.18677,
+    "name": "Gateway Arch Visitor Center"
+  },
+  "old-chain-of-rocks-bridge": {
+    "address": "10950 Riverview Dr, Saint Louis, MO 63137, United States",
+    "appleMapsID": "IDC18EBCFD4DB6391",
+    "latitude": 38.760542,
+    "longitude": -90.176404,
+    "name": "Chain of Rocks Bridge"
+  },
+  "old-courthouse": {
+    "address": "Gateway Arch National Park, 11 N Fourth St, Saint Louis, MO 63102, United States",
+    "appleMapsID": "I2153F237AAD5D8D8",
+    "latitude": 38.625626,
+    "longitude": -90.189289,
+    "name": "Old Courthouse"
+  },
+  "sado": {
+    "address": "5201 Shaw Ave, Saint Louis, MO 63110, United States",
+    "appleMapsID": "IF751882F778C034E",
+    "latitude": 38.618091,
+    "longitude": -90.272657,
+    "name": "Sado"
+  },
+  "st-louis-union-station-hotel": {
+    "address": "1820 Market St, Saint Louis, MO 63103, United States",
+    "appleMapsID": "I5DE5ECBA5E775F0",
+    "latitude": 38.629242,
+    "longitude": -90.207405,
+    "name": "St. Louis Union Station Hotel, Curio Collection by Hilton"
+  }
+}

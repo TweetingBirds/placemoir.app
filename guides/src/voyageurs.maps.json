@@ -1,0 +1,97 @@
+{
+  "arrowhead-lodge": {
+    "address": "10473 Waltz Rd, Kabetogama, MN 56669, United States",
+    "appleMapsID": "I9B1364F790562401",
+    "latitude": 48.48227,
+    "longitude": -93.058229,
+    "name": "Arrowhead Lodge & Resort"
+  },
+  "ash-river-visitor-center": {
+    "address": "9899 Mead Wood Rd, Orr, MN 55771, United States",
+    "appleMapsID": "IE4242899A39CB172",
+    "latitude": 48.435603,
+    "longitude": -92.85041,
+    "name": "Ash River Visitor Center"
+  },
+  "blind-ash-bay-trail": {
+    "address": "Blind Ash Bay, Crane Lake, MN, United States",
+    "latitude": 48.429518,
+    "longitude": -92.867896,
+    "name": "Blind Ash Bay"
+  },
+  "cantilever-hotel": {
+    "address": "2078 Spruce St, Ranier, MN 56668, United States",
+    "appleMapsID": "IA46DB75510771083",
+    "latitude": 48.614995,
+    "longitude": -93.348,
+    "name": "Cantilever Hotel, Trademark Collection by Wyndham"
+  },
+  "chocolate-moose": {
+    "address": "2501 Second Ave W, International Falls, MN 56649, United States",
+    "appleMapsID": "IACAAD46791184115",
+    "latitude": 48.577551,
+    "longitude": -93.401735,
+    "name": "Chocolate Moose Restaurant Company"
+  },
+  "crane-lake-visitor-center": {
+    "address": "7480 Crane Lake Rd, Crane Lake, MN 55725, United States",
+    "appleMapsID": "I15E1B8E7B536083F",
+    "latitude": 48.262392,
+    "longitude": -92.487636,
+    "name": "Crane Lake Visitor Center"
+  },
+  "ellsworth-rock-gardens": {
+    "address": "Crane Lake, MN 55725, United States",
+    "appleMapsID": "IA4D5C5A77012B318",
+    "latitude": 48.496995,
+    "longitude": -92.978035,
+    "name": "Ellsworth Rock Gardens"
+  },
+  "kabetogama-lake-visitor-center": {
+    "address": "9940 Cedar Ln, Kabetogama, MN 56669, United States",
+    "appleMapsID": "IC13B9CAA3DE0339F",
+    "latitude": 48.444985,
+    "longitude": -93.030038,
+    "name": "Kabetogama Lake Visitors Center"
+  },
+  "kettle-falls-dining-room": {
+    "address": "Orr, MN 55771, United States",
+    "appleMapsID": "IB4EE2C25537034A1",
+    "latitude": 48.502901,
+    "longitude": -92.639852,
+    "name": "Kettle Falls Hotel"
+  },
+  "kettle-falls-hotel": {
+    "address": "Orr, MN 55771, United States",
+    "appleMapsID": "IB4EE2C25537034A1",
+    "latitude": 48.502901,
+    "longitude": -92.639852,
+    "name": "Kettle Falls Hotel"
+  },
+  "nelsons-resort": {
+    "address": "7632 Nelson Rd, Crane Lake, MN 55725, United States",
+    "appleMapsID": "IC9A22A86C67C01C4",
+    "latitude": 48.272847,
+    "longitude": -92.462933,
+    "name": "Nelsons Resort"
+  },
+  "oberholtzer-trail": {
+    "address": "Oberholtzer Trail, Kabetogama, MN 56669, United States",
+    "latitude": 48.583529,
+    "longitude": -93.167455,
+    "name": "Oberholtzer Trail"
+  },
+  "rainy-lake-recreation-trail": {
+    "address": "Rainy Lake Recreation Trail, International Falls, MN 56649, United States",
+    "latitude": 48.586211,
+    "longitude": -93.171317,
+    "name": "Rainy Lake Recreation Trail"
+  },
+  "rainy-lake-visitor-center": {
+    "address": "1797 Town Rd, Kabetogama, MN 56649, United States",
+    "appleMapsID": "IAAA69A9A21238451",
+    "latitude": 48.584713,
+    "longitude": -93.161136,
+    "name": "Rainy Lake Visitor Center"
+  }
+}

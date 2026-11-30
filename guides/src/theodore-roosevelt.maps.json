@@ -1,0 +1,119 @@
+{
+  "boicourt-overlook-trail": {
+    "address": "Scenic Loop Dr, Medora, ND 58645, United States",
+    "appleMapsID": "ID64E2B66B1A78360",
+    "latitude": 46.962936,
+    "longitude": -103.405356,
+    "name": "Boicourt Overlook"
+  },
+  "buck-hill": {
+    "address": "Buck Hill Trail, Belfield, ND 58622, United States",
+    "latitude": 46.92403,
+    "longitude": -103.388584,
+    "name": "Buck Hill Trail"
+  },
+  "caprock-coulee-trail": {
+    "address": "Caprock Coulee Trail, Watford City, ND 58854, United States",
+    "appleMapsID": "I3159EBF130F09233",
+    "latitude": 47.609851,
+    "longitude": -103.355912,
+    "name": "Caprock Coulee Trailhead"
+  },
+  "coal-vein-trail": {
+    "address": "Burning Coal Vein Trail, Belfield, ND 58622, United States",
+    "appleMapsID": "I885832B332BF947D",
+    "latitude": 46.924489,
+    "longitude": -103.401966,
+    "name": "Coal Vein Trailhead"
+  },
+  "cottonwood-campground": {
+    "address": "315 Second Ave, Medora, ND 58645, United States",
+    "appleMapsID": "ID9A2F48C46588A06",
+    "latitude": 46.949934,
+    "longitude": -103.531269,
+    "name": "Cottonwood Campground"
+  },
+  "juniper-campground": {
+    "address": "239 Juniper Campground Rd, Grassy Butte, ND 58634, United States",
+    "appleMapsID": "I81AD4917892BFD3C",
+    "latitude": 47.594834,
+    "longitude": -103.339613,
+    "name": "Juniper Campground"
+  },
+  "north-unit-visitor-center": {
+    "address": "208 Scenic Dr, Watford City, ND 58854, United States",
+    "appleMapsID": "I45D2AC0072AE4C87",
+    "latitude": 47.599678,
+    "longitude": -103.259782,
+    "name": "North Unit Visitor Center"
+  },
+  "oxbow-overlook": {
+    "address": "Oxbow Overlook Trail, Arnegard, ND 58835, United States",
+    "latitude": 47.602825,
+    "longitude": -103.441785,
+    "name": "Oxbow Overlook Trail"
+  },
+  "painted-canyon": {
+    "address": "Hwy 94, Belfield, ND 58645, United States",
+    "appleMapsID": "I128EE7CAA791C4E0",
+    "latitude": 46.895474,
+    "longitude": -103.381675,
+    "name": "Painted Canyon Visitor Center"
+  },
+  "pitchfork-steak-fondue": {
+    "address": "3422 Chateau Rd, Medora, ND 58645, United States",
+    "appleMapsID": "I62A7C4BC65360767",
+    "latitude": 46.914796,
+    "longitude": -103.543144,
+    "name": "Pitchfork Steak Fondue"
+  },
+  "river-bend-overlook": {
+    "address": "Riverbend Overlook Trail, Arnegard, ND 58835, United States",
+    "appleMapsID": "IE89DF41000734CEF",
+    "latitude": 47.608727,
+    "longitude": -103.378239,
+    "name": "River Bend Overlook"
+  },
+  "rough-riders-hotel": {
+    "address": "301 Third Ave, Medora, ND 58645, United States",
+    "appleMapsID": "IF8CEF20D97970347",
+    "latitude": 46.91507,
+    "longitude": -103.52413,
+    "name": "Rough Riders Hotel"
+  },
+  "south-unit-visitor-center": {
+    "address": "250 Main St, Medora, ND 58645, United States",
+    "appleMapsID": "IB933354FA1027E92",
+    "latitude": 46.916496,
+    "longitude": -103.526165,
+    "name": "South Unit Visitor Center"
+  },
+  "sperati-point": {
+    "address": "Oxbow Overlook Trail, Arnegard, ND 58835, United States",
+    "appleMapsID": "I9AB36D3BECA55B7A",
+    "latitude": 47.603099,
+    "longitude": -103.442368,
+    "name": "Achenbach Trailhead"
+  },
+  "theodore-roosevelt-presidential-library": {
+    "address": "3410 Chateau Rd, Medora, ND 58645, United States",
+    "appleMapsID": "I3E27D38ED336D30",
+    "latitude": 46.917185,
+    "longitude": -103.549324,
+    "name": "Theodore Roosevelt Presidential Library"
+  },
+  "theodores-dining-room": {
+    "address": "310 Third St, Medora, ND 58645, United States",
+    "appleMapsID": "I672B65ED72240944",
+    "latitude": 46.914894,
+    "longitude": -103.524219,
+    "name": "Theodore's Dining Room"
+  },
+  "wind-canyon-trail": {
+    "address": "Wind Canyon Trail, Medora, ND 58645, United States",
+    "appleMapsID": "I92505845596BFBA0",
+    "latitude": 46.988643,
+    "longitude": -103.485239,
+    "name": "Wind Canyon Trailhead"
+  }
+}

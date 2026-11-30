@@ -28,11 +28,12 @@
       "address": "20681 South Dakota Highway 240, Interior, SD 57750",
       "locality": "Cedar Pass",
       "country": "United States",
-      "latitude": 43.7479,
-      "longitude": -101.9452,
+      "latitude": 43.747862,
+      "longitude": -101.945163,
       "wantToGo": true,
       "notes": "The only lodging inside the park: cabins a short walk from the Ben Reifel Visitor Center, with the park's one restaurant and a store in the main building. It runs mid-April to mid-October and is closed until the 2027 season; book a cabin early for summer.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I4DCD95F605830C93"
     },
     {
       "id": "guide:badlands/cedar-pass-campground",
@@ -41,11 +42,12 @@
       "address": "Cedar Pass Campground, SD-240, Interior, SD 57750",
       "locality": "Cedar Pass",
       "country": "United States",
-      "latitude": 43.74338,
-      "longitude": -101.94983,
+      "latitude": 43.747817,
+      "longitude": -101.945163,
       "wantToGo": true,
       "notes": "96 level sites near the Ben Reifel Visitor Center, some with electric hookups for RVs, run by Cedar Pass Lodge. It is open all year with limited sites in winter; reserve for summer. No campfires, but camp stoves and contained charcoal grills are fine.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I440D620B1B1B0CAA"
     },
     {
       "id": "guide:badlands/sage-creek-campground",
@@ -54,11 +56,12 @@
       "address": "Sage Creek Rim Rd, Wall, SD 57790",
       "locality": "Sage Creek",
       "country": "United States",
-      "latitude": 43.89407,
-      "longitude": -102.41393,
+      "latitude": 43.894062,
+      "longitude": -102.41389,
       "wantToGo": true,
       "notes": "A free, first-come campground with 22 sites at the far end of Sage Creek Rim Road, with pit toilets and covered tables. There is no water, so fill up at the Ben Reifel Visitor Center. RVs and trailers over 18 feet are not allowed.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I2D74F967E1717108"
     },
     {
       "id": "guide:badlands/waysides-cedar-pass",
@@ -80,11 +83,12 @@
       "address": "510 Main St, Wall, SD 57790",
       "locality": "Wall",
       "country": "United States",
-      "latitude": 43.99323,
-      "longitude": -102.2418,
+      "latitude": 43.992845,
+      "longitude": -102.24142,
       "wantToGo": true,
       "notes": "The huge dining room inside Wall Drug, hung with the Hustead family's collection of Western art. Come for the hot beef sandwich with gravy, a buffalo burger, a homemade donut and 5-cent coffee. Winter hours are short, so check before a late meal.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IAE7B8E4AA04D730A"
     },
     {
       "id": "guide:badlands/ben-reifel-visitor-center",
@@ -93,11 +97,12 @@
       "address": "20695 SD-240, Interior, SD 57750",
       "locality": "Cedar Pass",
       "country": "United States",
-      "latitude": 43.7491,
-      "longitude": -101.9416,
+      "latitude": 43.749093,
+      "longitude": -101.941644,
       "wantToGo": true,
       "notes": "The main visitor center, open all year: rangers, exhibits, the park film and drinking water. From about late May into fall you can watch paleontologists prepare fossils in the working lab. Ask here about trails and Sage Creek Rim Road conditions.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IF7A9FA852EF7958A"
     },
     {
       "id": "guide:badlands/white-river-visitor-center",
@@ -106,11 +111,12 @@
       "address": "2734 Indian Route 2, Porcupine, SD 57772",
       "locality": "South Unit",
       "country": "United States",
-      "latitude": 43.5116,
-      "longitude": -102.4965,
+      "latitude": 43.51161,
+      "longitude": -102.496473,
       "wantToGo": true,
       "notes": "The South Unit's visitor center on the Pine Ridge Reservation, where rangers talk about the Badlands in Lakota history. Open seasonally, usually late May to late September. The South Unit is Oglala Sioux Tribe land the park manages under a 1976 agreement, and no road crosses it.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IFC9C79B5BA7B7046"
     },
     {
       "id": "guide:badlands/badlands-loop-road",
@@ -132,11 +138,12 @@
       "address": "SD-240, Interior, SD 57750",
       "locality": "North Unit",
       "country": "United States",
-      "latitude": 43.78594,
-      "longitude": -101.90142,
+      "latitude": 43.784771,
+      "longitude": -101.899852,
       "wantToGo": true,
       "notes": "The first stop from the Northeast Entrance, looking out along the eastern stretch of the Badlands Wall in red and gray bands. On clear days look southeast for Eagle Nest Butte.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA6EAE12BA000E96E"
     },
     {
       "id": "guide:badlands/panorama-point",
@@ -158,11 +165,12 @@
       "address": "SD-240, Wall, SD 57790",
       "locality": "North Unit",
       "country": "United States",
-      "latitude": 43.84335,
-      "longitude": -102.19456,
+      "latitude": 43.843345,
+      "longitude": -102.194567,
       "wantToGo": true,
       "notes": "The most colorful stop in the park: yellow, purple and red-striped mounds of older rock below the gray buttes. Badlands is an open-hike park, so you can walk out among the mounds.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID589B9506AE0B739"
     },
     {
       "id": "guide:badlands/pinnacles-overlook",
@@ -171,11 +179,12 @@
       "address": "SD-240, Wall, SD 57790",
       "locality": "North Unit",
       "country": "United States",
-      "latitude": 43.86945,
-      "longitude": -102.23331,
+      "latitude": 43.86925,
+      "longitude": -102.234606,
       "wantToGo": true,
       "notes": "The highest point in the North Unit, facing south over the Sage Creek Wilderness, with the Black Hills on the horizon on clear days. A favorite at sunset. Bighorn sheep gather on the slopes, with lambs in late spring.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I89369CD67ABB64A8"
     },
     {
       "id": "guide:badlands/sage-creek-rim-road",
@@ -197,11 +206,12 @@
       "address": "Sheep Mountain Table Rd, Scenic, SD 57780",
       "locality": "South Unit",
       "country": "United States",
-      "latitude": 43.68165,
-      "longitude": -102.56857,
+      "latitude": 43.692639,
+      "longitude": -102.579139,
       "wantToGo": true,
       "notes": "A high mesa on the edge of the South Unit, reached by a 5-mile dirt road off SD 27 south of Scenic. Four-wheel drive is recommended even when dry; never drive it during or after storms. Past the overlook, walk the last 2.5 miles of road.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC289FC4356EEAB03"
     },
     {
       "id": "guide:badlands/door-trail",
@@ -210,8 +220,8 @@
       "address": "Door and Window parking area, SD-240, Interior, SD 57750",
       "locality": "Cedar Pass",
       "country": "United States",
-      "latitude": 43.76356,
-      "longitude": -101.9267,
+      "latitude": 43.76424,
+      "longitude": -101.925939,
       "wantToGo": true,
       "notes": "A short accessible boardwalk through a break in the Badlands Wall to a wide view of the formations. Past the boardwalk, yellow posts mark a rougher route over bare rock. The Window Trail starts from the same lot.",
       "section": "Hike"
@@ -223,8 +233,8 @@
       "address": "Door and Window parking area, SD-240, Interior, SD 57750",
       "locality": "Cedar Pass",
       "country": "United States",
-      "latitude": 43.76124,
-      "longitude": -101.92789,
+      "latitude": 43.766422,
+      "longitude": -101.944982,
       "wantToGo": true,
       "notes": "The longest marked trail, about 5 miles each way between the Door and Window lot and the Fossil Exhibit Trail, mostly level past the buttes. Carry plenty of water, and shorten it by turning back or leaving a car at the far end.",
       "section": "Hike"
@@ -240,7 +250,8 @@
       "longitude": -101.93116,
       "wantToGo": true,
       "notes": "A loop of boardwalk, stairs and dirt path climbing about 200 feet through junipers along the Badlands Wall, under a mile round trip. A good birding walk near the visitor center; go early in summer heat.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IB8C7F509DCE0506E"
     },
     {
       "id": "guide:badlands/saddle-pass-trail",
@@ -249,8 +260,8 @@
       "address": "SD-240, Interior, SD 57750",
       "locality": "Cedar Pass",
       "country": "United States",
-      "latitude": 43.75825,
-      "longitude": -101.97431,
+      "latitude": 43.760002,
+      "longitude": -101.973152,
       "wantToGo": true,
       "notes": "A short, steep scramble up the Badlands Wall to where it meets the Castle and Medicine Root trails, with a view over the White River Valley. Dangerous during and after rain and in extreme heat.",
       "section": "Hike"
@@ -262,8 +273,8 @@
       "address": "SD-240, Interior, SD 57750",
       "locality": "North Unit",
       "country": "United States",
-      "latitude": 43.77225,
-      "longitude": -102.00321,
+      "latitude": 43.772058,
+      "longitude": -102.003667,
       "wantToGo": true,
       "notes": "A fully accessible boardwalk loop of about a third of a mile, with replica fossils of animals that once lived here. An easy first walk for kids; it is also the west end of the Castle Trail.",
       "section": "Hike"

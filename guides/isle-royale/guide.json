@@ -28,11 +28,12 @@
       "address": "Rock Harbor, Isle Royale National Park, MI",
       "locality": "Rock Harbor",
       "country": "United States",
-      "latitude": 48.14512,
-      "longitude": -88.48325,
+      "latitude": 48.145387,
+      "longitude": -88.483329,
       "wantToGo": true,
       "notes": "The park's only full-service lodge: rooms facing Lake Superior plus housekeeping cabins with kitchenettes on Tobin Harbor. Open about early June to mid-September. Booking opens 366 days ahead, and the ferry or seaplane is booked separately, so lock in both early.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I33893A15F180B63B"
     },
     {
       "id": "guide:isle-royale/rock-harbor-campground",
@@ -41,11 +42,12 @@
       "address": "Rock Harbor Trail, Isle Royale National Park, MI",
       "locality": "Rock Harbor",
       "country": "United States",
-      "latitude": 48.14544,
-      "longitude": -88.48932,
+      "latitude": 48.14577,
+      "longitude": -88.488767,
       "wantToGo": true,
       "notes": "Tent sites and shelters in Rock Harbor itself, first come, first served. From June 1 to September 21 you may stay only one night, so most backpackers use it for the first or last night of a trip. Parties of 6 or fewer get their permit on arrival.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I31ADD5A3943C30F2"
     },
     {
       "id": "guide:isle-royale/washington-creek-campground",
@@ -54,11 +56,12 @@
       "address": "Washington Creek, Windigo, Isle Royale National Park, MI",
       "locality": "Windigo",
       "country": "United States",
-      "latitude": 47.91622,
-      "longitude": -89.15457,
+      "latitude": 47.916217,
+      "longitude": -89.154574,
       "wantToGo": true,
       "notes": "The west-end campground along Washington Creek, a short walk from the Windigo dock, store and visitor center. Sites and shelters are first come, first served, with a three-night limit from June 1 to September 21. Fill bottles at Windigo: it and Rock Harbor have the island's only drinking water.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IDB8AC81A11A82237"
     },
     {
       "id": "guide:isle-royale/bella-vista-motel",
@@ -67,11 +70,12 @@
       "address": "180 6th St, Copper Harbor, MI 49918",
       "locality": "Copper Harbor",
       "country": "United States",
-      "latitude": 47.46976,
-      "longitude": -87.89254,
+      "latitude": 47.469791,
+      "longitude": -87.892752,
       "wantToGo": true,
       "notes": "A waterfront motel with lakeshore rooms and cottages, a short walk from the Isle Royale Queen IV dock. Sleep here the night before an early ferry. Guests can borrow canoes and kayaks for free.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I632E48C6096AB883"
     },
     {
       "id": "guide:isle-royale/lighthouse-restaurant",
@@ -93,11 +97,12 @@
       "address": "77 Brockway Ave, Copper Harbor, MI 49918",
       "locality": "Copper Harbor",
       "country": "United States",
-      "latitude": 47.46924,
-      "longitude": -87.88546,
+      "latitude": 47.469542,
+      "longitude": -87.885835,
       "wantToGo": true,
       "notes": "Copper Harbor's long-running dinner spot, right on the water, with Lake Superior fish, German-style dishes and a deep wine list. Big windows look out at freighters and kayakers. Seasonal: closed until spring 2027. Call after 2 pm to reserve a table.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IB7B1F6C3AA324117"
     },
     {
       "id": "guide:isle-royale/roys-pasties",
@@ -106,11 +111,12 @@
       "address": "305 W Lakeshore Dr, Houghton, MI 49931",
       "locality": "Houghton",
       "country": "United States",
-      "latitude": 47.12199,
-      "longitude": -88.57598,
+      "latitude": 47.121465,
+      "longitude": -88.577319,
       "wantToGo": true,
       "notes": "A family bakery on the Houghton waterfront making pasties from scratch, plus soups, sandwiches and pastries. Pick up a couple of pasties for the long Ranger III crossing.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I8BBC12B2DE6A8978"
     },
     {
       "id": "guide:isle-royale/houghton-visitor-center",
@@ -119,11 +125,12 @@
       "address": "800 E Lakeshore Dr, Houghton, MI 49931",
       "locality": "Houghton",
       "country": "United States",
-      "latitude": 47.12294,
-      "longitude": -88.56368,
+      "latitude": 47.122936,
+      "longitude": -88.563677,
       "wantToGo": true,
       "notes": "The park's mainland headquarters and the Ranger III dock, with a park film, a store, and help with ferry bookings and trip plans. Open weekdays (and summer Saturdays) from April 16 to October 31; closed in winter.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID2C0B3DF8921420"
     },
     {
       "id": "guide:isle-royale/rock-harbor-visitor-center",
@@ -132,11 +139,12 @@
       "address": "Rock Harbor, Isle Royale National Park, MI",
       "locality": "Rock Harbor",
       "country": "United States",
-      "latitude": 48.14594,
-      "longitude": -88.48626,
+      "latitude": 48.145938,
+      "longitude": -88.486188,
       "wantToGo": true,
       "notes": "Where the Ranger III, Queen IV and seaplane land on the east end. Get permits and trip advice here; it's staffed daily from early June to mid-September. Pay entrance fees online before you go, since the island takes cards only.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IDADE71C39A6D423C"
     },
     {
       "id": "guide:isle-royale/windigo-visitor-center",
@@ -145,11 +153,12 @@
       "address": "Windigo, Isle Royale National Park, MI",
       "locality": "Windigo",
       "country": "United States",
-      "latitude": 47.9118,
-      "longitude": -89.15714,
+      "latitude": 47.911805,
+      "longitude": -89.157143,
       "wantToGo": true,
       "notes": "The west-end arrival point for ferries from Grand Portage, Minnesota, with exhibits, a park store and permits. Grand Portage boats run on Central time but the park keeps Eastern, so check which clock your return trip uses.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I37A9BC50E8891967"
     },
     {
       "id": "guide:isle-royale/edisen-fishery",
@@ -171,11 +180,12 @@
       "address": "Rock Harbor Channel, Isle Royale National Park, MI",
       "locality": "Rock Harbor",
       "country": "United States",
-      "latitude": 48.08917,
-      "longitude": -88.57917,
+      "latitude": 48.089808,
+      "longitude": -88.579369,
       "wantToGo": true,
       "notes": "An 1855 brick tower, long dark, whose keeper's house is now a small maritime museum. The tower itself is closed while its rotting stairs are repaired. It's a quarter-mile walk from Edisen Fishery, so see both on the same boat trip.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC3C152C445B1839C"
     },
     {
       "id": "guide:isle-royale/stoll-trail",
@@ -184,8 +194,8 @@
       "address": "Rock Harbor Trail, Isle Royale National Park, MI",
       "locality": "Rock Harbor",
       "country": "United States",
-      "latitude": 48.1458,
-      "longitude": -88.481,
+      "latitude": 48.146068,
+      "longitude": -88.483105,
       "wantToGo": true,
       "notes": "A figure-eight from Rock Harbor Lodge: wooded on the Tobin Harbor side, rocky shoreline on the Rock Harbor side, ending on the bare rock of Scoville Point. Choose 1.9, 3.2 or 4.2 miles, which fits a day trip. The rock gets slick in rain.",
       "section": "Hike"
@@ -210,8 +220,8 @@
       "address": "Hidden Lake Dock, Tobin Harbor, Isle Royale National Park, MI",
       "locality": "Rock Harbor",
       "country": "United States",
-      "latitude": 48.1587,
-      "longitude": -88.47453,
+      "latitude": 48.163576,
+      "longitude": -88.48219,
       "wantToGo": true,
       "notes": "A 2-mile round trip from the Hidden Lake dock past a pond moose like to a high overlook across Lake Superior to Canada. Get there by paddling across Tobin Harbor or on the MV Sandy; strong hikers can walk 9.4 miles back to Rock Harbor.",
       "section": "Hike"
@@ -223,11 +233,12 @@
       "address": "Raspberry Island Dock, Isle Royale National Park, MI",
       "locality": "Rock Harbor",
       "country": "United States",
-      "latitude": 48.14222,
-      "longitude": -88.47361,
+      "latitude": 48.140332,
+      "longitude": -88.477289,
       "wantToGo": true,
       "notes": "A short loop of about a mile on the island across Rock Harbor channel, over planked paths through a bog with pitcher plants and sundews. Reach it on the MV Sandy tour, by rental canoe or by private boat. Boardwalks can be wet.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IFC51ADE60959DFDB"
     },
     {
       "id": "guide:isle-royale/windigo-nature-trail",
@@ -236,8 +247,8 @@
       "address": "Windigo, Isle Royale National Park, MI",
       "locality": "Windigo",
       "country": "United States",
-      "latitude": 47.9123,
-      "longitude": -89.1565,
+      "latitude": 47.908925,
+      "longitude": -89.155052,
       "wantToGo": true,
       "notes": "An easy loop of about 1.2 miles starting uphill from the Windigo Visitor Center, through cedar lowlands and maple and birch woods. Pick up the trail guide inside first. It fits easily into the four-hour day trip from Grand Portage.",
       "section": "Hike"
@@ -249,11 +260,12 @@
       "address": "Feldtmann Lake Trail, Windigo, Isle Royale National Park, MI",
       "locality": "Windigo",
       "country": "United States",
-      "latitude": 47.9105,
-      "longitude": -89.158,
+      "latitude": 47.914074,
+      "longitude": -89.156471,
       "wantToGo": true,
       "notes": "Follow the Feldtmann Lake Trail along Washington Harbor, then climb to a rocky spur over Grace Creek, Grace Harbor and the lake: 3.6 miles round trip. The trailhead is southwest of the Windigo marina. Allow at least two hours.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I6C7A495539AF3CB8"
     }
   ]
 }
