@@ -1,0 +1,634 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "crater-lake",
+    "status": "draft",
+    "kind": "park",
+    "name": "Crater Lake from Rim Village to Mount Scott",
+    "description": "Oregon's deep blue caldera lake: a night at the lodge on the rim, the 33-mile Rim Drive in summer, short climbs to Watchman Peak and Garfield Peak, snowshoes in winter, and huckleberry pie at Union Creek on the drive in. Cleetwood Cove Trail and the boat tours are closed for rebuilding through 2028.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Oregon",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "lassen-volcanic",
+      "redwood",
+      "mount-rainier",
+      "olympic"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "hha",
+        "name": "Historic Hotels of America",
+        "url": "https://www.historichotels.org"
+      },
+      {
+        "id": "travel-oregon",
+        "name": "Travel Oregon (Oregon state tourism)",
+        "url": "https://traveloregon.com"
+      },
+      {
+        "id": "discover-klamath",
+        "name": "Discover Klamath (Klamath County tourism)",
+        "url": "https://www.discoverklamath.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/crla/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "travel-southern-oregon",
+        "name": "Travel Southern Oregon (regional tourism)",
+        "url": "https://www.southernoregon.org"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "crater-lake-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14093,
+          42.90983
+        ]
+      },
+      "properties": {
+        "name": "Crater Lake Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The 1915 lodge right on the caldera rim, rebuilt in the 1990s around its stone and timber character, with 71 rooms. It usually opens mid-May and closes in early October. In-park rooms are often gone months ahead, so book as soon as you know your dates.",
+        "address": "570 Rim Village Dr, Crater Lake, OR 97604",
+        "locality": "Rim Village",
+        "sources": [
+          "concessioner",
+          "fodors",
+          "hha",
+          "travel-oregon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cabins-at-mazama-village",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1665,
+          42.86539
+        ]
+      },
+      "properties": {
+        "name": "The Cabins at Mazama Village",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Simple cabins in the pines seven miles south of Rim Village, with two queen beds and a private bath; no phone, TV or air conditioning. Usually open late May through September (May 8 to October 4 in 2026). Check in at the Mazama Village Store next door.",
+        "address": "Mazama Village, Crater Lake, OR 97604",
+        "locality": "Mazama Village",
+        "match": {
+          "query": "The Cabins at Mazama Village"
+        },
+        "sources": [
+          "concessioner",
+          "fodors",
+          "discover-klamath"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mazama-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.16242,
+          42.86677
+        ]
+      },
+      "properties": {
+        "name": "Mazama Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's big summer campground, with 214 sites, showers and some hookups. Early in the season it is first come, first served; from July it is booked through Recreation.gov. The camper store next door sells groceries, firewood and gas.",
+        "address": "Mazama Village, Crater Lake, OR 97604",
+        "locality": "Mazama Village",
+        "sources": [
+          "nps",
+          "concessioner"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jos-motel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.99584,
+          42.70414
+        ]
+      },
+      "properties": {
+        "name": "Jo's Motel & Campground",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A restored mid-century motor court on the Wood River in Fort Klamath, open all year, with rooms, suites and a few campsites, plus an organic grocery and espresso bar. Adults only: no kids, groups or pets.",
+        "address": "52851 Highway 62, Fort Klamath, OR 97626",
+        "locality": "Fort Klamath",
+        "sources": [
+          "official",
+          "travel-oregon",
+          "travel-southern-oregon",
+          "discover-klamath"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aspen-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.9913,
+          42.70088
+        ]
+      },
+      "properties": {
+        "name": "Aspen Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Cozy cabins and rooms by the Wood River in Fort Klamath, about seven miles south of the park. Dogs are welcome here, unlike at Jo's down the road, so it is the pick if you travel with one.",
+        "address": "52250 Highway 62, Fort Klamath, OR 97626",
+        "locality": "Fort Klamath",
+        "sources": [
+          "travel-oregon",
+          "travel-southern-oregon",
+          "discover-klamath"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crater-lake-lodge-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14093,
+          42.90983
+        ]
+      },
+      "properties": {
+        "name": "Crater Lake Lodge Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The lodge's dining room, open to anyone in the park for breakfast, lunch and dinner while the lodge is open. Book dinner up to a week ahead; between meals, drinks and small plates are served in the Great Hall and on the terrace.",
+        "address": "570 Rim Village Dr, Crater Lake, OR 97604",
+        "locality": "Rim Village",
+        "match": {
+          "query": "Crater Lake Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "fodors",
+          "hha",
+          "travel-oregon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rim-village-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14676,
+          42.91109
+        ]
+      },
+      "properties": {
+        "name": "Rim Village Café & Gifts",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "Grab-and-go sandwiches, salads and snacks next to the lodge, and the one place to eat in the park all year. In winter the upstairs seating looks out over the snowy rim. It closes when snow shuts the road up to Rim Village.",
+        "address": "Rim Village Dr, Crater Lake, OR 97604",
+        "locality": "Rim Village",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "annie-creek-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.168,
+          42.86747
+        ]
+      },
+      "properties": {
+        "name": "Annie Creek Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A casual, family-friendly spot in Mazama Village for sandwiches, soups and pizza, with local beer and wine. Summer only; the ice cream shop is next to the camper store.",
+        "address": "Mazama Village, Crater Lake, OR 97604",
+        "locality": "Mazama Village",
+        "sources": [
+          "concessioner",
+          "fodors",
+          "travel-oregon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beckies-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.446,
+          42.9069
+        ]
+      },
+      "properties": {
+        "name": "Beckie's Cafe",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A historic roadside cafe at Union Creek on the west approach, cooking home-style food since the 1920s and best known for its pies, baked daily. Open 9 am to 5 pm. It's cash-free, so bring a card.",
+        "address": "56484 Highway 62, Prospect, OR 97536",
+        "locality": "Union Creek",
+        "sources": [
+          "fodors",
+          "travel-oregon",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "steel-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1343,
+          42.89687
+        ]
+      },
+      "properties": {
+        "name": "Steel Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main visitor center at headquarters, reopened after a long renovation and open all year (closed December 25). Ask here about road status. Backpacking permits are self-serve at the ranger station around the clock.",
+        "address": "Munson Valley Rd, Crater Lake, OR 97604",
+        "locality": "Park Headquarters",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rim-village",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14351,
+          42.91119
+        ]
+      },
+      "properties": {
+        "name": "Rim Village",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The first look at the lake for most visitors: a stone-walled promenade along the rim past the 1921 Kiser Studio, the Sinnott Memorial Overlook and the lodge. The road up from headquarters is plowed all winter but closes in storms; check the webcam first.",
+        "address": "Rim Village Dr, Crater Lake, OR 97604",
+        "locality": "Rim Village",
+        "match": {
+          "skip": "A historic district, not a single place; pinned at Kiser Studio"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rim-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14917,
+          42.9125
+        ]
+      },
+      "properties": {
+        "name": "Rim Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The 33-mile loop around the caldera, with about 30 overlooks. Allow at least two hours. Snow closes it to cars by November 1 and it reopens in stages, often not fully until July. In winter it becomes a ski and snowshoe route.",
+        "address": "Rim Dr, Crater Lake, OR 97604",
+        "locality": "Rim Drive",
+        "match": {
+          "skip": "A road loop, not a single place; pinned near Rim Village"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "phantom-ship-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.07134,
+          42.91412
+        ]
+      },
+      "properties": {
+        "name": "Phantom Ship Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "One of the best views of Phantom Ship, a jagged island 170 feet tall, the remnant of an early volcanic cone swallowed as Mount Mazama grew. East Rim Drive is the last section to open, so this one is usually reachable only from July into October.",
+        "address": "East Rim Dr, Crater Lake, OR 97604",
+        "locality": "East Rim Drive",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cloudcap-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.04858,
+          42.93476
+        ]
+      },
+      "properties": {
+        "name": "Cloudcap Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The highest paved overlook in the park, at the end of a short spur off East Rim Drive near the Mount Scott trailhead. It opens and closes with East Rim Drive.",
+        "address": "Cloudcap Rd, Crater Lake, OR 97604",
+        "locality": "East Rim Drive",
+        "match": {
+          "query": "Cloudcap Overlook"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "watchman-peak",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.17015,
+          42.9449
+        ]
+      },
+      "properties": {
+        "name": "Watchman Peak",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.6-mile round trip climbing 420 feet to a fire lookout with views all the way around the lake and beyond. Very crowded at sunset, so come early for a parking spot at Watchman Overlook.",
+        "address": "Watchman Overlook, West Rim Dr, Crater Lake, OR 97604",
+        "locality": "West Rim Drive",
+        "match": {
+          "query": "Watchman Peak Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "garfield-peak",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14031,
+          42.90965
+        ]
+      },
+      "properties": {
+        "name": "Garfield Peak",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From behind Crater Lake Lodge, switchbacks climb about 1,000 feet in 1.8 miles to a summit over the lake. It starts in Rim Village, so no Rim Drive needed.",
+        "address": "Rim Village Dr, Crater Lake, OR 97604",
+        "locality": "Rim Village",
+        "match": {
+          "query": "Garfield Peak Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-scott",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.02992,
+          42.92909
+        ]
+      },
+      "properties": {
+        "name": "Mount Scott",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's highest peak at 8,929 feet, and the only place in the park where you can see the whole lake at once. A 4.4-mile round trip with 1,250 feet of climbing, on East Rim Drive, so plan it for mid-summer.",
+        "address": "East Rim Dr, Crater Lake, OR 97604",
+        "locality": "East Rim Drive",
+        "match": {
+          "query": "Mount Scott Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "discovery-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.16269,
+          42.92063
+        ]
+      },
+      "properties": {
+        "name": "Discovery Point Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2-mile round trip along the west rim from Rim Village through old, wind-shaped trees. Walk out from the village, or park at Discovery Point and walk back.",
+        "address": "West Rim Dr, Crater Lake, OR 97604",
+        "locality": "West Rim Drive",
+        "match": {
+          "query": "Discovery Point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "plaikni-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.06074,
+          42.90186
+        ]
+      },
+      "properties": {
+        "name": "Plaikni Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 2-mile walk through forest to a snowmelt waterfall with summer wildflowers; most of it suits all-terrain wheelchairs. Parking is small. Pinnacles Road has been closed to cars for construction, so check conditions before you go.",
+        "address": "Pinnacles Rd, Crater Lake, OR 97604",
+        "locality": "East Rim Drive",
+        "match": {
+          "query": "Plaikni Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pinnacles",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.007,
+          42.84993
+        ]
+      },
+      "properties": {
+        "name": "The Pinnacles",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A level 0.8-mile walk above a canyon of volcanic spires, hardened where hot gases escaped through ash. At the end of Pinnacles Road, which has been open only to hikers and cyclists during construction.",
+        "address": "Pinnacles Rd, Crater Lake, OR 97604",
+        "locality": "East Rim Drive",
+        "match": {
+          "query": "Pinnacles Overlook"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "castle-crest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.13344,
+          42.89617
+        ]
+      },
+      "properties": {
+        "name": "Castle Crest Wildflower Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A half-mile loop around a spring-fed meadow near headquarters, home to over 200 kinds of wildflowers in summer. Grab the self-guiding brochure at the trailhead.",
+        "address": "East Rim Dr, Crater Lake, OR 97604",
+        "locality": "Park Headquarters",
+        "match": {
+          "query": "Castle Crest Wildflower Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "godfrey-glen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.14561,
+          42.86677
+        ]
+      },
+      "properties": {
+        "name": "Godfrey Glen",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 1.1-mile loop through old-growth forest to views over a canyon of ash spires, between Mazama Village and headquarters. Resurfaced for all-terrain wheelchairs, and leashed pets are welcome.",
+        "address": "Munson Valley Rd, Crater Lake, OR 97604",
+        "locality": "Munson Valley",
+        "match": {
+          "query": "Godfrey Glen Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

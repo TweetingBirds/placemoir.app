@@ -1,0 +1,505 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "great-basin",
+    "status": "draft",
+    "kind": "park",
+    "name": "Great Basin from Lehman Caves to the Bristlecones",
+    "description": "Two quiet days in Nevada's remote high country: a ranger tour of Lehman Caves, the drive up to 10,000 feet, a walk among bristlecone pines thousands of years old, and a night under some of the darkest skies in the country, with a burger in tiny Baker.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Nevada",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "zion",
+      "bryce-canyon"
+    ],
+    "sources": [
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "travel-nevada",
+        "name": "Travel Nevada (Nevada Division of Tourism)",
+        "url": "https://travelnevada.com"
+      },
+      {
+        "id": "gb-tourism",
+        "name": "Great Basin Business & Tourism Council",
+        "url": "https://www.greatbasinpark.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/grba/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "stargazer-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.12301,
+          39.01363
+        ]
+      },
+      "properties": {
+        "name": "Stargazer Inn & Bristlecone General Store",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A small motel in Baker, about 5 miles from the park, with its own general store for coffee, groceries, maps and outdoor gear. Both close for December and reopen January 1, so winter visitors should book elsewhere for that month.",
+        "address": "115 S Baker Ave, Baker, NV 89311",
+        "locality": "Baker",
+        "sources": [
+          "fodors",
+          "travel-nevada",
+          "gb-tourism",
+          "official",
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "border-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.049,
+          39.0566
+        ]
+      },
+      "properties": {
+        "name": "Border Inn Casino",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A year-round motel, diner, bar and gas station right on the Nevada-Utah line on Highway 6/50, about 13 miles from the park. Simple rooms, with an RV park out back. Top up the tank here or at Baker's 24-hour pumps; fuel is scarce in every direction.",
+        "address": "3777 E US Hwy 50, Baker, NV 89311",
+        "locality": "Baker",
+        "ids": {
+          "wikidata": "Q4944575"
+        },
+        "sources": [
+          "fodors",
+          "travel-nevada",
+          "gb-tourism",
+          "official",
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lower-lehman-creek-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.23963,
+          39.01655
+        ]
+      },
+      "properties": {
+        "name": "Lower Lehman Creek Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The one park campground open all year, by the creek near the bottom of the Scenic Drive, with a few pull-through sites for RVs. Book on Recreation.gov. There is no drinking water, so fill up at the Lehman Caves Visitor Center.",
+        "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Lehman Caves",
+        "ids": {
+          "wikidata": "Q63607697"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wheeler-peak-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.30272,
+          39.01068
+        ]
+      },
+      "properties": {
+        "name": "Wheeler Peak Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The highest campground, at the end of the Scenic Drive and a short walk from the Bristlecone Trailhead. Reserve on Recreation.gov and bring all your water. Snow can close it as early as September; fall campers should watch the forecast and have a backup.",
+        "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Wheeler Peak",
+        "ids": {
+          "wikidata": "Q63607704"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-basin-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.21976,
+          39.00547
+        ]
+      },
+      "properties": {
+        "name": "Great Basin Cafe and Gift Shop",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "The only restaurant inside the park, at the Lehman Caves Visitor Center, open for the summer season, April through October. In winter there is no food in the park and Baker's options are thin, so bring lunch. The park is choosing a new operator; call (775) 234-7200 for hours.",
+        "address": "5500 NV-488, Baker, NV 89311",
+        "locality": "Lehman Caves",
+        "sources": [
+          "nps",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "487-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.123,
+          39.0151
+        ]
+      },
+      "properties": {
+        "name": "487 Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A build-your-own burger spot at the Whispering Elms in Baker, with more than 30 toppings and breakfast served all day. It opens spring through fall on a short schedule that changes, so check its hours before you count on dinner.",
+        "address": "120 Baker Ave, Baker, NV 89311",
+        "locality": "Baker",
+        "sources": [
+          "travel-nevada",
+          "gb-tourism",
+          "official",
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lehman-caves",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.2199,
+          39.00569
+        ]
+      },
+      "properties": {
+        "name": "Lehman Caves",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Nevada's longest cave, seen only on ranger tours of up to 20 people that often sell out; book on Recreation.gov up to 30 days ahead. Check in 15 minutes early, leave bags in the car and bring a jacket, as it stays about 52°F. Card payments only.",
+        "address": "5500 NV-488, Baker, NV 89311",
+        "locality": "Lehman Caves",
+        "ids": {
+          "wikidata": "Q25416611"
+        },
+        "match": {
+          "query": "Lehman Caves Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-basin-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.12657,
+          39.01521
+        ]
+      },
+      "properties": {
+        "name": "Great Basin Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The first stop, just north of Baker on Highway 487, with exhibits on the region's life zones and a piece of Prometheus, the ancient bristlecone cut down in 1964. Ask the rangers about roads and snow before you drive up.",
+        "address": "NV-487, Baker, NV 89311",
+        "locality": "Baker",
+        "ids": {
+          "wikidata": "Q64031747"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wheeler-peak-scenic-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.24862,
+          39.01306
+        ]
+      },
+      "properties": {
+        "name": "Wheeler Peak Scenic Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Twelve paved, winding miles climb from sagebrush to aspen at over 10,000 feet. Winter closes it at Upper Lehman Creek Campground; it usually opens fully by Memorial Day. Vehicles over 24 feet must stop at mile 3. No passing, 35 mph.",
+        "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Wheeler Peak",
+        "match": {
+          "skip": "A road, not a single place; pinned at the winter gate at Upper Lehman Creek Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mather-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.27475,
+          39.02036
+        ]
+      },
+      "properties": {
+        "name": "Mather Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A big pullout on the Scenic Drive facing the Wheeler Cirque, with vault toilets and plenty of parking. The park lists it among its best stargazing spots. It sits past the winter gate, so come between about Memorial Day and late October.",
+        "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Wheeler Peak",
+        "ids": {
+          "wikidata": "Q71727478"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wheeler-peak-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.28649,
+          39.02663
+        ]
+      },
+      "properties": {
+        "name": "Wheeler Peak Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A small roadside pullout with viewing scopes and the park's best look at 13,063-foot Wheeler Peak, the second-highest point in Nevada. Stop on the way up while the light is on the mountain's face.",
+        "address": "Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Wheeler Peak",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "astronomy-amphitheater",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.21818,
+          39.00865
+        ]
+      },
+      "properties": {
+        "name": "Astronomy Amphitheater",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Home of the ranger night-sky programs in this Gold Tier dark sky park: a talk, then telescopes, Thursday to Sunday from about Memorial Day to Labor Day. Free, no reservation; once the lots fill, people are turned away. Red lights only.",
+        "address": "5500 NV-488, Baker, NV 89311",
+        "locality": "Lehman Caves",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bristlecone-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.30718,
+          39.01036
+        ]
+      },
+      "properties": {
+        "name": "Bristlecone Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.8-mile round trip with about 600 feet of climbing to a signed interpretive loop among bristlecone pines thousands of years old. The trail starts near 10,000 feet; go slow, and turn back if a storm builds.",
+        "address": "Bristlecone Trailhead, Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Wheeler Peak",
+        "match": {
+          "query": "Bristlecone Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alpine-lakes-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.30718,
+          39.01036
+        ]
+      },
+      "properties": {
+        "name": "Alpine Lakes Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2.7-mile loop past Teresa and Stella lakes under Wheeler Peak, with summer wildflowers. Join it to the Bristlecone Trail for 4.1 miles. The lot fills on busy weekends, and parking along the road is not allowed.",
+        "address": "Bristlecone Trailhead, Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Wheeler Peak",
+        "match": {
+          "query": "Bristlecone Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wheeler-peak-summit-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.30328,
+          39.01715
+        ]
+      },
+      "properties": {
+        "name": "Wheeler Peak Summit Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The hardest day hike in the park: 8.6 miles round trip and 3,100 feet of climbing to the 13,063-foot top. Past the saddle you are above treeline and exposed to lightning, so start at dawn and plan to be down by early afternoon.",
+        "address": "Summit Trailhead, Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Wheeler Peak",
+        "match": {
+          "query": "Summit Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lehman-creek-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.24862,
+          39.01306
+        ]
+      },
+      "properties": {
+        "name": "Lehman Creek Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 6.4-mile round trip with about 2,000 feet of climbing, from Upper Lehman Creek Campground up to Wheeler Peak Campground. In winter it is the way up to the high country, and the Lehman Caves Visitor Center lends snowshoes for free.",
+        "address": "Upper Lehman Creek Campground, Wheeler Peak Scenic Dr, Baker, NV 89311",
+        "locality": "Lehman Caves",
+        "match": {
+          "query": "Lehman Creek Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lexington-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.20821,
+          38.84396
+        ]
+      },
+      "properties": {
+        "name": "Lexington Arch",
+        "category": "landmark",
+        "section": "hike",
+        "notes": "A limestone arch nearly 200 feet tall in the park's far south, 5.6 miles round trip through old burn with little shade. The BLM dirt road off Utah 21 is badly washed out; take high-clearance 4WD and expect to park about a mile short of the trailhead. Leashed dogs are allowed here.",
+        "address": "Lexington Arch Rd, Garrison, UT 84728",
+        "locality": "Lexington Canyon",
+        "ids": {
+          "wikidata": "Q73263095"
+        },
+        "match": {
+          "query": "Lexington Arch"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
