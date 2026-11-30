@@ -28,11 +28,12 @@
       "address": "155 Blackwoods Dr, Otter Creek, ME 04660",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.30894,
-      "longitude": -68.20989,
+      "latitude": 44.310185,
+      "longitude": -68.203965,
       "wantToGo": true,
       "notes": "The park's big campground on the east side of the island, close to the Park Loop Road. Open early May to mid-October; every site is booked on Recreation.gov, 90 percent released six months ahead and the rest 14 days out.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I59F5E954371C3FF7"
     },
     {
       "id": "guide:acadia/seawall-campground",
@@ -41,11 +42,12 @@
       "address": "664 Seawall Rd, Southwest Harbor, ME 04679",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.24156,
-      "longitude": -68.30514,
+      "latitude": 44.240607,
+      "longitude": -68.304153,
       "wantToGo": true,
       "notes": "A quieter campground on the island's west side, just up the road from the shore walks at Wonderland and Ship Harbor. Open late May to Columbus Day; book on Recreation.gov, as the campground office takes no in-person bookings.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I64A4D8181533B6E5"
     },
     {
       "id": "guide:acadia/schoodic-woods-campground",
@@ -54,11 +56,12 @@
       "address": "54 Fairview Dr, Winter Harbor, ME 04693",
       "locality": "Schoodic Peninsula",
       "country": "United States",
-      "latitude": 44.3803,
-      "longitude": -68.0664,
+      "latitude": 44.380268,
+      "longitude": -68.066359,
       "wantToGo": true,
       "notes": "The only campground in the mainland part of the park, about three miles from Winter Harbor on the Schoodic Peninsula. Open late May to Columbus Day, reservations online only.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I914BA31CC35ABC90"
     },
     {
       "id": "guide:acadia/bar-harbor-inn",
@@ -67,11 +70,12 @@
       "address": "1 Newport Dr, Bar Harbor, ME 04609",
       "locality": "Bar Harbor",
       "country": "United States",
-      "latitude": 44.39063,
-      "longitude": -68.20369,
+      "latitude": 44.390441,
+      "longitude": -68.202428,
       "wantToGo": true,
       "notes": "A big hotel on the harbor at the edge of downtown Bar Harbor, so restaurants and the seasonal, fare-free Island Explorer bus into the park are an easy walk. Summer and fall weekends book up early.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I2E49AE7578D06BF3"
     },
     {
       "id": "guide:acadia/west-street-hotel",
@@ -80,11 +84,12 @@
       "address": "50 West St, Bar Harbor, ME 04609",
       "locality": "Bar Harbor",
       "country": "United States",
-      "latitude": 44.39095,
-      "longitude": -68.20612,
+      "latitude": 44.390809,
+      "longitude": -68.205882,
       "wantToGo": true,
       "notes": "A newer harborfront hotel in downtown Bar Harbor with an adults-only rooftop infinity pool. Families get the pools and tennis courts at the Bar Harbor Club instead; many rooms have balconies over the water.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3FAD6F6D48F4995B"
     },
     {
       "id": "guide:acadia/claremont-hotel",
@@ -93,11 +98,12 @@
       "address": "22 Claremont Rd, Southwest Harbor, ME 04679",
       "locality": "Southwest Harbor",
       "country": "United States",
-      "latitude": 44.27877,
-      "longitude": -68.31303,
+      "latitude": 44.278577,
+      "longitude": -68.313133,
       "wantToGo": true,
       "notes": "A historic hotel on the quiet side of the island, looking across Somes Sound. There's a heated pool, croquet, a spa and a fish camp on its dock over the sound, so it works as a base away from the Bar Harbor crowds.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I13645BB612214DCB"
     },
     {
       "id": "guide:acadia/asticou-hotel",
@@ -106,11 +112,12 @@
       "address": "15 Peabody Dr, Northeast Harbor, ME 04662",
       "locality": "Northeast Harbor",
       "country": "United States",
-      "latitude": 44.30288,
-      "longitude": -68.28099,
+      "latitude": 44.303497,
+      "longitude": -68.281896,
       "wantToGo": true,
       "notes": "A historic seasonal inn in Northeast Harbor with harbor views, rooms in the main house, cottages near the water and 25 acres of gardens and spruce. Dahlia's, its restaurant, has a terrace.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I4FEF5C5BE3B032BC"
     },
     {
       "id": "guide:acadia/jordan-pond-house",
@@ -119,11 +126,12 @@
       "address": "2928 Jordan Pond Rd, Mount Desert, ME 04675",
       "locality": "Jordan Pond",
       "country": "United States",
-      "latitude": 44.3205,
-      "longitude": -68.2536,
+      "latitude": 44.320535,
+      "longitude": -68.253573,
       "wantToGo": true,
       "notes": "The park's one restaurant, serving tea and popovers on the lawn above Jordan Pond as it has since the 1890s. Open mid-May to late October; tables fill on summer afternoons, so come early or walk the pond first.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I7F12AC716C8E6FB5"
     },
     {
       "id": "guide:acadia/havana",
@@ -132,11 +140,12 @@
       "address": "318 Main St, Bar Harbor, ME 04609",
       "locality": "Bar Harbor",
       "country": "United States",
-      "latitude": 44.38409,
-      "longitude": -68.20326,
+      "latitude": 44.384097,
+      "longitude": -68.20312,
       "wantToGo": true,
       "notes": "Bar Harbor's dressed-up dinner, American cooking with a Latin accent and a long wine list. In summer its outdoor tapas bar and grill, the Parrilla, at the same address, is the pick if you're still in hiking clothes.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IE083C2B5324A1A5A"
     },
     {
       "id": "guide:acadia/cafe-this-way",
@@ -145,11 +154,12 @@
       "address": "14 1/2 Mt Desert St, Bar Harbor, ME 04609",
       "locality": "Bar Harbor",
       "country": "United States",
-      "latitude": 44.3868,
-      "longitude": -68.2054,
+      "latitude": 44.386837,
+      "longitude": -68.205353,
       "wantToGo": true,
       "notes": "An eclectic, casual breakfast spot on a side street in downtown Bar Harbor, serving from 6:30 am to 1 pm with seats inside and out. Go early, before the park traffic starts, and check hours before a trip outside summer.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I249D95A8F6226D4"
     },
     {
       "id": "guide:acadia/atlantic-brewing-midtown",
@@ -158,11 +168,12 @@
       "address": "52 Cottage St, Bar Harbor, ME 04609",
       "locality": "Bar Harbor",
       "country": "United States",
-      "latitude": 44.38939,
-      "longitude": -68.20699,
+      "latitude": 44.389258,
+      "longitude": -68.206979,
       "wantToGo": true,
       "notes": "The downtown taproom of Atlantic Brewing, a good post-hike stop. It keeps shorter, weekend-only hours off-season, and the brewery's Town Hill tasting room and barbecue close for the winter.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IAC6EFDCE00555B0E"
     },
     {
       "id": "guide:acadia/beals-lobster-pier",
@@ -171,11 +182,12 @@
       "address": "182 Clark Point Rd, Southwest Harbor, ME 04679",
       "locality": "Southwest Harbor",
       "country": "United States",
-      "latitude": 44.27552,
-      "longitude": -68.31262,
+      "latitude": 44.275292,
+      "longitude": -68.313037,
       "wantToGo": true,
       "notes": "Lobster on the pier in Southwest Harbor, looking out over the boats. The restaurant closes from October to May, but the pier sells and ships lobster year-round.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I98E2F862A837BF18"
     },
     {
       "id": "guide:acadia/abels-lobster",
@@ -184,11 +196,12 @@
       "address": "13 Abels Ln, Mount Desert, ME 04660",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.35747,
-      "longitude": -68.30484,
+      "latitude": 44.357319,
+      "longitude": -68.306251,
       "wantToGo": true,
       "notes": "A lobster pound inside a historic boatyard on Somes Sound, an easy dinner stop between the east side of the park and the quiet side. It takes no reservations and there's often a wait; it's seasonal, so check hours.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IC630730614E5FF27"
     },
     {
       "id": "guide:acadia/trenton-bridge-lobster-pound",
@@ -197,11 +210,12 @@
       "address": "1237 Bar Harbor Rd, Trenton, ME 04605",
       "locality": "Trenton",
       "country": "United States",
-      "latitude": 44.43017,
-      "longitude": -68.36766,
+      "latitude": 44.432328,
+      "longitude": -68.368837,
       "wantToGo": true,
       "notes": "A roadside pound on Route 3 just before the bridge onto Mount Desert Island, the easy first or last lobster of the trip. It's seasonal; check hours before you plan a meal around it.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I324B78711176838D"
     },
     {
       "id": "guide:acadia/hulls-cove-visitor-center",
@@ -210,11 +224,12 @@
       "address": "ME-3, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.40849,
-      "longitude": -68.24603,
+      "latitude": 44.408928,
+      "longitude": -68.247315,
       "wantToGo": true,
       "notes": "The main visitor center and Island Explorer hub, open May through October, at the start of the Park Loop Road. Buy a pass and get trail news here; it's 52 steps up from the lot, with an accessible entrance behind.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB153D4FA4BFEC783"
     },
     {
       "id": "guide:acadia/park-loop-road",
@@ -236,11 +251,12 @@
       "address": "Cadillac Summit Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.35256,
-      "longitude": -68.22529,
+      "latitude": 44.35126,
+      "longitude": -68.22649,
       "wantToGo": true,
       "notes": "The park's highest summit, with short paved walks and views over Frenchman Bay. Driving up needs a $6 vehicle reservation from late May to late October, sold only on Recreation.gov; no vehicles over 21 feet. Closed to cars Dec 1 to Apr 14.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IFDA104696380A92B"
     },
     {
       "id": "guide:acadia/sieur-de-monts",
@@ -249,11 +265,12 @@
       "address": "Sieur de Monts, Park Loop Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.36209,
-      "longitude": -68.20789,
+      "latitude": 44.362095,
+      "longitude": -68.207892,
       "wantToGo": true,
       "notes": "A nature center and the Wild Gardens of Acadia, with over 400 native plants grouped by habitat. The nature center opens in summer and early fall, and trails up Dorr Mountain start nearby.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IAB84E87A2E7ED69E"
     },
     {
       "id": "guide:acadia/sand-beach",
@@ -262,11 +279,12 @@
       "address": "Park Loop Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.32997,
-      "longitude": -68.18408,
+      "latitude": 44.33015,
+      "longitude": -68.184282,
       "wantToGo": true,
       "notes": "A pocket of sand between granite headlands and the start of the Ocean Path, Beehive and Great Head. The water stays cold even in August. Reach the beach by a 37-step stairway from the lot.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA37C9C80D44F4780"
     },
     {
       "id": "guide:acadia/thunder-hole",
@@ -275,11 +293,12 @@
       "address": "Park Loop Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.321,
-      "longitude": -68.18905,
+      "latitude": 44.32139,
+      "longitude": -68.18953,
       "wantToGo": true,
       "notes": "A narrow inlet in the cliffs where incoming waves trap air and boom. It's loudest on a rising tide or after a storm; stay on the railed walkways, the lower deck is often wet and slick.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA2925861E61335D"
     },
     {
       "id": "guide:acadia/bass-harbor-head-light",
@@ -288,11 +307,12 @@
       "address": "116 Lighthouse Rd, Southwest Harbor, ME 04679",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.222,
-      "longitude": -68.3373,
+      "latitude": 44.221986,
+      "longitude": -68.337288,
       "wantToGo": true,
       "notes": "The lighthouse at the island's southwest corner. The tower isn't open, but a short path and stairs lead to a cliff viewpoint. The lot holds only 27 cars and roadside parking is banned, so avoid sunset.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I99D0F7D992764A8A"
     },
     {
       "id": "guide:acadia/schoodic-loop-road",
@@ -314,11 +334,12 @@
       "address": "Arey Cove Rd, Winter Harbor, ME 04693",
       "locality": "Schoodic Peninsula",
       "country": "United States",
-      "latitude": 44.33287,
-      "longitude": -68.0604,
+      "latitude": 44.333426,
+      "longitude": -68.060861,
       "wantToGo": true,
       "notes": "Broad granite ledges at the tip of the peninsula where big waves crash, with views back to Mount Desert Island. Watch your footing, especially when it's wet or the surf is up; the Island Explorer bus stops here in summer.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I7388153BB0B37A78"
     },
     {
       "id": "guide:acadia/beehive-loop",
@@ -327,11 +348,12 @@
       "address": "Sand Beach, Park Loop Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.33,
-      "longitude": -68.184,
+      "latitude": 44.331538,
+      "longitude": -68.185283,
       "wantToGo": true,
       "notes": "A short, steep climb up iron rungs and granite stairs on an exposed cliff above Sand Beach, with views over the beach and the Gulf of Maine. Skip it in the wet or if heights bother you.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE4705EAF0C39FA5B"
     },
     {
       "id": "guide:acadia/precipice-trail",
@@ -340,11 +362,12 @@
       "address": "Precipice Trailhead, Park Loop Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.34951,
-      "longitude": -68.18799,
+      "latitude": 44.349562,
+      "longitude": -68.188513,
       "wantToGo": true,
       "notes": "A thousand feet of ladders and rungs up the cliff of Champlain Mountain in under a mile. It closes each spring into summer while peregrine falcons nest; check current conditions, and never come down this way.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I89898D6EBA83D37C"
     },
     {
       "id": "guide:acadia/ocean-path",
@@ -353,11 +376,12 @@
       "address": "Sand Beach, Park Loop Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.3107,
-      "longitude": -68.1898,
+      "latitude": 44.310742,
+      "longitude": -68.189786,
       "wantToGo": true,
       "notes": "A gentle walk along the cliffs from Sand Beach past Thunder Hole to Otter Point, 2.2 miles one way. The paved stretch to Thunder Hole is accessible; time it for two hours before high tide to hear the boom.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE08BEF2DC80DD648"
     },
     {
       "id": "guide:acadia/gorham-mountain",
@@ -366,11 +390,12 @@
       "address": "Gorham Mountain Parking, Park Loop Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.31925,
-      "longitude": -68.1926,
+      "latitude": 44.3166,
+      "longitude": -68.1917,
       "wantToGo": true,
       "notes": "A 3.5-mile loop over open granite with views of the rocky coast and Cadillac. Taking the Cadillac Cliffs section adds rungs and ladders but no distance.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "ID87A9E46FD8FAD1F"
     },
     {
       "id": "guide:acadia/jordan-pond-path",
@@ -379,8 +404,8 @@
       "address": "Jordan Pond, Park Loop Rd, Seal Harbor, ME 04675",
       "locality": "Jordan Pond",
       "country": "United States",
-      "latitude": 44.32071,
-      "longitude": -68.25349,
+      "latitude": 44.330803,
+      "longitude": -68.256989,
       "wantToGo": true,
       "notes": "A 3.3-mile loop around the pond under the Bubbles. The east shore is easy; the west side has boulders and boardwalk. The pond is a water supply, so no swimming or wading. End with popovers at the house.",
       "section": "Hike"
@@ -392,11 +417,12 @@
       "address": "2890–2892 Jordan Pond Rd, Mount Desert, ME 04660",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.3411,
-      "longitude": -68.2505,
+      "latitude": 44.341124,
+      "longitude": -68.250503,
       "wantToGo": true,
       "notes": "A short, steep 1.5-mile hike to the North and South Bubbles above Jordan Pond and to Bubble Rock, the big boulder on the edge. Granite ledges get slick in the wet.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IC1D5E591476D1740"
     },
     {
       "id": "guide:acadia/cadillac-north-ridge",
@@ -405,11 +431,12 @@
       "address": "Cadillac North Ridge Trailhead, Park Loop Rd, Bar Harbor, ME 04609",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.37968,
-      "longitude": -68.23216,
+      "latitude": 44.378487,
+      "longitude": -68.229594,
       "wantToGo": true,
       "notes": "Walk to the top of Cadillac instead of booking a car: an exposed ridge with long views of Bar Harbor and the bay, 4.4 miles round trip. A favorite for sunrise; bring a headlamp.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IFF698D37DF59FFA0"
     },
     {
       "id": "guide:acadia/carriage-roads",
@@ -431,11 +458,12 @@
       "address": "Bridge St, Bar Harbor, ME 04609",
       "locality": "Bar Harbor",
       "country": "United States",
-      "latitude": 44.39853,
-      "longitude": -68.20704,
+      "latitude": 44.391995,
+      "longitude": -68.210072,
       "wantToGo": true,
       "notes": "Walk from the end of Bridge Street across a gravel bar to Bar Island, about 1.5 hours either side of low tide. Check the tide chart: miss it and the bar is underwater for about nine hours.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I325C4A7ECA96BCD9"
     },
     {
       "id": "guide:acadia/acadia-mountain",
@@ -444,11 +472,12 @@
       "address": "Acadia Mountain Trailhead, ME-102, Southwest Harbor, ME 04679",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.32179,
-      "longitude": -68.33274,
+      "latitude": 44.32359,
+      "longitude": -68.32293,
       "wantToGo": true,
       "notes": "The quiet side's best short loop, 3.7 miles over two summits with views of Somes Sound and the islands. Steep sections and an iron rung get slick in the rain, so pick a dry day.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IBEBC8D1B74A84113"
     },
     {
       "id": "guide:acadia/ship-harbor-trail",
@@ -457,11 +486,12 @@
       "address": "Ship Harbor Trailhead, ME-102A, Tremont, ME 04653",
       "locality": "Mount Desert Island",
       "country": "United States",
-      "latitude": 44.22849,
-      "longitude": -68.32376,
+      "latitude": 44.231663,
+      "longitude": -68.325598,
       "wantToGo": true,
       "notes": "An easy 1.3-mile figure-eight along a narrow cove near Seawall, good for families and birders. The first loop is accessible; at low tide, look for tidepools on the rocks.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I55D8EA34D07FC7F3"
     },
     {
       "id": "guide:acadia/schoodic-head",
@@ -470,11 +500,12 @@
       "address": "Blueberry Hill Parking, Schoodic Loop Rd, Winter Harbor, ME 04693",
       "locality": "Schoodic Peninsula",
       "country": "United States",
-      "latitude": 44.33899,
-      "longitude": -68.04512,
+      "latitude": 44.33887,
+      "longitude": -68.045408,
       "wantToGo": true,
       "notes": "The Schoodic trail network ends at Blueberry Hill. The Anvil Trail climbs through woods to the rocky knob of the Anvil and on to 440-foot Schoodic Head; the bike paths can stretch or shorten the walk. Parking is limited.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I42E47A3EF6131F7C"
     }
   ]
 }

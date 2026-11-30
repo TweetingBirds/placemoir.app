@@ -1,0 +1,232 @@
+{
+  "arizona-steakhouse": {
+    "address": "10 Albright Street, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I5DE42343D25D5EF0",
+    "latitude": 36.056872,
+    "longitude": -112.140389,
+    "name": "Arizona Steakhouse"
+  },
+  "bright-angel-lodge": {
+    "address": "9 N Village Loop, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "ID17408F59B42D42",
+    "latitude": 36.056863,
+    "longitude": -112.140701,
+    "name": "Bright Angel Lodge"
+  },
+  "bright-angel-trail": {
+    "address": "Grand Canyon Village, AZ 86023, United States",
+    "appleMapsID": "I224B9E01FBE405B2",
+    "latitude": 36.057282,
+    "longitude": -112.143643,
+    "name": "Bright Angel Trailhead"
+  },
+  "cameron-trading-post": {
+    "address": "466 US-89, Cameron, AZ 86020, United States",
+    "appleMapsID": "I5FDDBF260A4D3F66",
+    "latitude": 35.87555,
+    "longitude": -111.413813,
+    "name": "Cameron Trading Post"
+  },
+  "cape-final-trail": {
+    "address": "Cape Final Trail Hike, Marble Canyon, AZ 86036, United States",
+    "appleMapsID": "I40CF76CD1B1DED57",
+    "latitude": 36.145802,
+    "longitude": -111.935545,
+    "name": "Cape Final Trail"
+  },
+  "cape-royal": {
+    "address": "Coconino County, AZ, United States",
+    "appleMapsID": "I34806FC87CBBA6EE",
+    "latitude": 36.11732,
+    "longitude": -111.9488,
+    "name": "Cape Royal"
+  },
+  "cliff-spring-trail": {
+    "address": "Cliff Spring Trail, Marble Canyon, AZ 86036, United States",
+    "appleMapsID": "IB457BA954156012E",
+    "latitude": 36.1247,
+    "longitude": -111.94795,
+    "name": "Cliff Spring"
+  },
+  "desert-view-campground": {
+    "address": "Grand Canyon National Park, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I7B6EA6AA3CA9AEC8",
+    "latitude": 36.04,
+    "longitude": -111.822222,
+    "name": "Desert View Campground (Reservations Required)"
+  },
+  "desert-view-watchtower": {
+    "address": "Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "IF88543A9089FEEB3",
+    "latitude": 36.044009,
+    "longitude": -111.826245,
+    "name": "Desert View Watchtower"
+  },
+  "el-tovar-dining-room": {
+    "address": "1 El Tovar Rd, Grand Canyon , AZ 86023, United States",
+    "appleMapsID": "I511D89B599EA36A7",
+    "latitude": 36.057417,
+    "longitude": -112.137698,
+    "name": "El Tovar Dining Room"
+  },
+  "el-tovar-hotel": {
+    "address": "1 El Tovar Rd, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I12EDEF683CBD0CCA",
+    "latitude": 36.057408,
+    "longitude": -112.137604,
+    "name": "El Tovar Hotel"
+  },
+  "grand-canyon-visitor-center": {
+    "address": "8 S Entrance Rd, Grand Canyon, AZ 86046, United States",
+    "appleMapsID": "IE340E97859E24D39",
+    "latitude": 36.059145,
+    "longitude": -112.109335,
+    "name": "South Rim Visitor Center"
+  },
+  "grandview-point": {
+    "address": "Grandview Trail, Grand Canyon , AZ 86023, United States",
+    "appleMapsID": "I8A37A69C0DE8B83",
+    "latitude": 35.998472,
+    "longitude": -111.987723,
+    "name": "Grandview Point"
+  },
+  "grandview-trail": {
+    "address": "Grandview Trail, Marble Canyon, AZ 86036, United States",
+    "appleMapsID": "I24290BC211BD5E04",
+    "latitude": 35.998002,
+    "longitude": -111.987788,
+    "name": "Grandview Trailhead"
+  },
+  "harvey-house-cafe": {
+    "address": "9 Village Loop, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "IFF18DC608D76D7A5",
+    "latitude": 36.056923,
+    "longitude": -112.140809,
+    "name": "Harvey House Cafe"
+  },
+  "hermit-trail": {
+    "address": "Hermit Trail, Williams, AZ 86046, United States",
+    "appleMapsID": "I6D5CF9F761469C9F",
+    "latitude": 36.06054,
+    "longitude": -112.212392,
+    "name": "Hermit Trailhead"
+  },
+  "hermits-rest": {
+    "address": "863 Hermit Rd, Grand Canyon AZ 86046, United States",
+    "appleMapsID": "IC7EC442AC111E18C",
+    "latitude": 36.060687,
+    "longitude": -112.212639,
+    "name": "Hermit's Rest"
+  },
+  "hopi-house": {
+    "address": "Grand Canyon South Rim, Grand Canyon National Park, AZ 86023, United States",
+    "appleMapsID": "I3F314BEC9FB99C58",
+    "latitude": 36.05784,
+    "longitude": -112.136759,
+    "name": "Hopi House"
+  },
+  "hopi-point": {
+    "address": "Rim Trail, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I5542036B543F4EFE",
+    "latitude": 36.07383,
+    "longitude": -112.154354,
+    "name": "Hopi Point"
+  },
+  "kolb-studio": {
+    "address": "13 S Village Loop, Grand Canyon, AZ 86046, United States",
+    "appleMapsID": "I376DB7E5F05E5661",
+    "latitude": 36.05795,
+    "longitude": -112.142587,
+    "name": "Kolb Studio"
+  },
+  "lookout-studio": {
+    "address": "Rim Trail, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I7341AE3246BAFEFA",
+    "latitude": 36.057799,
+    "longitude": -112.141399,
+    "name": "Lookout Studio"
+  },
+  "maswik-lodge": {
+    "address": "202 South Village Loop Drive, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I214BCB9C945EE9ED",
+    "latitude": 36.053651,
+    "longitude": -112.144235,
+    "name": "Maswik Lodge"
+  },
+  "mather-campground": {
+    "address": "1 Mather Campground Rd, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "IE2D82BBC4B7847D9",
+    "latitude": 36.050582,
+    "longitude": -112.12109,
+    "name": "Mather Campground - South Rim"
+  },
+  "mather-point": {
+    "address": "Mather Pt, Grand Canyon, AZ 86046, United States",
+    "appleMapsID": "I44B9C8282F39599C",
+    "latitude": 36.061667,
+    "longitude": -112.107786,
+    "name": "Mather Point"
+  },
+  "north-rim-campground": {
+    "address": "Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I9C789699DCB1F7DE",
+    "latitude": 36.20869,
+    "longitude": -112.059974,
+    "name": "North Rim Campground"
+  },
+  "point-imperial": {
+    "address": "Ken Patrick Trail, Marble Canyon, AZ 86036, United States",
+    "appleMapsID": "IFF8992E7CFA285BB",
+    "latitude": 36.27926,
+    "longitude": -111.97905,
+    "name": "Point Imperial"
+  },
+  "south-kaibab-trail": {
+    "address": "9 Village Loop, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I1DFCA12E4711D848",
+    "latitude": 36.052833,
+    "longitude": -112.084054,
+    "name": "South Kaibab Trailhead"
+  },
+  "the-grand-hotel": {
+    "address": "149 State Route 64, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "I1F7C5CC5247A91DA",
+    "latitude": 35.970097,
+    "longitude": -112.126919,
+    "name": "The Grand Hotel at the Grand Canyon"
+  },
+  "thunderbird-lodge": {
+    "address": "7 North Village Loop Drive, Grand Canyon, AZ 86023, United States",
+    "appleMapsID": "ID85B87508AA72C65",
+    "latitude": 36.05671,
+    "longitude": -112.139461,
+    "name": "Thunderbird Lodge"
+  },
+  "tusayan-pueblo": {
+    "address": "Tusayan Ruin and Museum, Marble Canyon, AZ 86036, United States",
+    "latitude": 36.013583,
+    "longitude": -111.867436,
+    "name": "Tusayan Ruin and Museum"
+  },
+  "verkamps-visitor-center": {
+    "address": "2 El Tovar Rd, Grand Canyon, AZ 86046, United States",
+    "appleMapsID": "IBE985F9EAFE12E20",
+    "latitude": 36.057642,
+    "longitude": -112.13564,
+    "name": "Verkamp's Visitor Center"
+  },
+  "yavapai-geology-museum": {
+    "address": "S Entrance Rd, Williams, AZ 86046, United States",
+    "appleMapsID": "I2F1E4EC4EA808C20",
+    "latitude": 36.066077,
+    "longitude": -112.117613,
+    "name": "Yavapai Museum of Geology"
+  },
+  "yavapai-lodge": {
+    "address": "11 Yavapai Lodge Rd, Grand Canyon Village, AZ 86023, United States",
+    "appleMapsID": "I2B209BA1D78120C9",
+    "latitude": 36.05428,
+    "longitude": -112.119653,
+    "name": "Yavapai Lodge"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "ahwahnee-dining-room": {
+    "address": "1 Ahwahnee Dr, Coulterville, CA 95389, United States",
+    "appleMapsID": "IE454A81A16EAF86E",
+    "latitude": 37.74616,
+    "longitude": -119.574195,
+    "name": "The Ahwahnee Dining Room"
+  },
+  "cathedral-lakes": {
+    "address": "John Muir Trail, Groveland, CA 95321, United States",
+    "appleMapsID": "IBD595596E14FFA50",
+    "latitude": 37.873013,
+    "longitude": -119.374615,
+    "name": "Cathedral Lakes Trailhead"
+  },
+  "curry-village": {
+    "address": "Curry Village, CA, United States",
+    "latitude": 37.73793,
+    "longitude": -119.572015,
+    "name": "Curry Village"
+  },
+  "curry-village-pizza-deck": {
+    "address": "9010 Curry Village Service Rd, Coulterville, CA 95389, United States",
+    "appleMapsID": "IAE0EDD129117B73A",
+    "latitude": 37.737365,
+    "longitude": -119.571317,
+    "name": "Curry Village Pizza Deck"
+  },
+  "dog-lake-lembert-dome": {
+    "address": "Tioga Rd, Groveland, CA 95321, United States",
+    "appleMapsID": "IAED7B72F229C6D38",
+    "latitude": 37.878367,
+    "longitude": -119.339,
+    "name": "Lembert Dome and Dog Lake Trailhead"
+  },
+  "el-capitan-meadow": {
+    "address": "Northside Dr, Yosemite National Park, CA 95389, United States",
+    "appleMapsID": "I3DDA071E9A782B52",
+    "latitude": 37.723672,
+    "longitude": -119.634837,
+    "name": "El Capitan Meadow"
+  },
+  "evergreen-lodge": {
+    "address": "33160 Evergreen Rd, Groveland, CA 95321, United States",
+    "appleMapsID": "IC2BC93E3F24C410B",
+    "latitude": 37.876079,
+    "longitude": -119.859247,
+    "name": "Evergreen Lodge at Yosemite"
+  },
+  "evergreen-lodge-restaurant": {
+    "address": "33160 Evergreen Rd, Groveland, CA 95321, United States",
+    "appleMapsID": "IA5F0B9F79F5F4405",
+    "latitude": 37.875721,
+    "longitude": -119.858227,
+    "name": "Evergreen Lodge"
+  },
+  "glacier-point": {
+    "address": "Four Mile Trail, Coulterville, CA 95389, United States",
+    "appleMapsID": "ICF2B4D5FA97B777D",
+    "latitude": 37.728423,
+    "longitude": -119.573488,
+    "name": "Glacier Point"
+  },
+  "grizzly-giant-loop": {
+    "address": "Mariposa Grove Rd, Yosemite National Park, CA 95389, United States",
+    "appleMapsID": "I111342F019D0A7F7",
+    "latitude": 37.501227,
+    "longitude": -119.611099,
+    "name": "Grove Arrival Area"
+  },
+  "hetch-hetchy": {
+    "address": "Wapama Falls, Groveland, CA 95321, United States",
+    "appleMapsID": "I5ECA74222AC69D24",
+    "latitude": 37.947609,
+    "longitude": -119.787943,
+    "name": "O'Shaughnessy Dam"
+  },
+  "iron-door-saloon": {
+    "address": "18761 Main St, Groveland, CA 95321, United States",
+    "appleMapsID": "I397D4CBDDAC8C72F",
+    "latitude": 37.839092,
+    "longitude": -120.229806,
+    "name": "The Historical Iron Door Saloon & Grill"
+  },
+  "lower-yosemite-fall": {
+    "address": "Coulterville, CA 95389, United States",
+    "appleMapsID": "ICE9FF5E38A1B9846",
+    "latitude": 37.746411,
+    "longitude": -119.596211,
+    "name": "Lower Yosemite Fall Trailhead"
+  },
+  "mariposa-grove": {
+    "address": "Mariposa Grove Rd, Coulterville, CA 95389, United States",
+    "appleMapsID": "IDA4DC14AE6C8A83C",
+    "latitude": 37.5068,
+    "longitude": -119.630306,
+    "name": "Mariposa Grove Welcome Plaza Shuttle Stop"
+  },
+  "mirror-lake": {
+    "address": "Coulterville, CA 95389, United States",
+    "appleMapsID": "I211D6CE09E2C51E8",
+    "latitude": 37.739507,
+    "longitude": -119.559885,
+    "name": "Mirror Lake Trailhead"
+  },
+  "mist-trail": {
+    "address": "Mariposa County, CA, United States",
+    "appleMapsID": "I25571980EDFF8691",
+    "latitude": 37.726266,
+    "longitude": -119.53057,
+    "name": "Mist Trail"
+  },
+  "mountain-room": {
+    "address": "9006 Yosemite Lodge Dr, Coulterville, CA 95389, United States",
+    "appleMapsID": "I20E40DBD8CD135B0",
+    "latitude": 37.743629,
+    "longitude": -119.598972,
+    "name": "The Mountain Room"
+  },
+  "olmsted-point": {
+    "address": "Snow Creek Trail, Coulterville, CA 95389, United States",
+    "appleMapsID": "I48DA619DC25FE5B6",
+    "latitude": 37.810598,
+    "longitude": -119.485518,
+    "name": "Olmsted Point"
+  },
+  "rush-creek-lodge": {
+    "address": "34001 Highway 120, Groveland, CA 95321, United States",
+    "appleMapsID": "I33B79D5AA0967977",
+    "latitude": 37.812488,
+    "longitude": -119.88089,
+    "name": "Rush Creek Spa"
+  },
+  "sentinel-dome-taft-point": {
+    "address": "Glacier Point Rd, Coulterville, CA 95389, United States",
+    "appleMapsID": "IB6A20BE2DE615F70",
+    "latitude": 37.712373,
+    "longitude": -119.586627,
+    "name": "Sentinel Dome and Taft Point Trailhead"
+  },
+  "tenaya-at-yosemite": {
+    "address": "1122 CA-41, Fish Camp, CA 93623, United States",
+    "appleMapsID": "I4892472222E295C3",
+    "latitude": 37.473524,
+    "longitude": -119.634804,
+    "name": "Tenaya Lodge at Yosemite"
+  },
+  "tenaya-lake": {
+    "address": "Mariposa County, CA, United States",
+    "latitude": 37.831251,
+    "longitude": -119.460565,
+    "name": "Tenaya Lake"
+  },
+  "the-ahwahnee": {
+    "address": "1 Ahwahnee Dr, Yosemite National Park, CA 95389, United States",
+    "appleMapsID": "IE0C9B4DE1F789547",
+    "latitude": 37.746218,
+    "longitude": -119.57431,
+    "name": "The Ahwahnee"
+  },
+  "tunnel-view": {
+    "address": "Wawona Rd, Yosemite National Park, CA 95389, United States",
+    "appleMapsID": "I7408F9590EC1AB75",
+    "latitude": 37.715586,
+    "longitude": -119.676926,
+    "name": "Tunnel View"
+  },
+  "tuolumne-meadows-lodge": {
+    "address": "Tioga RdMeadows, CA 95389, United States",
+    "appleMapsID": "I7C380864C9F2E45A",
+    "latitude": 37.87732,
+    "longitude": -119.332879,
+    "name": "Tuolumne Meadows Lodge"
+  },
+  "tuolumne-meadows-lodge-dining-room": {
+    "address": "Tioga RdMeadows, CA 95389, United States",
+    "appleMapsID": "I7C380864C9F2E45A",
+    "latitude": 37.87732,
+    "longitude": -119.332879,
+    "name": "Tuolumne Meadows Lodge"
+  },
+  "upper-pines-campground": {
+    "address": "Happy Isle Loop Rd, Yosemite National Park, CA 95389, United States",
+    "appleMapsID": "I5422C46D418119A2",
+    "latitude": 37.73561,
+    "longitude": -119.564042,
+    "name": "Upper Pines Campground"
+  },
+  "upper-yosemite-fall": {
+    "address": "Upper Falls Trail Access, Coulterville, CA 95389, United States",
+    "appleMapsID": "I4E6927F9F62817CA",
+    "latitude": 37.742672,
+    "longitude": -119.60327,
+    "name": "Upper Yosemite Fall Trailhead"
+  },
+  "wapama-falls": {
+    "address": "Rancheria Falls Trail, Groveland, CA 95321, United States",
+    "appleMapsID": "ID95973E2E0DD0D6",
+    "latitude": 37.966316,
+    "longitude": -119.765462,
+    "name": "Wapama Falls"
+  },
+  "yosemite-exploration-center": {
+    "address": "9035 Village Dr, Yosemite National Park, CA 95389, United States",
+    "appleMapsID": "I8A50A42D99A74230",
+    "latitude": 37.748662,
+    "longitude": -119.587145,
+    "name": "Yosemite Exploration Center"
+  },
+  "yosemite-valley-lodge": {
+    "address": "9006 Yosemite Lodge Dr, Coulterville, CA 95389, United States",
+    "appleMapsID": "I6434FE1114C8AA14",
+    "latitude": 37.743385,
+    "longitude": -119.598028,
+    "name": "Yosemite Valley Lodge"
+  }
+}

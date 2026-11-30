@@ -28,11 +28,12 @@
       "address": "1 Zion Lodge, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.25074,
-      "longitude": -112.95698,
+      "latitude": 37.250718,
+      "longitude": -112.956429,
       "wantToGo": true,
       "notes": "The only hotel inside the park, with cabins and rooms under the canyon walls halfway up the Scenic Drive. Overnight guests may drive to the lodge even when the road is shuttle-only. Open all year; book well ahead for spring and fall.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I574B26A756BECC9"
     },
     {
       "id": "guide:zion/watchman-campground",
@@ -41,11 +42,12 @@
       "address": "Zion Park Blvd, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.19759,
-      "longitude": -112.98731,
+      "latitude": 37.198437,
+      "longitude": -112.98629,
       "wantToGo": true,
       "notes": "The park's year-round campground, a short walk from the visitor center and the shuttle. Reservations are required, and from mid-March to late November it is full almost every night.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ID5FF9C4E2479135D"
     },
     {
       "id": "guide:zion/cliffrose-springdale",
@@ -54,11 +56,12 @@
       "address": "281 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.1971,
-      "longitude": -112.99174,
+      "latitude": 37.197095,
+      "longitude": -112.991742,
       "wantToGo": true,
       "notes": "A Hilton Curio hotel on the Virgin River with a garden setting, a few steps from the park's south entrance. Its own restaurant, Anthera, and a spa are on site, so you can skip the drive after a long hike.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IEF1E6D80849646"
     },
     {
       "id": "guide:zion/desert-pearl-inn",
@@ -67,11 +70,12 @@
       "address": "707 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.18855,
-      "longitude": -112.99436,
+      "latitude": 37.190203,
+      "longitude": -112.994471,
       "wantToGo": true,
       "notes": "Roomy riverside rooms in Springdale whose balconies and terraces look up at the red cliffs, framed in timber salvaged from an old Great Salt Lake railroad trestle. A pool and hot tub help after a day in the river.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3926BA924C08AD07"
     },
     {
       "id": "guide:zion/flanigans-inn",
@@ -80,11 +84,12 @@
       "address": "450 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.19452,
-      "longitude": -112.9934,
+      "latitude": 37.19453,
+      "longitude": -112.993412,
       "wantToGo": true,
       "notes": "A boutique resort a short walk from the south entrance, with Deep Canyon Spa (open to non-guests too) and Spotted Dog for dinner. Couples can book the adults-only Signature rooms.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I411624849E1013C2"
     },
     {
       "id": "guide:zion/red-rock-grill",
@@ -93,11 +98,12 @@
       "address": "1 Zion Lodge, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.25074,
-      "longitude": -112.95698,
+      "latitude": 37.250123,
+      "longitude": -112.956469,
       "wantToGo": true,
       "notes": "The sit-down dining room at Zion Lodge and the only full-service restaurant in the park, open all year for breakfast, lunch and dinner. Take lunch on the patio facing the canyon; reservations are recommended for dinner.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I51CA1EDFEC4DFBE7"
     },
     {
       "id": "guide:zion/bit-and-spur",
@@ -106,11 +112,12 @@
       "address": "1212 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.18283,
-      "longitude": -113.00208,
+      "latitude": 37.184728,
+      "longitude": -113.003204,
       "wantToGo": true,
       "notes": "Springdale's long-running Southwestern restaurant, serving dinner since 1981, with a large patio, live music and margaritas made with real liquor. Easy for groups and families; reservations are taken.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I135F2037D92E351F"
     },
     {
       "id": "guide:zion/whiptail-grill",
@@ -119,11 +126,12 @@
       "address": "445 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.19115,
-      "longitude": -112.99209,
+      "latitude": 37.194272,
+      "longitude": -112.992702,
       "wantToGo": true,
       "notes": "House-made Mexican fusion food served out of a converted gas station on the main road, with beer and wine. The goat cheese chile relleno is a local favorite. No reservations, so come early or late.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IEC6E18A901CA5467"
     },
     {
       "id": "guide:zion/kings-landing-bistro",
@@ -132,11 +140,12 @@
       "address": "1515 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.17991,
-      "longitude": -113.00619,
+      "latitude": 37.179879,
+      "longitude": -113.006126,
       "wantToGo": true,
       "notes": "A husband-and-wife chef team cooks a menu that changes with the seasons at this bistro in the Driftwood Lodge. Book dinner by phone or the online request form; late cancellations carry a fee.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IEA0E3B7579D184C"
     },
     {
       "id": "guide:zion/spotted-dog-cafe",
@@ -145,11 +154,12 @@
       "address": "428 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.19452,
-      "longitude": -112.9934,
+      "latitude": 37.194697,
+      "longitude": -112.993256,
       "wantToGo": true,
       "notes": "Dinner at Flanigan's Resort: a seasonal menu built on fresh local ingredients, with a wine list and cocktails. Open 4 to 8 pm nightly most of the year, fewer nights in early winter, and closed January and February.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I1EABE9E2650DC4A3"
     },
     {
       "id": "guide:zion/oscars-cafe",
@@ -158,11 +168,12 @@
       "address": "948 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.18512,
-      "longitude": -113.00009,
+      "latitude": 37.189027,
+      "longitude": -113.000302,
       "wantToGo": true,
       "notes": "Big portions of burritos, huevos rancheros and burgers for breakfast, lunch and dinner. Call ahead to order and take it with you for a picnic in the park.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I2981A75A39862FF9"
     },
     {
       "id": "guide:zion/zion-brewery",
@@ -171,11 +182,12 @@
       "address": "95 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Springdale",
       "country": "United States",
-      "latitude": 37.19732,
-      "longitude": -112.98752,
+      "latitude": 37.199238,
+      "longitude": -112.988932,
       "wantToGo": true,
       "notes": "Southern Utah's first microbrewery, by the park's pedestrian and bike entrance. House beers, burgers and outdoor seating; walk back to Watchman Campground or the visitor center after dinner.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I2CAF800DA8E8BD7E"
     },
     {
       "id": "guide:zion/zion-canyon-visitor-center",
@@ -184,11 +196,12 @@
       "address": "1 Zion Park Blvd, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.20008,
-      "longitude": -112.98689,
+      "latitude": 37.200079,
+      "longitude": -112.986889,
       "wantToGo": true,
       "notes": "Start here: rangers, the wilderness desk for permits, and the first stop of the Zion Canyon shuttle. Parking fills early in busy months, so many people park in Springdale and walk or ride the town shuttle in.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IDB1D18BBAC22A513"
     },
     {
       "id": "guide:zion/zion-human-history-museum",
@@ -197,11 +210,12 @@
       "address": "UT-9, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.20945,
-      "longitude": -112.98044,
+      "latitude": 37.209339,
+      "longitude": -112.980477,
       "wantToGo": true,
       "notes": "The park's first visitor center, now exhibits on the people of Zion and a 22-minute orientation film. Open spring to fall only; it's shuttle stop 2, and the back patio looks out at West Temple.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I782E83EFA736C41D"
     },
     {
       "id": "guide:zion/zion-canyon-scenic-drive",
@@ -223,11 +237,12 @@
       "address": "Zion Canyon Scenic Dr, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.23703,
-      "longitude": -112.96058,
+      "latitude": 37.237051,
+      "longitude": -112.960562,
       "wantToGo": true,
       "notes": "A very short but steep path from shuttle stop 4 to a view of three sandstone peaks named in 1916 for Abraham, Isaac and Jacob, with Mount Moroni and the Sentinel nearby.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I317BC265DA4A94FB"
     },
     {
       "id": "guide:zion/big-bend",
@@ -236,11 +251,12 @@
       "address": "Zion Canyon Scenic Dr, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.273,
-      "longitude": -112.94634,
+      "latitude": 37.272924,
+      "longitude": -112.946529,
       "wantToGo": true,
       "notes": "A wide curve of the Virgin River with views of Angels Landing and the Great White Throne. Look for big-wall climbers in the cooler months. Shuttles stop here only on the way down-canyon.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I7B55E419C8463006"
     },
     {
       "id": "guide:zion/zion-mount-carmel-highway",
@@ -262,11 +278,12 @@
       "address": "UT-9, Springdale, UT 84767",
       "locality": "East Zion",
       "country": "United States",
-      "latitude": 37.2263,
-      "longitude": -112.8818,
+      "latitude": 37.21562,
+      "longitude": -112.87997,
       "wantToGo": true,
       "notes": "A sandstone mesa near the east entrance, gridded by the crossbedding of ancient dunes and vertical cracks. Pull off on Highway 9 at the roadside exhibit for the view.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IBBE65A3282FA784A"
     },
     {
       "id": "guide:zion/kolob-canyons-visitor-center",
@@ -275,11 +292,12 @@
       "address": "3752 E Kolob Canyon Rd, New Harmony, UT 84757",
       "locality": "Kolob Canyons",
       "country": "United States",
-      "latitude": 37.4535,
-      "longitude": -113.22541,
+      "latitude": 37.453411,
+      "longitude": -113.225393,
       "wantToGo": true,
       "notes": "The quiet northwest corner of the park, right off I-15. The five-mile Kolob Canyons Road climbs to viewpoints over finger canyons; it can close in winter.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I4C9FBC4A2B1767C9"
     },
     {
       "id": "guide:zion/timber-creek-overlook",
@@ -288,11 +306,12 @@
       "address": "Kolob Canyons Rd, New Harmony, UT 84757",
       "locality": "Kolob Canyons",
       "country": "United States",
-      "latitude": 37.43551,
-      "longitude": -113.20193,
+      "latitude": 37.435463,
+      "longitude": -113.201751,
       "wantToGo": true,
       "notes": "The end of Kolob Canyons Road, with a short trail to a view over the canyons and, on clear days, mountains far to the south.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I9EA314BA2AA56644"
     },
     {
       "id": "guide:zion/lava-point-overlook",
@@ -301,11 +320,12 @@
       "address": "Lava Point Rd, Virgin, UT 84779",
       "locality": "Kolob Terrace",
       "country": "United States",
-      "latitude": 37.38369,
-      "longitude": -113.02841,
+      "latitude": 37.383633,
+      "longitude": -113.028452,
       "wantToGo": true,
       "notes": "A viewpoint at about 7,900 feet off Kolob Terrace Road, looking south toward Zion Canyon, with picnic tables. Snow closes the road from fall to spring, so it is usually reachable only from about May to September.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I749AB24DB9A800D3"
     },
     {
       "id": "guide:zion/angels-landing",
@@ -314,11 +334,12 @@
       "address": "The Grotto, Zion Canyon Scenic Dr, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.25904,
-      "longitude": -112.95096,
+      "latitude": 37.274787,
+      "longitude": -112.950724,
       "wantToGo": true,
       "notes": "The famous climb up switchbacks and a chain-lined ridge to a summit in the middle of the canyon. Everyone needs a permit from the park's lottery, including a day-before option. Starts at the Grotto.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I37992C191584784F"
     },
     {
       "id": "guide:zion/the-narrows",
@@ -327,11 +348,12 @@
       "address": "Temple of Sinawava, Zion Canyon Scenic Dr, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.28519,
-      "longitude": -112.94741,
+      "latitude": 37.285164,
+      "longitude": -112.947675,
       "wantToGo": true,
       "notes": "Walk the paved Riverside Walk from the last shuttle stop, then wade upstream between walls that close in overhead. It closes when the river runs over 150 cfs or a flash flood warning is issued; check the flow and forecast before you go.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I6289B9CD72EACB09"
     },
     {
       "id": "guide:zion/emerald-pools",
@@ -340,11 +362,12 @@
       "address": "Zion Lodge, Zion Canyon Scenic Dr, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.2515,
-      "longitude": -112.9558,
+      "latitude": 37.250955,
+      "longitude": -112.95796,
       "wantToGo": true,
       "notes": "Trails from across the road from Zion Lodge climb to a string of pools below seasonal waterfalls. The lower pool is the easier walk; keep going for the upper one. Stay out of the water.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I881E90FB7200B878"
     },
     {
       "id": "guide:zion/parus-trail",
@@ -353,8 +376,8 @@
       "address": "Zion Canyon Visitor Center, Springdale, UT 84767",
       "locality": "Zion Canyon",
       "country": "United States",
-      "latitude": 37.2005,
-      "longitude": -112.986,
+      "latitude": 37.208725,
+      "longitude": -112.978657,
       "wantToGo": true,
       "notes": "A paved, mostly level path along the Virgin River from the visitor center to Canyon Junction. It's the one park trail open to bikes and leashed dogs.",
       "section": "Hike"
@@ -366,11 +389,12 @@
       "address": "UT-9, Springdale, UT 84767",
       "locality": "East Zion",
       "country": "United States",
-      "latitude": 37.2131,
-      "longitude": -112.9405,
+      "latitude": 37.213338,
+      "longitude": -112.940633,
       "wantToGo": true,
       "notes": "A one-mile round trip just east of the tunnel, rocky and mostly fenced, ending at a cliff-edge view over Pine Creek and lower Zion Canyon. The lot is tiny, so come early or late.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I1CAB9A616951E6E2"
     },
     {
       "id": "guide:zion/observation-point",
@@ -379,11 +403,12 @@
       "address": "East Mesa Trailhead, Mount Carmel, UT 84755",
       "locality": "East Zion",
       "country": "United States",
-      "latitude": 37.2867,
-      "longitude": -112.8838,
+      "latitude": 37.297026,
+      "longitude": -112.900142,
       "wantToGo": true,
       "notes": "Rockfall cut the trail from Zion Canyon, so the way to this high viewpoint is the East Mesa Trail: 6.8 miles round trip through pines with little climbing. The trailhead is on 4WD dirt roads off North Fork Road, often too muddy in winter and spring.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IA7AF68EB4EB4022D"
     },
     {
       "id": "guide:zion/taylor-creek-trail",
@@ -392,11 +417,12 @@
       "address": "Kolob Canyons Rd, New Harmony, UT 84757",
       "locality": "Kolob Canyons",
       "country": "United States",
-      "latitude": 37.463,
-      "longitude": -113.2018,
+      "latitude": 37.461792,
+      "longitude": -113.199512,
       "wantToGo": true,
       "notes": "Follow a creek past two old homestead cabins to Double Arch Alcove, carved into the canyon wall. A good half day away from the main canyon crowds.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I57F44000C3BB3E19"
     },
     {
       "id": "guide:zion/the-subway",
@@ -405,11 +431,12 @@
       "address": "Left Fork Trailhead, Kolob Terrace Rd, Virgin, UT 84779",
       "locality": "Kolob Terrace",
       "country": "United States",
-      "latitude": 37.2847,
-      "longitude": -113.096,
+      "latitude": 37.284776,
+      "longitude": -113.09574,
       "wantToGo": true,
       "notes": "A tube-shaped slot in the Left Fork of North Creek, reached by a long day of route finding and creek walking. A wilderness permit is always required.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "ICC57A35CD6910BC6"
     }
   ]
 }

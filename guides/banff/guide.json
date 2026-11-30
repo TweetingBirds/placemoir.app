@@ -28,11 +28,12 @@
       "address": "405 Spray Ave, Banff, AB T1L 1J4",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.16423,
-      "longitude": -115.5623,
+      "latitude": 51.164332,
+      "longitude": -115.56183,
       "wantToGo": true,
       "notes": "The railway-era castle above the meeting of the Bow and Spray rivers, with golf, a big spa and several restaurants. Worth a walk through even if you sleep elsewhere; Bow Falls is just below.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I937F07423E68EB01"
     },
     {
       "id": "guide:banff/fairmont-chateau-lake-louise",
@@ -41,11 +42,12 @@
       "address": "111 Lake Louise Dr, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.41758,
-      "longitude": -116.21671,
+      "latitude": 51.417773,
+      "longitude": -116.216641,
       "wantToGo": true,
       "notes": "The big hotel at the foot of Lake Louise, looking straight down the water to Victoria Glacier. Staying here puts the lakeshore trails at your door and spares you the hunt for a parking spot.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC09AD83C8CED70FF"
     },
     {
       "id": "guide:banff/moraine-lake-lodge",
@@ -54,11 +56,12 @@
       "address": "1 Moraine Lake Rd, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.3268,
-      "longitude": -116.1822,
+      "latitude": 51.32789,
+      "longitude": -116.182416,
       "wantToGo": true,
       "notes": "Rooms and cabins on the shore of Moraine Lake, open from early June to early October. Registered guests are the only private drivers allowed on Moraine Lake Road; the lodge emails access details before you arrive. No RVs.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF6E7989721F53EA9"
     },
     {
       "id": "guide:banff/post-hotel",
@@ -67,11 +70,12 @@
       "address": "200 Pipestone Rd, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.4264,
-      "longitude": -116.18142,
+      "latitude": 51.426621,
+      "longitude": -116.181278,
       "wantToGo": true,
       "notes": "A small luxury hotel with a spa in Lake Louise village, a few minutes' drive below the lake. Its dining room is one of the most praised in the park, so book dinner when you book the room.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I68F48F7C4ACBE2F1"
     },
     {
       "id": "guide:banff/the-lodge-at-bow-lake",
@@ -80,11 +84,12 @@
       "address": "Icefields Pkwy, Lake Louise, AB T0L 1E0",
       "locality": "Icefields Parkway",
       "country": "Canada",
-      "latitude": 51.67892,
-      "longitude": -116.46599,
+      "latitude": 51.678583,
+      "longitude": -116.466579,
       "wantToGo": true,
       "notes": "The red-roofed lodge on the shore of Bow Lake, renovated and reopened under a new name. Open daily late May to mid-October and Thursday to Monday from late January to early April, at the start of the Bow Glacier Falls walk, 36 km up the parkway with no cell service.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC4565132881F2E9C"
     },
     {
       "id": "guide:banff/tunnel-mountain-village-ii",
@@ -93,11 +98,12 @@
       "address": "Tunnel Mountain Rd, Banff, AB T1L 1B3",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.1875,
-      "longitude": -115.541,
+      "latitude": 51.18748,
+      "longitude": -115.543063,
       "wantToGo": true,
       "notes": "The park's year-round campground, 2.5 km from town, with powered sites, showers, oTENTiks in three seasons and Roam buses into Banff. It isn't set up for tent camping in summer, so tenters should book elsewhere then. Reserve ahead.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I76BF0D6905C1490F"
     },
     {
       "id": "guide:banff/lake-louise-campground",
@@ -106,11 +112,12 @@
       "address": "131 Fairview Rd, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.416,
-      "longitude": -116.179,
+      "latitude": 51.416833,
+      "longitude": -116.178467,
       "wantToGo": true,
       "notes": "A campground by the Bow River in Lake Louise village. The hard-sided loop with power is open all year; tents use the separate fenced loop in summer, because of bears. Every site is reservable.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC86150F47926F5A5"
     },
     {
       "id": "guide:banff/sky-bistro",
@@ -119,11 +126,12 @@
       "address": "100 Mountain Ave, Banff, AB T1L 1J3",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.14457,
-      "longitude": -115.57497,
+      "latitude": 51.144509,
+      "longitude": -115.574793,
       "wantToGo": true,
       "notes": "A restaurant at the top of the Banff Gondola on Sulphur Mountain, with windows over the Bow Valley. You ride the gondola up to eat here, so time dinner for the light and book a table.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IABC9B8F24E5BED56"
     },
     {
       "id": "guide:banff/the-grizzly-house",
@@ -132,11 +140,12 @@
       "address": "207 Banff Ave, Banff, AB T1L 1B4",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.177,
-      "longitude": -115.571,
+      "latitude": 51.177086,
+      "longitude": -115.571279,
       "wantToGo": true,
       "notes": "An old-Banff fondue house from the 1960s, dark and woody, where you cook your own meats at the table. More fun than refined, and a good choice for a group. Call ahead for a table.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IC719EED922B95234"
     },
     {
       "id": "guide:banff/the-maple-leaf",
@@ -145,11 +154,12 @@
       "address": "137 Banff Ave, Banff, AB T1L 1C8",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.1758,
-      "longitude": -115.5706,
+      "latitude": 51.176505,
+      "longitude": -115.571296,
       "wantToGo": true,
       "notes": "A lodge-style dining room on Banff Avenue built around Canadian ingredients: Alberta beef and bison, seafood and a long wine list. It serves brunch, lunch and dinner every day.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IE580BD0DD7825E5E"
     },
     {
       "id": "guide:banff/nourish-bistro",
@@ -158,11 +168,12 @@
       "address": "110-211 Bear St, Banff AB T1L 1A8",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.1774,
-      "longitude": -115.5726,
+      "latitude": 51.177443,
+      "longitude": -115.57261,
       "wantToGo": true,
       "notes": "Banff's vegetarian restaurant, with dishes borrowed from kitchens around the world. A welcome change in a town full of steakhouses; it's a short walk off Banff Avenue on Bear Street.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4DA66EBF076AB4D6"
     },
     {
       "id": "guide:banff/magpie-and-stump",
@@ -171,11 +182,12 @@
       "address": "203 Caribou St, Banff, AB T1L 1C3",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.17652,
-      "longitude": -115.57218,
+      "latitude": 51.176561,
+      "longitude": -115.572118,
       "wantToGo": true,
       "notes": "A casual Mexican restaurant a block off Banff Avenue, on Caribou Street. Relaxed enough for families coming straight off the trail, and a fair-priced dinner by Banff standards.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "ID435254886FF2FEE"
     },
     {
       "id": "guide:banff/wild-flour-bakery",
@@ -184,11 +196,12 @@
       "address": "101-211 Bear St, Banff AB T1L 1B4",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.1771,
-      "longitude": -115.5727,
+      "latitude": 51.177147,
+      "longitude": -115.572651,
       "wantToGo": true,
       "notes": "A bakery and coffee bar in the courtyard on Bear Street, open daily. Pick up breakfast and a sandwich for the trail before the early bus or shuttle.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I3F0D01B13B10517"
     },
     {
       "id": "guide:banff/juniper-bistro",
@@ -197,11 +210,12 @@
       "address": "1 Juniper Way, Banff, AB T1L 1E1",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.18735,
-      "longitude": -115.58832,
+      "latitude": 51.187349,
+      "longitude": -115.588532,
       "wantToGo": true,
       "notes": "The restaurant at the Juniper Hotel, on the slope just outside town with a wide view over the Bow Valley and Mount Rundle. Brunch on a clear morning is the time to come.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I50DB2AE4BF5C60B3"
     },
     {
       "id": "guide:banff/lake-agnes-tea-house",
@@ -210,11 +224,12 @@
       "address": "Lake Agnes Trail, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.4162,
-      "longitude": -116.244,
+      "latitude": 51.416409,
+      "longitude": -116.244215,
       "wantToGo": true,
       "notes": "A tea house beside Lake Agnes that you can only reach on foot: plan on one to two hours up from the Lake Louise shoreline. Open early June to early October for loose-leaf tea and food baked each day; carry water, since there is none to drink up there.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I34D9C06727BC5A2"
     },
     {
       "id": "guide:banff/fairview-bar-restaurant",
@@ -223,11 +238,12 @@
       "address": "111 Lake Louise Dr, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.41748,
-      "longitude": -116.2188,
+      "latitude": 51.417637,
+      "longitude": -116.217007,
       "wantToGo": true,
       "notes": "The dining room at the Chateau, with tall windows onto the lake. It serves dinner daily and is the nicest meal within walking distance of the shoreline; book well ahead in summer.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IB105348E4334B45"
     },
     {
       "id": "guide:banff/banff-visitor-centre",
@@ -236,11 +252,12 @@
       "address": "224 Banff Ave, Banff, AB T1L 1B3",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.17797,
-      "longitude": -115.57023,
+      "latitude": 51.177988,
+      "longitude": -115.570274,
       "wantToGo": true,
       "notes": "Parks Canada's desk in the middle of town: passes, trail and road reports, and backcountry permits. Open every day but Christmas, with longer hours in summer. Banff & Lake Louise Tourism shares the building.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE1CFEAD32D993110"
     },
     {
       "id": "guide:banff/cave-and-basin",
@@ -249,11 +266,12 @@
       "address": "311 Cave Ave, Banff, AB T1L 1K2",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.16917,
-      "longitude": -115.59102,
+      "latitude": 51.169106,
+      "longitude": -115.591099,
       "wantToGo": true,
       "notes": "The warm spring in a cave where Canada's national parks began, with exhibits and boardwalks over the outflow. Open daily mid-May to mid-October and Thursday to Monday the rest of the year. The Marsh Trail starts here.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA60409423D42DBC5"
     },
     {
       "id": "guide:banff/banff-park-museum",
@@ -262,11 +280,12 @@
       "address": "91 Banff Ave, Banff, AB T1L 1K2",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.17389,
-      "longitude": -115.57194,
+      "latitude": 51.173816,
+      "longitude": -115.571667,
       "wantToGo": true,
       "notes": "A heritage museum at the river end of Banff Avenue, packed with vintage natural history specimens, thousands of them. Allow half an hour. It opens Thursday to Monday from mid-May to mid-October and closes in winter.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I372664855D456A73"
     },
     {
       "id": "guide:banff/banff-upper-hot-springs",
@@ -275,11 +294,12 @@
       "address": "Mountain Ave, Banff, AB T1L 1K2",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.15112,
-      "longitude": -115.56097,
+      "latitude": 51.150773,
+      "longitude": -115.560932,
       "wantToGo": true,
       "notes": "A hot pool on the side of Sulphur Mountain, run by Parks Canada and open daily into the evening. There are no reservations; pay at the door. Roam Route 1 from downtown beats the small, paid parking lots.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ICCD9C81D082AC837"
     },
     {
       "id": "guide:banff/lake-minnewanka",
@@ -314,11 +334,12 @@
       "address": "201 Village Rd, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.425,
-      "longitude": -116.18019,
+      "latitude": 51.426363,
+      "longitude": -116.179222,
       "wantToGo": true,
       "notes": "Parks Canada's office next to Samson Mall in Lake Louise village, for trail reports, bear warnings and passes. Open year-round except Christmas, a little later in summer.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I372ACA1494948BFF"
     },
     {
       "id": "guide:banff/lake-louise-lakeshore",
@@ -327,8 +348,8 @@
       "address": "Lake Louise Dr, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.4166,
-      "longitude": -116.218,
+      "latitude": 51.412046,
+      "longitude": -116.227944,
       "wantToGo": true,
       "notes": "The famous turquoise lake under Victoria Glacier. From mid-May to mid-October, reserved Parks Canada shuttles run here from the Park and Ride at the ski resort, and Roam buses come from Banff; the paid lakeshore lot is usually full.",
       "section": "See"
@@ -340,11 +361,12 @@
       "address": "Moraine Lake Rd, Lake Louise, AB T0L 1E0",
       "locality": "Lake Louise",
       "country": "Canada",
-      "latitude": 51.327,
-      "longitude": -116.1825,
+      "latitude": 51.32789,
+      "longitude": -116.182416,
       "wantToGo": true,
       "notes": "The lake under the Valley of the Ten Peaks. Its road is closed to private cars all year: come on a reserved Parks Canada shuttle (June to mid-October) or with a licensed transit or tour operator. Shuttle seats sell out, so book early.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IF6E7989721F53EA9"
     },
     {
       "id": "guide:banff/icefields-parkway",
@@ -366,11 +388,12 @@
       "address": "Icefields Pkwy, Lake Louise, AB T0L 1E0",
       "locality": "Icefields Parkway",
       "country": "Canada",
-      "latitude": 51.71679,
-      "longitude": -116.49869,
+      "latitude": 51.71689,
+      "longitude": -116.49943,
       "wantToGo": true,
       "notes": "A platform high above the milky-blue lake at Bow Summit, about 40 km north of Lake Louise. A 0.6-km trail climbs from the lot, and a 0.3-km barrier-free path starts at the upper lot, open to accessible vehicles and buses.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB0B9F5639FA0B0B2"
     },
     {
       "id": "guide:banff/johnston-canyon",
@@ -379,11 +402,12 @@
       "address": "Johnston Canyon Day-use Area, Bow Valley Pkwy, Banff, AB T1L 1K2",
       "locality": "Bow Valley",
       "country": "Canada",
-      "latitude": 51.246,
-      "longitude": -115.8402,
+      "latitude": 51.245962,
+      "longitude": -115.840219,
       "wantToGo": true,
       "notes": "Narrow railed walkways run through the canyon to the Lower and Upper Falls. The trail and main lot are closed for rock work until mid-December 2026; the Upper Falls and Ink Pots stay open from the Moose Meadows trailhead.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IA590D97EF9E60ADE"
     },
     {
       "id": "guide:banff/tunnel-mountain-summit",
@@ -392,11 +416,12 @@
       "address": "St. Julien Rd, Banff, AB T1L 1H5",
       "locality": "Banff",
       "country": "Canada",
-      "latitude": 51.1732,
-      "longitude": -115.562,
+      "latitude": 51.175385,
+      "longitude": -115.56181,
       "wantToGo": true,
       "notes": "Switchbacks from the edge of town to a low summit over Banff, the Bow Valley and Mount Rundle: 2.3 km each way, about two hours. Walk from downtown; the lower lot on the Banff Centre campus charges for parking.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IADE7A938AA99064A"
     },
     {
       "id": "guide:banff/sulphur-mountain-trail",
@@ -457,11 +482,12 @@
       "address": "Bow Lake, Icefields Pkwy, Lake Louise, AB T0L 1E0",
       "locality": "Icefields Parkway",
       "country": "Canada",
-      "latitude": 51.6526,
-      "longitude": -116.4984,
+      "latitude": 51.652639,
+      "longitude": -116.498389,
       "wantToGo": true,
       "notes": "Along the shore of Bow Lake and up to the waterfall where the Bow River starts, 3.8 km each way with little climbing. Park near the Lodge at Bow Lake; the lots fill on summer days.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IBFF2D87B0169AD"
     },
     {
       "id": "guide:banff/parker-ridge",
@@ -470,11 +496,12 @@
       "address": "Icefields Pkwy, Lake Louise, AB T0L 1E0",
       "locality": "Icefields Parkway",
       "country": "Canada",
-      "latitude": 52.19166,
-      "longitude": -117.11614,
+      "latitude": 52.191898,
+      "longitude": -117.115735,
       "wantToGo": true,
       "notes": "Switchbacks up from the parkway to a ridge looking down on the Saskatchewan Glacier, 2.7 km and about 300 m up. It's near the park's north edge, 9 km south of the Columbia Icefield centre.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I43E75A59B15B2C46"
     }
   ]
 }

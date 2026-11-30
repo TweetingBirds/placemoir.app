@@ -1,0 +1,197 @@
+{
+  "banff-park-museum": {
+    "address": "91 Banff Ave, Banff AB T1L 1K2, Canada",
+    "appleMapsID": "I372664855D456A73",
+    "latitude": 51.173816,
+    "longitude": -115.571667,
+    "name": "Banff Park Museum National Historic Site"
+  },
+  "banff-upper-hot-springs": {
+    "address": "1 Mountain Ave, Banff AB T1L 1K2, Canada",
+    "appleMapsID": "ICCD9C81D082AC837",
+    "latitude": 51.150773,
+    "longitude": -115.560932,
+    "name": "Banff Upper Hot Springs"
+  },
+  "banff-visitor-centre": {
+    "address": "224 Banff Ave, Banff AB T1L 1B3, Canada",
+    "appleMapsID": "IE1CFEAD32D993110",
+    "latitude": 51.177988,
+    "longitude": -115.570274,
+    "name": "Banff Visitor Centre"
+  },
+  "bow-glacier-falls": {
+    "address": "Improvement District No. 9 Banff AB, Canada",
+    "appleMapsID": "IBFF2D87B0169AD",
+    "latitude": 51.652639,
+    "longitude": -116.498389,
+    "name": "Bow Glacier Falls"
+  },
+  "cave-and-basin": {
+    "address": "311 Cave Ave, Banff AB T0L 0C0, Canada",
+    "appleMapsID": "IA60409423D42DBC5",
+    "latitude": 51.169106,
+    "longitude": -115.591099,
+    "name": "Cave and Basin National Historic Site"
+  },
+  "fairmont-banff-springs": {
+    "address": "405 Spray Ave, Banff AB T1L 1J4, Canada",
+    "appleMapsID": "I937F07423E68EB01",
+    "latitude": 51.164332,
+    "longitude": -115.56183,
+    "name": "Fairmont Banff Springs"
+  },
+  "fairmont-chateau-lake-louise": {
+    "address": "111 Lake Louise Dr, Lake Louise AB T0L 1E0, Canada",
+    "appleMapsID": "IC09AD83C8CED70FF",
+    "latitude": 51.417773,
+    "longitude": -116.216641,
+    "name": "Glacier Saloon- Fairmont Chateau Lake Louise"
+  },
+  "fairview-bar-restaurant": {
+    "address": "111 Lake Louise Dr, Lake Louise AB T0L 1E0, Canada",
+    "appleMapsID": "IB105348E4334B45",
+    "latitude": 51.417637,
+    "longitude": -116.217007,
+    "name": "Fairview Bar and Restaurant"
+  },
+  "johnston-canyon": {
+    "address": "Banff AB T1L 1K2, Canada",
+    "appleMapsID": "IA590D97EF9E60ADE",
+    "latitude": 51.245962,
+    "longitude": -115.840219,
+    "name": "Johnston Canyon Hiking Trail"
+  },
+  "juniper-bistro": {
+    "address": "1 Juniper Way, Banff AB T1L 1E1, Canada",
+    "appleMapsID": "I50DB2AE4BF5C60B3",
+    "latitude": 51.187349,
+    "longitude": -115.588532,
+    "name": "Juniper Bistro"
+  },
+  "lake-agnes-tea-house": {
+    "address": "Lake Louise, Alberta T0L 1E0, Canada",
+    "appleMapsID": "I34D9C06727BC5A2",
+    "latitude": 51.416409,
+    "longitude": -116.244215,
+    "name": "Lake Agnes Tea House"
+  },
+  "lake-louise-campground": {
+    "address": "Lake Louise AB, Canada",
+    "appleMapsID": "IC86150F47926F5A5",
+    "latitude": 51.416833,
+    "longitude": -116.178467,
+    "name": "Lake Louise Campground"
+  },
+  "lake-louise-lakeshore": {
+    "address": "Improvement District No. 9 Banff AB, Canada",
+    "latitude": 51.412046,
+    "longitude": -116.227944,
+    "name": "Lake Louise"
+  },
+  "lake-louise-visitor-centre": {
+    "address": "Samson Mall, 201 Village Rd, Lake Louise AB T0L 1E0, Canada",
+    "appleMapsID": "I372ACA1494948BFF",
+    "latitude": 51.426363,
+    "longitude": -116.179222,
+    "name": "Lake Louise"
+  },
+  "magpie-and-stump": {
+    "address": "203 Caribou St, Banff AB T1L 1A6, Canada",
+    "appleMapsID": "ID435254886FF2FEE",
+    "latitude": 51.176561,
+    "longitude": -115.572118,
+    "name": "Magpie & Stump"
+  },
+  "moraine-lake": {
+    "address": "1 Moraine Lake Rd, Lake Louise AB T0L 1E0, Canada",
+    "appleMapsID": "IF6E7989721F53EA9",
+    "latitude": 51.32789,
+    "longitude": -116.182416,
+    "name": "Moraine Lake Lodge"
+  },
+  "moraine-lake-lodge": {
+    "address": "1 Moraine Lake Rd, Lake Louise AB T0L 1E0, Canada",
+    "appleMapsID": "IF6E7989721F53EA9",
+    "latitude": 51.32789,
+    "longitude": -116.182416,
+    "name": "Moraine Lake Lodge"
+  },
+  "nourish-bistro": {
+    "address": "110-211 Bear St, Banff AB T1L 1A8, Canada",
+    "appleMapsID": "I4DA66EBF076AB4D6",
+    "latitude": 51.177443,
+    "longitude": -115.57261,
+    "name": "Nourish Bistro"
+  },
+  "parker-ridge": {
+    "address": "Icefields Pky, Lake Louise AB, Canada",
+    "appleMapsID": "I43E75A59B15B2C46",
+    "latitude": 52.191898,
+    "longitude": -117.115735,
+    "name": "Parker Ridge"
+  },
+  "peyto-lake-viewpoint": {
+    "address": "Lake Louise AB T1L 1K2, Canada",
+    "appleMapsID": "IB0B9F5639FA0B0B2",
+    "latitude": 51.71689,
+    "longitude": -116.49943,
+    "name": "Peyto Lake Viewpoint"
+  },
+  "post-hotel": {
+    "address": "200 Pipestone Road, Lake Louise AB T0L 1E0, Canada",
+    "appleMapsID": "I68F48F7C4ACBE2F1",
+    "latitude": 51.426621,
+    "longitude": -116.181278,
+    "name": "The Post Hotel & Spa"
+  },
+  "sky-bistro": {
+    "address": "100 Mountain Avenue, Banff AB T1L 1B2, Canada",
+    "appleMapsID": "IABC9B8F24E5BED56",
+    "latitude": 51.144509,
+    "longitude": -115.574793,
+    "name": "Sky Bistro"
+  },
+  "the-grizzly-house": {
+    "address": "207 Banff Ave, Banff AB T1L 0A1, Canada",
+    "appleMapsID": "IC719EED922B95234",
+    "latitude": 51.177086,
+    "longitude": -115.571279,
+    "name": "The Grizzly House"
+  },
+  "the-lodge-at-bow-lake": {
+    "address": "Icefields Pkwy, Lake Louise,AB T0L 1E0, Canada",
+    "appleMapsID": "IC4565132881F2E9C",
+    "latitude": 51.678583,
+    "longitude": -116.466579,
+    "name": "The Lodge at Bow Lake"
+  },
+  "the-maple-leaf": {
+    "address": "137 Banff Ave, Banff AB T1L 1C8, Canada",
+    "appleMapsID": "IE580BD0DD7825E5E",
+    "latitude": 51.176505,
+    "longitude": -115.571296,
+    "name": "The Maple Leaf"
+  },
+  "tunnel-mountain-summit": {
+    "address": "101 St Julien Way, Banff AB T1L 1H1, Canada",
+    "appleMapsID": "IADE7A938AA99064A",
+    "latitude": 51.175385,
+    "longitude": -115.56181,
+    "name": "Tunnel Mountain Trail"
+  },
+  "tunnel-mountain-village-ii": {
+    "address": "800 Tunnel Mountain Rd, Banff AB T1L 1H8, Canada",
+    "appleMapsID": "I76BF0D6905C1490F",
+    "latitude": 51.18748,
+    "longitude": -115.543063,
+    "name": "Tunnel Mountain"
+  },
+  "wild-flour-bakery": {
+    "address": "101-211 Bear St, Banff AB T1L 1B4, Canada",
+    "appleMapsID": "I3F0D01B13B10517",
+    "latitude": 51.177147,
+    "longitude": -115.572651,
+    "name": "Wild Flour"
+  }
+}

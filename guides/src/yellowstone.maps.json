@@ -1,0 +1,223 @@
+{
+  "absaroka-lodge": {
+    "address": "310 Scott St W, Gardiner, MT 59030, United States",
+    "appleMapsID": "I78E22F6D51109228",
+    "latitude": 45.033029,
+    "longitude": -110.705316,
+    "name": "Absaroka Lodge"
+  },
+  "albright-visitor-center": {
+    "address": "Barracks St, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I6A33AC9C7B38A468",
+    "latitude": 44.976369,
+    "longitude": -110.699535,
+    "name": "Albright Visitor Center"
+  },
+  "artist-point": {
+    "address": "Artist Point Overlook Trail, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I5BDFAE4CE9A3EF09",
+    "latitude": 44.721592,
+    "longitude": -110.47938,
+    "name": "Artist Point"
+  },
+  "canyon-lodge": {
+    "address": "41 Clover Ln, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I314B8D2D2156EE2C",
+    "latitude": 44.733694,
+    "longitude": -110.48992,
+    "name": "Canyon Lodge & Cabins"
+  },
+  "fairy-falls": {
+    "address": "Fairy Falls Trail, Alta, WY 83414, United States",
+    "appleMapsID": "I2F03D98F8747E4D6",
+    "latitude": 44.515535,
+    "longitude": -110.832546,
+    "name": "Fairy Falls Trailhead"
+  },
+  "grand-prismatic-spring": {
+    "address": "Midway Geyser Basin Trail, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I2C4AEE23F2CEFAE",
+    "latitude": 44.525042,
+    "longitude": -110.838178,
+    "name": "Grand Prismatic Spring"
+  },
+  "lake-hotel-dining-room": {
+    "address": "235 Yellowstone Lake Rd, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "IDA8978A2744526DF",
+    "latitude": 44.549683,
+    "longitude": -110.400656,
+    "name": "Lake Hotel Dining Room"
+  },
+  "lake-yellowstone-hotel": {
+    "address": "235 Yellowstone Lake Rd, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I53E1CD40AEAE6203",
+    "latitude": 44.549863,
+    "longitude": -110.400174,
+    "name": "Lake Yellowstone Hotel"
+  },
+  "lone-star-geyser": {
+    "address": "Lone Star Trail, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I383320A426B0E20C",
+    "latitude": 44.444355,
+    "longitude": -110.80449,
+    "name": "Lone Star Geyser Trailhead"
+  },
+  "madison-campground": {
+    "address": "Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I57D4F71B8329CC19",
+    "latitude": 44.645472,
+    "longitude": -110.8615,
+    "name": "Madison Campground"
+  },
+  "madison-crossing-lounge": {
+    "address": "121 Madison Ave, West Yellowstone, MT 59758, United States",
+    "appleMapsID": "IC7B032A77D2A8348",
+    "latitude": 44.660932,
+    "longitude": -111.100417,
+    "name": "Madison Crossing Lounge"
+  },
+  "mammoth-hot-springs-hotel": {
+    "address": "2 Mammoth Hotel Ave, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I4F919D35D6E64DE2",
+    "latitude": 44.976681,
+    "longitude": -110.701391,
+    "name": "Mammoth Hot Springs Hotel & Cabins"
+  },
+  "mammoth-hot-springs-terraces": {
+    "address": "Mammoth Terraces Trail, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "IA248A1BD2DE23F57",
+    "latitude": 44.970632,
+    "longitude": -110.705594,
+    "name": "Mammoth Hot Springs"
+  },
+  "mammoth-hotel-dining-room": {
+    "address": "305A Albright Ave, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I2B4D4DFB495DFBA0",
+    "latitude": 44.975952,
+    "longitude": -110.70242,
+    "name": "Mammoth Hotel Dining Room"
+  },
+  "mount-washburn": {
+    "address": "Cody, WY 82190, United States",
+    "appleMapsID": "I7E1A9F749EB25645",
+    "latitude": 44.784816,
+    "longitude": -110.453423,
+    "name": "Dunraven Pass Trailhead"
+  },
+  "norris-geyser-basin": {
+    "address": "Norris Geyser Basin Trail, Yellowstone National Park, WY 82190, United States",
+    "latitude": 44.724879,
+    "longitude": -110.704184,
+    "name": "Norris Geyser Basin Trail"
+  },
+  "observation-point": {
+    "address": "Observation Point Trail, Yellowstone National Park, WY 82190, United States",
+    "latitude": 44.465478,
+    "longitude": -110.826743,
+    "name": "Observation Point Trail"
+  },
+  "old-faithful": {
+    "address": "Upper Geyser Basin, Alta, WY 83414, United States",
+    "appleMapsID": "I57CD6ED05591725A",
+    "latitude": 44.460428,
+    "longitude": -110.82816,
+    "name": "Old Faithful"
+  },
+  "old-faithful-inn": {
+    "address": "3200 Old Faithful Inn Rd, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I6AD6CCF7D340FAF6",
+    "latitude": 44.459923,
+    "longitude": -110.831213,
+    "name": "Old Faithful Inn"
+  },
+  "old-faithful-inn-dining-room": {
+    "address": "3200 Old Faithful Inn Rd, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "IA7CEAEFA57C10A63",
+    "latitude": 44.459534,
+    "longitude": -110.831165,
+    "name": "Old Faithful Inn Dining Room"
+  },
+  "old-faithful-snow-lodge": {
+    "address": "2051 Snow Lodge Ave, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I9199098941CDDA99",
+    "latitude": 44.456688,
+    "longitude": -110.829473,
+    "name": "Old Faithful Snow Lodge & Cabins"
+  },
+  "roosevelt-arch": {
+    "address": "2819 US-89, Gardiner, MT 59030, United States",
+    "appleMapsID": "I98A150364993D9A7",
+    "latitude": 45.029506,
+    "longitude": -110.708649,
+    "name": "Roosevelt Arch"
+  },
+  "roosevelt-lodge-cabins": {
+    "address": "100 Roosevelt Lodge, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I8468969032FFAAD6",
+    "latitude": 44.912559,
+    "longitude": -110.416903,
+    "name": "Roosevelt Lodge Cabins"
+  },
+  "roosevelt-lodge-dining-room": {
+    "address": "100 Roosevelt Lodge Rd, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "IE4BFCF497DF07225",
+    "latitude": 44.91252,
+    "longitude": -110.41678,
+    "name": "Roosevelt Lodge Dining Room"
+  },
+  "sage-lodge": {
+    "address": "55 Sage Lodge Drive, Pray, MT 59065, United States",
+    "appleMapsID": "IC49104CD913F34F2",
+    "latitude": 45.355061,
+    "longitude": -110.726786,
+    "name": "Sage Lodge"
+  },
+  "storm-point": {
+    "address": "Storm Point Trail, Yellowstone National Park, WY 82190, United States",
+    "latitude": 44.555352,
+    "longitude": -110.333517,
+    "name": "Storm Point Trail"
+  },
+  "the-corral": {
+    "address": "711 Scott St W, Gardiner, MT 59030, United States",
+    "appleMapsID": "IDBFDEFB09F94641C",
+    "latitude": 45.035027,
+    "longitude": -110.712159,
+    "name": "The Corral"
+  },
+  "three-bear-lodge": {
+    "address": "217 Yellowstone Ave, West Yellowstone, MT 59758, United States",
+    "appleMapsID": "I72E1525C5AF4E13B",
+    "latitude": 44.659032,
+    "longitude": -111.102999,
+    "name": "Three Bear Lodge"
+  },
+  "tower-fall": {
+    "address": "Grand Loop Rd, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I11B520F88B7F8AA0",
+    "latitude": 44.8938,
+    "longitude": -110.387154,
+    "name": "Tower Fall"
+  },
+  "trout-lake": {
+    "address": "Trout Lake Trail, Yellowstone National Park, WY 82190, United States",
+    "appleMapsID": "I67B6795A059ECA06",
+    "latitude": 44.899105,
+    "longitude": -110.123187,
+    "name": "Trout Lake Trailhead"
+  },
+  "tumbleweed-bookstore-cafe": {
+    "address": "501 Scott St W, Gardiner, MT 59030, United States",
+    "appleMapsID": "I19B9AD7B960AAF34",
+    "latitude": 45.033756,
+    "longitude": -110.707251,
+    "name": "Tumbleweed Cafe"
+  },
+  "west-thumb-geyser-basin": {
+    "address": "Teton County, WY, United States",
+    "appleMapsID": "IEEDB91ED798C93CD",
+    "latitude": 44.416934,
+    "longitude": -110.571475,
+    "name": "West Thumb Geyser Basin"
+  }
+}
