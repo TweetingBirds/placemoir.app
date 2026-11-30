@@ -28,11 +28,12 @@
       "address": "7900 SH-150, Mosca, CO 81146",
       "locality": "Mosca",
       "country": "United States",
-      "latitude": 37.6922,
-      "longitude": -105.5436,
+      "latitude": 37.692196,
+      "longitude": -105.543632,
       "wantToGo": true,
       "notes": "The closest motel rooms to the dunes, on the hill just south of the park entrance, most with patios facing the dunefield, and microwaves and fridges inside. Open mid-March through October. Wi-Fi is spotty, and only some rooms take dogs, so ask when you book.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I18C94F7DE061B191"
     },
     {
       "id": "guide:great-sand-dunes/great-sand-dunes-oasis",
@@ -41,11 +42,12 @@
       "address": "7800 Highway 150 North, Mosca, CO 81146",
       "locality": "Mosca",
       "country": "United States",
-      "latitude": 37.69299,
-      "longitude": -105.54836,
+      "latitude": 37.692386,
+      "longitude": -105.547715,
       "wantToGo": true,
       "notes": "A family-run stop at the park entrance with tent and RV sites, rustic cabins, a small motel, showers, a store and the last gas before the dunes. Open April through October. Tent sites are first come, first served; for the rest you book by phone, as there is no online booking.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF90BB85EE0375688"
     },
     {
       "id": "guide:great-sand-dunes/pinon-flats-campground",
@@ -54,11 +56,12 @@
       "address": "Piñon Flats Campground, Mosca, CO 81146",
       "locality": "Dunes Area",
       "country": "United States",
-      "latitude": 37.74565,
-      "longitude": -105.50485,
+      "latitude": 37.745756,
+      "longitude": -105.505491,
       "wantToGo": true,
       "notes": "The park's only drive-in campground, a mile north of the visitor center among piñon pines, open April through October. Every site is reserved on Recreation.gov, up to three months out, and creek season fills it early. Flush toilets and water, but no showers or hookups.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE6D4A6E5C658B77"
     },
     {
       "id": "guide:great-sand-dunes/zapata-falls-campground",
@@ -67,11 +70,12 @@
       "address": "Zapata Falls Rd, Mosca, CO 81146",
       "locality": "Zapata Falls",
       "country": "United States",
-      "latitude": 37.62,
-      "longitude": -105.56,
+      "latitude": 37.617662,
+      "longitude": -105.559782,
       "wantToGo": true,
       "notes": "A primitive BLM campground at 9,000 feet, 11 miles south of the visitor center, looking out over the whole dunefield and valley. Open all year and reserved on Recreation.gov. Bring all your water; there are only pit toilets, and the dirt road is not plowed in winter.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I4C1FE90FF4C31A08"
     },
     {
       "id": "guide:great-sand-dunes/best-western-alamosa-inn",
@@ -80,11 +84,12 @@
       "address": "2005 Main St, Alamosa, CO 81101",
       "locality": "Alamosa",
       "country": "United States",
-      "latitude": 37.47092,
-      "longitude": -105.88457,
+      "latitude": 37.471449,
+      "longitude": -105.885153,
       "wantToGo": true,
       "notes": "A dependable year-round base on Alamosa's Main Street, about 38 miles from the visitor center, with an indoor pool, hot breakfast and pet-friendly rooms. Handy in winter, when the lodgings at the park entrance are closed.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF8F15D320FBA29FE"
     },
     {
       "id": "guide:great-sand-dunes/oasis-restaurant",
@@ -93,11 +98,12 @@
       "address": "7800 Highway 150 North, Mosca, CO 81146",
       "locality": "Mosca",
       "country": "United States",
-      "latitude": 37.69299,
-      "longitude": -105.54836,
+      "latitude": 37.692386,
+      "longitude": -105.547715,
       "wantToGo": true,
       "notes": "The only restaurant within 20 miles of the park, at the Oasis by the entrance: pancakes, huevos rancheros and burritos smothered in red or green chile, then lunch and dinner. It usually runs May through September with shorter hours at the ends, so call ahead.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF90BB85EE0375688"
     },
     {
       "id": "guide:great-sand-dunes/san-luis-valley-brewing-company",
@@ -106,11 +112,12 @@
       "address": "631 Main St, Alamosa, CO 81101",
       "locality": "Alamosa",
       "country": "United States",
-      "latitude": 37.46822,
-      "longitude": -105.86602,
+      "latitude": 37.468366,
+      "longitude": -105.866861,
       "wantToGo": true,
       "notes": "The valley's first brewery, opened in 2006 in an 1897 building on Main Street, with house beers and a full food menu. Open daily from May to October; from November to April it closes on Sundays.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IBCDB2F0B9E73D271"
     },
     {
       "id": "guide:great-sand-dunes/calvillos-mexican-restaurant",
@@ -119,11 +126,12 @@
       "address": "400 Main St, Alamosa, CO 81101",
       "locality": "Alamosa",
       "country": "United States",
-      "latitude": 37.46813,
-      "longitude": -105.86219,
+      "latitude": 37.46789,
+      "longitude": -105.86241,
       "wantToGo": true,
       "notes": "A big downtown Mexican restaurant with a full bar, a regular menu and an all-day buffet, plus a banquet room for large groups. Hours vary, so call (719) 587-5500 before driving in from the dunes.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IA70E92F15540A5A5"
     },
     {
       "id": "guide:great-sand-dunes/milagros-coffeehouse",
@@ -132,11 +140,12 @@
       "address": "529 Main St, Alamosa, CO 81101",
       "locality": "Alamosa",
       "country": "United States",
-      "latitude": 37.46815,
-      "longitude": -105.8644,
+      "latitude": 37.468367,
+      "longitude": -105.865196,
       "wantToGo": true,
       "notes": "A nonprofit coffeehouse on Main Street run by La Puente, a local charity, whose proceeds go to its hunger and homelessness work. Stop for coffee and something to eat before the drive north to the dunes.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I76BDD784FF3A2606"
     },
     {
       "id": "guide:great-sand-dunes/dune-valley-distillery",
@@ -145,11 +154,12 @@
       "address": "5301 Terry St, Mosca, CO 81146",
       "locality": "Mosca",
       "country": "United States",
-      "latitude": 37.65086,
-      "longitude": -105.8753,
+      "latitude": 37.650975,
+      "longitude": -105.875418,
       "wantToGo": true,
       "notes": "A small-town distillery in Mosca making vodka from San Luis Valley potatoes and quinoa, with cocktails and small bites. It also rents sandboards and sleds, which the park does not. Open Tuesday to Saturday; check its site for hours, which change by season.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I909D04A31C7E94EA"
     },
     {
       "id": "guide:great-sand-dunes/great-sand-dunes-visitor-center",
@@ -158,11 +168,12 @@
       "address": "11999 State Highway 150, Mosca, CO 81146",
       "locality": "Dunes Area",
       "country": "United States",
-      "latitude": 37.73278,
-      "longitude": -105.51222,
+      "latitude": 37.733016,
+      "longitude": -105.512352,
       "wantToGo": true,
       "notes": "Rangers, exhibits on the dunes and the valley's cultures, and a 20-minute park film. Open all year except Thanksgiving, Christmas and New Year's Day. Fill bottles at the water station; you can borrow a dunes wheelchair here for free.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IADF3C87468121D8"
     },
     {
       "id": "guide:great-sand-dunes/medano-creek",
@@ -197,11 +208,12 @@
       "address": "29477 Highway 159, Fort Garland, CO 81133",
       "locality": "Fort Garland",
       "country": "United States",
-      "latitude": 37.424,
-      "longitude": -105.4317,
+      "latitude": 37.423972,
+      "longitude": -105.431674,
       "wantToGo": true,
       "notes": "Five adobe buildings survive from this 1858-1883 Army post, now set up as period quarters and exhibits on the valley's history. Run by History Colorado; open daily (10 to 4 in winter) except Thanksgiving and Christmas. Leashed dogs are welcome. About 30 miles southeast of the park.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I7CAD2264BF5B3A31"
     },
     {
       "id": "guide:great-sand-dunes/high-dune-on-first-ridge",
@@ -249,11 +261,12 @@
       "address": "Montville Trailhead, Great Sand Dunes National Park, Mosca, CO 81146",
       "locality": "Dunes Area",
       "country": "United States",
-      "latitude": 37.735,
-      "longitude": -105.511,
+      "latitude": 37.733013,
+      "longitude": -105.511594,
       "wantToGo": true,
       "notes": "A historic route over the Sangre de Cristos, following a small creek up through aspen and evergreens for 3.5 miles to a low pass. Allow two to three hours each way. Hunting is allowed in the preserve in fall; ask a ranger about the seasons.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "ICF306E92F694E69D"
     },
     {
       "id": "guide:great-sand-dunes/montville-nature-trail",
@@ -262,8 +275,8 @@
       "address": "Montville Trailhead, Great Sand Dunes National Park, Mosca, CO 81146",
       "locality": "Dunes Area",
       "country": "United States",
-      "latitude": 37.735,
-      "longitude": -105.511,
+      "latitude": 37.734119,
+      "longitude": -105.50673,
       "wantToGo": true,
       "notes": "A short, shady walk named for a settlement of the late 1800s, with views of Mount Herard, the dunes and the valley from its high point. It's the best place to cool off on a summer afternoon when the sand is too hot.",
       "section": "Hike"
@@ -275,11 +288,12 @@
       "address": "Zapata Falls Rd, Mosca, CO 81146",
       "locality": "Zapata Falls",
       "country": "United States",
-      "latitude": 37.6189,
-      "longitude": -105.553,
+      "latitude": 37.6195,
+      "longitude": -105.553894,
       "wantToGo": true,
       "notes": "On BLM land south of the park: drive 3.5 miles up a rough dirt road, walk half a mile, then wade into a crevasse where a 30-foot fall pours down. Wear water shoes; the rocks are slippery and the falls freeze in winter. The parking lot alone has a view of the dunes.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IBDC542A7A098F7A6"
     }
   ]
 }

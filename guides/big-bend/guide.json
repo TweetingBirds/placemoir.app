@@ -28,11 +28,12 @@
       "address": "1 Basin Rural Station, Big Bend National Park, TX 79834",
       "locality": "Chisos Basin",
       "country": "United States",
-      "latitude": 29.27061,
-      "longitude": -103.29927,
+      "latitude": 29.270448,
+      "longitude": -103.299351,
       "wantToGo": true,
       "notes": "The park's only lodging: 72 rooms and stone cottages in the Chisos Basin at 5,400 feet, with no TVs or room phones. The dining room is closed, so plan on the food truck outside the lodge or the Basin Store. The rebuild planned for 2026 was called off and the basin stays open.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3810C9B17CE33168"
     },
     {
       "id": "guide:big-bend/chisos-basin-campground",
@@ -41,11 +42,12 @@
       "address": "Chisos Basin Rd, Big Bend National Park, TX 79834",
       "locality": "Chisos Basin",
       "country": "United States",
-      "latitude": 29.27595,
-      "longitude": -103.30237,
+      "latitude": 29.275497,
+      "longitude": -103.302407,
       "wantToGo": true,
       "notes": "Sites ringed by the peaks of the basin, a short walk from the trailheads and the store. All park campgrounds are by reservation only on Recreation.gov, and November through April is the busy season, so book early.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3DAE10CCC8A1C63F"
     },
     {
       "id": "guide:big-bend/rio-grande-village-campground",
@@ -54,11 +56,12 @@
       "address": "Rio Grande Village, Big Bend National Park, TX 79834",
       "locality": "Rio Grande Village",
       "country": "United States",
-      "latitude": 29.18098,
-      "longitude": -102.95614,
+      "latitude": 29.18019,
+      "longitude": -102.955626,
       "wantToGo": true,
       "notes": "Sites near the river on the east side, close to the store, the nature trail, the hot spring and the Boquillas crossing. Reservations are required. Wood fires are banned park-wide; charcoal in a raised grill is fine.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I19C9BE68B6B195F2"
     },
     {
       "id": "guide:big-bend/willow-house",
@@ -67,11 +70,12 @@
       "address": "23112 FM 170, Terlingua, TX 79852",
       "locality": "Terlingua",
       "country": "United States",
-      "latitude": 29.32654,
-      "longitude": -103.5733,
+      "latitude": 29.326076,
+      "longitude": -103.572745,
       "wantToGo": true,
       "notes": "Concrete casitas on open desert about six miles from the park, each facing the Chisos range. Guests share a main house where you can cook and mix drinks with other travelers. Bring groceries from town for dinner in the communal kitchen.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC42685BB6F593354"
     },
     {
       "id": "guide:big-bend/big-bend-holiday-hotel",
@@ -80,11 +84,12 @@
       "address": "100 Ivey Rd, Terlingua, TX 79852",
       "locality": "Terlingua",
       "country": "United States",
-      "latitude": 29.32067,
-      "longitude": -103.61846,
+      "latitude": 29.321152,
+      "longitude": -103.616791,
       "wantToGo": true,
       "notes": "Restored mining-era rooms, suites and casitas scattered through the Terlingua Ghost Town, run by a longtime local family. You can walk to dinner and the porch at the Starlight, so no one has to drive back on dark desert roads.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I949AC008C6A6E7FB"
     },
     {
       "id": "guide:big-bend/lajitas-golf-resort",
@@ -93,11 +98,12 @@
       "address": "21701 FM 170, Terlingua, TX 79852",
       "locality": "Lajitas",
       "country": "United States",
-      "latitude": 29.26331,
-      "longitude": -103.76937,
+      "latitude": 29.260873,
+      "longitude": -103.775144,
       "wantToGo": true,
       "notes": "A golf resort and spa on FM 170 west of Terlingua, about 20 miles from the park's Maverick entrance. Stay here to pair Santa Elena Canyon with the River Road drive along the Rio Grande to the west.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ID6C94AA35705F1AD"
     },
     {
       "id": "guide:big-bend/gage-hotel",
@@ -106,11 +112,12 @@
       "address": "102 NW 1st St, Marathon, TX 79842",
       "locality": "Marathon",
       "country": "United States",
-      "latitude": 30.20687,
-      "longitude": -103.24615,
+      "latitude": 30.206901,
+      "longitude": -103.246183,
       "wantToGo": true,
       "notes": "A 1927 hotel designed by Henry Trost for a cattle rancher, now on the National Register, with a spa and the White Buffalo Bar. It's about 40 miles to the Persimmon Gap entrance, so fill the tank in town before you head south.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I201BBFD3DBDDA85"
     },
     {
       "id": "guide:big-bend/starlight-theatre",
@@ -119,11 +126,12 @@
       "address": "631 Ivey Rd, Terlingua, TX 79852",
       "locality": "Terlingua",
       "country": "United States",
-      "latitude": 29.32067,
-      "longitude": -103.61846,
+      "latitude": 29.321301,
+      "longitude": -103.61676,
       "wantToGo": true,
       "notes": "Dinner in an old ghost-town movie theater, stage and all, with Texas and Tex-Mex plates and live music. The wait for a table can be long, so put your name in and sit on the porch out front with the locals at sunset.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I92AD642E7A922078"
     },
     {
       "id": "guide:big-bend/12-gage-restaurant",
@@ -132,11 +140,12 @@
       "address": "102 US-90, Marathon, TX 79842",
       "locality": "Marathon",
       "country": "United States",
-      "latitude": 30.2068,
-      "longitude": -103.2459,
+      "latitude": 30.206793,
+      "longitude": -103.245941,
       "wantToGo": true,
       "notes": "The Gage Hotel's dining room, cooking West Texas game, beef and seafood with herbs from the hotel garden on a menu that changes with the seasons. Dinner only, nightly from 6 to 9; book ahead, since it is the main dinner spot in town.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I87D495576E304CA3"
     },
     {
       "id": "guide:big-bend/brick-vault-brewery-barbecue",
@@ -145,11 +154,12 @@
       "address": "102 NW 1st St, Marathon, TX 79842",
       "locality": "Marathon",
       "country": "United States",
-      "latitude": 30.20687,
-      "longitude": -103.24615,
+      "latitude": 30.206677,
+      "longitude": -103.245119,
       "wantToGo": true,
       "notes": "The Gage's barbecue joint in an old filling station: brisket, pork ribs and sausage from a cafeteria line, with beer brewed on site. Open only Thursday to Saturday, so check the day before you plan around it.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4DFD92EE7D23D8AA"
     },
     {
       "id": "guide:big-bend/panther-junction-visitor-center",
@@ -158,11 +168,12 @@
       "address": "Panther Junction, Big Bend National Park, TX 79834",
       "locality": "Panther Junction",
       "country": "United States",
-      "latitude": 29.32783,
-      "longitude": -103.20589,
+      "latitude": 29.327931,
+      "longitude": -103.205977,
       "wantToGo": true,
       "notes": "Park headquarters and the one visitor center open all year, daily 8:30 to 5. Get backcountry permits here; for now they are issued only in person. Walk the short Panther Path cactus garden out front, and fill up at the gas station next door.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I3A687529B5F3EB73"
     },
     {
       "id": "guide:big-bend/chisos-basin-visitor-center",
@@ -171,11 +182,12 @@
       "address": "Chisos Basin Rd, Big Bend National Park, TX 79834",
       "locality": "Chisos Basin",
       "country": "United States",
-      "latitude": 29.27052,
-      "longitude": -103.29935,
+      "latitude": 29.270398,
+      "longitude": -103.300401,
       "wantToGo": true,
       "notes": "The small visitor center beside the lodge and store, and the place to ask about trail conditions in the mountains. Open daily 8:30 to 4 but closed for lunch from noon to 1, so come before or after if you need a ranger.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE3766D2056C89A01"
     },
     {
       "id": "guide:big-bend/fossil-discovery-exhibit",
@@ -184,11 +196,12 @@
       "address": "US-385, Big Bend National Park, TX 79834",
       "locality": "Persimmon Gap Road",
       "country": "United States",
-      "latitude": 29.4189,
-      "longitude": -103.13712,
+      "latitude": 29.419003,
+      "longitude": -103.13718,
       "wantToGo": true,
       "notes": "An open-air exhibit eight miles north of Panther Junction on the road to Persimmon Gap, walking through 130 million years of fossils, with tactile displays. Open dawn to dusk; there is no water, so bring your own.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IBB70B969225BDB52"
     },
     {
       "id": "guide:big-bend/ross-maxwell-scenic-drive",
@@ -210,8 +223,8 @@
       "address": "Ross Maxwell Scenic Drive, Big Bend National Park, TX 79834",
       "locality": "West Side",
       "country": "United States",
-      "latitude": 29.21477,
-      "longitude": -103.37724,
+      "latitude": 29.214528,
+      "longitude": -103.374942,
       "wantToGo": true,
       "notes": "A high pullout on the scenic drive that looks out over the whole west side of the park, with the notch of Santa Elena Canyon on the far horizon. Stop on the way down for the big picture before you reach the river.",
       "section": "See"
@@ -249,11 +262,12 @@
       "address": "Ross Maxwell Scenic Drive, Big Bend National Park, TX 79834",
       "locality": "Santa Elena Canyon",
       "country": "United States",
-      "latitude": 29.16845,
-      "longitude": -103.60376,
+      "latitude": 29.168257,
+      "longitude": -103.604081,
       "wantToGo": true,
       "notes": "The roadside view into the 1,500-foot-deep slot the Rio Grande has cut through limestone, with Mexico across the river. The canyon runs eight miles; from here you see only its mouth, so walk the trail in if the creek allows.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I687F843381BB6A24"
     },
     {
       "id": "guide:big-bend/boquillas-crossing",
@@ -262,11 +276,12 @@
       "address": "Boquillas Canyon Rd, Big Bend National Park, TX 79834",
       "locality": "Rio Grande Village",
       "country": "United States",
-      "latitude": 29.19041,
-      "longitude": -102.94704,
+      "latitude": 29.190041,
+      "longitude": -102.946765,
       "wantToGo": true,
       "notes": "Cross to the village of Boquillas, Mexico by rowboat. From November to April the port opens Thursday to Sunday, 9 to 4. A passport book or card is required; bring small U.S. bills, and no food can come back across.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE9BA3B34404FDD3B"
     },
     {
       "id": "guide:big-bend/lost-mine-trail",
@@ -275,11 +290,12 @@
       "address": "Chisos Basin Rd, mile 5.1, Big Bend National Park, TX 79834",
       "locality": "Chisos Basin",
       "country": "United States",
-      "latitude": 29.27448,
-      "longitude": -103.28671,
+      "latitude": 29.274408,
+      "longitude": -103.286341,
       "wantToGo": true,
       "notes": "A 4.8-mile round trip through juniper, oak and pine to a ridge looking over Pine Canyon into Mexico. Short on time? The saddle one mile up already looks out at Casa Grande. The lot holds about 15 cars and often fills by 8 or 9 am in busy season.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I7F871B5DEAF5E168"
     },
     {
       "id": "guide:big-bend/window-trail",
@@ -314,11 +330,12 @@
       "address": "End of Ross Maxwell Scenic Drive, Big Bend National Park, TX 79834",
       "locality": "Santa Elena Canyon",
       "country": "United States",
-      "latitude": 29.16767,
-      "longitude": -103.61054,
+      "latitude": 29.167357,
+      "longitude": -103.610413,
       "wantToGo": true,
       "notes": "A 1.7-mile round trip into the canyon mouth, until the walls meet the river. First you must cross Terlingua Creek, which can be dry, deep mud or running water. Ask a ranger first, and don't cross if the water is high.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I5122FD83D60E13C2"
     },
     {
       "id": "guide:big-bend/boquillas-canyon-trail",
@@ -327,11 +344,12 @@
       "address": "Boquillas Canyon Rd, Big Bend National Park, TX 79834",
       "locality": "Rio Grande Village",
       "country": "United States",
-      "latitude": 29.20077,
-      "longitude": -102.91951,
+      "latitude": 29.200671,
+      "longitude": -102.919408,
       "wantToGo": true,
       "notes": "A 1.4-mile round trip over a small rise, with old grinding holes in the rock, then down to the river and along the sand into the canyon mouth. In summer go in the morning; afternoons here often top 110°F.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "ICD994872D07C5424"
     },
     {
       "id": "guide:big-bend/hot-springs-historic-trail",
@@ -340,11 +358,12 @@
       "address": "Hot Springs Rd, Big Bend National Park, TX 79834",
       "locality": "Hot Springs",
       "country": "United States",
-      "latitude": 29.17743,
-      "longitude": -102.99942,
+      "latitude": 29.177476,
+      "longitude": -102.999276,
       "wantToGo": true,
       "notes": "A short walk past an old post office and rock art to the 105°F spring in the foundation of a 1900s bathhouse at the river's edge. Soak only, without soap, glass or alcohol. The two-mile gravel road in is rough and narrow, and motor homes are barred from its one-way stretches.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I8CE58FD245B86987"
     },
     {
       "id": "guide:big-bend/lower-burro-mesa-pouroff",
@@ -353,11 +372,12 @@
       "address": "Burro Mesa Spur Rd, Big Bend National Park, TX 79834",
       "locality": "West Side",
       "country": "United States",
-      "latitude": 29.23412,
-      "longitude": -103.40701,
+      "latitude": 29.234096,
+      "longitude": -103.407049,
       "wantToGo": true,
       "notes": "An easy mile round trip up a gravel wash into a box canyon that ends at a smooth, 100-foot dry waterfall. Take the short spur road off the scenic drive, and skip it when summer storms threaten, since the canyon floods.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IFEA9A79BA8C29966"
     },
     {
       "id": "guide:big-bend/grapevine-hills-trail",
@@ -366,11 +386,12 @@
       "address": "Grapevine Hills Rd, Big Bend National Park, TX 79834",
       "locality": "Grapevine Hills",
       "country": "United States",
-      "latitude": 29.41044,
-      "longitude": -103.20763,
+      "latitude": 29.410472,
+      "longitude": -103.207682,
       "wantToGo": true,
       "notes": "A 2.2-mile round trip to Balanced Rock, flat along a wash and then a steep scramble over boulders. The 6.5-mile dirt road in needs a high-clearance vehicle, not a car or RV. There's no shade.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I2AAED9B37FEC7C45"
     },
     {
       "id": "guide:big-bend/rio-grande-village-nature-trail",
@@ -379,11 +400,12 @@
       "address": "Rio Grande Village Campground, Big Bend National Park, TX 79834",
       "locality": "Rio Grande Village",
       "country": "United States",
-      "latitude": 29.1789,
-      "longitude": -102.95393,
+      "latitude": 29.179197,
+      "longitude": -102.95408,
       "wantToGo": true,
       "notes": "A three-quarter-mile loop from campsite 18: a boardwalk over a small pond full of birds, then a climb up a low ridge. Go at sunset, when the light hits the Chisos and the Sierra del Carmen.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I2969A8B3D211B3E"
     }
   ]
 }

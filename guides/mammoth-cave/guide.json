@@ -28,11 +28,12 @@
       "address": "171 Hotel Road, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.186,
-      "longitude": -86.1012,
+      "latitude": 37.186006,
+      "longitude": -86.101168,
       "wantToGo": true,
       "notes": "The park's only lodging, across a footbridge from the visitor center: modern hotel rooms and historic cottages, all within walking distance of cave tours and trails. The cottages have air-conditioning but no TV or Wi-Fi. The Green River Grill is inside; book rooms ahead.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF1FA05C8774BF5ED"
     },
     {
       "id": "guide:mammoth-cave/mammoth-cave-campground",
@@ -41,11 +42,12 @@
       "address": "Mammoth Cave Pkwy, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.18297,
-      "longitude": -86.09737,
+      "latitude": 37.183561,
+      "longitude": -86.098062,
       "wantToGo": true,
       "notes": "Tent, RV, group and accessible sites a short walk from the visitor center and cave tours. Open March 1 to November 30 (Houchin Ferry is the winter option); book on Recreation.gov. Firewood from outside the park is banned.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I10385D3DE0FB782C"
     },
     {
       "id": "guide:mammoth-cave/houchin-ferry-campground",
@@ -54,11 +56,12 @@
       "address": "Ollie-Houchin Ferry Rd, Mammoth Cave, KY 42259",
       "locality": "West Side",
       "country": "United States",
-      "latitude": 37.20143,
-      "longitude": -86.23783,
+      "latitude": 37.20169,
+      "longitude": -86.237722,
       "wantToGo": true,
       "notes": "Twelve tent-only sites on the bank of the Green River, about 20 minutes from the visitor center, with fire rings and vault toilets. Open all year, and no RVs or trailers. A good base for paddlers and anglers.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I4A95654743D79E23"
     },
     {
       "id": "guide:mammoth-cave/440-main",
@@ -67,8 +70,8 @@
       "address": "440 E Main Ave, Bowling Green, KY 42101",
       "locality": "Bowling Green",
       "country": "United States",
-      "latitude": 36.99346,
-      "longitude": -86.44113,
+      "latitude": 36.993166,
+      "longitude": -86.440507,
       "wantToGo": true,
       "notes": "A downtown favorite with a New Orleans streak, splitting into a dining room and a more casual bar side under one roof. Worth the drive for a celebration dinner after a cave day; send a reservation request through its website.",
       "section": "Eat"
@@ -80,11 +83,12 @@
       "address": "1 Mammoth Cave Pkwy, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.18698,
-      "longitude": -86.10127,
+      "latitude": 37.187022,
+      "longitude": -86.101071,
       "wantToGo": true,
       "notes": "Every cave tour starts here, with tickets, a museum and a short film. Tickets are required to enter the cave and walk-ups are not guaranteed, so book on Recreation.gov. The Accessible Tour is paused while the cave elevator is out of service.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I35689920255D5ADE"
     },
     {
       "id": "guide:mammoth-cave/historic-entrance",
@@ -93,11 +97,12 @@
       "address": "Historic Entrance Trail, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.1872,
-      "longitude": -86.1034,
+      "latitude": 37.18716,
+      "longitude": -86.10319,
       "wantToGo": true,
       "notes": "The cave's largest known natural opening, a short walk down from the visitor center. Stand at the top and feel the cool air the cave breathes out. The Mammoth Passage and Broadway tours, and the self-guided Discovery Tour when offered, go in this way.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA36C5AFC769E6BDE"
     },
     {
       "id": "guide:mammoth-cave/green-river-ferry",
@@ -106,8 +111,8 @@
       "address": "Green River Ferry Rd, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.17961,
-      "longitude": -86.11265,
+      "latitude": 37.179252,
+      "longitude": -86.111201,
       "wantToGo": true,
       "notes": "A small car ferry, first run in 1934, linking the visitor center side to the north-side trails, normally 6 am to 6 pm. High or low water stops it, and it is currently suspended for low water; the detour is via Brownsville. Call the hotline, (270) 758-2166.",
       "section": "See"
@@ -132,11 +137,12 @@
       "address": "Mammoth Cave Pkwy, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.1636,
-      "longitude": -86.093,
+      "latitude": 37.163622,
+      "longitude": -86.093022,
       "wantToGo": true,
       "notes": "The park's only drive-up overlook, a pull-off on the busiest entrance road to the visitor center, looking over rolling wooded hills once farmed by the Doyel family. Panels tell the story of the communities here before the park.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I46772104D0D36B6B"
     },
     {
       "id": "guide:mammoth-cave/good-spring-baptist-church",
@@ -158,11 +164,12 @@
       "address": "1900 Mammoth Cave Pkwy, Park City, KY 42160",
       "locality": "Park City",
       "country": "United States",
-      "latitude": 37.116,
-      "longitude": -86.062,
+      "latitude": 37.11632,
+      "longitude": -86.0619,
       "wantToGo": true,
       "notes": "A privately run show cave in Park City, on the parkway toward the park, first shown to visitors in 1859. Guided hour-long half-mile loops run 10 am to 4 pm daily, all year; no reservations and groups cap at 20, so a fallback when park tours are sold out.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC04A79207915746F"
     },
     {
       "id": "guide:mammoth-cave/cedar-sink-trail",
@@ -171,11 +178,12 @@
       "address": "Cedar Sink Trailhead, Mammoth Cave National Park, KY",
       "locality": "West Side",
       "country": "United States",
-      "latitude": 37.15028,
-      "longitude": -86.15363,
+      "latitude": 37.15555,
+      "longitude": -86.160391,
       "wantToGo": true,
       "notes": "A one-mile loop down roughly 300 stairs into a huge sinkhole known for spring and summer wildflowers. About 10 minutes' drive from the visitor center; the small lot can fill, so go early.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE1F82A778CB0B028"
     },
     {
       "id": "guide:mammoth-cave/echo-river-springs-trail",
@@ -184,11 +192,12 @@
       "address": "Green River Ferry Rd, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.17961,
-      "longitude": -86.11265,
+      "latitude": 37.179531,
+      "longitude": -86.111309,
       "wantToGo": true,
       "notes": "A wheelchair-accessible forest loop of about a mile from the Green River Ferry lot, with benches and river views along the way. Picnic tables at the start; good for birders.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I722814D13158621D"
     },
     {
       "id": "guide:mammoth-cave/green-river-bluffs-trail",
@@ -197,11 +206,12 @@
       "address": "Picnic Area, Mammoth Cave Pkwy, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.19327,
-      "longitude": -86.10334,
+      "latitude": 37.190672,
+      "longitude": -86.101614,
       "wantToGo": true,
       "notes": "A 1.3-mile path from the picnic area near the visitor center to an overlook with one of the park's best views of the winding Green River. Combine it with the River Styx Spring and Echo River trails for a longer loop between tours.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I75ACE90D4579229C"
     },
     {
       "id": "guide:mammoth-cave/river-styx-spring-trail",
@@ -223,8 +233,8 @@
       "address": "Mammoth Cave Pkwy, Mammoth Cave, KY 42259",
       "locality": "Mammoth Cave",
       "country": "United States",
-      "latitude": 37.15105,
-      "longitude": -86.09859,
+      "latitude": 37.150609,
+      "longitude": -86.09938,
       "wantToGo": true,
       "notes": "An accessible 0.4-mile walk around a pond off the main parkway, an easy stop on the drive in from Cave City or Park City.",
       "section": "Hike"
@@ -249,11 +259,12 @@
       "address": "Green River Ferry Rd, Mammoth Cave, KY 42259",
       "locality": "North Side",
       "country": "United States",
-      "latitude": 37.20328,
-      "longitude": -86.13624,
+      "latitude": 37.205843,
+      "longitude": -86.138432,
       "wantToGo": true,
       "notes": "The hub of the north side's backcountry, just past the Green River Ferry, where the Sal Hollow, Buffalo Creek and Maple Springs trails start for long days on foot or horseback. The ferry is out for low water, so drive around via Brownsville. Camping needs a backcountry permit.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I25A5DDC963DABC1"
     }
   ]
 }

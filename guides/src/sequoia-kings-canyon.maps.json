@@ -1,0 +1,226 @@
+{
+  "autocamp-sequoia": {
+    "address": "40457 Sierra Dr, Three Rivers, CA 93271, United States",
+    "appleMapsID": "I76E78D8FB96C61DF",
+    "latitude": 36.421685,
+    "longitude": -118.920171,
+    "name": "AutoCamp Sequoia"
+  },
+  "azalea-campground": {
+    "address": "CA-180, Hume, CA 93628, United States",
+    "appleMapsID": "IF0CF3CB0E2413A32",
+    "latitude": 36.743403,
+    "longitude": -118.965625,
+    "name": "Azalea Campground"
+  },
+  "big-stump-loop": {
+    "address": "Big Stump Trail, Kings Canyon National Pk, CA 93633, United States",
+    "appleMapsID": "I36D21ED3E1C49AD7",
+    "latitude": 36.720637,
+    "longitude": -118.970844,
+    "name": "Big Stump"
+  },
+  "big-trees-trail": {
+    "address": "Three Rivers, CA 93271, United States",
+    "appleMapsID": "IF52614D3E9B8EE1B",
+    "latitude": 36.565183,
+    "longitude": -118.768862,
+    "name": "Big Trees Trailhead"
+  },
+  "buckeye-tree-lodge": {
+    "address": "46000 Sierra Drive, Three Rivers, CA 93271, United States",
+    "appleMapsID": "I11DE56F562E67C65",
+    "latitude": 36.480082,
+    "longitude": -118.838106,
+    "name": "Buckeye Tree Lodge"
+  },
+  "buena-vista-peak": {
+    "address": "Tulare County, CA, United States",
+    "appleMapsID": "IDF80EDAF15CC578C",
+    "latitude": 36.718225,
+    "longitude": -118.897077,
+    "name": "Buena Vista"
+  },
+  "cedar-grove-lodge": {
+    "address": "86724 CA-180, Kings Canyon National Park, CA 93633, United States",
+    "appleMapsID": "IA91B6AB96D97373",
+    "latitude": 36.789794,
+    "longitude": -118.66801,
+    "name": "Cedar Grove Lodge"
+  },
+  "congress-trail": {
+    "address": "Tulare County, CA, United States",
+    "appleMapsID": "I751F50EAA9432F35",
+    "latitude": 36.581001,
+    "longitude": -118.750258,
+    "name": "Congress Trail"
+  },
+  "crescent-meadow-loop": {
+    "address": "Crescent Meadow Loop, Three Rivers, CA 93271, United States",
+    "appleMapsID": "IEDB411CE6DB139BF",
+    "latitude": 36.554956,
+    "longitude": -118.749069,
+    "name": "Crescent Meadow Picnic Area and Trailhead"
+  },
+  "crystal-cave": {
+    "address": "Badger, CA 93603, United States",
+    "appleMapsID": "IC6542DBA8E46EB9D",
+    "latitude": 36.58945,
+    "longitude": -118.8256,
+    "name": "Crystal Cave"
+  },
+  "foothills-visitor-center": {
+    "address": "47050 Generals Hwy, Three Rivers, CA 93271, United States",
+    "appleMapsID": "IB55725883CCE5BB5",
+    "latitude": 36.490971,
+    "longitude": -118.825266,
+    "name": "Foothills Visitor Center"
+  },
+  "gateway-restaurant": {
+    "address": "45978 Sierra Dr, Three Rivers, CA 93271, United States",
+    "appleMapsID": "I267F96D42C95E634",
+    "latitude": 36.479578,
+    "longitude": -118.838666,
+    "name": "The Gateway Restaurant & Lodge"
+  },
+  "general-grant-tree-trail": {
+    "address": "Hume, CA 93628, United States",
+    "appleMapsID": "I8AA321F1E9DDFA0",
+    "latitude": 36.747954,
+    "longitude": -118.97113,
+    "name": "General Grant Tree"
+  },
+  "general-sherman-tree": {
+    "address": "Sherman Tree Trail, Three Rivers, CA 93271, United States",
+    "appleMapsID": "IF7D8FB242CBBB2BC",
+    "latitude": 36.581569,
+    "longitude": -118.751489,
+    "name": "The General Sherman Tree"
+  },
+  "giant-forest-museum": {
+    "address": "47050 Generals Hwy, Three Rivers, CA 93271, United States",
+    "appleMapsID": "IECD4AAB5A942EEE5",
+    "latitude": 36.564711,
+    "longitude": -118.772711,
+    "name": "Giant Forest Museum"
+  },
+  "grant-grove-cabins": {
+    "address": "86728 CA-180, Miramonte, CA 93633, United States",
+    "appleMapsID": "I6CA458DA6E55011E",
+    "latitude": 36.74048,
+    "longitude": -118.96077,
+    "name": "Grant Grove Cabins"
+  },
+  "grant-grove-restaurant": {
+    "address": "Kings Canyon National Pk, CA 93633, United States",
+    "appleMapsID": "IB0623857E33921F8",
+    "latitude": 36.740415,
+    "longitude": -118.963225,
+    "name": "Grant Grove Restaurant"
+  },
+  "hospital-rock": {
+    "address": "Tulare County, CA, United States",
+    "appleMapsID": "I677254C1D2175C02",
+    "latitude": 36.521294,
+    "longitude": -118.771223,
+    "name": "Hospital Rock"
+  },
+  "john-muir-lodge": {
+    "address": "86728 Highway 180, Kings Canyon National Park, CA 93633, United States",
+    "appleMapsID": "ID4E6F760B4167484",
+    "latitude": 36.741894,
+    "longitude": -118.960506,
+    "name": "John Muir Lodge"
+  },
+  "kings-canyon-visitor-center": {
+    "address": "83918 CA-180, Kings Canyon National Pk, CA 93603, United States",
+    "appleMapsID": "I10CE08A1D4ED522",
+    "latitude": 36.740015,
+    "longitude": -118.96342,
+    "name": "Kings Canyon Visitor Center"
+  },
+  "lodgepole-campground": {
+    "address": "47050 Generals Hwy, Three Rivers, CA 93271, United States",
+    "appleMapsID": "I2D308BEE261907AB",
+    "latitude": 36.605773,
+    "longitude": -118.726883,
+    "name": "Lodgepole Campground"
+  },
+  "lodgepole-market": {
+    "address": "63204 Lodgepole Rd, Sequoia National Park, CA 93262, United States",
+    "appleMapsID": "I72700D7A2C8A4715",
+    "latitude": 36.604418,
+    "longitude": -118.731201,
+    "name": "Lodgepole Market & Grill"
+  },
+  "mist-falls": {
+    "address": "Shaver Lake, CA 93664, United States",
+    "appleMapsID": "I23E93011120C0975",
+    "latitude": 36.794655,
+    "longitude": -118.582912,
+    "name": "Road's End Trailhead"
+  },
+  "moro-rock": {
+    "address": "Tulare County, CA, United States",
+    "appleMapsID": "I49A0F8FE9ADF640F",
+    "latitude": 36.54428,
+    "longitude": -118.76498,
+    "name": "Moro Rock"
+  },
+  "potwisha-campground": {
+    "address": "47050 Generals Highway, Three Rivers, CA 93271, United States",
+    "appleMapsID": "I42436EA32A42D5E5",
+    "latitude": 36.517186,
+    "longitude": -118.800418,
+    "name": "Potwisha Campground"
+  },
+  "roaring-river-falls": {
+    "address": "Cedar Grove Southside, Hume, CA 93628, United States",
+    "appleMapsID": "IAA953034F70A6533",
+    "latitude": 36.781594,
+    "longitude": -118.621466,
+    "name": "Roaring River Falls"
+  },
+  "sierra-subs-and-salads": {
+    "address": "41651 Sierra Dr, Three Rivers, CA 93271, United States",
+    "appleMapsID": "I478717BC25C897D8",
+    "latitude": 36.438134,
+    "longitude": -118.905427,
+    "name": "Sierra Subs and Salads"
+  },
+  "the-peaks-restaurant": {
+    "address": "64740 Wuksachi Way, Sequoia National Park, CA 93262, United States",
+    "appleMapsID": "ICBA05C9B042C79D1",
+    "latitude": 36.609604,
+    "longitude": -118.75206,
+    "name": "The Peaks Restaurant"
+  },
+  "tokopah-falls": {
+    "address": "47050 Generals Hwy, Three Rivers, CA 93271, United States",
+    "appleMapsID": "I87F8CC3D94968F3",
+    "latitude": 36.60506,
+    "longitude": -118.72277,
+    "name": "Tokopah Falls Trailhead"
+  },
+  "tunnel-log": {
+    "address": "Crescent Meadow Rd, Three Rivers, CA 93271, United States",
+    "appleMapsID": "I12EC4B2229D5D2D5",
+    "latitude": 36.552595,
+    "longitude": -118.76138,
+    "name": "Tunnel Log"
+  },
+  "wuksachi-lodge": {
+    "address": "64740 Wuksachi Way, Sequoia National Park, CA 93262, United States",
+    "appleMapsID": "IF402888409155F37",
+    "latitude": 36.609617,
+    "longitude": -118.752,
+    "name": "Wuksachi Lodge"
+  },
+  "zumwalt-meadow": {
+    "address": "Zumwalt Meadow Loop, Miramonte, CA 93641, United States",
+    "appleMapsID": "I92482181A763DD06",
+    "latitude": 36.79364,
+    "longitude": -118.598457,
+    "name": "Zumwalt Meadow Trailhead"
+  }
+}

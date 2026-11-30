@@ -28,11 +28,12 @@
       "address": "Skyline Dr, Milepost 41.7, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.59268,
-      "longitude": -78.38076,
+      "latitude": 38.592673,
+      "longitude": -78.380886,
       "wantToGo": true,
       "notes": "Rooms and small cabins in 28 buildings spread over the ridge at 3,680 feet, the highest point on Skyline Drive, with the Stony Man trail and Skyland Stables next door. Open late March to early November; no in-room phones.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I4FB32AE24C01D3A"
     },
     {
       "id": "guide:shenandoah/big-meadows-lodge",
@@ -41,11 +42,12 @@
       "address": "Skyline Dr, Milepost 51.2, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.52955,
-      "longitude": -78.44113,
+      "latitude": 38.529634,
+      "longitude": -78.441089,
       "wantToGo": true,
       "notes": "Lodge rooms, suites and detached cabins a mile from the meadow at the center of the park, with a dining room, taproom and dark skies for stargazing. It opens in early May and stays open later than Skyland, to late November. Some rooms have wood-burning fireplaces.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I10B982E962052D20"
     },
     {
       "id": "guide:shenandoah/lewis-mountain-cabins",
@@ -54,11 +56,12 @@
       "address": "Skyline Dr, Milepost 57.5, Elkton, VA 22827",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.43734,
-      "longitude": -78.47821,
+      "latitude": 38.437091,
+      "longitude": -78.478459,
       "wantToGo": true,
       "notes": "Historic one- and two-room cabins with baths and a sheltered outdoor grill pit (the bunk-bed hiker's cabin has no bathroom), open April to early November. There's no kitchen or fridge, so bring a cooler, utensils and food. Check in at the campstore before 6 pm.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I76082947E565F932"
     },
     {
       "id": "guide:shenandoah/big-meadows-campground",
@@ -67,11 +70,12 @@
       "address": "Skyline Dr, Milepost 51.2, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.52829,
-      "longitude": -78.43659,
+      "latitude": 38.527986,
+      "longitude": -78.43693,
       "wantToGo": true,
       "notes": "The park's central campground, a short walk from the lodge, the wayside and Byrd Visitor Center. Sites are by reservation only, late March to late November. Bookings for 2027 open in early January, after a change of campground operator.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I60355C21D5B381E5"
     },
     {
       "id": "guide:shenandoah/mathews-arm-campground",
@@ -80,11 +84,12 @@
       "address": "Skyline Dr, Milepost 22.2, Front Royal, VA 22630",
       "locality": "North District",
       "country": "United States",
-      "latitude": 38.76342,
-      "longitude": -78.29588,
+      "latitude": 38.762268,
+      "longitude": -78.295723,
       "wantToGo": true,
       "notes": "The northern campground, with both reservable and first-come sites from late April to the start of November. The trail to Overall Run Falls, the park's tallest waterfall, starts at the registration lot.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC82840A81B16EA62"
     },
     {
       "id": "guide:shenandoah/loft-mountain-campground",
@@ -93,11 +98,12 @@
       "address": "Skyline Dr, Milepost 79.5, Grottoes, VA 24441",
       "locality": "South District",
       "country": "United States",
-      "latitude": 38.25215,
-      "longitude": -78.6674,
+      "latitude": 38.246415,
+      "longitude": -78.670701,
       "wantToGo": true,
       "notes": "The big campground in the quieter South District, with a campstore, showers and laundry nearby. Mixed reservable and first-come sites, late April to the start of November. Doyles River Falls and Blackrock Summit are a short drive south.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I57FA9B15D01D13FA"
     },
     {
       "id": "guide:shenandoah/mimslyn-inn",
@@ -106,11 +112,12 @@
       "address": "401 W Main St, Luray, VA 22835",
       "locality": "Luray",
       "country": "United States",
-      "latitude": 38.6656,
-      "longitude": -78.46678,
+      "latitude": 38.664262,
+      "longitude": -78.466744,
       "wantToGo": true,
       "notes": "A Georgian Revival inn in downtown Luray that opened in 1931, now a Historic Hotels of America member, with 45 rooms and suites, a manor house and cottages, two restaurants, outdoor pools and a spa. Book here when the park lodges are full or closed for winter.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I9980D4620EEEC824"
     },
     {
       "id": "guide:shenandoah/hopkins-ordinary",
@@ -119,11 +126,12 @@
       "address": "47 Main St, Sperryville, VA 22740",
       "locality": "Sperryville",
       "country": "United States",
-      "latitude": 38.65843,
-      "longitude": -78.22844,
+      "latitude": 38.657773,
+      "longitude": -78.226921,
       "wantToGo": true,
       "notes": "A bed-and-breakfast with its own brewery in the 1820s cellar, on Sperryville's main street. Rooms have private baths and a hot breakfast, and the biergarten is a pleasant end to a day on Old Rag. Walk to dinner in town.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3754184D0DA40B10"
     },
     {
       "id": "guide:shenandoah/inn-at-little-washington",
@@ -145,11 +153,12 @@
       "address": "Skyline Dr, Milepost 41.7, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.59297,
-      "longitude": -78.3804,
+      "latitude": 38.592999,
+      "longitude": -78.380345,
       "wantToGo": true,
       "notes": "Skyland's full-service dining room, with big windows over the Shenandoah Valley, a summer patio and the Mountain Taproom next door. Save room for the blackberry ice cream pie. No reservations, so arrive early at peak times.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I2C9F2C9CB6F930F2"
     },
     {
       "id": "guide:shenandoah/spottswood-dining-room",
@@ -158,11 +167,12 @@
       "address": "Skyline Dr, Milepost 51.2, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.52955,
-      "longitude": -78.44113,
+      "latitude": 38.529535,
+      "longitude": -78.441167,
       "wantToGo": true,
       "notes": "Breakfast, lunch and dinner in the main building of Big Meadows Lodge, with a pet-friendly terrace and the New Market Taproom for a drink after. First come, first served; ask the front desk for a lunch to go before a hike.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IAFA86D700C3676BE"
     },
     {
       "id": "guide:shenandoah/big-meadows-wayside",
@@ -171,11 +181,12 @@
       "address": "Skyline Dr, Milepost 51.2, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.51745,
-      "longitude": -78.43842,
+      "latitude": 38.517428,
+      "longitude": -78.438405,
       "wantToGo": true,
       "notes": "A casual counter for sit-down or carry-out meals, plus grab-and-go food, groceries and camping supplies, next to the only gas station in the park, so fill up here. Food service runs late April to early November; the store stays open to late November.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IEA1CB57D2877282C"
     },
     {
       "id": "guide:shenandoah/three-blacksmiths",
@@ -184,11 +195,12 @@
       "address": "20 Main St, Sperryville, VA 22740",
       "locality": "Sperryville",
       "country": "United States",
-      "latitude": 38.65869,
-      "longitude": -78.22951,
+      "latitude": 38.658617,
+      "longitude": -78.229631,
       "wantToGo": true,
       "notes": "A 20-seat tasting-menu restaurant with an open-hearth kitchen and a weekly menu built on Rappahannock County produce. There's one 7 pm seating, Wednesday to Saturday, booked online only, and dinner can run four hours; reserve well before the trip.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I73E47805BEB56B5E"
     },
     {
       "id": "guide:shenandoah/pen-druid",
@@ -197,11 +209,12 @@
       "address": "3863 Sperryville Pike, Sperryville, VA 22740",
       "locality": "Sperryville",
       "country": "United States",
-      "latitude": 38.6522,
-      "longitude": -78.2132,
+      "latitude": 38.652208,
+      "longitude": -78.213204,
       "wantToGo": true,
       "notes": "A farm brewery near the Route 522 and 231 junction making wild-fermented, barrel-aged beer, natural cider and wine, with mountain views and food from the Sumac wood-fired kitchen. Hours change with the seasons, so check before you drive.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I3181DAB161DC623D"
     },
     {
       "id": "guide:shenandoah/patty-os-cafe",
@@ -210,11 +223,12 @@
       "address": "389 Main St, Washington, VA 22747",
       "locality": "Washington",
       "country": "United States",
-      "latitude": 38.71431,
-      "longitude": -78.15965,
+      "latitude": 38.713493,
+      "longitude": -78.160247,
       "wantToGo": true,
       "notes": "The Inn at Little Washington's casual cafe in a former gas station across the street, with a bakery counter, bar and dining room. Lunch Monday to Saturday, Sunday brunch and dinner every night but Wednesday; a way to taste the Inn without the full splurge.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I5906CCCF9BF93121"
     },
     {
       "id": "guide:shenandoah/spelunkers",
@@ -223,11 +237,12 @@
       "address": "116 South St, Front Royal, VA 22630",
       "locality": "Front Royal",
       "country": "United States",
-      "latitude": 38.9119,
-      "longitude": -78.1924,
+      "latitude": 38.912219,
+      "longitude": -78.192937,
       "wantToGo": true,
       "notes": "An old-school Front Royal burger-and-frozen-custard joint a few minutes from the north entrance of Skyline Drive. Use the drive-thru for a quick stop before or after a hike.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IBE51E9DA8D3E2C48"
     },
     {
       "id": "guide:shenandoah/skyline-drive",
@@ -249,11 +264,12 @@
       "address": "Skyline Dr, Milepost 4.6, Front Royal, VA 22630",
       "locality": "North District",
       "country": "United States",
-      "latitude": 38.87174,
-      "longitude": -78.20465,
+      "latitude": 38.871719,
+      "longitude": -78.204658,
       "wantToGo": true,
       "notes": "The first stop from Front Royal, with rangers, a park store and an orientation film. It is the visitor center that stays open through winter, Friday to Tuesday 9 to 4:30, when the drive is open. The Fox Hollow and Snead Farm trails start here.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I71937DAB10C55C03"
     },
     {
       "id": "guide:shenandoah/byrd-visitor-center",
@@ -262,11 +278,12 @@
       "address": "Skyline Dr, Milepost 51, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.51778,
-      "longitude": -78.43674,
+      "latitude": 38.51787,
+      "longitude": -78.436811,
       "wantToGo": true,
       "notes": "The visitor center at Big Meadows, with exhibits, a park store and rangers to help plan hikes. Open seasonally from spring to late fall, Thursday to Monday; it closed early for the 2026 season because of poor weather on the drive.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I96FCA5CAB7FD34A6"
     },
     {
       "id": "guide:shenandoah/big-meadows",
@@ -275,8 +292,8 @@
       "address": "Skyline Dr, Milepost 51, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.51649,
-      "longitude": -78.43848,
+      "latitude": 38.526513,
+      "longitude": -78.439729,
       "wantToGo": true,
       "notes": "A surprising open meadow on the mountaintop in the middle of the park, good for watching wildlife and, on clear nights, the stars. Lodge, wayside, campground and visitor center are all within a short walk.",
       "section": "See"
@@ -301,11 +318,12 @@
       "address": "Skyline Dr, Front Royal, VA 22630",
       "locality": "North District",
       "country": "United States",
-      "latitude": 38.76436,
-      "longitude": -78.22753,
+      "latitude": 38.764257,
+      "longitude": -78.227327,
       "wantToGo": true,
       "notes": "A south-facing view from 2,810 feet straight down the spine of the park, from Keyser Mountain to Old Rag and Stony Man in the distance. One of the first big views on a drive south from Front Royal.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA41DFE0E00106761"
     },
     {
       "id": "guide:shenandoah/marys-rock-tunnel",
@@ -327,11 +345,12 @@
       "address": "Skyline Dr, Milepost 44.4, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.56222,
-      "longitude": -78.38309,
+      "latitude": 38.562768,
+      "longitude": -78.382725,
       "wantToGo": true,
       "notes": "A west-facing overlook at 3,550 feet with the best roadside view of Hawksbill, the park's highest peak, and a sign about the families who were moved out to make the park.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID191B09289C97455"
     },
     {
       "id": "guide:shenandoah/old-rag",
@@ -353,11 +372,12 @@
       "address": "Skyline Dr, Milepost 41.7, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.593,
-      "longitude": -78.37549,
+      "latitude": 38.593194,
+      "longitude": -78.37555,
       "wantToGo": true,
       "notes": "An easy 1.6-mile round trip on the Appalachian Trail to the park's second-highest peak, with a big view over the valley to Massanutten Mountain. Start at the north Skyland entrance. No pets on this trail.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I351752F14C2BBF6D"
     },
     {
       "id": "guide:shenandoah/hawksbill-summit",
@@ -379,11 +399,12 @@
       "address": "Skyline Dr, Milepost 50.7, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.51967,
-      "longitude": -78.43078,
+      "latitude": 38.51964,
+      "longitude": -78.43089,
       "wantToGo": true,
       "notes": "A short, steep descent of under a mile beside a stream to a waterfall near Big Meadows, one of the busiest trails in the park. The climb back is the hard part, and the rocks get slick when wet. No pets.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IC29D00FEE76B5C52"
     },
     {
       "id": "guide:shenandoah/whiteoak-canyon",
@@ -405,11 +426,12 @@
       "address": "Skyline Dr, Milepost 43, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.57999,
-      "longitude": -78.38121,
+      "latitude": 38.580073,
+      "longitude": -78.381347,
       "wantToGo": true,
       "notes": "A fully accessible 1.3-mile loop on a crushed-greenstone path through the woods, with mountain laurel in late spring. Wheelchair users can do the whole loop. No pets.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I23933A8050897098"
     },
     {
       "id": "guide:shenandoah/bearfence-mountain",
@@ -418,11 +440,12 @@
       "address": "Skyline Dr, Milepost 56.4, Elkton, VA 22827",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.45236,
-      "longitude": -78.46702,
+      "latitude": 38.452349,
+      "longitude": -78.46691,
       "wantToGo": true,
       "notes": "A 1.4-mile loop with a short, hands-on rock scramble to a 360-degree view. Fun for confident hikers; skip it if you mind heights or the rock is wet or icy. No pets.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE34B461BA93E254A"
     },
     {
       "id": "guide:shenandoah/marys-rock",
@@ -431,11 +454,12 @@
       "address": "Skyline Dr, Milepost 31.5, Luray, VA 22835",
       "locality": "Central District",
       "country": "United States",
-      "latitude": 38.65915,
-      "longitude": -78.3216,
+      "latitude": 38.659178,
+      "longitude": -78.321661,
       "wantToGo": true,
       "notes": "A 3.7-mile round trip on the Appalachian Trail from the Panorama lot at Thornton Gap to a rocky viewpoint over the valley and Massanutten Mountain. Panorama has restrooms and is open all year.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I75B0DC825270D696"
     },
     {
       "id": "guide:shenandoah/overall-run-falls",
@@ -444,11 +468,12 @@
       "address": "Skyline Dr, Milepost 22.1, Front Royal, VA 22630",
       "locality": "North District",
       "country": "United States",
-      "latitude": 38.76107,
-      "longitude": -78.2823,
+      "latitude": 38.761097,
+      "longitude": -78.282318,
       "wantToGo": true,
       "notes": "A 5.1-mile round trip through Wilderness to the park's tallest waterfall, 93 feet. Go after rain; in dry spells it can barely trickle. When the campground is closed, park at mile 21 and take the Appalachian Trail, about a mile longer.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I166761A6DC69564C"
     },
     {
       "id": "guide:shenandoah/doyles-river-falls",
@@ -457,8 +482,8 @@
       "address": "Skyline Dr, Milepost 81.1, Grottoes, VA 24441",
       "locality": "South District",
       "country": "United States",
-      "latitude": 38.25421,
-      "longitude": -78.68291,
+      "latitude": 38.2425,
+      "longitude": -78.688365,
       "wantToGo": true,
       "notes": "A 3.3-mile round trip down to an upper and a lower waterfall in a quiet Wilderness valley in the South District. Expect a stream crossing and almost 1,200 feet of climbing back to the car.",
       "section": "Hike"
@@ -470,11 +495,12 @@
       "address": "Skyline Dr, Milepost 84.4, Grottoes, VA 24441",
       "locality": "South District",
       "country": "United States",
-      "latitude": 38.22306,
-      "longitude": -78.73335,
+      "latitude": 38.223045,
+      "longitude": -78.733372,
       "wantToGo": true,
       "notes": "An easy 1-mile loop on the Appalachian Trail to a jumble of boulders with wide views over the Shenandoah Valley. Kids can follow the TRACK Trail brochure, and leashed dogs are welcome.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I7C7688D74D571A97"
     }
   ]
 }

@@ -1,0 +1,106 @@
+{
+  "best-western-alamosa-inn": {
+    "address": "2005 Main St, Alamosa, CO 81101, United States",
+    "appleMapsID": "IF8F15D320FBA29FE",
+    "latitude": 37.471449,
+    "longitude": -105.885153,
+    "name": "Best Western Alamosa Inn"
+  },
+  "calvillos-mexican-restaurant": {
+    "address": "400 Main St, Alamosa, CO 81101, United States",
+    "appleMapsID": "IA70E92F15540A5A5",
+    "latitude": 37.46789,
+    "longitude": -105.86241,
+    "name": "Calvillo's Mexican Restaurant"
+  },
+  "dune-valley-distillery": {
+    "address": "5301 Terry St, Mosca, CO 81146, United States",
+    "appleMapsID": "I909D04A31C7E94EA",
+    "latitude": 37.650975,
+    "longitude": -105.875418,
+    "name": "Dune Valley Distilery"
+  },
+  "fort-garland-museum": {
+    "address": "29477 Highway 159, Fort Garland, CO 81133, United States",
+    "appleMapsID": "I7CAD2264BF5B3A31",
+    "latitude": 37.423972,
+    "longitude": -105.431674,
+    "name": "Fort Garland Museum & Cultural Center"
+  },
+  "great-sand-dunes-lodge": {
+    "address": "7900 SH-150, Mosca, CO 81146, United States",
+    "appleMapsID": "I18C94F7DE061B191",
+    "latitude": 37.692196,
+    "longitude": -105.543632,
+    "name": "Great Sand Dunes Lodge"
+  },
+  "great-sand-dunes-oasis": {
+    "address": "7800 Highway 150 North, Mosca, CO 81146, United States",
+    "appleMapsID": "IF90BB85EE0375688",
+    "latitude": 37.692386,
+    "longitude": -105.547715,
+    "name": "Great Sand Dunes Oasis"
+  },
+  "great-sand-dunes-visitor-center": {
+    "address": "11999 State Highway 150, Mosca, CO 81146, United States",
+    "appleMapsID": "IADF3C87468121D8",
+    "latitude": 37.733016,
+    "longitude": -105.512352,
+    "name": "Great Sand Dunes Visitor Center"
+  },
+  "milagros-coffeehouse": {
+    "address": "529 Main St, Alamosa, CO 81101, United States",
+    "appleMapsID": "I76BDD784FF3A2606",
+    "latitude": 37.468367,
+    "longitude": -105.865196,
+    "name": "Milagros Coffee House"
+  },
+  "montville-nature-trail": {
+    "address": "Montville Nature Loop Trail, Mosca, CO 81146, United States",
+    "latitude": 37.734119,
+    "longitude": -105.50673,
+    "name": "Montville Nature Loop Trail"
+  },
+  "mosca-pass-trail": {
+    "address": "Mosca Pass from Visitor Center Trail, Mosca, CO 81146, United States",
+    "appleMapsID": "ICF306E92F694E69D",
+    "latitude": 37.733013,
+    "longitude": -105.511594,
+    "name": "Mosca Pass Trailhead"
+  },
+  "oasis-restaurant": {
+    "address": "7800 Highway 150 North, Mosca, CO 81146, United States",
+    "appleMapsID": "IF90BB85EE0375688",
+    "latitude": 37.692386,
+    "longitude": -105.547715,
+    "name": "Great Sand Dunes Oasis"
+  },
+  "pinon-flats-campground": {
+    "address": "11999 SH-150, Mosca, CO 81146, United States",
+    "appleMapsID": "IE6D4A6E5C658B77",
+    "latitude": 37.745756,
+    "longitude": -105.505491,
+    "name": "Piñon Flats Campground"
+  },
+  "san-luis-valley-brewing-company": {
+    "address": "631 Main St, Alamosa, CO 81101, United States",
+    "appleMapsID": "IBCDB2F0B9E73D271",
+    "latitude": 37.468366,
+    "longitude": -105.866861,
+    "name": "San Luis Valley Brewing Co."
+  },
+  "zapata-falls": {
+    "address": "11999 SH-150, Mosca, CO 81146, United States",
+    "appleMapsID": "IBDC542A7A098F7A6",
+    "latitude": 37.6195,
+    "longitude": -105.553894,
+    "name": "Zapata Falls"
+  },
+  "zapata-falls-campground": {
+    "address": "Mosca, CO 81146, United States",
+    "appleMapsID": "I4C1FE90FF4C31A08",
+    "latitude": 37.617662,
+    "longitude": -105.559782,
+    "name": "Zapata Falls Campground"
+  }
+}

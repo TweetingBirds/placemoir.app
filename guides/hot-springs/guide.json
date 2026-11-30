@@ -28,11 +28,12 @@
       "address": "341 Central Ave, Hot Springs, AR 71901",
       "locality": "Bathhouse Row",
       "country": "United States",
-      "latitude": 34.51483,
-      "longitude": -93.05345,
+      "latitude": 34.514574,
+      "longitude": -93.053414,
       "wantToGo": true,
       "notes": "Sleep inside the park in the Hale, the oldest bathhouse on the Row (1892). There are only nine suites, and each has a big soaking tub filled with thermal spring water piped straight in. Eden, the restaurant, is downstairs.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IEF6FCCE76258A4C"
     },
     {
       "id": "guide:hot-springs/arlington-resort-hotel",
@@ -41,11 +42,12 @@
       "address": "239 Central Ave, Hot Springs, AR 71901",
       "locality": "Hot Springs",
       "country": "United States",
-      "latitude": 34.517,
-      "longitude": -93.0532,
+      "latitude": 34.516758,
+      "longitude": -93.053146,
       "wantToGo": true,
       "notes": "The twin-towered 1920s grand hotel facing the north end of Bathhouse Row, with its own thermal bathhouse and spa, outdoor pools and a lobby bar. Ask for a Mineral Water Room if you want spring water piped into your own tub.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I1661FCEB23469B96"
     },
     {
       "id": "guide:hot-springs/waters-hotel",
@@ -54,11 +56,12 @@
       "address": "340 Central Ave, Hot Springs, AR 71901",
       "locality": "Hot Springs",
       "country": "United States",
-      "latitude": 34.5146,
-      "longitude": -93.054,
+      "latitude": 34.514639,
+      "longitude": -93.053967,
       "wantToGo": true,
       "notes": "A boutique hotel in a century-old building facing Bathhouse Row, with a casual restaurant, The Avenue, and a rooftop bar over downtown. A park trailhead is just out the back door, so you can walk to the trails.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ID446120660B053ED"
     },
     {
       "id": "guide:hot-springs/gulpha-gorge-campground",
@@ -67,11 +70,12 @@
       "address": "305 Gulpha Gorge Road, Hot Springs, AR 71901",
       "locality": "Gulpha Gorge",
       "country": "United States",
-      "latitude": 34.5238,
-      "longitude": -93.0363,
+      "latitude": 34.52383,
+      "longitude": -93.036316,
       "wantToGo": true,
       "notes": "The park's only campground: 40 sites by Gulpha Creek, all with full RV hookups. Every site must be booked ahead on Recreation.gov, up to six months out. A burn ban is in effect, so cook on a gas or charcoal grill.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IA0AE371DAB1023D5"
     },
     {
       "id": "guide:hot-springs/superior-bathhouse-brewery",
@@ -80,11 +84,12 @@
       "address": "329 Central Ave, Hot Springs, AR 71901",
       "locality": "Bathhouse Row",
       "country": "United States",
-      "latitude": 34.51507,
-      "longitude": -93.0534,
+      "latitude": 34.514858,
+      "longitude": -93.053354,
       "wantToGo": true,
       "notes": "The 1916 Superior, the smallest bathhouse on the Row, now pours beer brewed with the park's thermal spring water and serves a full menu. Families and dogs are welcome. Closed Tuesdays; open from 11 am the other days.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I41BAE6CF2FE0A8EB"
     },
     {
       "id": "guide:hot-springs/eden-hotel-hale",
@@ -93,11 +98,12 @@
       "address": "341 Central Ave, Hot Springs, AR 71901",
       "locality": "Bathhouse Row",
       "country": "United States",
-      "latitude": 34.51483,
-      "longitude": -93.05345,
+      "latitude": 34.514562,
+      "longitude": -93.053436,
       "wantToGo": true,
       "notes": "The restaurant inside Hotel Hale, the oldest bathhouse on the Row, where you eat beside a living plant wall under a skylight. It serves brunch, lunch and dinner. Reservations are recommended; book brunch by phone.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I7CE65D2F85B9339F"
     },
     {
       "id": "guide:hot-springs/ohio-club",
@@ -106,11 +112,12 @@
       "address": "336 Central Ave, Hot Springs, AR 71901",
       "locality": "Hot Springs",
       "country": "United States",
-      "latitude": 34.51493,
-      "longitude": -93.05385,
+      "latitude": 34.514787,
+      "longitude": -93.053862,
       "wantToGo": true,
       "notes": "Arkansas's oldest bar, open since 1905, when it was a bar and casino that drew gangsters. These days it's known for its burgers and sandwiches, with live music Thursday through Sunday.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDEAC94F225E9E5B7"
     },
     {
       "id": "guide:hot-springs/pancake-shop",
@@ -119,11 +126,12 @@
       "address": "216 Central Ave, Hot Springs, AR 71901",
       "locality": "Hot Springs",
       "country": "United States",
-      "latitude": 34.51723,
-      "longitude": -93.0543,
+      "latitude": 34.517148,
+      "longitude": -93.054352,
       "wantToGo": true,
       "notes": "A breakfast spot on Central Avenue since 1940, near the north end of Bathhouse Row, with pancakes made from scratch and fresh-squeezed orange juice. Open daily 7 am to 1 pm. Expect a wait on weekend mornings, so come early.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I479C45C409EF7804"
     },
     {
       "id": "guide:hot-springs/delucas-pizzeria",
@@ -132,11 +140,12 @@
       "address": "833 Central Ave, Hot Springs, AR 71901",
       "locality": "Hot Springs",
       "country": "United States",
-      "latitude": 34.5083,
-      "longitude": -93.0542,
+      "latitude": 34.508284,
+      "longitude": -93.054176,
       "wantToGo": true,
       "notes": "New York-style pizza from a brick oven, with hand-made dough, a short walk south of Bathhouse Row on Central Avenue. Good for an easy dinner after a day in the park.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4B93F7E817210392"
     },
     {
       "id": "guide:hot-springs/mcclards-bar-b-q",
@@ -145,11 +154,12 @@
       "address": "505 Albert Pike Rd, Hot Springs, AR 71913",
       "locality": "Hot Springs",
       "country": "United States",
-      "latitude": 34.49632,
-      "longitude": -93.07468,
+      "latitude": 34.496066,
+      "longitude": -93.074766,
       "wantToGo": true,
       "notes": "A Hot Springs barbecue institution whose story goes back to 1928, when the family's diner got a secret sauce recipe from a guest who couldn't pay his bill. It's a short drive southwest of downtown and is closed Mondays.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IFE381D7C1F9868A6"
     },
     {
       "id": "guide:hot-springs/fordyce-bathhouse-visitor-center",
@@ -158,11 +168,12 @@
       "address": "369 Central Ave, Hot Springs, AR 71901",
       "locality": "Bathhouse Row",
       "country": "United States",
-      "latitude": 34.51428,
-      "longitude": -93.05355,
+      "latitude": 34.51377,
+      "longitude": -93.053412,
       "wantToGo": true,
       "notes": "Start here. The grandest bathhouse on the Row ran from 1915 to 1962 and is now the visitor center and museum. Tour all three floors and the basement for free, and pick up a paper trail map at the desk.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I94C15DA0CA7BBB63"
     },
     {
       "id": "guide:hot-springs/bathhouse-row",
@@ -171,11 +182,12 @@
       "address": "Central Ave, Hot Springs, AR 71901",
       "locality": "Bathhouse Row",
       "country": "United States",
-      "latitude": 34.51509,
-      "longitude": -93.05351,
+      "latitude": 34.513764,
+      "longitude": -93.053554,
       "wantToGo": true,
       "notes": "Eight bathhouses built from 1892 to 1923 line the east side of Central Avenue, a National Historic Landmark District. Stops 1 to 7 of the cell phone tour are here. The Buckstaff's longtime operator leaves after Nov 30, 2026; a new one is due Jan 2027. The Maurice is closed for renovation.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB55432F94E3266E1"
     },
     {
       "id": "guide:hot-springs/quapaw-baths-spa",
@@ -184,11 +196,12 @@
       "address": "413 Central Ave, Hot Springs, AR 71901",
       "locality": "Bathhouse Row",
       "country": "United States",
-      "latitude": 34.51348,
-      "longitude": -93.0537,
+      "latitude": 34.513312,
+      "longitude": -93.053604,
       "wantToGo": true,
       "notes": "Soak in the park's thermal water in the 1922 Quapaw, in shared pools or a private bath. Bring a swimsuit; guests must be 14 or older. The steam cave is closed until further notice. Closed Tuesdays, and closed January 4 to 14, 2027.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IF6E863BDA5A11F06"
     },
     {
       "id": "guide:hot-springs/hot-springs-mountain-tower",
@@ -197,11 +210,12 @@
       "address": "401 Hot Springs Mountain Dr, Hot Springs, AR 71901",
       "locality": "Hot Springs Mountain",
       "country": "United States",
-      "latitude": 34.5172,
-      "longitude": -93.0461,
+      "latitude": 34.5174,
+      "longitude": -93.04586,
       "wantToGo": true,
       "notes": "An elevator lifts you up the 216-foot tower to an open-air deck at 1,256 feet, with an enclosed deck below. Drive up Hot Springs Mountain Drive or hike Peak Trail. From November 1 it's open 9 am to 5 pm; the last tickets sell 30 minutes before closing.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I685E6B67C6A311ED"
     },
     {
       "id": "guide:hot-springs/grand-promenade",
@@ -210,8 +224,8 @@
       "address": "Grand Promenade, Hot Springs, AR 71901",
       "locality": "Bathhouse Row",
       "country": "United States",
-      "latitude": 34.5148,
-      "longitude": -93.0527,
+      "latitude": 34.515721,
+      "longitude": -93.052536,
       "wantToGo": true,
       "notes": "A half-mile brick walkway on the hillside behind the bathhouses and the gateway to the mountain trails. Climb the grand staircase behind the Fordyce, then stop at the Hot Water Cascade by Arlington Lawn, the park's largest visible spring.",
       "section": "See"
@@ -236,8 +250,8 @@
       "address": "Grand Promenade, Hot Springs, AR 71901",
       "locality": "Hot Springs Mountain",
       "country": "United States",
-      "latitude": 34.516,
-      "longitude": -93.0523,
+      "latitude": 34.516184,
+      "longitude": -93.049859,
       "wantToGo": true,
       "notes": "The direct climb from the Grand Promenade to the Mountain Tower: 0.6 mile one way, paved at first and then gravel, and steep the whole way. Bring water, especially in summer, and ride the tower elevator as your reward at the top.",
       "section": "Hike"
@@ -249,8 +263,8 @@
       "address": "North Mountain Loop, Hot Springs, AR 71901",
       "locality": "North Mountain",
       "country": "United States",
-      "latitude": 34.5262,
-      "longitude": -93.043,
+      "latitude": 34.528094,
+      "longitude": -93.038163,
       "wantToGo": true,
       "notes": "A 1.1-mile trail on North Mountain to Goat Rock Overlook, which looks over the Zigzag Mountains, where the rain that feeds the springs soaks in. Parking at the overlook is limited; the trailhead is just south of the lot.",
       "section": "Hike"
