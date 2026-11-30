@@ -337,8 +337,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.85662,
-          38.31076
+          -109.8567,
+          38.3107
         ]
       },
       "properties": {
@@ -349,7 +349,7 @@
         "address": "Grand View Point Rd, Moab, UT 84532",
         "locality": "Island in the Sky",
         "match": {
-          "query": "Grand View Point Overlook"
+          "query": "Grand View Point Trail"
         },
         "sources": [
           "nps"
@@ -397,7 +397,10 @@
         "locality": "The Needles",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's only Wooden Shoe Arch listing is 51 km away in Moab"
+        }
       }
     },
     {

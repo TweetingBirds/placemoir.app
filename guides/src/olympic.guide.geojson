@@ -595,8 +595,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.38787,
-          47.65138
+          -124.3879,
+          47.6507
         ]
       },
       "properties": {
@@ -607,7 +607,7 @@
         "address": "US-101, Forks, WA 98331",
         "locality": "Kalaloch",
         "match": {
-          "query": "Beach 4 Trailhead"
+          "query": "Beach 4 Nature Trail"
         },
         "sources": [
           "nps"
@@ -632,7 +632,7 @@
         "address": "S Shore Rd, Quinault, WA 98575",
         "locality": "Quinault",
         "match": {
-          "query": "Big Spruce Tree Trail"
+          "skip": "Apple's Big Spruce listing is the Hoh trail, 41 km away"
         },
         "sources": [
           "nps"
@@ -695,8 +695,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.9337,
-          47.86108
+          -123.9293,
+          47.8609
         ]
       },
       "properties": {
@@ -708,7 +708,10 @@
         "locality": "Hoh Rain Forest",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Spruce Bottom Nature Trail"
+        }
       }
     },
     {
@@ -717,8 +720,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.78852,
-          48.05795
+          -123.7955,
+          48.0565
         ]
       },
       "properties": {
@@ -729,7 +732,7 @@
         "address": "US-101, Port Angeles, WA 98363",
         "locality": "Lake Crescent",
         "match": {
-          "query": "Marymere Falls Trailhead"
+          "query": "Marymere Falls Nature Trailhead"
         },
         "sources": [
           "nps"
@@ -754,7 +757,7 @@
         "address": "US-101, Port Angeles, WA 98363",
         "locality": "Lake Crescent",
         "match": {
-          "query": "Mount Storm King Trailhead"
+          "skip": "Apple lists only the summit; trail starts at Storm King Ranger Station"
         },
         "sources": [
           "nps"
@@ -842,8 +845,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.66966,
-          48.1536
+          -124.6689,
+          48.1545
         ]
       },
       "properties": {
@@ -854,7 +857,7 @@
         "address": "Hoko-Ozette Rd, Clallam Bay, WA 98326",
         "locality": "Ozette",
         "match": {
-          "query": "Ozette Trailhead"
+          "query": "Ozette Triangle Coastal Trailhead"
         },
         "sources": [
           "nps"
@@ -867,8 +870,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.82155,
-          47.50516
+          -123.8239,
+          47.5056
         ]
       },
       "properties": {
@@ -879,7 +882,7 @@
         "address": "N Shore Rd, Amanda Park, WA 98526",
         "locality": "Quinault",
         "match": {
-          "query": "Maple Glade Trail"
+          "query": "Maple Glade Nature Trail"
         },
         "sources": [
           "nps"

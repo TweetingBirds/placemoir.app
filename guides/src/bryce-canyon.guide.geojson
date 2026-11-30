@@ -188,8 +188,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.15394,
-          37.67478
+          -112.1529,
+          37.6746
         ]
       },
       "properties": {
@@ -197,7 +197,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A big two-tower hotel in Bryce Canyon City, a few minutes' drive from the park entrance, with breakfast included. In season the park shuttle stops right outside, and it's a comfortable base when the lodge is full or closed for winter.",
-        "address": "30 N 100 E, Bryce Canyon City, UT 84764",
+        "address": "30 E 100 N, Tropic, UT 84764",
         "locality": "Bryce Canyon City",
         "sources": [
           "frommers",
@@ -212,8 +212,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.10716,
-          37.62225
+          -112.1071,
+          37.6224
         ]
       },
       "properties": {
@@ -221,7 +221,7 @@
         "category": "inn",
         "section": "stay",
         "notes": "Cabins, bungalows and tree houses scattered on a quiet hillside outside Tropic, below the park's eastern cliffs. It started as a B&B in 2000, and the Stone Hearth Grille is on the property.",
-        "address": "1380 W Stone Canyon Ln, Tropic, UT 84776",
+        "address": "840 W 50 S, Tropic, UT 84776",
         "locality": "Tropic",
         "sources": [
           "frommers",
@@ -565,8 +565,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.16297,
-          37.62832
+          -112.1672,
+          37.6234
         ]
       },
       "properties": {
@@ -577,7 +577,7 @@
         "address": "Sunrise Point, Bryce Canyon National Park, UT 84764",
         "locality": "Bryce Amphitheater",
         "match": {
-          "query": "Queen's Garden Trailhead"
+          "query": "Queens Garden Trail"
         },
         "sources": [
           "nps"

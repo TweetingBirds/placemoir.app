@@ -195,8 +195,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.32693,
-          34.1349
+          -116.3268,
+          34.1345
         ]
       },
       "properties": {
@@ -204,7 +204,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A Spanish Colonial-style inn from 1949 on Highway 62, about five miles from the park, with rooms around a garden. Downtown Joshua Tree's cafes and the park visitor center are a short drive east.",
-        "address": "61259 Twentynine Palms Hwy, Joshua Tree, CA 92252",
+        "address": "61259 29 Palms Hwy, Joshua Tree, CA 92252",
         "locality": "Joshua Tree",
         "sources": [
           "frommers",
@@ -243,8 +243,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.36964,
-          34.13496
+          -116.3624,
+          34.1375
         ]
       },
       "properties": {
@@ -252,7 +252,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "Fourteen restored bungalows on the grounds of the Joshua Tree Retreat Center, between Yucca Valley and Joshua Tree. There is no restaurant, but rooms have kitchens or kitchenettes and there are propane grills.",
-        "address": "59700 Twentynine Palms Hwy, Joshua Tree, CA 92252",
+        "address": "59700 29 Palms Hwy, Joshua Tree, CA 92252",
         "locality": "Joshua Tree",
         "sources": [
           "timeout",
@@ -339,8 +339,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.3169,
-          34.1349
+          -116.317,
+          34.1347
         ]
       },
       "properties": {
@@ -348,7 +348,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "An all-day diner in downtown Joshua Tree with hearty breakfasts and a bar for a post-hike beer, open daily 7:30 am to 2:30 pm. A good stop before driving in through the West Entrance; it closes early, so plan lunch accordingly.",
-        "address": "61715 Twentynine Palms Hwy, Joshua Tree, CA 92252",
+        "address": "61715 29 Palms Hwy, Joshua Tree, CA 92252",
         "locality": "Joshua Tree",
         "sources": [
           "frommers",
@@ -437,8 +437,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.22226,
-          34.13512
+          -116.2223,
+          34.1346
         ]
       },
       "properties": {
@@ -446,7 +446,7 @@
         "category": "bar",
         "section": "eat",
         "notes": "Coffee in the morning and a bar at night, on Highway 62 halfway between Joshua Tree and Twentynine Palms, open from 8 am daily. Check its events page for live music and karaoke nights.",
-        "address": "66031 Twentynine Palms Hwy, Joshua Tree, CA 92252",
+        "address": "66031 29 Palms Hwy, Joshua Tree, CA 92252",
         "locality": "Joshua Tree",
         "sources": [
           "infatuation",
@@ -596,8 +596,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.16811,
-          34.01245
+          -116.168,
+          34.0123
         ]
       },
       "properties": {
@@ -608,7 +608,7 @@
         "address": "Hidden Valley Picnic Area, Park Blvd, Joshua Tree, CA 92252",
         "locality": "Park Boulevard",
         "match": {
-          "query": "Hidden Valley Trailhead"
+          "query": "Hidden Valley Trail Trailhead"
         },
         "sources": [
           "nps"
@@ -621,8 +621,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.14204,
-          34.02519
+          -116.1452,
+          34.0268
         ]
       },
       "properties": {
@@ -633,7 +633,7 @@
         "address": "Barker Dam Rd, Joshua Tree, CA 92252",
         "locality": "Park Boulevard",
         "match": {
-          "query": "Barker Dam Trailhead"
+          "query": "Barker Dam Nature Trail"
         },
         "sources": [
           "nps"

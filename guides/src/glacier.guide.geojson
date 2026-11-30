@@ -116,8 +116,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.6575,
-          48.79647
+          -113.6578,
+          48.7967
         ]
       },
       "properties": {
@@ -125,7 +125,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "The Great Northern Railway's 1914-15 hotel on Swiftcurrent Lake, the largest in the park, with boat tours and trailheads at the door. The 2027 season runs June 3 to September 20. Ask for a lakeside room.",
-        "address": "1 Rte 3, Babb, MT 59411",
+        "address": "1147 Many Glacier Rd, Babb, MT 59411",
         "locality": "Many Glacier",
         "sources": [
           "concessioner",
@@ -165,8 +165,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.67707,
-          48.79771
+          -113.6784,
+          48.7993
         ]
       },
       "properties": {
@@ -179,7 +179,10 @@
         "sources": [
           "concessioner",
           "frommers"
-        ]
+        ],
+        "match": {
+          "query": "Swiftcurrent Cabins & Motel"
+        }
       }
     },
     {
@@ -283,8 +286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.223,
-          48.4453
+          -113.2218,
+          48.4471
         ]
       },
       "properties": {
@@ -292,7 +295,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "The Great Northern Railway's 1913 lodge in East Glacier Park, across the street from the Amtrak station, with a nine-hole golf course and a dining room serving breakfast and dinner. Open May to September. Two Medicine Road is closed for rebuilding until late 2027 or later.",
-        "address": "499 MT-49, East Glacier Park, MT 59434",
+        "address": "1 Midvale St, East Glacier Park, MT 59434",
         "locality": "East Glacier Park",
         "sources": [
           "frommers",
@@ -359,8 +362,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.6575,
-          48.79647
+          -113.6578,
+          48.797
         ]
       },
       "properties": {
@@ -368,7 +371,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The dining room at Many Glacier Hotel, beside Swiftcurrent Lake, restored to its historic look in 2011. Breakfast, lunch and dinner while the hotel is open, June 3 to September 20 in 2027. Heidi's in the hotel does espresso and trail snacks.",
-        "address": "1 Rte 3, Babb, MT 59411",
+        "address": "36 Many Glacier Rd, Babb, MT 59411",
         "locality": "Many Glacier",
         "match": {
           "query": "Ptarmigan Dining Room Many Glacier Hotel"
@@ -386,8 +389,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.99348,
-          48.52828
+          -113.9941,
+          48.5275
         ]
       },
       "properties": {
@@ -395,13 +398,16 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A cafe, store and ice-cream window in Apgar Village that has fed park visitors for decades, with breakfast, lunch and dinner in summer. Take something to go and eat it on the Lake McDonald shore a short walk away. The cafe closes for winter.",
-        "address": "Lake View Dr, West Glacier, MT 59936",
+        "address": "1 Fish Creek Rd, Polebridge, MT 59916",
         "locality": "Apgar",
         "sources": [
           "official",
           "flathead-beacon",
           "fodors"
-        ]
+        ],
+        "match": {
+          "query": "Eddie's Cafe and Gifts"
+        }
       }
     },
     {
@@ -460,8 +466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.41706,
-          48.83223
+          -113.4124,
+          48.8089
         ]
       },
       "properties": {
@@ -469,7 +475,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A family-run roadside cafe on Highway 89 near Babb, on the Blackfeet Reservation, handy between St. Mary and Many Glacier. Food is made from scratch, with bison from the Blackfeet tribal herd. Open June through September; check days before you go.",
-        "address": "3600 US-89, Babb, MT 59411",
+        "address": "3600 US Highway 89, Babb, MT 59411",
         "locality": "Babb",
         "sources": [
           "frommers",
@@ -566,7 +572,7 @@
         "address": "Apgar Village, West Glacier, MT 59936",
         "locality": "Apgar",
         "match": {
-          "query": "Lake McDonald"
+          "skip": "Apple lists only the lake's center; pinned at Apgar on the shore"
         },
         "sources": [
           "nps"
@@ -626,8 +632,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.65429,
-          48.6785
+          -113.5711,
+          48.6837
         ]
       },
       "properties": {
@@ -639,7 +645,10 @@
         "locality": "St. Mary",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Jackson Glacier Overlook"
+        }
       }
     },
     {
@@ -782,7 +791,7 @@
         "address": "Logan Pass Visitor Center, Going-to-the-Sun Rd, MT 59936",
         "locality": "Logan Pass",
         "match": {
-          "query": "Hidden Lake Trailhead"
+          "skip": "Trail from Logan Pass; Apple lists only Hidden Lake itself"
         },
         "sources": [
           "nps"
@@ -807,7 +816,7 @@
         "address": "Logan Pass, Going-to-the-Sun Rd, MT 59936",
         "locality": "Logan Pass",
         "match": {
-          "query": "Highline Trailhead"
+          "skip": "Starts at Logan Pass; no Apple listing for the trail"
         },
         "sources": [
           "nps"
@@ -882,7 +891,7 @@
         "address": "Swiftcurrent Motor Inn, Many Glacier Rd, Babb, MT 59411",
         "locality": "Many Glacier",
         "match": {
-          "query": "Iceberg Ptarmigan Trailhead"
+          "skip": "Trail from Swiftcurrent; no Apple listing for the lake trail"
         },
         "sources": [
           "nps"

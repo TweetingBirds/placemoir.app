@@ -168,8 +168,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.93816,
-          46.75121
+          -121.9373,
+          46.7513
         ]
       },
       "properties": {
@@ -177,7 +177,7 @@
         "category": "inn",
         "section": "stay",
         "notes": "A 1912 inn about a mile outside the Nisqually Entrance, where every room is different. Early breakfast is scarce nearby, so the inn leaves a grab-and-go basket in your room.",
-        "address": "37515 State Route 706 E, Ashford, WA 98304",
+        "address": "37515 SR-706, Ashford, WA 98304",
         "locality": "Ashford",
         "sources": [
           "fodors",
@@ -192,8 +192,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.94056,
-          46.75161
+          -121.94,
+          46.7522
         ]
       },
       "properties": {
@@ -201,7 +201,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "A day spa near the Nisqually Entrance with a handful of private cabins in the woods. It's a quiet, grown-up base; book ahead for summer weekends.",
-        "address": "37311 State Route 706 E, Ashford, WA 98304",
+        "address": "37311 SR-706, Ashford, WA 98304",
         "locality": "Ashford",
         "sources": [
           "frommers",
@@ -241,8 +241,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.01381,
-          46.75702
+          -122.0129,
+          46.7574
         ]
       },
       "properties": {
@@ -250,7 +250,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A small hotel and cabins in the middle of Ashford with a Ukrainian restaurant, a cafe and a wood-fired kettle hot tub. The cafe opens at 9 am for coffee and breakfast, handy before the drive to the park.",
-        "address": "31811 State Route 706 E, Ashford, WA 98304",
+        "address": "31811 WA-706, Ashford, WA 98304",
         "locality": "Ashford",
         "sources": [
           "fodors",
@@ -391,8 +391,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.93519,
-          46.75071
+          -121.9347,
+          46.7505
         ]
       },
       "properties": {
@@ -400,7 +400,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "Burgers and American plates alongside a few Nepalese dishes, run by a Sherpa family a mile from the park entrance. Open May through October, lunch and dinner, closed Thursdays.",
-        "address": "37718 State Route 706 E, Ashford, WA 98304",
+        "address": "37718 SR-706, Ashford, WA 98304",
         "locality": "Ashford",
         "sources": [
           "fodors",
@@ -566,7 +566,10 @@
         "locality": "Stevens Canyon",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's Box Canyon results are elsewhere (Idaho)"
+        }
       }
     },
     {
@@ -766,8 +769,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.5575,
-          46.7585
+          -121.5668,
+          46.7371
         ]
       },
       "properties": {
@@ -775,10 +778,10 @@
         "category": "trailhead",
         "section": "hike",
         "notes": "An old-growth walk to a big waterfall on the Ohanapecosh River, from the lot by the Grove of the Patriarchs. The Grove itself is closed while its bridge is rebuilt (2027-28 work may affect the lot), and in 2026 the trail ran as an out-and-back, not a loop.",
-        "address": "Stevens Canyon Rd, Packwood, WA 98361",
+        "address": "6208 SR-123, Packwood, WA 98361",
         "locality": "Ohanapecosh",
         "match": {
-          "query": "Silver Falls Trailhead"
+          "query": "Silver Falls Loop Trailhead"
         },
         "sources": [
           "nps"
@@ -791,8 +794,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.51728,
-          46.86916
+          -121.5179,
+          46.867
         ]
       },
       "properties": {
@@ -803,7 +806,7 @@
         "address": "Tipsoo Lake, SR 410, Naches, WA 98937",
         "locality": "Chinook Pass",
         "match": {
-          "query": "Naches Peak Loop Trailhead"
+          "query": "Naches Loop Trailhead"
         },
         "sources": [
           "nps"

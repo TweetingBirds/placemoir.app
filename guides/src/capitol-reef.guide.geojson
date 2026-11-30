@@ -95,8 +95,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.36763,
-          38.47466
+          -111.3673,
+          38.4746
         ]
       },
       "properties": {
@@ -107,7 +107,7 @@
         "address": "Cathedral Valley Loop, Torrey, UT 84775",
         "locality": "Cathedral Valley",
         "match": {
-          "query": "Cathedral Valley Campground"
+          "query": "Primitive campsites at Cathedral Campground"
         },
         "sources": [
           "nps"
@@ -218,8 +218,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.38557,
-          38.31858
+          -111.3813,
+          38.3197
         ]
       },
       "properties": {
@@ -227,7 +227,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The casual one of the Rim Rock Inn's two restaurants, on Highway 24 at the edge of the park, with indoor and outdoor tables and frequent live music. It closes from after Thanksgiving to Presidents' Day weekend.",
-        "address": "2523 E Highway 24, Torrey, UT 84775",
+        "address": "2523 SR-24, Teasdale, UT 84773",
         "locality": "Torrey",
         "sources": [
           "visit-utah",
@@ -558,8 +558,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.19249,
-          38.27822
+          -111.2161,
+          38.2638
         ]
       },
       "properties": {
@@ -570,7 +570,7 @@
         "address": "UT-24, Torrey, UT 84775",
         "locality": "Grand Wash",
         "match": {
-          "query": "Grand Wash Trailhead"
+          "query": "Grand Wash"
         },
         "sources": [
           "nps"

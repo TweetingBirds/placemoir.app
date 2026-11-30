@@ -156,8 +156,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.54192,
-          38.56709
+          -109.5426,
+          38.5676
         ]
       },
       "properties": {
@@ -165,7 +165,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "Moab's oldest restaurant, serving burgers and malts since 1954 and open daily from 11. You can order ahead online and pick up, handy after a long day in the park.",
-        "address": "356 Mill Creek Dr, Moab, UT 84532",
+        "address": "356 Millcreek Dr, Moab, UT 84532",
         "locality": "Moab",
         "sources": [
           "visit-utah",
@@ -485,8 +485,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.5371,
-          38.68697
+          -109.5366,
+          38.6871
         ]
       },
       "properties": {
@@ -497,7 +497,7 @@
         "address": "The Windows Rd, Moab, UT 84532",
         "locality": "The Windows",
         "match": {
-          "query": "Windows Trailhead"
+          "query": "Windows Loop Trail"
         },
         "sources": [
           "nps"
@@ -510,8 +510,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.54028,
-          38.69139
+          -109.5383,
+          38.6883
         ]
       },
       "properties": {
@@ -522,7 +522,7 @@
         "address": "The Windows Rd, Moab, UT 84532",
         "locality": "The Windows",
         "match": {
-          "query": "Double Arch Trailhead"
+          "query": "Double Arch Viewpoint and Trail"
         },
         "sources": [
           "nps"
