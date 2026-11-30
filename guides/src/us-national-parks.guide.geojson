@@ -66,8 +66,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -151.0527,
-          63.2978
+          -150.9082,
+          63.3028
         ]
       },
       "properties": {
@@ -79,7 +79,10 @@
         "locality": "Denali Park",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Denali National Park & Preserve"
+        }
       }
     },
     {
@@ -88,8 +91,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -153.2918,
-          67.7596
+          -153.1934,
+          67.9746
         ]
       },
       "properties": {
@@ -101,7 +104,10 @@
         "locality": "Fairbanks",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Gates of the Arctic National Park and Preserve"
+        }
       }
     },
     {
@@ -110,8 +116,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -136.8408,
-          58.8009
+          -136.7122,
+          58.774
         ]
       },
       "properties": {
@@ -123,7 +129,10 @@
         "locality": "Gustavus",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Glacier Bay National Park & Preserve"
+        }
       }
     },
     {
@@ -132,8 +141,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.0127,
-          58.6224
+          -155.0583,
+          58.5779
         ]
       },
       "properties": {
@@ -145,7 +154,10 @@
         "locality": "King Salmon",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Katmai National Park and Preserve"
+        }
       }
     },
     {
@@ -154,8 +166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -150.1065,
-          59.818
+          -150.2013,
+          59.8322
         ]
       },
       "properties": {
@@ -167,7 +179,10 @@
         "locality": "Seward",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Kenai Fjords National Park"
+        }
       }
     },
     {
@@ -176,8 +191,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -159.2002,
-          67.3563
+          -159.1076,
+          67.3976
         ]
       },
       "properties": {
@@ -189,7 +204,10 @@
         "locality": "Kotzebue",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Kobuk Valley National Park"
+        }
       }
     },
     {
@@ -198,8 +216,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -153.5554,
-          60.5741
+          -153.4077,
+          60.6553
         ]
       },
       "properties": {
@@ -211,7 +229,10 @@
         "locality": "Port Alsworth",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Lake Clark National Park and Preserve"
+        }
       }
     },
     {
@@ -220,8 +241,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -142.6028,
-          61.4182
+          -142.7631,
+          61.4705
         ]
       },
       "properties": {
@@ -233,7 +254,10 @@
         "locality": "Copper Center",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Wrangell-St. Elias National Park & Preserve"
+        }
       }
     },
     {
@@ -242,8 +266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.9113,
-          33.9868
+          -119.8032,
+          33.9958
         ]
       },
       "properties": {
@@ -255,7 +279,10 @@
         "locality": "Ventura",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Channel Islands National Park"
+        }
       }
     },
     {
@@ -264,8 +291,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.1338,
-          42.9407
+          -122.1752,
+          42.9402
         ]
       },
       "properties": {
@@ -277,7 +304,10 @@
         "locality": "Crater Lake",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Crater Lake National Park"
+        }
       }
     },
     {
@@ -308,8 +338,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.8398,
-          33.9142
+          -115.8418,
+          33.8433
         ]
       },
       "properties": {
@@ -321,7 +351,10 @@
         "locality": "Twentynine Palms",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Joshua Tree National Park"
+        }
       }
     },
     {
@@ -330,8 +363,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.5551,
-          36.8879
+          -118.6059,
+          36.9188
         ]
       },
       "properties": {
@@ -343,7 +376,10 @@
         "locality": "Grant Grove",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Kings Canyon National Park"
+        }
       }
     },
     {
@@ -396,8 +432,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.2069,
-          48.7117
+          -121.1022,
+          48.6293
         ]
       },
       "properties": {
@@ -409,7 +445,10 @@
         "locality": "Sedro-Woolley",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "North Cascades National Park"
+        }
       }
     },
     {
@@ -418,8 +457,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.6664,
-          47.8039
+          -123.5495,
+          47.7652
         ]
       },
       "properties": {
@@ -431,7 +470,10 @@
         "locality": "Port Angeles",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Olympic National Park"
+        }
       }
     },
     {
@@ -462,8 +504,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.0318,
-          41.3724
+          -124.0493,
+          41.4351
         ]
       },
       "properties": {
@@ -475,7 +517,10 @@
         "locality": "Crescent City",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Redwood National and State Parks"
+        }
       }
     },
     {
@@ -550,8 +595,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.47,
-          19.3355
+          -155.4675,
+          19.4744
         ]
       },
       "properties": {
@@ -563,7 +608,10 @@
         "locality": "Volcano",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Hawaiʻi Volcanoes National Park"
+        }
       }
     },
     {
@@ -572,8 +620,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -169.8504,
-          -14.2287
+          -170.6969,
+          -14.2744
         ]
       },
       "properties": {
@@ -585,7 +633,10 @@
         "locality": "Pago Pago",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "National Park of American Samoa Visitor Center"
+        }
       }
     },
     {
@@ -594,8 +645,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.5864,
-          38.7226
+          -109.563,
+          38.7262
         ]
       },
       "properties": {
@@ -607,7 +658,10 @@
         "locality": "Moab",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Arches National Park"
+        }
       }
     },
     {
@@ -629,7 +683,10 @@
         "locality": "Big Bend National Park",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's search returns only Chisos Mountains Lodge"
+        }
       }
     },
     {
@@ -682,8 +739,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.247,
-          38.2822
+          -111.1501,
+          38.0448
         ]
       },
       "properties": {
@@ -695,7 +752,10 @@
         "locality": "Torrey",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Capitol Reef National Park"
+        }
       }
     },
     {
@@ -748,8 +808,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.1215,
-          36.0001
+          -112.1915,
+          36.2369
         ]
       },
       "properties": {
@@ -761,7 +821,10 @@
         "locality": "Grand Canyon Village",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Grand Canyon National Park"
+        }
       }
     },
     {
@@ -783,7 +846,10 @@
         "locality": "Baker",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's search returns only other national parks"
+        }
       }
     },
     {
@@ -805,7 +871,10 @@
         "locality": "Salt Flat",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's search returns only the Guadalupe Peak Trail"
+        }
       }
     },
     {
@@ -836,8 +905,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.7878,
-          34.9839
+          -109.763,
+          34.9794
         ]
       },
       "properties": {
@@ -849,7 +918,10 @@
         "locality": "Petrified Forest",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Petrified Forest National Park"
+        }
       }
     },
     {
@@ -858,8 +930,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.7575,
-          32.2091
+          -110.6131,
+          32.1779
         ]
       },
       "properties": {
@@ -871,7 +943,10 @@
         "locality": "Tucson",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Saguaro National Park"
+        }
       }
     },
     {
@@ -946,8 +1021,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.8009,
-          48.6841
+          -113.7604,
+          48.6176
         ]
       },
       "properties": {
@@ -959,7 +1034,10 @@
         "locality": "West Glacier",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Glacier National Park"
+        }
       }
     },
     {
@@ -968,8 +1046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.7055,
-          43.8185
+          -110.6495,
+          43.8111
         ]
       },
       "properties": {
@@ -981,7 +1059,10 @@
         "locality": "Moose",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Grand Teton National Park"
+        }
       }
     },
     {
@@ -990,8 +1071,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.592,
-          37.7926
+          -105.5923,
+          37.7729
         ]
       },
       "properties": {
@@ -1003,7 +1084,10 @@
         "locality": "Mosca",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Great Sand Dunes National Park"
+        }
       }
     },
     {
@@ -1034,8 +1118,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.5472,
-          44.5982
+          -110.5865,
+          44.5672
         ]
       },
       "properties": {
@@ -1047,7 +1131,10 @@
         "locality": "Mammoth Hot Springs",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Yellowstone National Park"
+        }
       }
     },
     {
@@ -1056,8 +1143,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.4829,
-          43.6858
+          -102.5482,
+          43.7127
         ]
       },
       "properties": {
@@ -1065,11 +1152,14 @@
         "category": "national-park",
         "section": "plains-midwest",
         "notes": "Striped buttes and spires eroded out of the South Dakota prairie, with fossil beds, bison and prairie dogs. Drive the Badlands Loop Road at sunrise or sunset.",
-        "address": "25216 Ben Reifel Rd, Interior, SD 57750",
+        "address": "18062–18116 SD-44, Scenic, SD 57780",
         "locality": "Interior",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Badlands National Park"
+        }
       }
     },
     {
@@ -1166,8 +1256,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.43,
-          47.1778
+          -103.4592,
+          46.9536
         ]
       },
       "properties": {
@@ -1179,7 +1269,10 @@
         "locality": "Medora",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Theodore Roosevelt National Park South Unit"
+        }
       }
     },
     {
@@ -1210,8 +1303,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.4395,
-          43.5801
+          -103.4783,
+          43.5565
         ]
       },
       "properties": {
@@ -1219,11 +1312,14 @@
         "category": "national-park",
         "section": "plains-midwest",
         "notes": "One of the world's longest caves, full of rare boxwork formations, under a prairie with bison and elk. Cave tours are ranger-led; book ahead in summer.",
-        "address": "26611 US-385, Hot Springs, SD 57747",
+        "address": "26611 US Highway 385, Hot Springs, SD 57747",
         "locality": "Hot Springs",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Wind Cave Visitor Center"
+        }
       }
     },
     {
@@ -1232,8 +1328,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.2475,
-          44.4093
+          -68.2515,
+          44.3459
         ]
       },
       "properties": {
@@ -1241,11 +1337,14 @@
         "category": "national-park",
         "section": "east",
         "notes": "Granite mountains meeting the Atlantic on Maine's Mount Desert Island. Drive the Park Loop Road, watch sunrise from Cadillac Mountain (reservation in season), and bike the carriage roads.",
-        "address": "25 Visitor Center Rd, Bar Harbor, ME 04609",
+        "address": "20 McFarland Hill Dr, Bar Harbor, ME 04609",
         "locality": "Bar Harbor",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Acadia National Park"
+        }
       }
     },
     {
@@ -1342,8 +1441,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.9996,
-          37.8688
+          -81.0365,
+          37.8846
         ]
       },
       "properties": {
@@ -1355,7 +1454,10 @@
         "locality": "Glen Jean",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "New River Gorge National Park and Preserve"
+        }
       }
     },
     {
@@ -1386,8 +1488,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.2102,
-          25.4906
+          -80.1899,
+          25.4672
         ]
       },
       "properties": {
@@ -1399,7 +1501,10 @@
         "locality": "Homestead",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Biscayne National Park"
+        }
       }
     },
     {
@@ -1408,8 +1513,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.8732,
-          24.6287
+          -82.8807,
+          24.6485
         ]
       },
       "properties": {
@@ -1421,7 +1526,10 @@
         "locality": "Key West",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Dry Tortugas National Park"
+        }
       }
     },
     {
@@ -1443,7 +1551,10 @@
         "locality": "Homestead",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's search returns only a tour company 73 km away"
+        }
       }
     },
     {
