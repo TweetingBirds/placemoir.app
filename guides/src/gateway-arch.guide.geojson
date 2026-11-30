@@ -1,0 +1,572 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "gateway-arch",
+    "status": "draft",
+    "kind": "park",
+    "name": "Gateway Arch from the Tram to the Old Courthouse",
+    "description": "A long weekend in St. Louis's riverfront national park: a tram ride 630 feet up the Arch, the free museum beneath it, Dred Scott's courthouse, a Mississippi cruise, and dinners worth the short drive across town.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Missouri",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      },
+      {
+        "id": "forbes",
+        "name": "Forbes Travel Guide",
+        "url": "https://www.forbestravelguide.com"
+      },
+      {
+        "id": "explore-stl",
+        "name": "Explore St. Louis (convention and visitors commission)",
+        "url": "https://explorestlouis.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "hha",
+        "name": "Historic Hotels of America",
+        "url": "https://www.historichotels.org"
+      },
+      {
+        "id": "infatuation",
+        "name": "The Infatuation",
+        "url": "https://www.theinfatuation.com"
+      },
+      {
+        "id": "james-beard",
+        "name": "James Beard Foundation Awards",
+        "url": "https://www.jamesbeard.org"
+      },
+      {
+        "id": "stlmag",
+        "name": "St. Louis Magazine",
+        "url": "https://www.stlmag.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/jeff/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "gateway-arch-park",
+        "name": "Gateway Arch (Bi-State Development, park partner)",
+        "url": "https://www.gatewayarch.com"
+      },
+      {
+        "id": "meprd",
+        "name": "Metro East Park and Recreation District",
+        "url": "https://www.meprd.org"
+      },
+      {
+        "id": "great-rivers-greenway",
+        "name": "Great Rivers Greenway",
+        "url": "https://greatriversgreenway.org"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "four-seasons-st-louis",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.18452,
+          38.63338
+        ]
+      },
+      "properties": {
+        "name": "Four Seasons Hotel St. Louis",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The downtown luxury pick, on the river about half a mile north of the Arch. The spa's relaxation lounge and the eighth-floor Sky Terrace pool both look out over the Arch and the Mississippi. Ramsay's Kitchen is the hotel restaurant.",
+        "address": "999 N 2nd St, St. Louis, MO 63102",
+        "locality": "Downtown St. Louis",
+        "ids": {
+          "wikidata": "Q30589630"
+        },
+        "sources": [
+          "timeout",
+          "forbes",
+          "explore-stl",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "st-louis-union-station-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2067,
+          38.62931
+        ]
+      },
+      "properties": {
+        "name": "St. Louis Union Station Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Sleep in the 1894 train station, a National Historic Landmark a few minutes west of the Arch. Have a drink in the Grand Hall, where a 3D light show plays across the 65-foot ceiling, and catch the fire and light show on the lake out back.",
+        "address": "1820 Market St, St. Louis, MO 63103",
+        "locality": "Downtown St. Louis",
+        "match": {
+          "query": "St. Louis Union Station Hotel, Curio Collection by Hilton"
+        },
+        "sources": [
+          "timeout",
+          "hha",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chase-park-plaza",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2638,
+          38.6441
+        ]
+      },
+      "properties": {
+        "name": "The Royal Sonesta Chase Park Plaza",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The grand 1922 Chase Hotel, joined to the Art Deco Park Plaza tower, by Forest Park in the Central West End. It has its own cinema and an outdoor pool, handy for an evening in after a day downtown.",
+        "address": "212 N Kingshighway Blvd, St. Louis, MO 63108",
+        "locality": "Central West End",
+        "ids": {
+          "wikidata": "Q5087179"
+        },
+        "sources": [
+          "timeout",
+          "hha",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.25587,
+          38.61952
+        ]
+      },
+      "properties": {
+        "name": "iNDO",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Nick Bognar's first restaurant, opened in 2019, cooking Thai and Japanese flavors together, with a menu that keeps changing. Dinner only and closed Mondays; book ahead, or come Tuesday to Thursday at 5 for the early happy hour.",
+        "address": "1641 Tower Grove Ave, St. Louis, MO 63110",
+        "locality": "Botanical Heights",
+        "match": {
+          "query": "Indo St. Louis"
+        },
+        "sources": [
+          "infatuation",
+          "james-beard",
+          "explore-stl",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sado",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.27246,
+          38.61798
+        ]
+      },
+      "properties": {
+        "name": "Sado",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The splurge: Nick Bognar's sushi restaurant on the Hill, which helped make him a 2026 Beard finalist for Best Chef: Midwest. Dinner Tuesday to Sunday. Reserve ahead, and look at Pavilion, the tiny omakase counter inside.",
+        "address": "5201 Shaw Ave, St. Louis, MO 63110",
+        "locality": "The Hill",
+        "sources": [
+          "infatuation",
+          "timeout",
+          "james-beard",
+          "stlmag",
+          "explore-stl",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "little-fox",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.22712,
+          38.60811
+        ]
+      },
+      "properties": {
+        "name": "Little Fox",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A neighborhood bistro in Fox Park with seasonal dishes, indoor tables and a patio. Dinner Monday to Saturday, and brunch on weekends with the last seating at 1 pm.",
+        "address": "2800 Shenandoah Ave, St. Louis, MO 63104",
+        "locality": "Fox Park",
+        "sources": [
+          "infatuation",
+          "timeout",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "balkan-treat-box",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.33789,
+          38.59204
+        ]
+      },
+      "properties": {
+        "name": "Balkan Treat Box",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Loryn Nalic won the 2026 James Beard Award for Best Chef: Midwest at this counter-service spot in Webster Groves. Order the wood-fired pide or the cevapi. Open every day, 11 am to 8 pm.",
+        "address": "8103 Big Bend Blvd, Webster Groves, MO 63119",
+        "locality": "Webster Groves",
+        "sources": [
+          "infatuation",
+          "james-beard",
+          "stlmag",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "louie",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.30777,
+          38.63902
+        ]
+      },
+      "properties": {
+        "name": "Louie",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An Italian dinner spot in the DeMun neighborhood, a 2026 Beard finalist for Outstanding Hospitality. Book on OpenTable or by phone; patio tables and walk-ins are first come. Free parking in the lot just south.",
+        "address": "706 DeMun Ave, Clayton, MO 63105",
+        "locality": "DeMun",
+        "sources": [
+          "infatuation",
+          "timeout",
+          "james-beard",
+          "stlmag",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gateway-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.18497,
+          38.62461
+        ]
+      },
+      "properties": {
+        "name": "Gateway Arch",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Ride a five-seat tram car up inside the 630-foot Arch for roughly eight minutes at the top. Buy timed tickets ahead at gatewayarch.com, since busy days sell out, and arrive early for the security check. The last tram goes up an hour before closing.",
+        "address": "Gateway Arch National Park, St. Louis, MO 63102",
+        "locality": "Gateway Arch grounds",
+        "ids": {
+          "wikidata": "Q2027162"
+        },
+        "sources": [
+          "nps",
+          "gateway-arch-park"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "museum-at-the-gateway-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.18656,
+          38.62503
+        ]
+      },
+      "properties": {
+        "name": "Museum at the Gateway Arch",
+        "category": "museum",
+        "section": "see",
+        "notes": "The free museum under the Arch tells St. Louis's story from 1764 to 1965 in six galleries. Enter on the west side, facing the Old Courthouse. Open 9 am to 6 pm; closed Thanksgiving, Christmas and New Year's Day.",
+        "address": "Gateway Arch Visitor Center, St. Louis, MO 63102",
+        "locality": "Gateway Arch grounds",
+        "ids": {
+          "wikidata": "Q64373097"
+        },
+        "match": {
+          "query": "Gateway Arch Visitor Center"
+        },
+        "sources": [
+          "nps",
+          "gateway-arch-park"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-courthouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1893,
+          38.6258
+        ]
+      },
+      "properties": {
+        "name": "Old Courthouse",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Reopened in May 2025 after a five-year renovation, with four new galleries and two restored courtrooms. Dred and Harriet Scott sued for their freedom here. Free, open 9 am to 5 pm; a ranger tour starts most days at 2:15.",
+        "address": "11 N 4th St, St. Louis, MO 63102",
+        "locality": "Downtown St. Louis",
+        "ids": {
+          "wikidata": "Q12064730"
+        },
+        "sources": [
+          "nps",
+          "gateway-arch-park"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "luther-ely-smith-square",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1878,
+          38.6254
+        ]
+      },
+      "properties": {
+        "name": "Luther Ely Smith Square",
+        "category": "park",
+        "section": "see",
+        "notes": "The lawn that links the Old Courthouse to the Arch, with both in view. Its two shady zen gardens have stone seats, a good spot for a picnic: food is fine anywhere on the grounds, but there are no tables.",
+        "address": "Market St, St. Louis, MO 63102",
+        "locality": "Gateway Arch grounds",
+        "match": {
+          "skip": "A lawn inside the park with no separate listing; pinned between the Old Courthouse and the Arch by hand"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riverboats-at-the-gateway-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.18397,
+          38.62407
+        ]
+      },
+      "properties": {
+        "name": "Riverboats at the Gateway Arch",
+        "category": "attraction",
+        "section": "see",
+        "notes": "One-hour cruises on the Mississippi aboard Tom Sawyer, a replica paddlewheeler docked on the levee below the Arch. Sightseeing cruises run March to November, with holiday cruises into December. Book ahead.",
+        "address": "50 S Leonor K Sullivan Blvd, St. Louis, MO 63102",
+        "locality": "St. Louis Riverfront",
+        "sources": [
+          "nps",
+          "gateway-arch-park"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "malcolm-w-martin-memorial-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.17076,
+          38.62169
+        ]
+      },
+      "properties": {
+        "name": "Malcolm W. Martin Memorial Park",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Cross the river to Illinois for the view of the Arch with the skyline behind it. The Mississippi River Overlook is an accessible platform just over 43 feet tall with lit railings, good after dark. Open 7 am to 10 pm. GPS often misroutes here, so aim for the Casino Queen first.",
+        "address": "185 W Trendley Ave, East St. Louis, IL 62201",
+        "locality": "East St. Louis",
+        "sources": [
+          "meprd",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arch-grounds-walk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.18497,
+          38.62461
+        ]
+      },
+      "properties": {
+        "name": "Arch Grounds Walk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "About five miles of paved, fully accessible paths loop the 91-acre park under allées of London plane trees. Find the two reflecting ponds, the baldcypress circles and the native meadow. Grounds are open 5 am to 11 pm; leashed dogs welcome.",
+        "address": "Gateway Arch National Park, St. Louis, MO 63102",
+        "locality": "Gateway Arch grounds",
+        "match": {
+          "skip": "A loop of paths across the whole park, with no single trailhead; pinned at the Arch"
+        },
+        "sources": [
+          "nps",
+          "gateway-arch-park"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-staircase",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1833,
+          38.6245
+        ]
+      },
+      "properties": {
+        "name": "Grand Staircase",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Some 65 steps drop from the Arch to Leonor K. Sullivan Boulevard and the cobblestone levee by the riverboats; two ramps make an accessible route. Climb it back up for the Arch looming overhead.",
+        "address": "Leonor K Sullivan Blvd, St. Louis, MO 63102",
+        "locality": "Gateway Arch grounds",
+        "match": {
+          "skip": "A staircase on the park grounds, not a listed place; pinned by hand at the riverfront"
+        },
+        "sources": [
+          "nps",
+          "gateway-arch-park"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mississippi-greenway-riverfront-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1825,
+          38.627
+        ]
+      },
+      "properties": {
+        "name": "Riverfront Trail (Mississippi Greenway)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved greenway north from the Arch along the river, past the garden by Eads Bridge toward the Old Chain of Rocks Bridge. Walk or bike the downtown stretch: Humboldt Ave to Chain of Rocks Drive is closed, with no detour, for repairs until about early January 2027.",
+        "address": "Leonor K Sullivan Blvd, St. Louis, MO 63102",
+        "locality": "St. Louis Riverfront",
+        "match": {
+          "skip": "A long greenway with no single trailhead; pinned on the riverfront north of the Arch by hand"
+        },
+        "sources": [
+          "great-rivers-greenway"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-chain-of-rocks-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1805,
+          38.761
+        ]
+      },
+      "properties": {
+        "name": "Old Chain of Rocks Bridge",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The historic bridge at the north end of the Riverfront Trail, for walking or biking out over the Mississippi. Start from Chain of Rocks Park on the Missouri side, open 7 am to 30 minutes after sunset; the Illinois end has no access for now.",
+        "address": "Chain of Rocks Park, St. Louis, MO 63137",
+        "locality": "North St. Louis",
+        "ids": {
+          "wikidata": "Q592557"
+        },
+        "match": {
+          "query": "Old Chain of Rocks Bridge"
+        },
+        "sources": [
+          "great-rivers-greenway"
+        ]
+      }
+    }
+  ]
+}

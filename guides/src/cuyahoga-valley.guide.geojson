@@ -1,0 +1,703 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "cuyahoga-valley",
+    "status": "draft",
+    "kind": "park",
+    "name": "Cuyahoga Valley from the Towpath to the Ledges",
+    "description": "Ohio's only national park, between Cleveland and Akron: a bike ride down the old canal towpath, Brandywine Falls and the sandstone Ledges, the scenic railroad along the river, and lunch in the canal village of Peninsula.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Ohio",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "indiana-dunes"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/cuva/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "outside",
+        "name": "Outside",
+        "url": "https://www.outsideonline.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "cleveland-magazine",
+        "name": "Cleveland Magazine",
+        "url": "https://clevelandmagazine.com"
+      },
+      {
+        "id": "news5",
+        "name": "News 5 Cleveland (WEWS)",
+        "url": "https://www.news5cleveland.com"
+      },
+      {
+        "id": "conservancy",
+        "name": "Conservancy for Cuyahoga Valley National Park (park partner)",
+        "url": "https://www.conservancyforcvnp.org"
+      },
+      {
+        "id": "akron-summit",
+        "name": "Akron/Summit Convention & Visitors Bureau (Summit County tourism)",
+        "url": "https://www.visitakron-summit.org"
+      },
+      {
+        "id": "destination-cleveland",
+        "name": "Destination Cleveland (Cleveland tourism office)",
+        "url": "https://www.thisiscleveland.com"
+      },
+      {
+        "id": "ohio-magazine",
+        "name": "Ohio Magazine",
+        "url": "https://www.ohiomagazine.com"
+      },
+      {
+        "id": "ohio-org",
+        "name": "Ohio.org (TourismOhio, state tourism office)",
+        "url": "https://ohio.org"
+      },
+      {
+        "id": "wrhs",
+        "name": "Western Reserve Historical Society (Hale Farm & Village)",
+        "url": "https://www.wrhs.org"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "inn-at-brandywine-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.53809,
+          41.27759
+        ]
+      },
+      "properties": {
+        "name": "The Inn at Brandywine Falls",
+        "category": "inn",
+        "section": "stay",
+        "notes": "The one inn inside the park: an 1848 Greek Revival farmhouse and carriage barn, on the National Register, with six suites a short walk from Brandywine Falls. Open all year; a plated breakfast comes with the room. Small, so book weekends well ahead.",
+        "address": "8230 Brandywine Rd, Sagamore Hills, OH 44067",
+        "locality": "Brandywine Falls",
+        "sources": [
+          "nps",
+          "natgeo",
+          "outside",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "valley-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.56493,
+          41.20255
+        ]
+      },
+      "properties": {
+        "name": "Valley Overlook",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Camping isn't allowed in the park, so this family-run camp on 62 wooded acres surrounded by it is one of the closest options: furnished canvas tents, primitive sites and four-season cabins. It's about half a mile from the Towpath at Hunt House.",
+        "address": "4451 Akron Peninsula Rd, Peninsula, OH 44264",
+        "locality": "Peninsula",
+        "sources": [
+          "natgeo",
+          "cleveland-magazine",
+          "news5",
+          "conservancy",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fishers-cafe-and-pub",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.54862,
+          41.24128
+        ]
+      },
+      "properties": {
+        "name": "Fisher's Cafe & Pub",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-run diner and pub in Peninsula since 1958, now run by the founder's grandson, a short ride off the Towpath. Breakfast is weekends only (from 8 am); lunch and dinner every day until 9 pm.",
+        "address": "1607 Main St, Peninsula, OH 44264",
+        "locality": "Peninsula",
+        "sources": [
+          "akron-summit",
+          "cleveland-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "winking-lizard-peninsula",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.54896,
+          41.24129
+        ]
+      },
+      "properties": {
+        "name": "Winking Lizard Tavern",
+        "category": "bar",
+        "section": "eat",
+        "notes": "Next door to Fisher's on Peninsula's main street, this Cleveland-area tavern is the other easy post-hike stop in the middle of the park, with pub food and plenty of beer. Lock 29 Trailhead is a few minutes' walk away.",
+        "address": "1615 Main St, Peninsula, OH 44264",
+        "locality": "Peninsula",
+        "sources": [
+          "akron-summit",
+          "cleveland-magazine"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "peninsula-coffee-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.55034,
+          41.24137
+        ]
+      },
+      "properties": {
+        "name": "Peninsula Coffee House",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "Espresso, tea and local pastries in the old Peninsula Banking Company building, with a view of the Cuyahoga River. It opens early (6 am weekdays, 7 am weekends), so fuel up before the trailhead lots fill. Its wine cellar opens late afternoon on weekdays, noon on weekends.",
+        "address": "1653 Main St, Peninsula, OH 44264",
+        "locality": "Peninsula",
+        "sources": [
+          "akron-summit",
+          "destination-cleveland",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sarahs-vineyard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5531,
+          41.18082
+        ]
+      },
+      "properties": {
+        "name": "Sarah's Vineyard",
+        "category": "winery",
+        "section": "eat",
+        "notes": "A winery at the park's southern edge with a tasting room, food and wood-fired pizza, and an outdoor pavilion on weekends when the weather allows. Open Wednesday to Sunday from noon; call ahead for groups of eight or more.",
+        "address": "1204 W Steels Corners Rd, Cuyahoga Falls, OH 44223",
+        "locality": "Cuyahoga Falls",
+        "sources": [
+          "natgeo",
+          "outside",
+          "ohio-magazine",
+          "cleveland-magazine",
+          "ohio-org",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-valley-brewing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.44664,
+          41.23784
+        ]
+      },
+      "properties": {
+        "name": "Green Valley Brewing Co.",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A small brewery on the park's east side in Hudson, a short drive from the Ledges, with its own beer and a kitchen. Open Wednesday to Sunday, afternoons on weekdays and from noon Friday to Sunday; the kitchen closes an hour before the taproom.",
+        "address": "53 Milford Dr, Hudson, OH 44236",
+        "locality": "Hudson",
+        "sources": [
+          "ohio-magazine",
+          "akron-summit",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boston-mill-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.56031,
+          41.26259
+        ]
+      },
+      "properties": {
+        "name": "Boston Mill Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start here: rangers, maps and exhibits in a 1905 company store in the canal village of Boston. Open 9:30 am to 5 pm (shorter weekday hours in January and February); closed Thanksgiving, Christmas and New Year's Day. The Towpath, the train and the Blue Hen Falls hike are all steps away.",
+        "address": "6947 Riverview Rd, Peninsula, OH 44264",
+        "locality": "Boston",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brandywine-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.53845,
+          41.27683
+        ]
+      },
+      "properties": {
+        "name": "Brandywine Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "The park's most famous sight, a 60-foot falls spilling over sandstone and shale into a gorge. A boardwalk with steps leads to viewing decks. The lot is often full from 10 to 4 in good weather and there's no overflow, so come early or hike in.",
+        "address": "8176 Brandywine Rd, Sagamore Hills, OH 44067",
+        "locality": "Brandywine Falls",
+        "ids": {
+          "wikidata": "Q123916590"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cuyahoga-valley-scenic-railroad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6308,
+          41.3927
+        ]
+      },
+      "properties": {
+        "name": "Cuyahoga Valley Scenic Railroad",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A heritage railroad along the river through the length of the park, with Rockside and Akron Northside as its main stations. Schedules change by season; in summer the Explorer service lets you bike the Towpath one way and ride back.",
+        "address": "7900 Old Rockside Rd, Independence, OH 44131",
+        "locality": "Independence",
+        "ids": {
+          "wikidata": "Q5197082"
+        },
+        "match": {
+          "query": "Cuyahoga Valley Scenic Railroad Rockside Station"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "canal-exploration-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.61303,
+          41.37258
+        ]
+      },
+      "properties": {
+        "name": "Canal Exploration Center",
+        "category": "museum",
+        "section": "see",
+        "notes": "Hands-on exhibits on the Ohio & Erie Canal era, right on the Towpath at the park's north end, with a scenic railroad stop. Open summers, with limited spring and fall hours; closed in winter (November to April).",
+        "address": "7104 Canal Rd, Valley View, OH 44125",
+        "locality": "Valley View",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beaver-marsh",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.58294,
+          41.18426
+        ]
+      },
+      "properties": {
+        "name": "Beaver Marsh",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A boardwalk on the Towpath across a wetland where beavers, muskrats, otters and wood ducks are often seen; early morning and dusk are best. It's a flat, accessible quarter-mile walk north from Ira Trailhead.",
+        "address": "3801 Riverview Rd, Peninsula, OH 44264",
+        "locality": "Ira",
+        "match": {
+          "query": "Beaver Marsh Boardwalk"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "everett-covered-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.58349,
+          41.20407
+        ]
+      },
+      "properties": {
+        "name": "Everett Covered Bridge",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The last covered bridge in Summit County, over Furnace Run. A spring storm wrecked the old one in 1975, and this faithful copy opened in 1986. A short walk from the lot, which isn't plowed in winter.",
+        "address": "2370 Everett Rd, Peninsula, OH 44264",
+        "locality": "Everett",
+        "ids": {
+          "wikidata": "Q111590302"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hale-farm-and-village",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5925,
+          41.19306
+        ]
+      },
+      "properties": {
+        "name": "Hale Farm & Village",
+        "category": "museum",
+        "section": "see",
+        "notes": "A living history museum inside the park, with 32 historic buildings, farm animals and costumed glassblowers, potters and smiths showing 1800s life. Open Wednesday to Sunday in summer and weekends in fall; November to May, events only. Part of Oak Hill Road is closed; follow the detour via Ira Road.",
+        "address": "2686 Oak Hill Rd, Bath, OH 44210",
+        "locality": "Bath",
+        "ids": {
+          "wikidata": "Q12059377"
+        },
+        "sources": [
+          "nps",
+          "wrhs"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kendall-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.52487,
+          41.21793
+        ]
+      },
+      "properties": {
+        "name": "Kendall Lake",
+        "category": "park",
+        "section": "see",
+        "notes": "A small lake the Civilian Conservation Corps built in the 1930s, with a stone shelter, fishing pier and a one-mile loop trail; fall photographers love it, and sledders fill the nearby Kendall Hills after snow. Closes at dusk. The lot isn't plowed in winter; park at Pine Hollow instead.",
+        "address": "1000 Truxell Rd, Peninsula, OH 44264",
+        "locality": "Virginia Kendall",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "peninsula-village",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.54778,
+          41.24143
+        ]
+      },
+      "properties": {
+        "name": "Village of Peninsula",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A canal town founded in 1824 and now surrounded by the park, with well-kept 1800s buildings, shops and the main midpoint stop on the Towpath and the railroad. Walk the historic district from Lock 29 Trailhead.",
+        "address": "Main St, Peninsula, OH 44264",
+        "locality": "Peninsula",
+        "ids": {
+          "wikidata": "Q7162975"
+        },
+        "match": {
+          "skip": "A village historic district, not a single place; pinned on Main Street"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stan-hywet-hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.55139,
+          41.11861
+        ]
+      },
+      "properties": {
+        "name": "Stan Hywet Hall & Gardens",
+        "category": "museum",
+        "section": "see",
+        "notes": "The country estate of Goodyear co-founder F.A. Seiberling, with its manor house and gardens, in Akron just south of the park. Open April through December, closed Mondays; after Thanksgiving it opens only for its Deck the Hall holiday evenings.",
+        "address": "714 N Portage Path, Akron, OH 44303",
+        "locality": "Akron",
+        "ids": {
+          "wikidata": "Q7597699"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "towpath-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.54959,
+          41.24341
+        ]
+      },
+      "properties": {
+        "name": "Ohio & Erie Canal Towpath Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "About 20 flat miles of crushed limestone on the old canal mule path, open 24 hours to walkers, bikes and class 1 and 2 e-bikes. Boston to Lock 29 is closed for work into January 2027 and again in spring; check alerts first.",
+        "address": "1648 Mill St, Peninsula, OH 44264",
+        "locality": "Peninsula",
+        "match": {
+          "query": "Lock 29 Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ledges-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.51027,
+          41.22341
+        ]
+      },
+      "properties": {
+        "name": "Ledges Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rocky loop of about two miles under the Ritchie Ledges, mossy cliffs of Sharon Conglomerate, with a sunset overlook. Climbing is banned and Ice Box Cave is closed to protect bats. The area closes at dusk.",
+        "address": "701 Truxell Rd, Peninsula, OH 44264",
+        "locality": "Virginia Kendall",
+        "match": {
+          "query": "Ledges Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brandywine-gorge-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.53929,
+          41.27635
+        ]
+      },
+      "properties": {
+        "name": "Brandywine Gorge Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.4-mile loop from the falls along the rim of the gorge and down to the creek. Look for salamanders in the spring pools. Stay 50 feet from the top and bottom of the falls; people have died climbing here.",
+        "address": "8176 Brandywine Rd, Sagamore Hills, OH 44067",
+        "locality": "Brandywine Falls",
+        "match": {
+          "query": "Brandywine Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blue-hen-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.57283,
+          41.25846
+        ]
+      },
+      "properties": {
+        "name": "Blue Hen Falls",
+        "category": "waterfall",
+        "section": "hike",
+        "notes": "A 15-foot falls reached by a 3-mile round trip on the Buckeye Trail from Boston Mill Visitor Center, over two steep ridges (580 feet of climbing). Fill water bottles at the visitor center; skip it when the trail is icy.",
+        "address": "Boston Mills Rd, Peninsula, OH 44264",
+        "locality": "Boston",
+        "ids": {
+          "wikidata": "Q123944327"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stanford-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.55719,
+          41.275
+        ]
+      },
+      "properties": {
+        "name": "Stanford Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A hilly 1.5-mile trail past the old Stanford farm to Brandywine Falls, a good way in when the falls lot is full. Start at the end of Stanford Road, or walk from Boston Mill Visitor Center for about 5 miles round trip.",
+        "address": "6166 Stanford Rd, Peninsula, OH 44264",
+        "locality": "Boston",
+        "match": {
+          "query": "Stanford Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "plateau-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.58283,
+          41.22067
+        ]
+      },
+      "properties": {
+        "name": "Plateau Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4.6-mile loop west of the river, mostly flat dirt with one big hill, that doubles as a ski trail after snow. Oak Hill Road is closed south of here, so come in from the north.",
+        "address": "3901 Oak Hill Rd, Peninsula, OH 44264",
+        "locality": "Oak Hill",
+        "match": {
+          "query": "Oak Hill Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salt-run-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.53058,
+          41.21178
+        ]
+      },
+      "properties": {
+        "name": "Salt Run Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rocky, hilly 3.25-mile trail in the Kendall Lake area. Pine Hollow is the winter trailhead, since its lot is plowed after three inches of snow when the Kendall Lake lot is not.",
+        "address": "5465 Quick Rd, Peninsula, OH 44264",
+        "locality": "Virginia Kendall",
+        "match": {
+          "query": "Pine Hollow Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

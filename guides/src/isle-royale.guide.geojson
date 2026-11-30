@@ -1,0 +1,532 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "isle-royale",
+    "status": "draft",
+    "kind": "park",
+    "name": "Isle Royale from Rock Harbor to Windigo",
+    "description": "A boat or seaplane across Lake Superior to a roadless island: a room at Rock Harbor Lodge, a boat tour to an old fishery and lighthouse, moose on the trail to Scoville Point, and a pasty in Houghton before the crossing.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Michigan",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "voyageurs"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/isro/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "visit-keweenaw",
+        "name": "Visit Keweenaw (Keweenaw tourism council)",
+        "url": "https://www.visitkeweenaw.com"
+      },
+      {
+        "id": "uptravel",
+        "name": "Upper Peninsula Travel & Recreation Association",
+        "url": "https://www.uptravel.com"
+      },
+      {
+        "id": "pure-michigan",
+        "name": "Pure Michigan (Michigan state tourism)",
+        "url": "https://www.michigan.org"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "copper-harbor",
+        "name": "Copper Harbor community tourism site",
+        "url": "https://www.copperharbor.org"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "rock-harbor-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.48325,
+          48.14512
+        ]
+      },
+      "properties": {
+        "name": "Rock Harbor Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The park's only full-service lodge: rooms facing Lake Superior plus housekeeping cabins with kitchenettes on Tobin Harbor. Open about early June to mid-September. Booking opens 366 days ahead, and the ferry or seaplane is booked separately, so lock in both early.",
+        "address": "Rock Harbor, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "sources": [
+          "concessioner",
+          "nps",
+          "visit-keweenaw",
+          "uptravel",
+          "pure-michigan"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rock-harbor-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.48932,
+          48.14544
+        ]
+      },
+      "properties": {
+        "name": "Rock Harbor Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Tent sites and shelters in Rock Harbor itself, first come, first served. From June 1 to September 21 you may stay only one night, so most backpackers use it for the first or last night of a trip. Parties of 6 or fewer get their permit on arrival.",
+        "address": "Rock Harbor Trail, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "match": {
+          "query": "Rock Harbor Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "washington-creek-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.15457,
+          47.91622
+        ]
+      },
+      "properties": {
+        "name": "Washington Creek Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The west-end campground along Washington Creek, a short walk from the Windigo dock, store and visitor center. Sites and shelters are first come, first served, with a three-night limit from June 1 to September 21. Fill bottles at Windigo: it and Rock Harbor have the island's only drinking water.",
+        "address": "Washington Creek, Windigo, Isle Royale National Park, MI",
+        "locality": "Windigo",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bella-vista-motel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.89254,
+          47.46976
+        ]
+      },
+      "properties": {
+        "name": "Bella Vista Motel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A waterfront motel with lakeshore rooms and cottages, a short walk from the Isle Royale Queen IV dock. Sleep here the night before an early ferry. Guests can borrow canoes and kayaks for free.",
+        "address": "180 6th St, Copper Harbor, MI 49918",
+        "locality": "Copper Harbor",
+        "sources": [
+          "fodors",
+          "pure-michigan",
+          "copper-harbor",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lighthouse-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.48325,
+          48.14512
+        ]
+      },
+      "properties": {
+        "name": "Lighthouse Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The sit-down dining room at Rock Harbor Lodge, serving breakfast and dinner in the lodge season, early June to mid-September. Fresh lake trout is on the menu. Dinner runs 5:30 to 8 pm; the Greenstone Grill in Rock Harbor is the casual option.",
+        "address": "Rock Harbor Lodge, Rock Harbor, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "match": {
+          "query": "Lighthouse Restaurant Rock Harbor"
+        },
+        "sources": [
+          "concessioner",
+          "nps",
+          "uptravel"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "harbor-haus",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.88546,
+          47.46924
+        ]
+      },
+      "properties": {
+        "name": "Harbor Haus",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Copper Harbor's long-running dinner spot, right on the water, with Lake Superior fish, German-style dishes and a deep wine list. Big windows look out at freighters and kayakers. Seasonal: closed until spring 2027. Call after 2 pm to reserve a table.",
+        "address": "77 Brockway Ave, Copper Harbor, MI 49918",
+        "locality": "Copper Harbor",
+        "sources": [
+          "fodors",
+          "visit-keweenaw",
+          "copper-harbor",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roys-pasties",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.57598,
+          47.12199
+        ]
+      },
+      "properties": {
+        "name": "Roy's Pasties & Bakery",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "A family bakery on the Houghton waterfront making pasties from scratch, plus soups, sandwiches and pastries. Pick up a couple of pasties for the long Ranger III crossing.",
+        "address": "305 W Lakeshore Dr, Houghton, MI 49931",
+        "locality": "Houghton",
+        "sources": [
+          "fodors",
+          "visit-keweenaw",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "houghton-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.56368,
+          47.12294
+        ]
+      },
+      "properties": {
+        "name": "Houghton Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's mainland headquarters and the Ranger III dock, with a park film, a store, and help with ferry bookings and trip plans. Open weekdays (and summer Saturdays) from April 16 to October 31; closed in winter.",
+        "address": "800 E Lakeshore Dr, Houghton, MI 49931",
+        "locality": "Houghton",
+        "match": {
+          "query": "Isle Royale National Park Houghton Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rock-harbor-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.48626,
+          48.14594
+        ]
+      },
+      "properties": {
+        "name": "Rock Harbor Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Where the Ranger III, Queen IV and seaplane land on the east end. Get permits and trip advice here; it's staffed daily from early June to mid-September. Pay entrance fees online before you go, since the island takes cards only.",
+        "address": "Rock Harbor, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "windigo-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.15714,
+          47.9118
+        ]
+      },
+      "properties": {
+        "name": "Windigo Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The west-end arrival point for ferries from Grand Portage, Minnesota, with exhibits, a park store and permits. Grand Portage boats run on Central time but the park keeps Eastern, so check which clock your return trip uses.",
+        "address": "Windigo, Isle Royale National Park, MI",
+        "locality": "Windigo",
+        "match": {
+          "query": "Windigo Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "edisen-fishery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.5825,
+          48.08944
+        ]
+      },
+      "properties": {
+        "name": "Edisen Fishery",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A historic commercial fishery down Rock Harbor channel; in July and August a demonstrator explains how island fishing worked. Reach it on the MV Sandy tour (tickets at the lodge office, on-island only) or by rental boat.",
+        "address": "Rock Harbor Channel, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "match": {
+          "query": "Edisen Fishery"
+        },
+        "sources": [
+          "nps",
+          "visit-keweenaw"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rock-harbor-lighthouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.57917,
+          48.08917
+        ]
+      },
+      "properties": {
+        "name": "Rock Harbor Lighthouse",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "An 1855 brick tower, long dark, whose keeper's house is now a small maritime museum. The tower itself is closed while its rotting stairs are repaired. It's a quarter-mile walk from Edisen Fishery, so see both on the same boat trip.",
+        "address": "Rock Harbor Channel, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "match": {
+          "query": "Rock Harbor Lighthouse"
+        },
+        "sources": [
+          "nps",
+          "visit-keweenaw"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stoll-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.481,
+          48.1458
+        ]
+      },
+      "properties": {
+        "name": "Stoll Memorial Trail to Scoville Point",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A figure-eight from Rock Harbor Lodge: wooded on the Tobin Harbor side, rocky shoreline on the Rock Harbor side, ending on the bare rock of Scoville Point. Choose 1.9, 3.2 or 4.2 miles, which fits a day trip. The rock gets slick in rain.",
+        "address": "Rock Harbor Trail, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "match": {
+          "query": "Stoll Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "suzys-cave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.48932,
+          48.14544
+        ]
+      },
+      "properties": {
+        "name": "Suzy's Cave",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A loop of about 3.8 miles from Rock Harbor to an inland sea arch carved by waves when the lake stood higher. Go out on the rugged Rock Harbor Trail and come back on the easier Tobin Harbor Trail.",
+        "address": "Rock Harbor Trail, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "match": {
+          "query": "Suzy's Cave"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lookout-louise",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.47453,
+          48.1587
+        ]
+      },
+      "properties": {
+        "name": "Lookout Louise",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2-mile round trip from the Hidden Lake dock past a pond moose like to a high overlook across Lake Superior to Canada. Get there by paddling across Tobin Harbor or on the MV Sandy; strong hikers can walk 9.4 miles back to Rock Harbor.",
+        "address": "Hidden Lake Dock, Tobin Harbor, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "match": {
+          "query": "Lookout Louise"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raspberry-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.47361,
+          48.14222
+        ]
+      },
+      "properties": {
+        "name": "Raspberry Island Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short loop of about a mile on the island across Rock Harbor channel, over planked paths through a bog with pitcher plants and sundews. Reach it on the MV Sandy tour, by rental canoe or by private boat. Boardwalks can be wet.",
+        "address": "Raspberry Island Dock, Isle Royale National Park, MI",
+        "locality": "Rock Harbor",
+        "match": {
+          "query": "Raspberry Island"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "windigo-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.1565,
+          47.9123
+        ]
+      },
+      "properties": {
+        "name": "Windigo Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy loop of about 1.2 miles starting uphill from the Windigo Visitor Center, through cedar lowlands and maple and birch woods. Pick up the trail guide inside first. It fits easily into the four-hour day trip from Grand Portage.",
+        "address": "Windigo, Isle Royale National Park, MI",
+        "locality": "Windigo",
+        "match": {
+          "query": "Windigo Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grace-creek-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.158,
+          47.9105
+        ]
+      },
+      "properties": {
+        "name": "Grace Creek Overlook",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Follow the Feldtmann Lake Trail along Washington Harbor, then climb to a rocky spur over Grace Creek, Grace Harbor and the lake: 3.6 miles round trip. The trailhead is southwest of the Windigo marina. Allow at least two hours.",
+        "address": "Feldtmann Lake Trail, Windigo, Isle Royale National Park, MI",
+        "locality": "Windigo",
+        "match": {
+          "query": "Feldtmann Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

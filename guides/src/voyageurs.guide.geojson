@@ -1,0 +1,555 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "voyageurs",
+    "status": "draft",
+    "kind": "park",
+    "name": "Voyageurs by Boat, Trail and Ice Road",
+    "description": "A few days in Minnesota's water park on the Canadian border: a ranger boat to the Kettle Falls Hotel, rock gardens on Kabetogama Lake, short trails from the visitor centers, and in winter, driving out onto the frozen lakes.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Minnesota",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/voya/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "explore-mn",
+        "name": "Explore Minnesota (state tourism office)",
+        "url": "https://www.exploreminnesota.com"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "star-tribune",
+        "name": "Star Tribune",
+        "url": "https://www.startribune.com"
+      },
+      {
+        "id": "rainy-lake-cvb",
+        "name": "Rainy Lake visitors bureau (International Falls, Ranier & Rainy Lake)",
+        "url": "https://rainylake.org"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fathom",
+        "name": "Fathom",
+        "url": "https://fathomaway.com"
+      },
+      {
+        "id": "crane-lake-tb",
+        "name": "Crane Lake Tourism Bureau",
+        "url": "https://www.visitcranelake.com"
+      },
+      {
+        "id": "kabetogama-assn",
+        "name": "Kabetogama Lake Association (local tourism)",
+        "url": "https://www.kabetogama.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "kettle-falls-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.63972,
+          48.50306
+        ]
+      },
+      "properties": {
+        "name": "Kettle Falls Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The only lodging in the park, a red-roofed hotel from the 1910s about 15 miles from any road. Come by boat or floatplane, or book the hotel's shuttle from the Ash River Visitor Center with your room. A new park concession contract starts in 2027, so confirm rooms and shuttle when you book.",
+        "address": "Kettle Falls, Voyageurs National Park, MN 56669",
+        "locality": "Kabetogama Peninsula",
+        "sources": [
+          "nps",
+          "concessioner",
+          "explore-mn",
+          "natgeo"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cantilever-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.35056,
+          48.61459
+        ]
+      },
+      "properties": {
+        "name": "Cantilever Distillery + Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 31-room hotel built around a craft distillery in the small lakeside town of Ranier, a short drive from the Rainy Lake Visitor Center. There's a rooftop sauna and hot tub, distillery tours, and dinner in the cocktail room.",
+        "address": "2078 Spruce St, Ranier, MN 56668",
+        "locality": "Ranier",
+        "match": {
+          "query": "Cantilever Hotel"
+        },
+        "sources": [
+          "star-tribune",
+          "explore-mn",
+          "rainy-lake-cvb",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nelsons-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.45876,
+          48.27132
+        ]
+      },
+      "properties": {
+        "name": "Nelson's Resort",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A family-run resort of pine log cabins on Crane Lake, at the park's southern edge. Meals in the lodge dining room come with most packages, and there's a bar, a sauna and a beach. Call for the season and packages.",
+        "address": "7632 Nelson Rd, Crane Lake, MN 55725",
+        "locality": "Crane Lake",
+        "sources": [
+          "fathom",
+          "crane-lake-tb",
+          "explore-mn",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kettle-falls-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.63972,
+          48.50306
+        ]
+      },
+      "properties": {
+        "name": "Kettle Falls Hotel Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The only place to buy a meal inside the park, with sit-down breakfast, lunch and dinner and a veranda. Have a drink in the old saloon with its famously uneven floor. On a ranger boat tour you can bring lunch or buy a boxed one here.",
+        "address": "Kettle Falls, Voyageurs National Park, MN 56669",
+        "locality": "Kabetogama Peninsula",
+        "match": {
+          "query": "Kettle Falls Hotel"
+        },
+        "sources": [
+          "nps",
+          "concessioner",
+          "explore-mn"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arrowhead-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.05859,
+          48.4807
+        ]
+      },
+      "properties": {
+        "name": "Arrowhead Lodge & Resort",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A log lodge on Kabetogama Lake with a restaurant and bar: burgers and walleye sandwiches on the lakeside deck in summer, by the fireplace when it turns cold. It also has cabins, lodge rooms and boat rentals.",
+        "address": "10473 Waltz Rd, Ray, MN 56669",
+        "locality": "Kabetogama Lake",
+        "sources": [
+          "explore-mn",
+          "kabetogama-assn",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chocolate-moose",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.40387,
+          48.57756
+        ]
+      },
+      "properties": {
+        "name": "Chocolate Moose Restaurant Co.",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A long-running restaurant near the airport in International Falls, good for a big breakfast before a day on Rainy Lake. Pancakes, omelets and Monte Cristos in the morning; burgers and pasta later. It opens at 11 am on Mondays and Tuesdays.",
+        "address": "2501 2nd Ave W, International Falls, MN 56649",
+        "locality": "International Falls",
+        "sources": [
+          "explore-mn",
+          "rainy-lake-cvb",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rainy-lake-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.16115,
+          48.58471
+        ]
+      },
+      "properties": {
+        "name": "Rainy Lake Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's only visitor center open in winter, with exhibits, the park film and a boat launch that becomes the start of the ice road. From January to March it rents snowshoes and cross-country skis a few days a week; reserve online.",
+        "address": "1797 Township Rd 342, International Falls, MN 56649",
+        "locality": "Rainy Lake",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kabetogama-lake-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.02999,
+          48.445
+        ]
+      },
+      "properties": {
+        "name": "Kabetogama Lake Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A summer visitor center on the southwest shore of Kabetogama Lake, open from Memorial Day weekend to late September. Inside, a big lighted map shows the park's boat-in campsites; ranger boat tours leave from the dock.",
+        "address": "9940 Cedar Ln, Kabetogama, MN 56669",
+        "locality": "Kabetogama Lake",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ash-river-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.85043,
+          48.4356
+        ]
+      },
+      "properties": {
+        "name": "Ash River Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A summer visitor center in the historic Meadwood Lodge, a rustic log building where some inside doorways are low, so mind your head. Ranger boat tours and the Kettle Falls Hotel shuttle leave from here, and trails start at the lot.",
+        "address": "9899 Mead Wood Rd, Orr, MN 55771",
+        "locality": "Ash River",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crane-lake-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.48849,
+          48.26371
+        ]
+      },
+      "properties": {
+        "name": "Crane Lake Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's newest visitor center, at the south end of the park in the town of Crane Lake, with exhibits and the park film. Like Kabetogama and Ash River, it's open from Memorial Day weekend to late September.",
+        "address": "7480 Crane Lake Rd, Crane Lake, MN 55725",
+        "locality": "Crane Lake",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ellsworth-rock-gardens",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.98028,
+          48.4977
+        ]
+      },
+      "properties": {
+        "name": "Ellsworth Rock Gardens",
+        "category": "garden",
+        "section": "see",
+        "notes": "A Chicago carpenter's terraced garden on a granite outcrop: 62 flower beds and over 200 stacked-rock sculptures. It's boat-only; without a boat, book the summer ranger boat tour, and wear sturdy shoes for the upper part.",
+        "address": "North shore of Kabetogama Lake, Voyageurs National Park, MN",
+        "locality": "Kabetogama Lake",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grassy-bay-cliffs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.53798,
+          48.39475
+        ]
+      },
+      "properties": {
+        "name": "Grassy Bay Cliffs",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Sheer granite walls rising about 125 feet above Sand Point Lake, among the highest points in the park. Reach them by boat in summer or snowmobile in winter; there are no facilities, so bring what you need.",
+        "address": "Sand Point Lake, Voyageurs National Park, MN",
+        "locality": "Sand Point Lake",
+        "match": {
+          "skip": "A cliff face on a lake with no road access or Apple listing expected"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rainy-lake-ice-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.1598,
+          48.5852
+        ]
+      },
+      "properties": {
+        "name": "Rainy Lake Ice Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "In winter the park plows a road across frozen Rainy Lake from the visitor center launch, open to cars and trucks under 7,000 lbs at 30 mph. The route changes each year and can close for slush or thin ice; check the weekly ice report first.",
+        "address": "Rainy Lake Visitor Center boat launch, International Falls, MN 56649",
+        "locality": "Rainy Lake",
+        "match": {
+          "skip": "A seasonal road on lake ice; pinned at the boat launch"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kabetogama-ice-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.029,
+          48.4456
+        ]
+      },
+      "properties": {
+        "name": "Kabetogama Lake Ice Road and Sphunge Island Sledding Hill",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A winter ice road joins the Kabetogama and Ash River launches. A short way out from Kabetogama, a plowed lot on Sphunge Island serves a sledding hill with picnic tables and a fire ring, and a rink when the ice allows.",
+        "address": "Kabetogama Lake Visitor Center boat launch, Kabetogama, MN 56669",
+        "locality": "Kabetogama Lake",
+        "match": {
+          "skip": "A seasonal road on lake ice; pinned at the boat launch"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oberholtzer-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.1611,
+          48.5842
+        ]
+      },
+      "properties": {
+        "name": "Oberholtzer Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.6-mile round trip from the south side of the Rainy Lake Visitor Center, around a cattail marsh to two overlooks. The first quarter mile is flat gravel. It stays open in winter for snowshoeing. No pets on park trails.",
+        "address": "Rainy Lake Visitor Center, International Falls, MN 56649",
+        "locality": "Rainy Lake",
+        "match": {
+          "query": "Oberholtzer Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rainy-lake-recreation-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.162,
+          48.5844
+        ]
+      },
+      "properties": {
+        "name": "Rainy Lake Recreation Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved, gently sloped path along the park road and through the woods near the Rainy Lake Visitor Center, about 1.5 hours out and back. It's shared with bikes, and it's the place to walk a leashed dog, since pets aren't allowed on dirt trails.",
+        "address": "Rainy Lake Visitor Center, International Falls, MN 56649",
+        "locality": "Rainy Lake",
+        "match": {
+          "query": "Rainy Lake Recreation Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blind-ash-bay-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.8499,
+          48.4362
+        ]
+      },
+      "properties": {
+        "name": "Blind Ash Bay Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rocky 2.9-mile lollipop loop through boreal forest to views over Kabetogama Lake, starting from the upper lot at the Ash River Visitor Center. The first stretch is the steepest; skip it by starting on the Kabetogama Lake Overlook trail.",
+        "address": "Ash River Visitor Center, Mead Wood Rd, Orr, MN 55771",
+        "locality": "Ash River",
+        "match": {
+          "query": "Blind Ash Bay Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kab-ash-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.84612,
+          48.42237
+        ]
+      },
+      "properties": {
+        "name": "Kab-Ash Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A long backcountry trail through forest and wetland between Kabetogama and Ash River, with two hike-in campsites (reservation needed). It can be overgrown and marked only by cairns on rock. The Salmi Road trailhead is closed; this Meadwood Road one is open.",
+        "address": "Mead Wood Rd, Orr, MN 55771",
+        "locality": "Ash River",
+        "match": {
+          "query": "Kab-Ash Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anderson-bay-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.75137,
+          48.52673
+        ]
+      },
+      "properties": {
+        "name": "Anderson Bay Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 2.5-mile loop from the Anderson Bay dock over rock and roots to clifftop views of Rainy Lake, about 19 miles by boat from the Rainy Lake Visitor Center. Rock gets slick after rain. Spring to fall only.",
+        "address": "Anderson Bay, Rainy Lake, Voyageurs National Park, MN",
+        "locality": "Kabetogama Peninsula",
+        "match": {
+          "skip": "Boat-access trailhead on the Kabetogama Peninsula with no road"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
