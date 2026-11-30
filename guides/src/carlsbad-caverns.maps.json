@@ -1,0 +1,63 @@
+{
+  "bat-flight-amphitheater": {
+    "address": "38 Reef Top Cir, Carlsbad, NM 88220, United States",
+    "appleMapsID": "I9D29D1B945053D5D",
+    "latitude": 32.176916,
+    "longitude": -104.441342,
+    "name": "Bat Flight Amphitheater"
+  },
+  "carlsbad-caverns-restaurant": {
+    "address": "727 Carlsbad Cavern Hwy, Carlsbad, NM 88220, United States",
+    "appleMapsID": "I4CFEBCAFE88CABC",
+    "latitude": 32.175499,
+    "longitude": -104.444336,
+    "name": "Carlsbad Caverns Trading Company"
+  },
+  "carlsbad-caverns-visitor-center": {
+    "address": "Emergency Access Only, Carlsbad, NM 88220, United States",
+    "appleMapsID": "I1C5CC70562C577F2",
+    "latitude": 32.175481,
+    "longitude": -104.444223,
+    "name": "Carlsbad Caverns Visitor Center"
+  },
+  "chihuahuan-desert-nature-trail": {
+    "address": "Chihuahuan Desert Nature Trail, Carlsbad, NM 88220, United States",
+    "latitude": 32.175904,
+    "longitude": -104.440148,
+    "name": "Chihuahuan Desert Nature Trail"
+  },
+  "rattlesnake-springs": {
+    "address": "Eddy County, NM, United States",
+    "latitude": 32.109588,
+    "longitude": -104.471804,
+    "name": "Rattlesnake Springs"
+  },
+  "red-chimney-bbq": {
+    "address": "817 N Canal St, Carlsbad, NM 88220, United States",
+    "appleMapsID": "IA94A46647D7C8C3C",
+    "latitude": 32.429937,
+    "longitude": -104.229328,
+    "name": "Red Chimney Pit Bar-B-Q"
+  },
+  "trinity-hotel": {
+    "address": "201 S Canal St, Carlsbad, NM 88220, United States",
+    "appleMapsID": "I616855339C551D41",
+    "latitude": 32.419011,
+    "longitude": -104.22937,
+    "name": "The Trinity"
+  },
+  "trinity-hotel-restaurant": {
+    "address": "201 S Canal St, Carlsbad, NM 88220, United States",
+    "appleMapsID": "I616855339C551D41",
+    "latitude": 32.419011,
+    "longitude": -104.22937,
+    "name": "The Trinity"
+  },
+  "yellowbrix": {
+    "address": "201 N Canal St, Carlsbad, NM 88220, United States",
+    "appleMapsID": "IEBA96DEA32EEA532",
+    "latitude": 32.421758,
+    "longitude": -104.229339,
+    "name": "YellowBrix Restaurant"
+  }
+}

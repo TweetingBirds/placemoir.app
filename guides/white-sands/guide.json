@@ -28,11 +28,12 @@
       "address": "409 Dog Canyon Rd, Alamogordo, NM 88310",
       "locality": "Alamogordo",
       "country": "United States",
-      "latitude": 32.7467,
-      "longitude": -105.916,
+      "latitude": 32.747237,
+      "longitude": -105.91552,
       "wantToGo": true,
       "notes": "There's no camping in the park right now, so this is the nearest campground, about 30 minutes away at the mouth of Dog Canyon. Sites are dry and rocky with wide views over the basin. Some can be reserved all year. Entrance roadwork runs through December 2026.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I44ED843FCE4C2CC5"
     },
     {
       "id": "guide:white-sands/the-lodge-cloudcroft",
@@ -41,11 +42,12 @@
       "address": "601 Corona Pl, Cloudcroft, NM 88317",
       "locality": "Cloudcroft",
       "country": "United States",
-      "latitude": 32.95208,
-      "longitude": -105.7447,
+      "latitude": 32.952781,
+      "longitude": -105.743521,
       "wantToGo": true,
       "notes": "A mountain resort at almost 9,000 feet, opened by the railroad in 1899; today's lodge was rebuilt in 1911 after a fire. It has its own golf course, the restaurant 1899, and a resident ghost named Rebecca. Nights are cool after a hot day in the dunes; allow about 45 minutes to the park.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC831A847B698BEA9"
     },
     {
       "id": "guide:white-sands/heart-of-the-desert",
@@ -54,11 +56,12 @@
       "address": "7288 Hwy 54/70, Alamogordo, NM 88310",
       "locality": "Alamogordo",
       "country": "United States",
-      "latitude": 32.98723,
-      "longitude": -105.98561,
+      "latitude": 32.988941,
+      "longitude": -105.98698,
       "wantToGo": true,
       "notes": "New Mexico's largest producing pistachio farm, just north of Alamogordo, where the nuts are still processed on site. The free farm tour runs weekdays at 1:30 pm; afterwards taste the wines, or stay for happy hour on the patio under the trees. Buy a bag for your dune picnic.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I1A41694E475561EA"
     },
     {
       "id": "guide:white-sands/mad-jacks-mountaintop-barbecue",
@@ -67,11 +70,12 @@
       "address": "105 James Canyon Hwy, Cloudcroft, NM 88317",
       "locality": "Cloudcroft",
       "country": "United States",
-      "latitude": 32.96116,
-      "longitude": -105.74746,
+      "latitude": 32.957289,
+      "longitude": -105.743896,
       "wantToGo": true,
       "notes": "Texas-style barbecue in Cloudcroft, famous for its brisket and for the line that forms before opening. It's open Thursday to Sunday from 11 am until the meat sells out, so come early and check its Facebook or Instagram for the day's news.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4AFA1DE352C76A6A"
     },
     {
       "id": "guide:white-sands/white-sands-visitor-center",
@@ -80,11 +84,12 @@
       "address": "19955 US-70 W, Alamogordo, NM 88310",
       "locality": "White Sands",
       "country": "United States",
-      "latitude": 32.7797,
-      "longitude": -106.1725,
+      "latitude": 32.779689,
+      "longitude": -106.172529,
       "wantToGo": true,
       "notes": "Start at the historic visitor center, built by WPA crews from 1936 to 1940: rangers, exhibits, a 17-minute film, and a gift shop with packaged snacks, water and sled saucers. Fill your bottles here, as there's no water in the dunefield. The park closes on Thanksgiving and Christmas.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I585DC8C86A9D7023"
     },
     {
       "id": "guide:white-sands/dunes-drive",
@@ -119,11 +124,12 @@
       "address": "Dunes Drive, Alamogordo, NM 88310",
       "locality": "White Sands",
       "country": "United States",
-      "latitude": 32.81446,
-      "longitude": -106.2618,
+      "latitude": 32.814583,
+      "longitude": -106.261683,
       "wantToGo": true,
       "notes": "One of three picnic areas near the end of Dunes Drive, with shaded tables and grills, first come, first served, plus two pavilions for groups of up to 20. Bring colored plates and bag your trash, because the wind carries off anything white. Alcohol is allowed here.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA7C12804ADD51BC1"
     },
     {
       "id": "guide:white-sands/lake-lucero",
@@ -158,8 +164,8 @@
       "address": "Dunes Drive, Alamogordo, NM 88310",
       "locality": "White Sands",
       "country": "United States",
-      "latitude": 32.80983,
-      "longitude": -106.26435,
+      "latitude": 32.809502,
+      "longitude": -106.270563,
       "wantToGo": true,
       "notes": "A 2-mile loop deep in the dunes, with views west to the San Andres Mountains, marked by orange posts with a spade. It climbs 40- to 50-foot dunes throughout; allow 2 to 3 hours. Backcountry camping itself is closed for now, so this is a day hike.",
       "section": "Hike"
@@ -171,8 +177,8 @@
       "address": "Dunes Drive, Alamogordo, NM 88310",
       "locality": "White Sands",
       "country": "United States",
-      "latitude": 32.79356,
-      "longitude": -106.2126,
+      "latitude": 32.790553,
+      "longitude": -106.212823,
       "wantToGo": true,
       "notes": "A one-mile family loop with blue posts marked with a club and signs about kit foxes, badgers and other dune dwellers. Two steep sandy climbs make it harder than it looks; allow an hour and look for animal tracks.",
       "section": "Hike"
@@ -184,11 +190,12 @@
       "address": "Dunes Drive, Alamogordo, NM 88310",
       "locality": "White Sands",
       "country": "United States",
-      "latitude": 32.79564,
-      "longitude": -106.21159,
+      "latitude": 32.795674,
+      "longitude": -106.211615,
       "wantToGo": true,
       "notes": "An easy, level half-mile walk, marked by green posts with a heart, to a small playa that may be dry, flooded or growing crystals. Signs at the end show the ice-age animals that once roamed here. Stay on the trail to protect the soil crust. No restroom.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IDA58E25E216758B1"
     }
   ]
 }

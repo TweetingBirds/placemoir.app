@@ -1,0 +1,105 @@
+{
+  "bannisters-bridge-landing": {
+    "address": "Banister Bridge, Hopkins, SC 29061, United States",
+    "appleMapsID": "IC374074BAF4EC4EA",
+    "latitude": 33.840515,
+    "longitude": -80.861199,
+    "name": "Banniser Bridge Canoe Access"
+  },
+  "bates-ferry-trail": {
+    "address": "Bates Ferry Trail, Eastover, SC 29044, United States",
+    "latitude": 33.779574,
+    "longitude": -80.645522,
+    "name": "Bates Ferry Trail"
+  },
+  "bluff-trail": {
+    "address": "Bluff Trail, Hopkins, SC 29061, United States",
+    "latitude": 33.832739,
+    "longitude": -80.819718,
+    "name": "Bluff Trail"
+  },
+  "boardwalk-loop": {
+    "address": "Hopkins, SC 29061, United States",
+    "appleMapsID": "I8046E530CCBDBAF6",
+    "latitude": 33.830195,
+    "longitude": -80.823433,
+    "name": "Boardwalk Loop Trail"
+  },
+  "bourbon-columbia": {
+    "address": "1214 Main St, Columbia, SC 29201, United States",
+    "appleMapsID": "I6F03A7EFAC6AAF4A",
+    "latitude": 34.002043,
+    "longitude": -81.033472,
+    "name": "Bourbon"
+  },
+  "graduate-columbia": {
+    "address": "1619 Pendleton St, Columbia, SC 29201, United States",
+    "appleMapsID": "IEE6863273CCA1D5C",
+    "latitude": 34.001246,
+    "longitude": -81.025106,
+    "name": "Graduate by Hilton Columbia, S.C."
+  },
+  "harry-hampton-visitor-center": {
+    "address": "100 National Park Rd, Hopkins, SC 29061, United States",
+    "appleMapsID": "IE9105E6CA8D02BB3",
+    "latitude": 33.829619,
+    "longitude": -80.823373,
+    "name": "Harry Hampton Visitor Center"
+  },
+  "hotel-trundle": {
+    "address": "1224 Taylor St, Columbia, SC 29201, United States",
+    "appleMapsID": "I8E74F5200C68E91A",
+    "latitude": 34.006775,
+    "longitude": -81.034788,
+    "name": "Hotel Trundle"
+  },
+  "hunter-gatherer-hangar": {
+    "address": "1402 Jim Hamilton Blvd, Columbia, SC 29205, United States",
+    "appleMapsID": "I9AEB48F36D5338F5",
+    "latitude": 33.976564,
+    "longitude": -81.001875,
+    "name": "Hunter-Gatherer Brewery"
+  },
+  "il-giorgione": {
+    "address": "2406 Devine St, Columbia, SC 29205, United States",
+    "appleMapsID": "I9BBD4A1C547C1E70",
+    "latitude": 33.998402,
+    "longitude": -81.010225,
+    "name": "Il Giorgione"
+  },
+  "kingsnake-trail": {
+    "address": "Gadsden, SC 29052, United States",
+    "appleMapsID": "IA106AA11956B0A4C",
+    "latitude": 33.8203,
+    "longitude": -80.78762,
+    "name": "Kingsnake Trailhead"
+  },
+  "longleaf-campground": {
+    "address": "Longleaf Trail, Hopkins, SC 29061, United States",
+    "appleMapsID": "I8B0E0CCE8A5D08E",
+    "latitude": 33.835718,
+    "longitude": -80.827398,
+    "name": "Longleaf Campground"
+  },
+  "motor-supply-co-bistro": {
+    "address": "920 Gervais St, Columbia, SC 29201, United States",
+    "appleMapsID": "IF4F50F3181026A71",
+    "latitude": 33.9999,
+    "longitude": -81.037388,
+    "name": "Motor Supply Company Bistro"
+  },
+  "south-cedar-creek-landing": {
+    "address": "Kingsnake Trail, Gadsden, SC 29052, United States",
+    "appleMapsID": "IDB74E720F8960AA9",
+    "latitude": 33.819633,
+    "longitude": -80.787719,
+    "name": "South Cedar Creek Canoe Landing Parking"
+  },
+  "the-war-mouth": {
+    "address": "1209 Franklin St, Columbia, SC 29201, United States",
+    "appleMapsID": "I710DC7F9E57CC1BD",
+    "latitude": 34.017056,
+    "longitude": -81.039936,
+    "name": "The War Mouth"
+  }
+}

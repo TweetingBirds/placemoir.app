@@ -28,11 +28,12 @@
       "address": "Pine Springs Campground, Salt Flat, TX 79847",
       "locality": "Pine Springs",
       "country": "United States",
-      "latitude": 31.89545,
-      "longitude": -104.82637,
+      "latitude": 31.895262,
+      "longitude": -104.826341,
       "wantToGo": true,
       "notes": "Twenty walk-in tent sites and 13 paved RV spots at the foot of Guadalupe Peak, steps from the main trailhead. Open all year, but every site must be booked on Recreation.gov, up to six months out. Water and flush toilets, no showers or hookups.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I76CEA514DAB0EB61"
     },
     {
       "id": "guide:guadalupe-mountains/dog-canyon-campground",
@@ -41,11 +42,12 @@
       "address": "400 Pine Canyon Dr, Salt Flat, TX 79847",
       "locality": "Dog Canyon",
       "country": "United States",
-      "latitude": 31.995,
-      "longitude": -104.8329,
+      "latitude": 31.995002,
+      "longitude": -104.832938,
       "wantToGo": true,
       "notes": "A small, quiet campground in a forested canyon on the north side, reached by NM 137, about two hours by road from Pine Springs. Cooler in summer and sheltered from wind. Nine tent and four RV sites, all reservable. Wood and charcoal fires are banned.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I49E4110E18ECE500"
     },
     {
       "id": "guide:guadalupe-mountains/hotel-el-capitan",
@@ -54,11 +56,12 @@
       "address": "100 E Broadway, Van Horn, TX 79855",
       "locality": "Van Horn",
       "country": "United States",
-      "latitude": 31.03982,
-      "longitude": -104.83051,
+      "latitude": 31.039557,
+      "longitude": -104.830788,
       "wantToGo": true,
       "notes": "A 1930 hotel by architect Henry Trost, named for the park's landmark peak and restored to its period look, on Broadway in downtown Van Horn. The park has no lodging. It's about an hour's drive north on Highway 54, so fill the tank in town.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I540FC1C64E9C2392"
     },
     {
       "id": "guide:guadalupe-mountains/trinity-hotel",
@@ -67,11 +70,12 @@
       "address": "201 S Canal St, Carlsbad, NM 88220",
       "locality": "Carlsbad",
       "country": "United States",
-      "latitude": 32.4191,
-      "longitude": -104.22912,
+      "latitude": 32.419011,
+      "longitude": -104.22937,
       "wantToGo": true,
       "notes": "Nine suites in Carlsbad's 1892 First National Bank, restored after 2007, with its own restaurant downstairs. A good base for both parks: Pine Springs is 56 miles southwest on US 62/180, past the last gas at Whites City.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I616855339C551D41"
     },
     {
       "id": "guide:guadalupe-mountains/trinity-hotel-restaurant",
@@ -80,11 +84,12 @@
       "address": "201 S Canal St, Carlsbad, NM 88220",
       "locality": "Carlsbad",
       "country": "United States",
-      "latitude": 32.4191,
-      "longitude": -104.22912,
+      "latitude": 32.419011,
+      "longitude": -104.22937,
       "wantToGo": true,
       "notes": "Italian-American dinners, steaks and a green chile cheeseburger at lunch, in the old bank lobby. Closed Sunday night and all day Monday. The park has no food at all, so stop on the way back or pick up picnic supplies in Carlsbad first.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I616855339C551D41"
     },
     {
       "id": "guide:guadalupe-mountains/yellowbrix",
@@ -93,11 +98,12 @@
       "address": "201 N Canal St, Carlsbad, NM 88220",
       "locality": "Carlsbad",
       "country": "United States",
-      "latitude": 32.42157,
-      "longitude": -104.22909,
+      "latitude": 32.421758,
+      "longitude": -104.229339,
       "wantToGo": true,
       "notes": "A from-scratch kitchen with a full bar and patio in a yellow-brick house on Canal Street, open every day from breakfast until 9 pm, with live music most nights. Walk-ins are welcome, but book a table on a busy fall weekend.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IEBA96DEA32EEA532"
     },
     {
       "id": "guide:guadalupe-mountains/pine-springs-visitor-center",
@@ -106,11 +112,12 @@
       "address": "400 Pine Canyon, Salt Flat, TX 79847",
       "locality": "Pine Springs",
       "country": "United States",
-      "latitude": 31.89432,
-      "longitude": -104.82176,
+      "latitude": 31.893622,
+      "longitude": -104.82206,
       "wantToGo": true,
       "notes": "Park headquarters, with a museum, a cashless park store, entrance passes and wilderness permits; open 8 am to 4 pm daily except three holidays. The park runs on Mountain Time and phones often show the wrong time, so plan by the clock on the wall.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I49E6F66FC025BE04"
     },
     {
       "id": "guide:guadalupe-mountains/pinery-station",
@@ -119,11 +126,12 @@
       "address": "Pinery Trail, Salt Flat, TX 79847",
       "locality": "Pine Springs",
       "country": "United States",
-      "latitude": 31.8941,
-      "longitude": -104.8172,
+      "latitude": 31.89415,
+      "longitude": -104.817235,
       "wantToGo": true,
       "notes": "Stone walls of an 1858 Butterfield Overland Mail stage stop, reached by a paved, accessible 0.75-mile round trip from the visitor center. One of the few park trails open to leashed dogs. Please stay off the fragile ruins.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I8400F8F4A0863CB1"
     },
     {
       "id": "guide:guadalupe-mountains/frijole-ranch",
@@ -132,11 +140,12 @@
       "address": "100 Frijole Ranch Rd, Salt Flat, TX 79847",
       "locality": "Frijole Ranch",
       "country": "United States",
-      "latitude": 31.9074,
-      "longitude": -104.8012,
+      "latitude": 31.90739,
+      "longitude": -104.80118,
       "wantToGo": true,
       "notes": "An old ranch house under big shade trees, a mile and a half from the visitor center, now a small history museum open when staff are on hand. The grounds and picnic tables are always open; come at dawn or dusk with binoculars for birds and deer.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I614A571E1887C67D"
     },
     {
       "id": "guide:guadalupe-mountains/el-capitan",
@@ -158,11 +167,12 @@
       "address": "McKittrick Canyon Rd, Salt Flat, TX 79847",
       "locality": "McKittrick Canyon",
       "country": "United States",
-      "latitude": 31.97749,
-      "longitude": -104.7521,
+      "latitude": 31.977618,
+      "longitude": -104.75215,
       "wantToGo": true,
       "notes": "The day-use gateway to the canyon, staffed in spring and fall, with outdoor exhibits, water and restrooms. The highway gate opens at 8 am and is locked at 5 pm Mountain Time. In late October and early November the lot can fill, so arrive early or midweek.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I498CB2FEDB08E0C5"
     },
     {
       "id": "guide:guadalupe-mountains/guadalupe-peak-trail",
@@ -171,11 +181,12 @@
       "address": "Pine Springs Trailhead, Salt Flat, TX 79847",
       "locality": "Pine Springs",
       "country": "United States",
-      "latitude": 31.89661,
-      "longitude": -104.82818,
+      "latitude": 31.896643,
+      "longitude": -104.828255,
       "wantToGo": true,
       "notes": "The climb to the top of Texas, 8,751 feet: 8.4 miles round trip and 3,000 feet up, six to eight hours for most people. Start at first light, carry a gallon of water, turn back in storms or strong wind, and pack out your waste.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I4DED790DE11D2352"
     },
     {
       "id": "guide:guadalupe-mountains/devils-hall",
@@ -197,11 +208,12 @@
       "address": "Frijole Ranch Trailhead, Salt Flat, TX 79847",
       "locality": "Frijole Ranch",
       "country": "United States",
-      "latitude": 31.90717,
-      "longitude": -104.80148,
+      "latitude": 31.907746,
+      "longitude": -104.801433,
       "wantToGo": true,
       "notes": "A 2.3-mile loop from Frijole Ranch, paved as far as Manzanita Spring, then climbing to a shady pocket of maples, madrones and a tiny waterfall at Smith Spring. One to two hours; good for birding at any season.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I9E104201459F2ABC"
     },
     {
       "id": "guide:guadalupe-mountains/mckittrick-canyon-trail",
@@ -210,11 +222,12 @@
       "address": "McKittrick Canyon Trailhead, Salt Flat, TX 79847",
       "locality": "McKittrick Canyon",
       "country": "United States",
-      "latitude": 31.97777,
-      "longitude": -104.75232,
+      "latitude": 31.977769,
+      "longitude": -104.752353,
       "wantToGo": true,
       "notes": "The canyon trail crosses the creek twice to Pratt Cabin, an oil geologist's 1930s stone retreat (4.8 miles round trip), then goes on to the Grotto picnic tables (7 miles). Famous for fall color; leave time to be out by the 5 pm gate.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I422CF4E202680D56"
     },
     {
       "id": "guide:guadalupe-mountains/salt-basin-dunes",
@@ -223,11 +236,12 @@
       "address": "Salt Basin Dunes Trailhead, Williams Rd, Dell City, TX 79837",
       "locality": "Salt Basin",
       "country": "United States",
-      "latitude": 31.92359,
-      "longitude": -105.00616,
+      "latitude": 31.923489,
+      "longitude": -105.006306,
       "wantToGo": true,
       "notes": "White gypsum dunes below the park's western cliffs, 3 to 4 miles round trip from a remote lot reached via FM 1576 and clay-surfaced Williams Road, which turns slick and unsafe after rain. No shade: go in the cool months or early morning.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "ICD6525849C02BF63"
     }
   ]
 }

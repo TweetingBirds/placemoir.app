@@ -1,0 +1,91 @@
+{
+  "blue-heaven": {
+    "address": "729 Thomas St, Key West, FL 33040, United States",
+    "appleMapsID": "I6DF27DCF31AA1100",
+    "latitude": 24.551632,
+    "longitude": -81.802783,
+    "name": "Blue Heaven"
+  },
+  "bos-fish-wagon": {
+    "address": "801 Caroline St, Key West, FL 33040, United States",
+    "appleMapsID": "I3619952F95D7914A",
+    "latitude": 24.560464,
+    "longitude": -81.800869,
+    "name": "BO's Fish Wagon"
+  },
+  "cafe-marquesa": {
+    "address": "600 Fleming St, Key West, FL 33040, United States",
+    "appleMapsID": "I9EA9510AC0DDFD1",
+    "latitude": 24.556765,
+    "longitude": -81.801313,
+    "name": "Café Marquesa"
+  },
+  "casa-marina": {
+    "address": "Casa Marina, Key West, FL, United States",
+    "latitude": 24.548054,
+    "longitude": -81.788345,
+    "name": "Casa Marina"
+  },
+  "el-siboney": {
+    "address": "900 Catherine St, Key West, FL 33040, United States",
+    "appleMapsID": "I40EDFE96B5D77A7D",
+    "latitude": 24.5521,
+    "longitude": -81.792929,
+    "name": "El Siboney Restaurant"
+  },
+  "fort-jefferson": {
+    "address": "Fort Jefferson, FL, United States",
+    "latitude": 24.62793,
+    "longitude": -82.872898,
+    "name": "Fort Jefferson"
+  },
+  "garden-key-campground": {
+    "address": "Dry Tortugas National Park, FL, United States",
+    "appleMapsID": "I94FDBA33B94EC129",
+    "latitude": 24.627011,
+    "longitude": -82.873406,
+    "name": "Garden Key Campground"
+  },
+  "key-west-seaplane": {
+    "address": "2784 N Roosevelt Blvd, Key West, FL 33040, United States",
+    "appleMapsID": "IB9528B963A5C3A9D",
+    "latitude": 24.553949,
+    "longitude": -81.756935,
+    "name": "Key West Seaplane Adventures"
+  },
+  "loggerhead-key": {
+    "address": "Monroe County, FL 33041, United States",
+    "appleMapsID": "I7E4C0EB690D6DD30",
+    "latitude": 24.633315,
+    "longitude": -82.920556,
+    "name": "Loggerhead Lighthouse"
+  },
+  "louies-backyard": {
+    "address": "700 Waddell Ave, Key West, FL 33040, United States",
+    "appleMapsID": "I61AB485405DFA165",
+    "latitude": 24.547343,
+    "longitude": -81.79284,
+    "name": "Louie's Backyard"
+  },
+  "marquesa-hotel": {
+    "address": "600 Fleming St, Key West, FL 33040, United States",
+    "appleMapsID": "I651EB583206C54F2",
+    "latitude": 24.556788,
+    "longitude": -81.801298,
+    "name": "Marquesa Hotel"
+  },
+  "ocean-key-resort": {
+    "address": "0 Duval St, Key West, FL 33040, United States",
+    "appleMapsID": "IB640752CFDEB7EC",
+    "latitude": 24.560688,
+    "longitude": -81.806622,
+    "name": "Ocean Key Resort & Spa"
+  },
+  "yankee-freedom-ferry": {
+    "address": "100 Grinnell St, Key West, FL 33040, United States",
+    "appleMapsID": "ID2088C8A046D9A0D",
+    "latitude": 24.562502,
+    "longitude": -81.798912,
+    "name": "Yankee Freedom Dry Tortugas Ferry"
+  }
+}
