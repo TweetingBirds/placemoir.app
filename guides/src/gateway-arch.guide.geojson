@@ -336,7 +336,7 @@
           "gateway-arch-park"
         ],
         "match": {
-          "skip": "Apple's search returns Gateway Helicopter Tours"
+          "query": "Gateway Arch National Park"
         }
       }
     },
