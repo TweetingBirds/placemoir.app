@@ -214,7 +214,7 @@
         "address": "Northside Dr, Yosemite Valley, CA 95389",
         "locality": "Yosemite Valley",
         "match": {
-          "query": "Camp 4 Campground"
+          "skip": "Apple's search returns Crane Flat, 17 km away; Camp 4 is on Northside Dr by Yosemite Falls"
         },
         "sources": [
           "nps"
