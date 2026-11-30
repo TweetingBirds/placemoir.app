@@ -62,6 +62,15 @@
         "id": "visit-estes-park",
         "name": "Visit Estes Park (official tourism board)",
         "url": "https://www.visitestespark.com"
+      },
+      {
+        "id": "tasting-table",
+        "name": "Tasting Table",
+        "url": "https://www.tastingtable.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
       }
     ]
   },
@@ -288,6 +297,101 @@
         "sources": [
           "frommers",
           "visit-estes-park"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bird-and-jim",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.54367,
+          40.3645
+        ]
+      },
+      "properties": {
+        "name": "Bird & Jim",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Seasonal menus built on local ingredients and an award-winning wine list, on Moraine Avenue toward the Beaver Meadows Entrance. Reservations are encouraged.",
+        "address": "915 Moraine Ave, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "sources": [
+          "visit-estes-park",
+          "tasting-table",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mountain-home-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.51532,
+          40.38136
+        ]
+      },
+      "properties": {
+        "name": "Mountain Home Cafe",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A breakfast and lunch spot near the Stanley Hotel. Big plates before an early start on the trails.",
+        "address": "453 E Wonderview Ave, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "sources": [
+          "visit-estes-park",
+          "tasting-table"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-wapiti-colorado-pub",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.54763,
+          40.38409
+        ]
+      },
+      "properties": {
+        "name": "The Wapiti Colorado Pub",
+        "category": "bar",
+        "section": "eat",
+        "notes": "A casual pub with burgers and Colorado craft beer on Fall River Road, toward the Fall River Entrance. Easy with a group of tired hikers.",
+        "address": "1350 Fall River Rd, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "sources": [
+          "visit-estes-park",
+          "tasting-table",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lumpy-ridge-brewing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.50442,
+          40.36919
+        ]
+      },
+      "properties": {
+        "name": "Lumpy Ridge Brewing Co.",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A small local brewery with a patio and visiting food trucks. Good for a pint after a day on the east side.",
+        "address": "531 S Saint Vrain Ave, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "sources": [
+          "visit-estes-park",
+          "tasting-table",
+          "official"
         ]
       }
     },

@@ -139,6 +139,58 @@
       "section": "Eat"
     },
     {
+      "id": "guide:rocky-mountain/bird-and-jim",
+      "name": "Bird & Jim",
+      "category": "restaurant",
+      "address": "915 Moraine Ave, Estes Park, CO 80517",
+      "locality": "Estes Park",
+      "country": "United States",
+      "latitude": 40.3645,
+      "longitude": -105.54367,
+      "wantToGo": true,
+      "notes": "Seasonal menus built on local ingredients and an award-winning wine list, on Moraine Avenue toward the Beaver Meadows Entrance. Reservations are encouraged.",
+      "section": "Eat"
+    },
+    {
+      "id": "guide:rocky-mountain/mountain-home-cafe",
+      "name": "Mountain Home Cafe",
+      "category": "restaurant",
+      "address": "453 E Wonderview Ave, Estes Park, CO 80517",
+      "locality": "Estes Park",
+      "country": "United States",
+      "latitude": 40.38136,
+      "longitude": -105.51532,
+      "wantToGo": true,
+      "notes": "A breakfast and lunch spot near the Stanley Hotel. Big plates before an early start on the trails.",
+      "section": "Eat"
+    },
+    {
+      "id": "guide:rocky-mountain/the-wapiti-colorado-pub",
+      "name": "The Wapiti Colorado Pub",
+      "category": "bar",
+      "address": "1350 Fall River Rd, Estes Park, CO 80517",
+      "locality": "Estes Park",
+      "country": "United States",
+      "latitude": 40.38409,
+      "longitude": -105.54763,
+      "wantToGo": true,
+      "notes": "A casual pub with burgers and Colorado craft beer on Fall River Road, toward the Fall River Entrance. Easy with a group of tired hikers.",
+      "section": "Eat"
+    },
+    {
+      "id": "guide:rocky-mountain/lumpy-ridge-brewing",
+      "name": "Lumpy Ridge Brewing Co.",
+      "category": "bar",
+      "address": "531 S Saint Vrain Ave, Estes Park, CO 80517",
+      "locality": "Estes Park",
+      "country": "United States",
+      "latitude": 40.36919,
+      "longitude": -105.50442,
+      "wantToGo": true,
+      "notes": "A small local brewery with a patio and visiting food trucks. Good for a pint after a day on the east side.",
+      "section": "Eat"
+    },
+    {
       "id": "guide:rocky-mountain/sagebrush-bbq-and-grill",
       "name": "Sagebrush BBQ & Grill",
       "category": "restaurant",
