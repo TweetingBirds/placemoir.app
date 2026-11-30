@@ -28,11 +28,12 @@
       "address": "Park Blvd, Twentynine Palms, CA 92277",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 33.99076,
-      "longitude": -116.05925,
+      "latitude": 33.991943,
+      "longitude": -116.062532,
       "wantToGo": true,
       "notes": "The park's biggest campground, with sites tucked between granite boulders at 4,400 feet and Skull Rock a short walk away. Pit toilets and no water, so bring all you need. Reserve on recreation.gov, up to six months ahead.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IDB12ECE11B29DD69"
     },
     {
       "id": "guide:joshua-tree/hidden-valley-campground",
@@ -41,11 +42,12 @@
       "address": "Park Blvd, Joshua Tree, CA 92252",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 34.01719,
-      "longitude": -116.16274,
+      "latitude": 34.017188,
+      "longitude": -116.162737,
       "wantToGo": true,
       "notes": "A small first-come campground among the climbing rocks, open all year with no water. From September to May it is full almost every weekend, often by Friday afternoon; claim a site, then pay at an entrance station within the hour.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I5B5B522D0A206D56"
     },
     {
       "id": "guide:joshua-tree/indian-cove-campground",
@@ -54,11 +56,12 @@
       "address": "Indian Cove Rd, Twentynine Palms, CA 92277",
       "locality": "Indian Cove",
       "country": "United States",
-      "latitude": 34.09347,
-      "longitude": -116.15885,
+      "latitude": 34.094583,
+      "longitude": -116.159504,
       "wantToGo": true,
       "notes": "Sites wedged among the rocks on the north edge of the Wonderland of Rocks, at the end of its own road off Highway 62. No water at the sites; fill jugs at the small ranger station about two miles north, toward the highway.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I435B292429451F88"
     },
     {
       "id": "guide:joshua-tree/black-rock-campground",
@@ -67,11 +70,12 @@
       "address": "9800 Black Rock Canyon Rd, Yucca Valley, CA 92284",
       "locality": "Black Rock Canyon",
       "country": "United States",
-      "latitude": 34.07298,
-      "longitude": -116.3915,
+      "latitude": 34.073321,
+      "longitude": -116.390614,
       "wantToGo": true,
       "notes": "A hillside campground in a Joshua tree forest in the park's northwest corner, with water and flush toilets, rare in this park. Trails start behind the sites, and Yucca Valley's stores are about five miles away. Reservations required.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF7436E54BDE100ED"
     },
     {
       "id": "guide:joshua-tree/29-palms-inn",
@@ -80,11 +84,12 @@
       "address": "73950 Inn Ave, Twentynine Palms, CA 92277",
       "locality": "Twentynine Palms",
       "country": "United States",
-      "latitude": 34.13044,
-      "longitude": -116.04827,
+      "latitude": 34.130108,
+      "longitude": -116.048522,
       "wantToGo": true,
       "notes": "Adobe bungalows and wood-framed cabins on 70 acres around the Oasis of Mara, with a year-round garden that supplies its restaurant. Most rooms have no internet, fridge or coffee maker, so pack accordingly.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8B40A41839330E6B"
     },
     {
       "id": "guide:joshua-tree/joshua-tree-inn",
@@ -93,11 +98,12 @@
       "address": "61259 29 Palms Hwy, Joshua Tree, CA 92252",
       "locality": "Joshua Tree",
       "country": "United States",
-      "latitude": 34.1345,
-      "longitude": -116.3268,
+      "latitude": 34.134498,
+      "longitude": -116.326835,
       "wantToGo": true,
       "notes": "A Spanish Colonial-style inn from 1949 on Highway 62, about five miles from the park, with rooms around a garden. Downtown Joshua Tree's cafes and the park visitor center are a short drive east.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I2193A801F96CC84C"
     },
     {
       "id": "guide:joshua-tree/pioneertown-motel",
@@ -106,11 +112,12 @@
       "address": "5240 Curtis Rd, Pioneertown, CA 92268",
       "locality": "Pioneertown",
       "country": "United States",
-      "latitude": 34.15763,
-      "longitude": -116.49286,
+      "latitude": 34.157623,
+      "longitude": -116.49345,
       "wantToGo": true,
       "notes": "Rooms at the head of Mane Street, Pioneertown's old Western movie set, a short walk from Pappy & Harriet's. The office is staffed 24 hours, so late check-in is easy. The park is about a 15-minute drive, so it suits a trip that mixes hiking with evenings out.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE7E4CAFFF078883C"
     },
     {
       "id": "guide:joshua-tree/the-bungalows-homestead-modern",
@@ -119,11 +126,12 @@
       "address": "59700 29 Palms Hwy, Joshua Tree, CA 92252",
       "locality": "Joshua Tree",
       "country": "United States",
-      "latitude": 34.1375,
-      "longitude": -116.3624,
+      "latitude": 34.137508,
+      "longitude": -116.362413,
       "wantToGo": true,
       "notes": "Fourteen restored bungalows on the grounds of the Joshua Tree Retreat Center, between Yucca Valley and Joshua Tree. There is no restaurant, but rooms have kitchens or kitchenettes and there are propane grills.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I5093D37F999BAA4D"
     },
     {
       "id": "guide:joshua-tree/autocamp-joshua-tree",
@@ -132,11 +140,12 @@
       "address": "62209 Verbena Rd, Joshua Tree, CA 92252",
       "locality": "Joshua Tree",
       "country": "United States",
-      "latitude": 34.13857,
-      "longitude": -116.30621,
+      "latitude": 34.13781,
+      "longitude": -116.306714,
       "wantToGo": true,
       "notes": "Airstream trailers and cabins with a clubhouse and pool on the edge of Joshua Tree town. Camping without the gear, close to the cafes on Highway 62 and the road into the West Entrance.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IBFD338E96D32A7E5"
     },
     {
       "id": "guide:joshua-tree/pappy-and-harriets",
@@ -145,11 +154,12 @@
       "address": "53688 Pioneertown Rd, Pioneertown, CA 92268",
       "locality": "Pioneertown",
       "country": "United States",
-      "latitude": 34.1562,
-      "longitude": -116.4956,
+      "latitude": 34.156354,
+      "longitude": -116.493085,
       "wantToGo": true,
       "notes": "The high desert's famous roadhouse: open-fire Santa Maria barbecue in a Western saloon, and a busy live-music calendar. Open daily 11 am to 11 pm, last dinner seating 9:30; check the music calendar first, since show nights fill the room.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I6C66BFB5CC0BE57B"
     },
     {
       "id": "guide:joshua-tree/la-copine",
@@ -158,11 +168,12 @@
       "address": "848 Old Woman Springs Rd, Yucca Valley, CA 92284",
       "locality": "Flamingo Heights",
       "country": "United States",
-      "latitude": 34.23769,
-      "longitude": -116.43969,
+      "latitude": 34.238324,
+      "longitude": -116.440004,
       "wantToGo": true,
       "notes": "A daytime restaurant out on Highway 247 north of Yucca Valley, open Thursday to Sunday for lunch. Reservations are taken by text up to four weeks ahead; walk-ups wait on the patio, so dress for the weather.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF10CC9172347CD85"
     },
     {
       "id": "guide:joshua-tree/crossroads-cafe",
@@ -171,11 +182,12 @@
       "address": "61715 29 Palms Hwy, Joshua Tree, CA 92252",
       "locality": "Joshua Tree",
       "country": "United States",
-      "latitude": 34.1347,
-      "longitude": -116.317,
+      "latitude": 34.134739,
+      "longitude": -116.316963,
       "wantToGo": true,
       "notes": "An all-day diner in downtown Joshua Tree with hearty breakfasts and a bar for a post-hike beer, open daily 7:30 am to 2:30 pm. A good stop before driving in through the West Entrance; it closes early, so plan lunch accordingly.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IA7EAB0BBE1FC57E8"
     },
     {
       "id": "guide:joshua-tree/29-palms-inn-restaurant",
@@ -184,11 +196,12 @@
       "address": "73950 Inn Ave, Twentynine Palms, CA 92277",
       "locality": "Twentynine Palms",
       "country": "United States",
-      "latitude": 34.13044,
-      "longitude": -116.04827,
+      "latitude": 34.129769,
+      "longitude": -116.04886,
       "wantToGo": true,
       "notes": "The inn's dining room, using produce from its own garden at the oasis. Lunch and dinner Wednesday to Sunday; closed Monday and Tuesday, so plan around that. Call ahead to book dinner.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I53FDF94459515DA4"
     },
     {
       "id": "guide:joshua-tree/kitchen-in-the-desert",
@@ -197,11 +210,12 @@
       "address": "6427 Mesquite Ave, Twentynine Palms, CA 92277",
       "locality": "Twentynine Palms",
       "country": "United States",
-      "latitude": 34.13715,
-      "longitude": -116.05141,
+      "latitude": 34.137024,
+      "longitude": -116.051325,
       "wantToGo": true,
       "notes": "American cooking with Trinidadian spice on a residential street in Twentynine Palms, served on a big patio with fire pits and string lights. An easy dinner after a day on the park's east side, close to the visitor center.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I76BA23903BFCC1ED"
     },
     {
       "id": "guide:joshua-tree/copper-room",
@@ -210,11 +224,12 @@
       "address": "57360 Aviation Dr, Yucca Valley, CA 92284",
       "locality": "Yucca Valley",
       "country": "United States",
-      "latitude": 34.12748,
-      "longitude": -116.41158,
+      "latitude": 34.127675,
+      "longitude": -116.412145,
       "wantToGo": true,
       "notes": "A restored 1957 restaurant and lounge beside the Yucca Valley Airport, with a wraparound bar and a retro look. Open daily 4 to 10 pm; book a table through its website, and come for weekday happy hour from 4 to 6.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I3FA945F3AC4A465B"
     },
     {
       "id": "guide:joshua-tree/mas-o-menos",
@@ -223,11 +238,12 @@
       "address": "66031 29 Palms Hwy, Joshua Tree, CA 92252",
       "locality": "Joshua Tree",
       "country": "United States",
-      "latitude": 34.1346,
-      "longitude": -116.2223,
+      "latitude": 34.134642,
+      "longitude": -116.22231,
       "wantToGo": true,
       "notes": "Coffee in the morning and a bar at night, on Highway 62 halfway between Joshua Tree and Twentynine Palms, open from 8 am daily. Check its events page for live music and karaoke nights.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I5A367D36A051A616"
     },
     {
       "id": "guide:joshua-tree/joshua-tree-visitor-center",
@@ -236,11 +252,12 @@
       "address": "6554 Park Blvd, Joshua Tree, CA 92252",
       "locality": "Joshua Tree",
       "country": "United States",
-      "latitude": 34.13387,
-      "longitude": -116.31546,
+      "latitude": 34.133922,
+      "longitude": -116.315601,
       "wantToGo": true,
       "notes": "The park's busiest visitor center, in downtown Joshua Tree five miles from the West Entrance. Pick up a map, buy your pass and ask about closures. Water inside the park is only at Black Rock and Cottonwood, so fill up here or in town.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I1B86C1DEFA479F97"
     },
     {
       "id": "guide:joshua-tree/jotr-visitor-center-twentynine-palms",
@@ -249,11 +266,12 @@
       "address": "6533 Freedom Way, Twentynine Palms, CA 92277",
       "locality": "Twentynine Palms",
       "country": "United States",
-      "latitude": 34.13488,
-      "longitude": -116.05708,
+      "latitude": 34.134853,
+      "longitude": -116.05692,
       "wantToGo": true,
       "notes": "The visitor center in downtown Twentynine Palms, open 8 am to 5 pm, with exhibits, a bookstore, a water bottle filling station and EV chargers. The North Entrance is a few miles south.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IFE35247DA65F1A77"
     },
     {
       "id": "guide:joshua-tree/cottonwood-visitor-center",
@@ -262,11 +280,12 @@
       "address": "Pinto Basin Rd, Twentynine Palms, CA 92277",
       "locality": "Cottonwood Spring",
       "country": "United States",
-      "latitude": 33.74851,
-      "longitude": -115.82408,
+      "latitude": 33.748556,
+      "longitude": -115.82397,
       "wantToGo": true,
       "notes": "The southern gateway, about seven miles north of I-10 at exit 168, in the lower Colorado Desert. Fill water bottles here; its flush toilets are out of service for now. Cottonwood Spring's oasis and trailhead are just down the road.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IF03C0FDE66ED0A"
     },
     {
       "id": "guide:joshua-tree/keys-view",
@@ -275,11 +294,12 @@
       "address": "Keys View Rd, Joshua Tree, CA 92252",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 33.9269,
-      "longitude": -116.18747,
+      "latitude": 33.926634,
+      "longitude": -116.187297,
       "wantToGo": true,
       "notes": "A lookout on the crest of the Little San Bernardino Mountains, about 20 minutes' drive down Keys View Road. Below is the Coachella Valley and the line of the San Andreas Fault, with the Salton Sea and San Jacinto beyond. With limited mobility, use the Lower Keys View lot; the upper path is steep.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB2B2A2271C92ADF6"
     },
     {
       "id": "guide:joshua-tree/skull-rock",
@@ -288,11 +308,12 @@
       "address": "Park Blvd, Twentynine Palms, CA 92277",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 33.99778,
-      "longitude": -116.05944,
+      "latitude": 33.997783,
+      "longitude": -116.059486,
       "wantToGo": true,
       "notes": "A granite boulder weathered into two hollow eye sockets, right beside Park Boulevard just east of Jumbo Rocks. Park at the Skull Rock lot. Through late April, parts of the nature trail close on weekdays for repairs.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I76AB7892A11082D6"
     },
     {
       "id": "guide:joshua-tree/cap-rock",
@@ -301,11 +322,12 @@
       "address": "Park Blvd at Keys View Rd, Joshua Tree, CA 92252",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 33.9892,
-      "longitude": -116.16375,
+      "latitude": 33.98979,
+      "longitude": -116.163554,
       "wantToGo": true,
       "notes": "A boulder pile at the junction of Park Boulevard and Keys View Road. An easy 0.4-mile loop wanders around it among Joshua trees; a good leg-stretch on the way to Keys View.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I373B957A35D9057E"
     },
     {
       "id": "guide:joshua-tree/hidden-valley-trail",
@@ -314,11 +336,12 @@
       "address": "Hidden Valley Picnic Area, Park Blvd, Joshua Tree, CA 92252",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 34.0123,
-      "longitude": -116.168,
+      "latitude": 34.012339,
+      "longitude": -116.167972,
       "wantToGo": true,
       "notes": "A one-mile loop into a valley walled in by rock, once said to hide rustled cattle. Parking fills by mid-morning on busy days, so come early.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE39FB199DF713C18"
     },
     {
       "id": "guide:joshua-tree/barker-dam",
@@ -327,11 +350,12 @@
       "address": "Barker Dam Rd, Joshua Tree, CA 92252",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 34.0268,
-      "longitude": -116.1452,
+      "latitude": 34.025215,
+      "longitude": -116.142058,
       "wantToGo": true,
       "notes": "A short walk to a ranchers' dam whose reservoir fills only after heavy rain; watch for bighorn sheep. Through late April the trail is closed past the dam, so walk out and back; the petroglyph site stays open.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IA9E600AAFC63984B"
     },
     {
       "id": "guide:joshua-tree/ryan-mountain",
@@ -340,11 +364,12 @@
       "address": "Park Blvd, Twentynine Palms, CA 92277",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 34.00253,
-      "longitude": -116.13593,
+      "latitude": 34.002629,
+      "longitude": -116.136252,
       "wantToGo": true,
       "notes": "Three miles round trip and about 1,050 feet up to a summit in the middle of the park. One of its most popular hikes: start early, skip it on hot days and carry plenty of water.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IB49BFD6EEDD1286"
     },
     {
       "id": "guide:joshua-tree/arch-rock",
@@ -353,11 +378,12 @@
       "address": "Pinto Basin Rd, Twentynine Palms, CA 92277",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 33.9895,
-      "longitude": -116.02293,
+      "latitude": 33.989857,
+      "longitude": -116.022924,
       "wantToGo": true,
       "notes": "A 1.4-mile lollipop through sand and boulders to a rock arch, from the Twin Tanks lot on Pinto Basin Road. Easy and about an hour.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I36DC8C5D8C513679"
     },
     {
       "id": "guide:joshua-tree/fortynine-palms-oasis",
@@ -366,11 +392,12 @@
       "address": "Fortynine Palms Canyon Rd, Twentynine Palms, CA 92277",
       "locality": "Twentynine Palms",
       "country": "United States",
-      "latitude": 34.11926,
-      "longitude": -116.11211,
+      "latitude": 34.119204,
+      "longitude": -116.112163,
       "wantToGo": true,
       "notes": "Up and over a ridge dotted with barrel cactus, then down to a fan palm oasis in a rocky canyon; three miles round trip, with a climb each way. Reached from Highway 62, not the park roads. Avoid it in the heat.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "ICCCAFF317104F36"
     },
     {
       "id": "guide:joshua-tree/lost-horse-mine",
@@ -379,11 +406,12 @@
       "address": "Keys View Rd, Joshua Tree, CA 92252",
       "locality": "Park Boulevard",
       "country": "United States",
-      "latitude": 33.95094,
-      "longitude": -116.16128,
+      "latitude": 33.950636,
+      "longitude": -116.159764,
       "wantToGo": true,
       "notes": "Four miles round trip on an old road to one of the park's most successful gold mines. Stay outside the fence that protects the mine and millsite. For a longer day, the 6.5-mile Lost Horse Loop starts from the same lot.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IDBFDF0C73AE19673"
     },
     {
       "id": "guide:joshua-tree/mastodon-peak",
@@ -392,11 +420,12 @@
       "address": "Cottonwood Spring Rd, Twentynine Palms, CA 92277",
       "locality": "Cottonwood Spring",
       "country": "United States",
-      "latitude": 33.73705,
-      "longitude": -115.81075,
+      "latitude": 33.7342,
+      "longitude": -115.79913,
       "wantToGo": true,
       "notes": "A three-mile loop from Cottonwood Spring past an old gold mine, with an optional scramble up a granite peak. Pair it with the short walk to the spring's palm oasis, a good place to spot birds.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I5E0ECD0448D10B68"
     },
     {
       "id": "guide:joshua-tree/hi-view-trail",
@@ -405,11 +434,12 @@
       "address": "Black Rock Canyon Rd, Yucca Valley, CA 92284",
       "locality": "Black Rock Canyon",
       "country": "United States",
-      "latitude": 34.07608,
-      "longitude": -116.39943,
+      "latitude": 34.076154,
+      "longitude": -116.399384,
       "wantToGo": true,
       "notes": "A 1.4-mile loop up a ridge above Black Rock Campground, with benches and wide views over Joshua trees. A few steep pitches; start from the trailhead northwest of the campground.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IFA7F88B49C46BE56"
     }
   ]
 }

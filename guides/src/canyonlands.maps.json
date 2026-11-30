@@ -1,0 +1,154 @@
+{
+  "antica-forma": {
+    "address": "267 N Main St, Moab, UT 84532, United States",
+    "appleMapsID": "IBE0E6987B9040F1C",
+    "latitude": 38.577296,
+    "longitude": -109.551265,
+    "name": "Antica Forma"
+  },
+  "aztec-butte": {
+    "address": "Aztec Butte Trail, Monticello, UT 84535, United States",
+    "appleMapsID": "I62F5928F24D02762",
+    "latitude": 38.393457,
+    "longitude": -109.88204,
+    "name": "Aztec Butte Trailhead"
+  },
+  "big-spring-canyon-overlook": {
+    "address": "Big Spring Canyon, Monticello, UT 84535, United States",
+    "latitude": 38.178835,
+    "longitude": -109.818376,
+    "name": "Big Spring Canyon"
+  },
+  "cave-spring": {
+    "address": "Cave Spring Trail, Monticello, UT 84535, United States",
+    "appleMapsID": "I39AA58CC108AF6D8",
+    "latitude": 38.157203,
+    "longitude": -109.751518,
+    "name": "Cave Spring Trailhead"
+  },
+  "chesler-park": {
+    "address": "Moab, UT 84532, United States",
+    "appleMapsID": "IB13BC4413800FC3A",
+    "latitude": 38.141645,
+    "longitude": -109.827511,
+    "name": "Elephant Hill Trail"
+  },
+  "grand-view-point": {
+    "address": "Gooseberry Canyon Trail, Monticello, UT 84535, United States",
+    "appleMapsID": "IC60F295698C725D3",
+    "latitude": 38.310725,
+    "longitude": -109.856737,
+    "name": "Grand View Point Trail"
+  },
+  "green-river-overlook": {
+    "address": "Green River Overlook Trail, Monticello, UT 84535, United States",
+    "appleMapsID": "IC9AEBD6D667EB3AD",
+    "latitude": 38.379509,
+    "longitude": -109.888237,
+    "name": "Green River Overlook"
+  },
+  "hans-flat-ranger-station": {
+    "address": "46 miles off UT-24, east of Hanksville, Hanksville, UT 84532, United States",
+    "appleMapsID": "I2FE3FA861CAF7883",
+    "latitude": 38.255087,
+    "longitude": -110.179846,
+    "name": "Hans Flat Ranger Station"
+  },
+  "horseshoe-canyon": {
+    "address": "Horseshoe Canyon Trail, Torrey, UT 84775, United States",
+    "appleMapsID": "I6B52EEF8465345DC",
+    "latitude": 38.473779,
+    "longitude": -110.200341,
+    "name": "Horseshoe Canyon Trailhead"
+  },
+  "island-in-the-sky-visitor-center": {
+    "address": "Grand View Point Rd, Monticello, UT 84535, United States",
+    "appleMapsID": "I484FE498574A78A3",
+    "latitude": 38.459772,
+    "longitude": -109.820994,
+    "name": "Island In The Sky Visitor Center"
+  },
+  "mesa-arch": {
+    "address": "Mesa Arch Trail, Monticello, UT 84535, United States",
+    "appleMapsID": "I71023B400C510607",
+    "latitude": 38.389085,
+    "longitude": -109.867981,
+    "name": "Mesa Arch Trail"
+  },
+  "moab-brewery": {
+    "address": "686 S Main St, Moab, UT 84532, United States",
+    "appleMapsID": "I4361EA65480B29E4",
+    "latitude": 38.56261,
+    "longitude": -109.549724,
+    "name": "The Moab Brewery"
+  },
+  "moab-diner": {
+    "address": "189 S Main St, Moab, UT 84532, United States",
+    "appleMapsID": "ID470FA65A8192593",
+    "latitude": 38.570484,
+    "longitude": -109.550396,
+    "name": "Moab Diner"
+  },
+  "needles-campground": {
+    "address": "Needles Campground A Loop, Moab, UT 84532, United States",
+    "appleMapsID": "IF7A209DCCD702DF0",
+    "latitude": 38.145269,
+    "longitude": -109.8022,
+    "name": "The Needles Campground"
+  },
+  "needles-visitor-center": {
+    "address": "Monticello, UT 84535, United States",
+    "appleMapsID": "IE4BD67E004F884F5",
+    "latitude": 38.168097,
+    "longitude": -109.75941,
+    "name": "The Needles Visitor Center"
+  },
+  "pothole-point": {
+    "address": "Pothole Point Trail, Monticello, UT 84535, United States",
+    "appleMapsID": "IFD3C8E779C4C3676",
+    "latitude": 38.170301,
+    "longitude": -109.806377,
+    "name": "Pothole Point Trailhead"
+  },
+  "red-stone-inn": {
+    "address": "535 S Main St, Moab, UT 84532, United States",
+    "appleMapsID": "IA5ACF4616B841826",
+    "latitude": 38.565056,
+    "longitude": -109.54914,
+    "name": "Red Stone Inn"
+  },
+  "sabaku-sushi": {
+    "address": "90 E Center St, Moab, UT 84532, United States",
+    "appleMapsID": "I695EF44796EF4B1B",
+    "latitude": 38.573075,
+    "longitude": -109.549274,
+    "name": "Sabaku Sushi"
+  },
+  "shafer-trail-viewpoint": {
+    "address": "Neck Spring Trail, Monticello, UT 84535, United States",
+    "appleMapsID": "I2A5C1B49A28B1DE6",
+    "latitude": 38.448091,
+    "longitude": -109.821595,
+    "name": "Shafer Trail Viewpoint Parking"
+  },
+  "slickrock-trail": {
+    "address": "Slickrock Trail, Monticello, UT 84535, United States",
+    "latitude": 38.184301,
+    "longitude": -109.813501,
+    "name": "Slickrock Trail"
+  },
+  "upheaval-dome": {
+    "address": "San Juan County, UT, United States",
+    "appleMapsID": "I88EFAF1CE6DF77E3",
+    "latitude": 38.42475,
+    "longitude": -109.93031,
+    "name": "Upheaval Dome"
+  },
+  "white-rim-overlook": {
+    "address": "Moab, UT 84532, United States",
+    "appleMapsID": "I4D9443F75D0CAFF9",
+    "latitude": 38.322859,
+    "longitude": -109.849452,
+    "name": "White Rim Overlook Trail"
+  }
+}

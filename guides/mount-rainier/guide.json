@@ -28,11 +28,12 @@
       "address": "52807 Paradise Rd E, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.78684,
-      "longitude": -121.73391,
+      "latitude": 46.786868,
+      "longitude": -121.733913,
       "wantToGo": true,
       "notes": "The park's big summer lodge, opened in 1917 at 5,400 feet in the Paradise meadows, with 121 rooms, a dining room and a gift shop. It opens in late spring and closes for winter around the start of October. Rooms go fast for July and August, so book early.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IEE12991CE0EDE203"
     },
     {
       "id": "guide:mount-rainier/national-park-inn",
@@ -41,11 +42,12 @@
       "address": "47009 Paradise Rd E, Ashford, WA 98304",
       "locality": "Longmire",
       "country": "United States",
-      "latitude": 46.7494,
-      "longitude": -121.81343,
+      "latitude": 46.749276,
+      "longitude": -121.813259,
       "wantToGo": true,
       "notes": "A 25-room inn in the Longmire historic district and the only lodging in the park open all year. It has a dining room and a general store next door. In winter the road on to Paradise closes every night, so staying here puts you first in line at the gate.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I41C6876C579BFF5A"
     },
     {
       "id": "guide:mount-rainier/cougar-rock-campground",
@@ -54,11 +56,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Longmire",
       "country": "United States",
-      "latitude": 46.76734,
-      "longitude": -121.79429,
+      "latitude": 46.767076,
+      "longitude": -121.794685,
       "wantToGo": true,
       "notes": "The big campground two miles above Longmire on the road to Paradise, open about late May to early October. Reserve on Recreation.gov; some first-come sites are paid at the office window. The Carter Falls trail starts just below it.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I9D567876C16AAB3E"
     },
     {
       "id": "guide:mount-rainier/white-river-campground",
@@ -67,11 +70,12 @@
       "address": "White River Rd, Enumclaw, WA 98022",
       "locality": "White River",
       "country": "United States",
-      "latitude": 46.90262,
-      "longitude": -121.64038,
+      "latitude": 46.902853,
+      "longitude": -121.638899,
       "wantToGo": true,
       "notes": "The campground on the way up to Sunrise, open about late June through September. Every site is first come, first served: find an empty one, then pay with the Recreation.gov app at the kiosk. The Glacier Basin Trail starts from Loop D.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IFF7B069509C6DF44"
     },
     {
       "id": "guide:mount-rainier/alexanders-lodge",
@@ -80,11 +84,12 @@
       "address": "37515 SR-706, Ashford, WA 98304",
       "locality": "Ashford",
       "country": "United States",
-      "latitude": 46.7513,
-      "longitude": -121.9373,
+      "latitude": 46.751263,
+      "longitude": -121.937288,
       "wantToGo": true,
       "notes": "A 1912 inn about a mile outside the Nisqually Entrance, where every room is different. Early breakfast is scarce nearby, so the inn leaves a grab-and-go basket in your room.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE5ADC5A5ACFD25BC"
     },
     {
       "id": "guide:mount-rainier/stormking-cabins-and-spa",
@@ -93,11 +98,12 @@
       "address": "37311 SR-706, Ashford, WA 98304",
       "locality": "Ashford",
       "country": "United States",
-      "latitude": 46.7522,
-      "longitude": -121.94,
+      "latitude": 46.752167,
+      "longitude": -121.940018,
       "wantToGo": true,
       "notes": "A day spa near the Nisqually Entrance with a handful of private cabins in the woods. It's a quiet, grown-up base; book ahead for summer weekends.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8B6B0C358C4D1059"
     },
     {
       "id": "guide:mount-rainier/whittakers-bunkhouse",
@@ -106,11 +112,12 @@
       "address": "30205 State Route 706 E, Ashford, WA 98304",
       "locality": "Ashford",
       "country": "United States",
-      "latitude": 46.75956,
-      "longitude": -122.03404,
+      "latitude": 46.759887,
+      "longitude": -122.033963,
       "wantToGo": true,
       "notes": "A 1912 loggers' bunkhouse in Ashford, renovated in 1990 by Lou and Ingrid Whittaker, with private rooms and a shared bunk room (closed in winter). The cafe on site opens early for breakfast and espresso, which suits a dawn start for Paradise.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3FFB5F5AB1D9BBAD"
     },
     {
       "id": "guide:mount-rainier/paradise-village-hotel",
@@ -119,11 +126,12 @@
       "address": "31811 WA-706, Ashford, WA 98304",
       "locality": "Ashford",
       "country": "United States",
-      "latitude": 46.7574,
-      "longitude": -122.0129,
+      "latitude": 46.757431,
+      "longitude": -122.012901,
       "wantToGo": true,
       "notes": "A small hotel and cabins in the middle of Ashford with a Ukrainian restaurant, a cafe and a wood-fired kettle hot tub. The cafe opens at 9 am for coffee and breakfast, handy before the drive to the park.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ICB914CB43AF48F66"
     },
     {
       "id": "guide:mount-rainier/paradise-inn-dining-room",
@@ -132,11 +140,12 @@
       "address": "52807 Paradise Rd E, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.78684,
-      "longitude": -121.73391,
+      "latitude": 46.786868,
+      "longitude": -121.733913,
       "wantToGo": true,
       "notes": "The Paradise Inn's dining room, open while the inn is open, roughly late May to September. The best sit-down meal on the mountain; a summer dinner here is worth planning a hike around.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IEE12991CE0EDE203"
     },
     {
       "id": "guide:mount-rainier/national-park-inn-dining-room",
@@ -145,11 +154,12 @@
       "address": "47009 Paradise Rd E, Ashford, WA 98304",
       "locality": "Longmire",
       "country": "United States",
-      "latitude": 46.7494,
-      "longitude": -121.81343,
+      "latitude": 46.749276,
+      "longitude": -121.813259,
       "wantToGo": true,
       "notes": "The year-round dining room at Longmire, serving breakfast, lunch and dinner daily. It's homey rather than fancy. Dinner ends early, at 7 pm most nights and 8 pm on Fridays and Saturdays.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I41C6876C579BFF5A"
     },
     {
       "id": "guide:mount-rainier/paradise-camp-deli",
@@ -158,11 +168,12 @@
       "address": "Henry M. Jackson Memorial Visitor Center, Paradise Rd E, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.7857,
-      "longitude": -121.7364,
+      "latitude": 46.785858,
+      "longitude": -121.736708,
       "wantToGo": true,
       "notes": "The quick-food counter inside the Jackson Visitor Center, for a quick lunch between snowshoe outings or after the Skyline loop. From late October to spring it opens on weekends and holidays only.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I49D08C6C8E097CAA"
     },
     {
       "id": "guide:mount-rainier/sunrise-day-lodge",
@@ -171,11 +182,12 @@
       "address": "Sunrise Park Rd, Enumclaw, WA 98022",
       "locality": "Sunrise",
       "country": "United States",
-      "latitude": 46.91488,
-      "longitude": -121.64174,
+      "latitude": 46.91495,
+      "longitude": -121.641637,
       "wantToGo": true,
       "notes": "A rustic lodge at Sunrise with food and a gift shop but no rooms. It opens only in high summer, roughly July to September, while the Sunrise Road is open; bring water and snacks in case it's shut.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I8BBE6E8299E36327"
     },
     {
       "id": "guide:mount-rainier/copper-creek-inn",
@@ -184,11 +196,12 @@
       "address": "35707 State Route 706 E, Ashford, WA 98304",
       "locality": "Ashford",
       "country": "United States",
-      "latitude": 46.75519,
-      "longitude": -121.96226,
+      "latitude": 46.755571,
+      "longitude": -121.960516,
       "wantToGo": true,
       "notes": "A restaurant two miles outside the Nisqually Entrance, serving since 1946, with bread and blackberry pie baked in house. Stopping for pie on the drive home from the park is the local habit. There are cabins on the grounds, too.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IBC88423D680B5FA6"
     },
     {
       "id": "guide:mount-rainier/wildberry-restaurant",
@@ -197,11 +210,12 @@
       "address": "37718 SR-706, Ashford, WA 98304",
       "locality": "Ashford",
       "country": "United States",
-      "latitude": 46.7505,
-      "longitude": -121.9347,
+      "latitude": 46.750471,
+      "longitude": -121.934678,
       "wantToGo": true,
       "notes": "Burgers and American plates alongside a few Nepalese dishes, run by a Sherpa family a mile from the park entrance. Open May through October, lunch and dinner, closed Thursdays.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I341A63DC4E8AE8E8"
     },
     {
       "id": "guide:mount-rainier/longmire-museum",
@@ -210,11 +224,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Longmire",
       "country": "United States",
-      "latitude": 46.74973,
-      "longitude": -121.81235,
+      "latitude": 46.749746,
+      "longitude": -121.81233,
       "wantToGo": true,
       "notes": "The park's original 1916 headquarters, now a small museum on the early days of the park and a year-round information desk. In winter it's also where you get climbing and wilderness permits. It may close at midday for an hour.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I288E3CF8210841DF"
     },
     {
       "id": "guide:mount-rainier/jackson-visitor-center",
@@ -223,11 +238,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.7857,
-      "longitude": -121.7364,
+      "latitude": 46.785858,
+      "longitude": -121.736708,
       "wantToGo": true,
       "notes": "The main visitor center at Paradise, with exhibits, the park film and ranger programs. Daily in summer; from late October to spring, weekends and holidays only. In winter the road from Longmire closes nightly, so plan to leave Paradise by 3:30 pm.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I49D08C6C8E097CAA"
     },
     {
       "id": "guide:mount-rainier/christine-falls",
@@ -236,11 +252,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Longmire",
       "country": "United States",
-      "latitude": 46.7808,
-      "longitude": -121.78,
+      "latitude": 46.779676,
+      "longitude": -121.781751,
       "wantToGo": true,
       "notes": "A waterfall framed by the arch of a rustic stone road bridge, a short walk down from small pullouts on the Paradise road. Parking is tight, and don't stop or walk on the bridge. The lower path is icy and risky in winter.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I28C96348085E6AA7"
     },
     {
       "id": "guide:mount-rainier/narada-falls",
@@ -249,11 +266,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.775,
-      "longitude": -121.746,
+      "latitude": 46.774914,
+      "longitude": -121.746132,
       "wantToGo": true,
       "notes": "A wide waterfall just below Paradise with a year-round parking and rest area. The top is visible from the upper pullout; the steep path to the lower viewpoint is snow-covered and hazardous in winter.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I40AE7A594D1F2C77"
     },
     {
       "id": "guide:mount-rainier/myrtle-falls",
@@ -275,8 +293,8 @@
       "address": "Stevens Canyon Rd, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.76952,
-      "longitude": -121.72999,
+      "latitude": 46.769601,
+      "longitude": -121.730461,
       "wantToGo": true,
       "notes": "Small subalpine lakes east of Paradise that mirror the mountain on calm mornings. Stevens Canyon Road is open to cars only in summer, typically late June to September; in winter snowshoers can still reach them. No boating or fishing.",
       "section": "See"
@@ -301,11 +319,12 @@
       "address": "Sunrise Park Rd, Enumclaw, WA 98022",
       "locality": "Sunrise",
       "country": "United States",
-      "latitude": 46.91445,
-      "longitude": -121.64349,
+      "latitude": 46.914418,
+      "longitude": -121.64342,
       "wantToGo": true,
       "notes": "At 6,400 feet, the highest point you can drive to, facing the Emmons Glacier. The road usually opens late June or early July and closes by early October. Timed entry reservations were dropped for 2026; check the park site before a summer trip.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I5FC9858AC062E5D3"
     },
     {
       "id": "guide:mount-rainier/sunrise-point",
@@ -314,11 +333,12 @@
       "address": "Sunrise Park Rd, Enumclaw, WA 98022",
       "locality": "Sunrise",
       "country": "United States",
-      "latitude": 46.91766,
-      "longitude": -121.58748,
+      "latitude": 46.917395,
+      "longitude": -121.588358,
       "wantToGo": true,
       "notes": "A switchback pullout on the Sunrise Road with a near-circle view: Mount Rainier, Sunrise Lake below, and Mount Adams and the Cascades to the east. Stop on the way up for morning light.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I1D2AFF8B224B6403"
     },
     {
       "id": "guide:mount-rainier/tipsoo-lake",
@@ -327,8 +347,8 @@
       "address": "SR 410, Chinook Pass, Naches, WA 98937",
       "locality": "Chinook Pass",
       "country": "United States",
-      "latitude": 46.86916,
-      "longitude": -121.51728,
+      "latitude": 46.86931,
+      "longitude": -121.517252,
       "wantToGo": true,
       "notes": "A subalpine lake at Chinook Pass with an easy half-mile walk around it. SR 410 is open only in summer, typically June to October. Wildflowers peak mid to late July and the lot fills fast, so come early or on a weekday.",
       "section": "See"
@@ -340,11 +360,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.7865,
-      "longitude": -121.73652,
+      "latitude": 46.786073,
+      "longitude": -121.735808,
       "wantToGo": true,
       "notes": "The classic Paradise loop, 5.5 miles up through meadows to views of the glaciers and, on clear days, Mount Adams and Mount St. Helens. Snow can linger into July, and from November to June it's an unmarked snow route for experienced, equipped hikers only. Stay on the trail; the meadows are fragile.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IDE4A0A1FA6C3DCDF"
     },
     {
       "id": "guide:mount-rainier/nisqually-vista-trail",
@@ -353,11 +374,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.786,
-      "longitude": -121.74,
+      "latitude": 46.78505,
+      "longitude": -121.741557,
       "wantToGo": true,
       "notes": "A 1.2-mile loop from the west end of the lower Paradise lot to views of the Nisqually Glacier, gentle enough for strollers in summer. Allow about 45 minutes; pets aren't allowed on the trails.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE6BE52B528D60601"
     },
     {
       "id": "guide:mount-rainier/trail-of-the-shadows",
@@ -366,11 +388,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Longmire",
       "country": "United States",
-      "latitude": 46.7505,
-      "longitude": -121.8125,
+      "latitude": 46.750009,
+      "longitude": -121.813111,
       "wantToGo": true,
       "notes": "An easy 0.7-mile loop around Longmire Meadow, starting across the road from the National Park Inn, past bubbling mineral springs and a replica homestead cabin. Open all year, but snow can make it hazardous in winter; bring traction or snowshoes.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IC644F181148DD004"
     },
     {
       "id": "guide:mount-rainier/comet-falls-trail",
@@ -379,11 +402,12 @@
       "address": "Paradise Rd E, Ashford, WA 98304",
       "locality": "Longmire",
       "country": "United States",
-      "latitude": 46.7825,
-      "longitude": -121.7826,
+      "latitude": 46.77873,
+      "longitude": -121.78364,
       "wantToGo": true,
       "notes": "A steep 1.9 miles and 1,200 feet up to one of the park's tallest falls, dropping more than 300 feet. The lot is two miles above Cougar Rock. Wait until the snow has melted; the trail is treacherous before summer.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I837E1400652CF70A"
     },
     {
       "id": "guide:mount-rainier/pinnacle-peak-trail",
@@ -392,8 +416,8 @@
       "address": "Stevens Canyon Rd, Ashford, WA 98304",
       "locality": "Paradise",
       "country": "United States",
-      "latitude": 46.7685,
-      "longitude": -121.731,
+      "latitude": 46.760927,
+      "longitude": -121.735101,
       "wantToGo": true,
       "notes": "A short, steep climb of 2.6 miles round trip from Reflection Lakes into the Tatoosh Range, with views back to Mount Rainier and over to Mount Adams. Only when Stevens Canyon Road is open in summer.",
       "section": "Hike"
@@ -405,11 +429,12 @@
       "address": "6208 SR-123, Packwood, WA 98361",
       "locality": "Ohanapecosh",
       "country": "United States",
-      "latitude": 46.7371,
-      "longitude": -121.5668,
+      "latitude": 46.737146,
+      "longitude": -121.566806,
       "wantToGo": true,
       "notes": "An old-growth walk to a big waterfall on the Ohanapecosh River, from the lot by the Grove of the Patriarchs. The Grove itself is closed while its bridge is rebuilt (2027-28 work may affect the lot), and in 2026 the trail ran as an out-and-back, not a loop.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE62FF5B19C11CE1"
     },
     {
       "id": "guide:mount-rainier/naches-peak-loop",
@@ -418,11 +443,12 @@
       "address": "Tipsoo Lake, SR 410, Naches, WA 98937",
       "locality": "Chinook Pass",
       "country": "United States",
-      "latitude": 46.867,
-      "longitude": -121.5179,
+      "latitude": 46.866967,
+      "longitude": -121.517875,
       "wantToGo": true,
       "notes": "A 3.4-mile loop from Tipsoo Lake through meadows of wildflowers in midsummer and huckleberries in early fall. Go clockwise and cross the highway on the Pacific Crest Trail bridge to keep the mountain in front of you. No dogs.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I4B79292B7AD81F24"
     },
     {
       "id": "guide:mount-rainier/glacier-basin-trail",
@@ -431,11 +457,12 @@
       "address": "White River Campground, Enumclaw, WA 98022",
       "locality": "White River",
       "country": "United States",
-      "latitude": 46.901,
-      "longitude": -121.644,
+      "latitude": 46.901692,
+      "longitude": -121.645906,
       "wantToGo": true,
       "notes": "About 7 miles round trip from the upper end of White River Campground, on an old mining road into a basin under the mountain. Park in the hiker day-use lot, not a campsite, and add the short spur to the Emmons Glacier view.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I7272F997ED7F035C"
     }
   ]
 }

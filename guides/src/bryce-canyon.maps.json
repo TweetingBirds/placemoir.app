@@ -1,0 +1,177 @@
+{
+  "bristlecone-loop": {
+    "address": "Riggs Spring Loop Trail, Kanab, UT 84741, United States",
+    "appleMapsID": "I3A94811AB1288E16",
+    "latitude": 37.475159,
+    "longitude": -112.240157,
+    "name": "Bristlecone Loop Trail"
+  },
+  "bryce-canyon-grand-hotel": {
+    "address": "30 E 100 N, Tropic, UT 84764, United States",
+    "appleMapsID": "IAE5EF3434F59771B",
+    "latitude": 37.674601,
+    "longitude": -112.152899,
+    "name": "Best Western Plus Bryce Canyon Grand Hotel"
+  },
+  "bryce-canyon-pines-restaurant": {
+    "address": "2476 West Highway 12, Bryce, UT 84764, United States",
+    "appleMapsID": "IF34C07913B3CCE5F",
+    "latitude": 37.709957,
+    "longitude": -112.210426,
+    "name": "Bryce Canyon Pines Restaurant"
+  },
+  "bryce-canyon-visitor-center": {
+    "address": "Highway 63, Bryce, UT 84776, United States",
+    "appleMapsID": "I26AC2DFA4A328EF4",
+    "latitude": 37.640387,
+    "longitude": -112.169642,
+    "name": "Bryce Canyon Visitor Center"
+  },
+  "bryce-point": {
+    "address": "Bryce Point Rd, Cannonville, UT 84718, United States",
+    "appleMapsID": "I57D6251A23E8A8FD",
+    "latitude": 37.605778,
+    "longitude": -112.157599,
+    "name": "Bryce Point"
+  },
+  "fairyland-loop": {
+    "address": "Fairyland Loop Trail, Tropic, UT 84776, United States",
+    "appleMapsID": "I1AD53CC2C767A500",
+    "latitude": 37.649263,
+    "longitude": -112.147547,
+    "name": "Fairyland Loop Trailhead"
+  },
+  "fairyland-point": {
+    "address": "Rim Trail, Tropic, UT 84776, United States",
+    "appleMapsID": "I55381F96D6D5456B",
+    "latitude": 37.649326,
+    "longitude": -112.147515,
+    "name": "Fairyland Point"
+  },
+  "farview-point": {
+    "address": "Farview Point Trail, Cannonville, UT 84718, United States",
+    "appleMapsID": "I5204209FCA796911",
+    "latitude": 37.544889,
+    "longitude": -112.247215,
+    "name": "Farview Point"
+  },
+  "general-store": {
+    "address": "Bryce Canyon National Park, Cannonville, UT 84718, United States",
+    "appleMapsID": "ICA9872AED4D06E02",
+    "latitude": 37.632179,
+    "longitude": -112.165094,
+    "name": "Bryce Canyon Lodge - The General Store"
+  },
+  "inspiration-point": {
+    "address": "Rim Trail, Tropic, UT 84776, United States",
+    "appleMapsID": "I4CE6FDEA971383F4",
+    "latitude": 37.614981,
+    "longitude": -112.170614,
+    "name": "Inspiration Point"
+  },
+  "lodge-at-bryce-canyon": {
+    "address": "1 Lodge Way, Bryce, UT 84764, United States",
+    "appleMapsID": "I90290DC4FAEEA6DD",
+    "latitude": 37.627025,
+    "longitude": -112.16802,
+    "name": "The Lodge at Bryce Canyon"
+  },
+  "lodge-at-bryce-canyon-restaurant": {
+    "address": "Bryce Canyon National Park, Bryce, UT 84764, United States",
+    "appleMapsID": "IDD7FE16871F1A5BA",
+    "latitude": 37.627015,
+    "longitude": -112.168059,
+    "name": "The Lodge at Bryce Canyon Restaurant"
+  },
+  "mossy-cave-trail": {
+    "address": "Mossy Cave Trail, Tropic, UT 84776, United States",
+    "appleMapsID": "I5E4D1D379C7C8B05",
+    "latitude": 37.665793,
+    "longitude": -112.110102,
+    "name": "Mossy Cave Trailhead"
+  },
+  "natural-bridge": {
+    "address": "Kanab, UT 84741, United States",
+    "appleMapsID": "I239D527553EA60E4",
+    "latitude": 37.531465,
+    "longitude": -112.259327,
+    "name": "Bryce Natural Bridge"
+  },
+  "navajo-peekaboo-loop": {
+    "address": "Cannonville, UT 84718, United States",
+    "appleMapsID": "I2D5DAD2F29835183",
+    "latitude": 37.623435,
+    "longitude": -112.167331,
+    "name": "Navajo Loop Trailhead"
+  },
+  "north-campground": {
+    "address": "Bryce Canyon National Park, Cannonville, UT 84718, United States",
+    "appleMapsID": "IFB615435CCBD622",
+    "latitude": 37.637264,
+    "longitude": -112.16712,
+    "name": "North Campground"
+  },
+  "paria-view": {
+    "address": "Paria View Trail, Tropic, UT 84776, United States",
+    "appleMapsID": "I90314B04AAFBA3EE",
+    "latitude": 37.595124,
+    "longitude": -112.171268,
+    "name": "Paria View"
+  },
+  "queens-garden-navajo-loop": {
+    "address": "Rim Trail, Tropic, UT 84776, United States",
+    "appleMapsID": "IAAF5E01E1F2FDA9F",
+    "latitude": 37.6234,
+    "longitude": -112.16723,
+    "name": "Queens Garden Trail"
+  },
+  "rainbow-point": {
+    "address": "SR-63, Kanab, UT 84741, United States",
+    "appleMapsID": "IF8D74F6B95034DB0",
+    "latitude": 37.475974,
+    "longitude": -112.240663,
+    "name": "Rainbow Point"
+  },
+  "rubys-inn": {
+    "address": "26 S Main St, Bryce Canyon City, UT 84764, United States",
+    "appleMapsID": "ICAD61DFD09106582",
+    "latitude": 37.673615,
+    "longitude": -112.157135,
+    "name": "Best Western Plus Ruby's Inn"
+  },
+  "stone-canyon-inn": {
+    "address": "840 W 50 S, Tropic, UT 84776, United States",
+    "appleMapsID": "IFBC1BDD864DED7E6",
+    "latitude": 37.622377,
+    "longitude": -112.107126,
+    "name": "Stone Canyon Inn"
+  },
+  "stone-hearth-grille": {
+    "address": "1380 W Stone Canyon Ln, Tropic, UT 84776, United States",
+    "appleMapsID": "IFA6D396D0632FAAE",
+    "latitude": 37.622394,
+    "longitude": -112.107185,
+    "name": "Stone Hearth Grille"
+  },
+  "sunrise-point": {
+    "address": "Queens Garden Trail, Cannonville, UT 84718, United States",
+    "appleMapsID": "I6592E15A750B1C7D",
+    "latitude": 37.628319,
+    "longitude": -112.16293,
+    "name": "Sunrise Point"
+  },
+  "sunset-campground": {
+    "address": "Tropic, UT, United States",
+    "appleMapsID": "I3DB59DDD23476B5C",
+    "latitude": 37.621682,
+    "longitude": -112.172311,
+    "name": "Sunset Campground (NB) Stop"
+  },
+  "sunset-point": {
+    "address": "Sunset Point Overlook, Tropic, UT 84776, United States",
+    "appleMapsID": "I53E3227B6F31B274",
+    "latitude": 37.623741,
+    "longitude": -112.167067,
+    "name": "Sunset Point - Parking Lot"
+  }
+}

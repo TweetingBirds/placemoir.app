@@ -1,0 +1,209 @@
+{
+  "alexanders-lodge": {
+    "address": "37515 SR-706, Ashford, WA 98304, United States",
+    "appleMapsID": "IE5ADC5A5ACFD25BC",
+    "latitude": 46.751263,
+    "longitude": -121.937288,
+    "name": "Alexander's Lodge"
+  },
+  "christine-falls": {
+    "address": "Stevens Canyon Rd, Ashford, WA 98304, United States",
+    "appleMapsID": "I28C96348085E6AA7",
+    "latitude": 46.779676,
+    "longitude": -121.781751,
+    "name": "Christine Falls"
+  },
+  "comet-falls-trail": {
+    "address": "Ashford, WA 98304, United States",
+    "appleMapsID": "I837E1400652CF70A",
+    "latitude": 46.77873,
+    "longitude": -121.78364,
+    "name": "Comet Falls Trail"
+  },
+  "copper-creek-inn": {
+    "address": "35707 State Route 706 E, Ashford, WA 98304, United States",
+    "appleMapsID": "IBC88423D680B5FA6",
+    "latitude": 46.755571,
+    "longitude": -121.960516,
+    "name": "Copper Creek"
+  },
+  "cougar-rock-campground": {
+    "address": "Mount Rainier National Park, Longmire, WA 98361, United States",
+    "appleMapsID": "I9D567876C16AAB3E",
+    "latitude": 46.767076,
+    "longitude": -121.794685,
+    "name": "Cougar Rock Campground"
+  },
+  "glacier-basin-trail": {
+    "address": "Ashford, WA 98304, United States",
+    "appleMapsID": "I7272F997ED7F035C",
+    "latitude": 46.901692,
+    "longitude": -121.645906,
+    "name": "Glacier Basin Trailhead"
+  },
+  "jackson-visitor-center": {
+    "address": "52415 Paradise Valley Rd E, Carbonado, WA 98321, United States",
+    "appleMapsID": "I49D08C6C8E097CAA",
+    "latitude": 46.785858,
+    "longitude": -121.736708,
+    "name": "Henry M Jackson Memorial Visitor Center"
+  },
+  "longmire-museum": {
+    "address": "47009 Paradise Rd, Ashford, WA 98304, United States",
+    "appleMapsID": "I288E3CF8210841DF",
+    "latitude": 46.749746,
+    "longitude": -121.81233,
+    "name": "Longmire Museum"
+  },
+  "naches-peak-loop": {
+    "address": "Pacific Crest Naches Central Trail, Enumclaw, WA 98022, United States",
+    "appleMapsID": "I4B79292B7AD81F24",
+    "latitude": 46.866967,
+    "longitude": -121.517875,
+    "name": "Naches Loop Trailhead"
+  },
+  "narada-falls": {
+    "address": "5320 Nat for Dev Rd 12, Packwood, WA 98361, United States",
+    "appleMapsID": "I40AE7A594D1F2C77",
+    "latitude": 46.774914,
+    "longitude": -121.746132,
+    "name": "Narada Falls"
+  },
+  "national-park-inn": {
+    "address": "47009 Paradise Rd E, Ashford, WA 98304, United States",
+    "appleMapsID": "I41C6876C579BFF5A",
+    "latitude": 46.749276,
+    "longitude": -121.813259,
+    "name": "National Park Inn"
+  },
+  "national-park-inn-dining-room": {
+    "address": "47009 Paradise Rd E, Ashford, WA 98304, United States",
+    "appleMapsID": "I41C6876C579BFF5A",
+    "latitude": 46.749276,
+    "longitude": -121.813259,
+    "name": "National Park Inn"
+  },
+  "nisqually-vista-trail": {
+    "address": "Pierce County, WA, United States",
+    "appleMapsID": "IE6BE52B528D60601",
+    "latitude": 46.78505,
+    "longitude": -121.741557,
+    "name": "Nisqually Vista Trail"
+  },
+  "paradise-camp-deli": {
+    "address": "52415 Paradise Valley Rd E, Carbonado, WA 98321, United States",
+    "appleMapsID": "I49D08C6C8E097CAA",
+    "latitude": 46.785858,
+    "longitude": -121.736708,
+    "name": "Henry M Jackson Memorial Visitor Center"
+  },
+  "paradise-inn": {
+    "address": "52807 Paradise Valley Rd E, Ashford, WA 98304, United States",
+    "appleMapsID": "IEE12991CE0EDE203",
+    "latitude": 46.786868,
+    "longitude": -121.733913,
+    "name": "Paradise Inn"
+  },
+  "paradise-inn-dining-room": {
+    "address": "52807 Paradise Valley Rd E, Ashford, WA 98304, United States",
+    "appleMapsID": "IEE12991CE0EDE203",
+    "latitude": 46.786868,
+    "longitude": -121.733913,
+    "name": "Paradise Inn"
+  },
+  "paradise-village-hotel": {
+    "address": "31811 WA-706, Ashford, WA 98304, United States",
+    "appleMapsID": "ICB914CB43AF48F66",
+    "latitude": 46.757431,
+    "longitude": -122.012901,
+    "name": "Paradise Village"
+  },
+  "pinnacle-peak-trail": {
+    "address": "Pinnacle Peak Trail, Packwood, WA 98361, United States",
+    "latitude": 46.760927,
+    "longitude": -121.735101,
+    "name": "Pinnacle Peak Trail"
+  },
+  "reflection-lakes": {
+    "address": "Reflection Lakes, Packwood, WA, United States",
+    "latitude": 46.769601,
+    "longitude": -121.730461,
+    "name": "Reflection Lakes"
+  },
+  "silver-falls-trail": {
+    "address": "6208 SR-123, Packwood, WA 98361, United States",
+    "appleMapsID": "IE62FF5B19C11CE1",
+    "latitude": 46.737146,
+    "longitude": -121.566806,
+    "name": "Silver Falls Loop Trailhead"
+  },
+  "skyline-trail": {
+    "address": "52415 Paradise Valley Rd E, Carbonado, WA 98321, United States",
+    "appleMapsID": "IDE4A0A1FA6C3DCDF",
+    "latitude": 46.786073,
+    "longitude": -121.735808,
+    "name": "Paradise Meadows & Skyline Trailhead"
+  },
+  "stormking-cabins-and-spa": {
+    "address": "37311 SR-706, Ashford, WA 98304, United States",
+    "appleMapsID": "I8B6B0C358C4D1059",
+    "latitude": 46.752167,
+    "longitude": -121.940018,
+    "name": "Stormking Cabins & Spa"
+  },
+  "sunrise-day-lodge": {
+    "address": "Sunrise Park Rd, Ashford, WA 98304, United States",
+    "appleMapsID": "I8BBE6E8299E36327",
+    "latitude": 46.91495,
+    "longitude": -121.641637,
+    "name": "Sunrise Day Lodge"
+  },
+  "sunrise-point": {
+    "address": "Sunrise Park Rd, Enumclaw, WA 98022, United States",
+    "appleMapsID": "I1D2AFF8B224B6403",
+    "latitude": 46.917395,
+    "longitude": -121.588358,
+    "name": "Sunrise Point"
+  },
+  "sunrise-visitor-center": {
+    "address": "Sunrise Park Road, Ashford, WA 98304, United States",
+    "appleMapsID": "I5FC9858AC062E5D3",
+    "latitude": 46.914418,
+    "longitude": -121.64342,
+    "name": "Sunrise Visitor Center"
+  },
+  "tipsoo-lake": {
+    "address": "Pierce County, WA, United States",
+    "latitude": 46.86931,
+    "longitude": -121.517252,
+    "name": "Tipsoo Lake"
+  },
+  "trail-of-the-shadows": {
+    "address": "47069–47079 Paradise Rd, Ashford, WA 98304, United States",
+    "appleMapsID": "IC644F181148DD004",
+    "latitude": 46.750009,
+    "longitude": -121.813111,
+    "name": "Trail of the Shadows Trailhead"
+  },
+  "white-river-campground": {
+    "address": "Enumclaw, WA 98022, United States",
+    "appleMapsID": "IFF7B069509C6DF44",
+    "latitude": 46.902853,
+    "longitude": -121.638899,
+    "name": "White River Campground"
+  },
+  "whittakers-bunkhouse": {
+    "address": "30205 State Route 706 E, Ashford, WA 98304, United States",
+    "appleMapsID": "I3FFB5F5AB1D9BBAD",
+    "latitude": 46.759887,
+    "longitude": -122.033963,
+    "name": "Whittaker's Bunkhouse"
+  },
+  "wildberry-restaurant": {
+    "address": "37718 SR-706, Ashford, WA 98304, United States",
+    "appleMapsID": "I341A63DC4E8AE8E8",
+    "latitude": 46.750471,
+    "longitude": -121.934678,
+    "name": "Wildberry Restaurant"
+  }
+}

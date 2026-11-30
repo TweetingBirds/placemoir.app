@@ -28,11 +28,12 @@
       "address": "Scenic Dr, Torrey, UT 84775",
       "locality": "Fruita",
       "country": "United States",
-      "latitude": 38.28256,
-      "longitude": -111.2481,
+      "latitude": 38.280886,
+      "longitude": -111.248323,
       "wantToGo": true,
       "notes": "The park's one developed campground, 71 sites beside the Fremont River and the orchards. Every site is reserved, up to six months ahead, and spring through fall it books up early. No hookups or showers.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I616CFF28713B1803"
     },
     {
       "id": "guide:capitol-reef/cathedral-valley-campground",
@@ -41,11 +42,12 @@
       "address": "Cathedral Valley Loop, Torrey, UT 84775",
       "locality": "Cathedral Valley",
       "country": "United States",
-      "latitude": 38.4746,
-      "longitude": -111.3673,
+      "latitude": 38.47459,
+      "longitude": -111.367303,
       "wantToGo": true,
       "notes": "Six free first-come sites at about 7,000 feet, halfway around the Cathedral Valley loop. There is a pit toilet but no water, and getting here usually takes a high-clearance 4WD.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I1E3ECAE7D4A241CE"
     },
     {
       "id": "guide:capitol-reef/capitol-reef-resort",
@@ -54,11 +56,12 @@
       "address": "2600 E Highway 24, Torrey, UT 84775",
       "locality": "Torrey",
       "country": "United States",
-      "latitude": 38.32085,
-      "longitude": -111.38525,
+      "latitude": 38.320099,
+      "longitude": -111.382411,
       "wantToGo": true,
       "notes": "A resort on the east side of Torrey, a short drive from the park. Beyond the regular rooms and cabins you can sleep in a teepee or a covered Conestoga wagon, and there's a heated pool and hot tub.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IA2F38C0C21402B0F"
     },
     {
       "id": "guide:capitol-reef/torrey-schoolhouse",
@@ -67,11 +70,12 @@
       "address": "150 N Center St, Torrey, UT 84775",
       "locality": "Torrey",
       "country": "United States",
-      "latitude": 38.30134,
-      "longitude": -111.42319,
+      "latitude": 38.301303,
+      "longitude": -111.420704,
       "wantToGo": true,
       "notes": "A bed and breakfast in Torrey's sandstone schoolhouse, built between 1914 and 1916, with breakfast included. It's seasonal, open April through October.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF40381668F059B9B"
     },
     {
       "id": "guide:capitol-reef/hunt-and-gather",
@@ -80,11 +84,12 @@
       "address": "599 W Main St, Torrey, UT 84775",
       "locality": "Torrey",
       "country": "United States",
-      "latitude": 38.29862,
-      "longitude": -111.43701,
+      "latitude": 38.298604,
+      "longitude": -111.434421,
       "wantToGo": true,
       "notes": "Torrey's special-night dinner, opened in 2020, with wild game and bison alongside vegetarian plates and heated patios. It closes for the winter, so check that it's open before you plan around it.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IEC74951DCCC4A856"
     },
     {
       "id": "guide:capitol-reef/capitol-burger",
@@ -93,11 +98,12 @@
       "address": "12 W Main St, Torrey, UT 84775",
       "locality": "Torrey",
       "country": "United States",
-      "latitude": 38.29921,
-      "longitude": -111.4243,
+      "latitude": 38.299245,
+      "longitude": -111.421382,
       "wantToGo": true,
       "notes": "A food truck grilling fresh-ground burgers in Torrey. Where it parks and when it's open shift with the season, so check its social media for the day's spot before you drive over.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I42DB7E728FCD1848"
     },
     {
       "id": "guide:capitol-reef/rim-rock-patio",
@@ -106,11 +112,12 @@
       "address": "2523 SR-24, Teasdale, UT 84773",
       "locality": "Torrey",
       "country": "United States",
-      "latitude": 38.3197,
-      "longitude": -111.3813,
+      "latitude": 38.319659,
+      "longitude": -111.381294,
       "wantToGo": true,
       "notes": "The casual one of the Rim Rock Inn's two restaurants, on Highway 24 at the edge of the park, with indoor and outdoor tables and frequent live music. It closes from after Thanksgiving to Presidents' Day weekend.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I91060429F776108B"
     },
     {
       "id": "guide:capitol-reef/etta-place-cidery",
@@ -119,11 +126,12 @@
       "address": "700 W Main St, Torrey, UT 84775",
       "locality": "Torrey",
       "country": "United States",
-      "latitude": 38.2998,
-      "longitude": -111.43888,
+      "latitude": 38.299812,
+      "longitude": -111.436317,
       "wantToGo": true,
       "notes": "Cider and mead made from the owners' own Torrey orchards, poured in a taproom with a patio. A good stop after a day of hiking; everyone on the patio has to be 21 or older with ID.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IE31A7D1E6861A748"
     },
     {
       "id": "guide:capitol-reef/capitol-reef-visitor-center",
@@ -132,11 +140,12 @@
       "address": "UT-24, Torrey, UT 84775",
       "locality": "Fruita",
       "country": "United States",
-      "latitude": 38.29147,
+      "latitude": 38.291473,
       "longitude": -111.26204,
       "wantToGo": true,
       "notes": "Start here for road conditions, trail advice and free backcountry permits. It's on Highway 24 where the Scenic Drive begins. Fill water bottles here, at the picnic area or at the campground before you hike.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC04589E3FA47B882"
     },
     {
       "id": "guide:capitol-reef/gifford-house",
@@ -145,11 +154,12 @@
       "address": "Scenic Dr, Torrey, UT 84775",
       "locality": "Fruita",
       "country": "United States",
-      "latitude": 38.28376,
-      "longitude": -111.24739,
+      "latitude": 38.28373,
+      "longitude": -111.247387,
       "wantToGo": true,
       "notes": "A 1908 farmhouse in the middle of Fruita, now a small museum and shop known for its fruit pies. It opens on Pi Day, March 14, and runs into late November. The Fruita picnic area is a short walk away.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IEF2E6E4E5926D824"
     },
     {
       "id": "guide:capitol-reef/fruita-orchards",
@@ -171,11 +181,12 @@
       "address": "UT-24, Torrey, UT 84775",
       "locality": "Fruita",
       "country": "United States",
-      "latitude": 38.28873,
-      "longitude": -111.24225,
+      "latitude": 38.288723,
+      "longitude": -111.242236,
       "wantToGo": true,
       "notes": "Two boardwalks off Highway 24 lead past bighorn sheep and human figures carved by the Fremont Culture. Bring binoculars; the longer you look, the more figures you'll see.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I461EEEFD07D8E560"
     },
     {
       "id": "guide:capitol-reef/scenic-drive",
@@ -197,11 +208,12 @@
       "address": "UT-24, Torrey, UT 84775",
       "locality": "Fruita",
       "country": "United States",
-      "latitude": 38.30628,
-      "longitude": -111.29598,
+      "latitude": 38.306334,
+      "longitude": -111.295908,
       "wantToGo": true,
       "notes": "A stop off Highway 24 with a wide view across the Waterpocket Fold, close to the Goosenecks and Sunset Point.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I4F294162205762B2"
     },
     {
       "id": "guide:capitol-reef/goosenecks-overlook",
@@ -210,11 +222,12 @@
       "address": "Goosenecks Rd, Torrey, UT 84775",
       "locality": "Fruita",
       "country": "United States",
-      "latitude": 38.29888,
-      "longitude": -111.29814,
+      "latitude": 38.29894,
+      "longitude": -111.29786,
       "wantToGo": true,
       "notes": "A two-minute walk to a dramatic view down into a deep, winding canyon. From the same lot, an easy trail heads to Sunset Point, a good spot for sunset.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE8BA44BCAE7D1031"
     },
     {
       "id": "guide:capitol-reef/temple-of-the-sun",
@@ -223,11 +236,12 @@
       "address": "Cathedral Rd, Torrey, UT 84775",
       "locality": "Cathedral Valley",
       "country": "United States",
-      "latitude": 38.45109,
-      "longitude": -111.19267,
+      "latitude": 38.44586,
+      "longitude": -111.19151,
       "wantToGo": true,
       "notes": "Two huge sandstone monoliths rising from the desert floor along Cathedral Road. You need a high-clearance vehicle and a full day, plus a ford of the Fremont River if you come by Hartnet Road. Check road conditions first.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I509F5D5AFBD5F5E7"
     },
     {
       "id": "guide:capitol-reef/burr-trail-switchbacks",
@@ -249,11 +263,12 @@
       "address": "UT-24, Torrey, UT 84775",
       "locality": "Fruita",
       "country": "United States",
-      "latitude": 38.28874,
-      "longitude": -111.22756,
+      "latitude": 38.288703,
+      "longitude": -111.227726,
       "wantToGo": true,
       "notes": "About two miles round trip to a 133-foot natural bridge. Trailhead parking often fills by 9 am, so go early or late.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I7F65A4C18EB6BDE3"
     },
     {
       "id": "guide:capitol-reef/rim-overlook-navajo-knobs",
@@ -262,11 +277,12 @@
       "address": "UT-24, Torrey, UT 84775",
       "locality": "Fruita",
       "country": "United States",
-      "latitude": 38.28874,
-      "longitude": -111.22756,
+      "latitude": 38.288703,
+      "longitude": -111.227726,
       "wantToGo": true,
       "notes": "From the Hickman Bridge trailhead, a long, steep climb to a cliff-top view straight down on Fruita, and on to a 360-degree summit at Navajo Knobs. Carry plenty of water.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I7F65A4C18EB6BDE3"
     },
     {
       "id": "guide:capitol-reef/cassidy-arch",
@@ -275,8 +291,8 @@
       "address": "Grand Wash Rd, Torrey, UT 84775",
       "locality": "Grand Wash",
       "country": "United States",
-      "latitude": 38.26377,
-      "longitude": -111.21566,
+      "latitude": 38.263785,
+      "longitude": -111.216086,
       "wantToGo": true,
       "notes": "A strenuous climb out of Grand Wash over slickrock to an arch named for Butch Cassidy. It starts at the end of the dirt Grand Wash road, which can close after storms.",
       "section": "Hike"
@@ -302,10 +318,11 @@
       "locality": "Capitol Gorge",
       "country": "United States",
       "latitude": 38.20954,
-      "longitude": -111.16849,
+      "longitude": -111.169732,
       "wantToGo": true,
       "notes": "An easy walk down the old pioneer road through the gorge, past the Pioneer Register and Fremont petroglyphs, with a short climb to the Tanks. The dirt road in closes after storms, so check conditions at the visitor center.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IBD2C7A74F3F6C25B"
     },
     {
       "id": "guide:capitol-reef/chimney-rock-loop",

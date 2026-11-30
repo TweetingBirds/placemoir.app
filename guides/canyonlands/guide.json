@@ -41,11 +41,12 @@
       "address": "Needles Campground Rd, Monticello, UT 84535",
       "locality": "The Needles",
       "country": "United States",
-      "latitude": 38.1466,
-      "longitude": -109.80122,
+      "latitude": 38.145269,
+      "longitude": -109.8022,
       "wantToGo": true,
       "notes": "Twenty-six sites at the end of UT 211, with the Big Spring and Elephant Canyon loop starting from the campground. Loop B can be booked on Recreation.gov for mid-March to mid-November; Loop A is first-come, first-served and stays open in winter.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF7A209DCCD702DF0"
     },
     {
       "id": "guide:canyonlands/red-stone-inn",
@@ -54,11 +55,12 @@
       "address": "535 S Main St, Moab, UT 84532",
       "locality": "Moab",
       "country": "United States",
-      "latitude": 38.56641,
-      "longitude": -109.55045,
+      "latitude": 38.565056,
+      "longitude": -109.54914,
       "wantToGo": true,
       "notes": "A low-priced, lodge-style motel on Moab's Main Street, an easy walk from restaurants. Rooms have kitchenettes and you can keep your bike inside; there's a hot tub. Island in the Sky is about 40 minutes away.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IA5ACF4616B841826"
     },
     {
       "id": "guide:canyonlands/moab-diner",
@@ -67,11 +69,12 @@
       "address": "189 S Main St, Moab, UT 84532",
       "locality": "Moab",
       "country": "United States",
-      "latitude": 38.57143,
-      "longitude": -109.55072,
+      "latitude": 38.570484,
+      "longitude": -109.550396,
       "wantToGo": true,
       "notes": "A retro Main Street diner with its own ice cream counter. Eat well and pack a lunch here before you drive out, because there is no food for sale in the park beyond a few snacks at the visitor centers.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "ID470FA65A8192593"
     },
     {
       "id": "guide:canyonlands/sabaku-sushi",
@@ -80,11 +83,12 @@
       "address": "90 E Center St, Moab, UT 84532",
       "locality": "Moab",
       "country": "United States",
-      "latitude": 38.57322,
-      "longitude": -109.54902,
+      "latitude": 38.573075,
+      "longitude": -109.549274,
       "wantToGo": true,
       "notes": "A sushi bar on Center Street, a block east of Main, and a change from burgers after a day on the trails. Dinner only, Tuesday to Saturday; book a table on its website for busy spring and fall weekends.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I695EF44796EF4B1B"
     },
     {
       "id": "guide:canyonlands/antica-forma",
@@ -93,11 +97,12 @@
       "address": "267 N Main St, Moab, UT 84532",
       "locality": "Moab",
       "country": "United States",
-      "latitude": 38.57773,
-      "longitude": -109.55082,
+      "latitude": 38.577296,
+      "longitude": -109.551265,
       "wantToGo": true,
       "notes": "Neapolitan-style pizza from a wood-fired oven on the north end of Main Street, with handmade pasta too. Open daily for lunch and dinner, a good stop on the way back from Island in the Sky.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IBE0E6987B9040F1C"
     },
     {
       "id": "guide:canyonlands/moab-brewery",
@@ -106,11 +111,12 @@
       "address": "686 S Main St, Moab, UT 84532",
       "locality": "Moab",
       "country": "United States",
-      "latitude": 38.56504,
-      "longitude": -109.55017,
+      "latitude": 38.56261,
+      "longitude": -109.549724,
       "wantToGo": true,
       "notes": "Brewing in Moab since 1996, with its own beer and spirits and a scratch-cooked menu at the south end of Main Street. The restaurant and package agency both open daily at 11, so you can buy beer to take back to camp.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4361EA65480B29E4"
     },
     {
       "id": "guide:canyonlands/island-in-the-sky-visitor-center",
@@ -119,11 +125,12 @@
       "address": "UT-313, Moab, UT 84532",
       "locality": "Island in the Sky",
       "country": "United States",
-      "latitude": 38.45991,
-      "longitude": -109.82099,
+      "latitude": 38.459772,
+      "longitude": -109.820994,
       "wantToGo": true,
       "notes": "The first stop on the mesa: rangers, maps, backcountry permits and year-round water. Open daily most of the year with shorter winter hours. Use a map to get here, as GPS can send you the wrong way.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I484FE498574A78A3"
     },
     {
       "id": "guide:canyonlands/shafer-trail-viewpoint",
@@ -132,11 +139,12 @@
       "address": "Grand View Point Rd, Moab, UT 84532",
       "locality": "Island in the Sky",
       "country": "United States",
-      "latitude": 38.44826,
-      "longitude": -109.82156,
+      "latitude": 38.448091,
+      "longitude": -109.821595,
       "wantToGo": true,
       "notes": "Just under a mile past the visitor center, look straight down on the Shafer Trail switchbacking 1,500 feet down the cliffs to the canyon floor, an old uranium-truck road now driven in high-clearance 4WD.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I2A5C1B49A28B1DE6"
     },
     {
       "id": "guide:canyonlands/white-rim-road",
@@ -158,11 +166,12 @@
       "address": "Green River Overlook Rd, Moab, UT 84532",
       "locality": "Island in the Sky",
       "country": "United States",
-      "latitude": 38.37839,
-      "longitude": -109.88951,
+      "latitude": 38.379509,
+      "longitude": -109.888237,
       "wantToGo": true,
       "notes": "The best mesa-top view of the Green River, 1,300 feet down, with the Maze and the White Rim beyond. Close to the campground and one of the park's best sunset spots.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC9AEBD6D667EB3AD"
     },
     {
       "id": "guide:canyonlands/grand-view-point",
@@ -171,11 +180,12 @@
       "address": "Grand View Point Rd, Moab, UT 84532",
       "locality": "Island in the Sky",
       "country": "United States",
-      "latitude": 38.3107,
-      "longitude": -109.8567,
+      "latitude": 38.310725,
+      "longitude": -109.856737,
       "wantToGo": true,
       "notes": "The end of the Island in the Sky road, at 6,080 feet, over a maze of canyons toward the Needles and the Maze. A short sidewalk reaches the first view; the rim trail goes a mile further. Remodel work has affected the overlook in late summer and early fall in recent years.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC60F295698C725D3"
     },
     {
       "id": "guide:canyonlands/needles-visitor-center",
@@ -184,11 +194,12 @@
       "address": "UT-211, Monticello, UT 84535",
       "locality": "The Needles",
       "country": "United States",
-      "latitude": 38.1681,
+      "latitude": 38.168097,
       "longitude": -109.75941,
       "wantToGo": true,
       "notes": "Permits, maps and rangers at the end of the long drive in on UT 211, closest to Monticello. Open daily spring through fall; it closes in winter, from December to mid-February, but restrooms and water stay open and permits are self-registered outside.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE4BD67E004F884F5"
     },
     {
       "id": "guide:canyonlands/wooden-shoe-arch-overlook",
@@ -210,8 +221,8 @@
       "address": "Needles Park Rd, Monticello, UT 84535",
       "locality": "The Needles",
       "country": "United States",
-      "latitude": 38.17822,
-      "longitude": -109.81694,
+      "latitude": 38.178835,
+      "longitude": -109.818376,
       "wantToGo": true,
       "notes": "The end of the paved Needles road, looking over banded sandstone benches and spires in a bend of the canyon. The Confluence Overlook Trail starts here.",
       "section": "See"
@@ -223,11 +234,12 @@
       "address": "Hans Flat Rd, Hanksville, UT 84734",
       "locality": "The Maze",
       "country": "United States",
-      "latitude": 38.25601,
-      "longitude": -110.17837,
+      "latitude": 38.255087,
+      "longitude": -110.179846,
       "wantToGo": true,
       "notes": "The gateway to the Maze, 46 dirt-road miles from UT 24, open 8 to 4 daily but closed over the winter holidays. Recent storms rutted the road, so high-clearance 4WD is advised. No gas, food or water beyond here.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I2FE3FA861CAF7883"
     },
     {
       "id": "guide:canyonlands/mesa-arch",
@@ -236,11 +248,12 @@
       "address": "Grand View Point Rd, Moab, UT 84532",
       "locality": "Island in the Sky",
       "country": "United States",
-      "latitude": 38.38918,
-      "longitude": -109.86816,
+      "latitude": 38.389085,
+      "longitude": -109.867981,
       "wantToGo": true,
       "notes": "A 0.6-mile loop to an arch on the cliff edge that frames the La Sal Mountains. It's the classic sunrise spot, so expect company at dawn. Walk clockwise for fewer stairs, and stay off the arch.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I71023B400C510607"
     },
     {
       "id": "guide:canyonlands/upheaval-dome",
@@ -249,11 +262,12 @@
       "address": "Upheaval Dome Rd, Moab, UT 84532",
       "locality": "Island in the Sky",
       "country": "United States",
-      "latitude": 38.42632,
-      "longitude": -109.92612,
+      "latitude": 38.42475,
+      "longitude": -109.93031,
       "wantToGo": true,
       "notes": "A short, steep climb to a view down into a colorful, crater-like dome, with exhibits on its geology at the end. The second overlook, 1.2 miles round trip, adds views into Upheaval Canyon. The much harder Syncline Loop starts here too.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I88EFAF1CE6DF77E3"
     },
     {
       "id": "guide:canyonlands/aztec-butte",
@@ -262,11 +276,12 @@
       "address": "Upheaval Dome Rd, Moab, UT 84532",
       "locality": "Island in the Sky",
       "country": "United States",
-      "latitude": 38.3935,
+      "latitude": 38.393457,
       "longitude": -109.88204,
       "wantToGo": true,
       "notes": "A sandy 1.4-mile hike that splits to two buttes: one for the view, the other to stone granaries built by Indigenous people centuries ago. Expect slickrock scrambling, and view the structures without touching.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I62F5928F24D02762"
     },
     {
       "id": "guide:canyonlands/white-rim-overlook",
@@ -275,11 +290,12 @@
       "address": "Grand View Point Rd, Moab, UT 84532",
       "locality": "Island in the Sky",
       "country": "United States",
-      "latitude": 38.32286,
-      "longitude": -109.84952,
+      "latitude": 38.322859,
+      "longitude": -109.849452,
       "wantToGo": true,
       "notes": "An easy 1.8-mile walk to a point over Monument Basin and the Colorado River, best in late afternoon. A good choice when the Grand View lot is full, but parking is tight too.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I4D9443F75D0CAFF9"
     },
     {
       "id": "guide:canyonlands/cave-spring",
@@ -288,11 +304,12 @@
       "address": "Cave Spring Rd, Monticello, UT 84535",
       "locality": "The Needles",
       "country": "United States",
-      "latitude": 38.1572,
-      "longitude": -109.75151,
+      "latitude": 38.157203,
+      "longitude": -109.751518,
       "wantToGo": true,
       "notes": "A 0.6-mile Needles loop past a historic cowboy camp and ancient rock paintings, with two ladders to climb along the way. Look at the markings without touching them.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I39AA58CC108AF6D8"
     },
     {
       "id": "guide:canyonlands/pothole-point",
@@ -301,11 +318,12 @@
       "address": "Needles Park Rd, Monticello, UT 84535",
       "locality": "The Needles",
       "country": "United States",
-      "latitude": 38.17039,
-      "longitude": -109.80639,
+      "latitude": 38.170301,
+      "longitude": -109.806377,
       "wantToGo": true,
       "notes": "A 0.6-mile loop following cairns over slickrock dimpled with potholes, some holding surprising aquatic life, with views of the Needles spires. Bring traction in icy winter weather.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IFD3C8E779C4C3676"
     },
     {
       "id": "guide:canyonlands/slickrock-trail",
@@ -314,8 +332,8 @@
       "address": "Needles Park Rd, Monticello, UT 84535",
       "locality": "The Needles",
       "country": "United States",
-      "latitude": 38.17707,
-      "longitude": -109.81459,
+      "latitude": 38.184301,
+      "longitude": -109.813501,
       "wantToGo": true,
       "notes": "A 2.4-mile walk across bare sandstone to 360-degree views into Big Spring and Little Spring canyons, with the La Sal and Abajo mountains behind. Pick up the geology guide at the visitor center.",
       "section": "Hike"
@@ -327,11 +345,12 @@
       "address": "Elephant Hill Rd, Monticello, UT 84535",
       "locality": "The Needles",
       "country": "United States",
-      "latitude": 38.14156,
-      "longitude": -109.82733,
+      "latitude": 38.141645,
+      "longitude": -109.827511,
       "wantToGo": true,
       "notes": "A popular Needles day hike, 5.8 miles round trip to a pass over a grassy park ringed by spires; add the Joint Trail's narrow cracks for a longer loop. If the Elephant Hill road is too muddy, start from Campground Loop A.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IB13BC4413800FC3A"
     },
     {
       "id": "guide:canyonlands/horseshoe-canyon",
@@ -340,11 +359,12 @@
       "address": "Horseshoe Canyon Rd, Green River, UT 84525",
       "locality": "The Maze",
       "country": "United States",
-      "latitude": 38.47383,
-      "longitude": -110.2004,
+      "latitude": 38.473779,
+      "longitude": -110.200341,
       "wantToGo": true,
       "notes": "A 7-mile round trip down into a separate part of the park to the Great Gallery, life-sized ancient painted figures. The dirt road in is often 2WD when dry, but after the fall 2026 storms NPS advises high-clearance 4WD; check road status. Bring a gallon of water each.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I6B52EEF8465345DC"
     }
   ]
 }

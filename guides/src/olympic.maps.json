@@ -1,0 +1,224 @@
+{
+  "beach-4": {
+    "address": "Beach 4 Nature Trail, Forks, WA 98331, United States",
+    "latitude": 47.650729,
+    "longitude": -124.387892,
+    "name": "Beach 4 Nature Trail"
+  },
+  "bella-italia": {
+    "address": "118 E First St, Port Angeles, WA 98362, United States",
+    "appleMapsID": "I9B207C85FB3581B2",
+    "latitude": 48.118516,
+    "longitude": -123.432716,
+    "name": "Bella Italia"
+  },
+  "creekside-restaurant": {
+    "address": "157151 US-101, Forks, WA 98331, United States",
+    "appleMapsID": "I837868EE4893536C",
+    "latitude": 47.60581,
+    "longitude": -124.371463,
+    "name": "Kalaloch Lodge Olympic National Park"
+  },
+  "graves-creek": {
+    "address": "East Fork Quinault River Trail, Forks, WA 98331, United States",
+    "appleMapsID": "IA6D08FBB27C3375C",
+    "latitude": 47.572786,
+    "longitude": -123.569652,
+    "name": "Graves Creek Trailhead"
+  },
+  "hall-of-mosses": {
+    "address": "Forks, WA 98331, United States",
+    "appleMapsID": "I6CFEBE2BD730811A",
+    "latitude": 47.862655,
+    "longitude": -123.93299,
+    "name": "Hall of Mosses Trail"
+  },
+  "heart-o-the-hills-campground": {
+    "address": "Hurricane Ridge Road, Port Angeles, WA 98362, United States",
+    "appleMapsID": "I8D58E8A1D8B6A275",
+    "latitude": 48.035066,
+    "longitude": -123.426114,
+    "name": "Heart O' the Hills Campground"
+  },
+  "hoh-campground": {
+    "address": "18113 Upper Hoh Rd, Forks, WA 98331, United States",
+    "appleMapsID": "I82C59EF373E49E34",
+    "latitude": 47.859874,
+    "longitude": -123.936616,
+    "name": "Hoh Campground"
+  },
+  "hoh-rain-forest-visitor-center": {
+    "address": "18113 Upper Hoh Rd, Forks, WA 98331, United States",
+    "appleMapsID": "IACC3F453B0B94242",
+    "latitude": 47.860863,
+    "longitude": -123.934792,
+    "name": "Hoh Rain Forest Visitor Center"
+  },
+  "hurricane-hill": {
+    "address": "Hurricane Hill Nature Trail, Port Angeles, WA 98363, United States",
+    "appleMapsID": "I7690DE31846DB197",
+    "latitude": 47.976512,
+    "longitude": -123.517817,
+    "name": "Hurricane Hill Trailhead"
+  },
+  "hurricane-ridge": {
+    "address": "Heart O the Hills Rd, Port Angeles, WA 98362, United States",
+    "appleMapsID": "I3D7E51C0D0BC5237",
+    "latitude": 47.970039,
+    "longitude": -123.496622,
+    "name": "Hurricane Ridge Visitor Center Parking"
+  },
+  "kalaloch-campground": {
+    "address": "Kalaloch Campground, Forks, WA 98331, United States",
+    "appleMapsID": "IE9714AC866C93631",
+    "latitude": 47.611596,
+    "longitude": -124.374914,
+    "name": "Kalaloch Campground"
+  },
+  "kalaloch-lodge": {
+    "address": "157151 US-101, Forks, WA 98331, United States",
+    "appleMapsID": "I837868EE4893536C",
+    "latitude": 47.60581,
+    "longitude": -124.371463,
+    "name": "Kalaloch Lodge Olympic National Park"
+  },
+  "lake-crescent-lodge": {
+    "address": "416 Lake Crescent Rd, Port Angeles, WA 98363, United States",
+    "appleMapsID": "IE9265851559AC89D",
+    "latitude": 48.057019,
+    "longitude": -123.799945,
+    "name": "Lake Crescent Lodge"
+  },
+  "lake-quinault-lodge": {
+    "address": "345 S Shore Rd, Quinault, WA 98575, United States",
+    "appleMapsID": "I692B2FA2AA1046F0",
+    "latitude": 47.466927,
+    "longitude": -123.848267,
+    "name": "Lake Quinault Lodge"
+  },
+  "log-cabin-resort": {
+    "address": "3183 E Beach Rd, Port Angeles, WA 98363, United States",
+    "appleMapsID": "I7C12E41B1F6F46F",
+    "latitude": 48.093775,
+    "longitude": -123.78886,
+    "name": "Log Cabin Resort"
+  },
+  "madison-falls": {
+    "address": "Madison Creek Falls Nature Trail, Port Angeles, WA 98363, United States",
+    "appleMapsID": "I2969EB92E7A402FB",
+    "latitude": 48.041952,
+    "longitude": -123.589074,
+    "name": "Madison Falls"
+  },
+  "manitou-lodge": {
+    "address": "813 Kilmer Rd, Forks, WA 98331, United States",
+    "appleMapsID": "IE5CA3835D36B7C7C",
+    "latitude": 47.92499,
+    "longitude": -124.538969,
+    "name": "Manitou Lodge"
+  },
+  "maple-glade": {
+    "address": "Maple Glade Nature Trail, Amanda Park, WA 98526, United States",
+    "latitude": 47.505566,
+    "longitude": -123.823902,
+    "name": "Maple Glade Nature Trail"
+  },
+  "marymere-falls": {
+    "address": "Marymere Falls Nature Trail, Port Angeles, WA 98363, United States",
+    "appleMapsID": "ID4272BA28F77A68",
+    "latitude": 48.056477,
+    "longitude": -123.795496,
+    "name": "Marymere Falls Nature Trailhead"
+  },
+  "next-door-gastropub": {
+    "address": "113 W First St, Port Angeles, WA 98362, United States",
+    "appleMapsID": "I448857988DBEB549",
+    "latitude": 48.119531,
+    "longitude": -123.434076,
+    "name": "Next Door Gastropub"
+  },
+  "olympic-national-park-visitor-center": {
+    "address": "3002 S Mount Angeles Rd, Port Angeles, WA 98362, United States",
+    "appleMapsID": "I120F8F7756D714DB",
+    "latitude": 48.099411,
+    "longitude": -123.425757,
+    "name": "Olympic National Park Visitor Center"
+  },
+  "ozette-triangle": {
+    "address": "Seafield Rd, Clallam Bay, WA 98326, United States",
+    "appleMapsID": "ID94DD03C94AED23F",
+    "latitude": 48.154521,
+    "longitude": -124.668881,
+    "name": "Ozette Triangle Coastal Trailhead"
+  },
+  "rialto-beach": {
+    "address": "Mora Rd, Forks, WA 98331, United States",
+    "appleMapsID": "I45BA56D3EA78ED67",
+    "latitude": 47.92052,
+    "longitude": -124.638664,
+    "name": "Rialto Beach"
+  },
+  "roosevelt-dining-room": {
+    "address": "345 S Shore Rd, Quinault, WA 98575, United States",
+    "appleMapsID": "I692B2FA2AA1046F0",
+    "latitude": 47.466927,
+    "longitude": -123.848267,
+    "name": "Lake Quinault Lodge"
+  },
+  "ruby-beach": {
+    "address": "Ruby Beach Nature Trail, Forks, WA 98331, United States",
+    "appleMapsID": "I41FDB2D11A1C1778",
+    "latitude": 47.710912,
+    "longitude": -124.415477,
+    "name": "Ruby Beach"
+  },
+  "second-beach": {
+    "address": "",
+    "appleMapsID": "I2970DDA799B16807",
+    "latitude": 47.898093,
+    "longitude": -124.624046,
+    "name": "Second Beach Trail"
+  },
+  "singers-table": {
+    "address": "416 Lake Crescent Rd, Port Angeles, WA 98363, United States",
+    "appleMapsID": "IE9265851559AC89D",
+    "latitude": 48.057019,
+    "longitude": -123.799945,
+    "name": "Lake Crescent Lodge"
+  },
+  "sol-duc-falls": {
+    "address": "Port Angeles, WA 98363, United States",
+    "appleMapsID": "IF33D17D06A7D9C2E",
+    "latitude": 47.954792,
+    "longitude": -123.834717,
+    "name": "Sol Duc Falls Trailhead"
+  },
+  "sol-duc-hot-springs-resort": {
+    "address": "12076 Sol Duc-Hot Springs Rd, Port Angeles, WA 98363, United States",
+    "appleMapsID": "I912700888F26191",
+    "latitude": 47.968927,
+    "longitude": -123.863085,
+    "name": "Sol Duc Hot Springs Resort"
+  },
+  "springs-restaurant": {
+    "address": "12076 Sol Duc-Hot Springs Rd, Port Angeles, WA 98363, United States",
+    "appleMapsID": "I912700888F26191",
+    "latitude": 47.968927,
+    "longitude": -123.863085,
+    "name": "Sol Duc Hot Springs Resort"
+  },
+  "spruce-nature-trail": {
+    "address": "Jefferson County, WA, United States",
+    "appleMapsID": "I581A00D18E37DD2A",
+    "latitude": 47.861203,
+    "longitude": -123.933452,
+    "name": "Spruce Bottom Nature Trail"
+  },
+  "spruce-railroad-trail": {
+    "address": "4243 E Beach Rd, Port Angeles, WA 98363, United States",
+    "appleMapsID": "I528AC30D3FCF5548",
+    "latitude": 48.093291,
+    "longitude": -123.802736,
+    "name": "Spruce Railroad Trailhead - East"
+  }
+}

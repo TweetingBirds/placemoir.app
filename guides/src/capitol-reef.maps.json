@@ -1,0 +1,127 @@
+{
+  "capitol-burger": {
+    "address": "12 W Main St, Torrey, UT 84775, United States",
+    "appleMapsID": "I42DB7E728FCD1848",
+    "latitude": 38.299245,
+    "longitude": -111.421382,
+    "name": "Capitol Burger"
+  },
+  "capitol-gorge": {
+    "address": "Capitol Gorge Trail, Torrey, UT 84775, United States",
+    "appleMapsID": "IBD2C7A74F3F6C25B",
+    "latitude": 38.20954,
+    "longitude": -111.169732,
+    "name": "Capitol Gorge Trail"
+  },
+  "capitol-reef-resort": {
+    "address": "2600 E Highway 24, Torrey, UT 84775, United States",
+    "appleMapsID": "IA2F38C0C21402B0F",
+    "latitude": 38.320099,
+    "longitude": -111.382411,
+    "name": "Capitol Reef Resort"
+  },
+  "capitol-reef-visitor-center": {
+    "address": "16 Scenic Dr, Teasdale, UT 84775, United States",
+    "appleMapsID": "IC04589E3FA47B882",
+    "latitude": 38.291473,
+    "longitude": -111.26204,
+    "name": "Capitol Reef National Park Visitor Center"
+  },
+  "cassidy-arch": {
+    "address": "Grand Wash, Teasdale, UT 84773, United States",
+    "latitude": 38.263785,
+    "longitude": -111.216086,
+    "name": "Grand Wash"
+  },
+  "cathedral-valley-campground": {
+    "address": "Teasdale, UT 84773, United States",
+    "appleMapsID": "I1E3ECAE7D4A241CE",
+    "latitude": 38.47459,
+    "longitude": -111.367303,
+    "name": "Primitive campsites at Cathedral Campground"
+  },
+  "etta-place-cidery": {
+    "address": "700 W Main St, Torrey, UT 84775, United States",
+    "appleMapsID": "IE31A7D1E6861A748",
+    "latitude": 38.299812,
+    "longitude": -111.436317,
+    "name": "Etta Place Cider"
+  },
+  "fruita-campground": {
+    "address": "Scenic Dr, Teasdale, UT 84773, United States",
+    "appleMapsID": "I616CFF28713B1803",
+    "latitude": 38.280886,
+    "longitude": -111.248323,
+    "name": "Fruita Campground"
+  },
+  "gifford-house": {
+    "address": "450 Scenic Dr, Teasdale, UT 84773, United States",
+    "appleMapsID": "IEF2E6E4E5926D824",
+    "latitude": 38.28373,
+    "longitude": -111.247387,
+    "name": "Gifford House"
+  },
+  "goosenecks-overlook": {
+    "address": "Torrey, UT 84775, United States",
+    "appleMapsID": "IE8BA44BCAE7D1031",
+    "latitude": 38.29894,
+    "longitude": -111.29786,
+    "name": "Goosenecks Overlook"
+  },
+  "hickman-bridge": {
+    "address": "1503 SR-24, Torrey, UT 84773, United States",
+    "appleMapsID": "I7F65A4C18EB6BDE3",
+    "latitude": 38.288703,
+    "longitude": -111.227726,
+    "name": "Hickman Bridge Trail"
+  },
+  "hunt-and-gather": {
+    "address": "599 W Main St, Torrey, UT 84773, United States",
+    "appleMapsID": "IEC74951DCCC4A856",
+    "latitude": 38.298604,
+    "longitude": -111.434421,
+    "name": "Hunt & Gather Restaurant"
+  },
+  "panorama-point": {
+    "address": "Sunset Point Rd, Teasdale, UT 84773, United States",
+    "appleMapsID": "I4F294162205762B2",
+    "latitude": 38.306334,
+    "longitude": -111.295908,
+    "name": "Panorama Point"
+  },
+  "petroglyph-panel": {
+    "address": "831–853 SR-24, Torrey, UT 84773, United States",
+    "appleMapsID": "I461EEEFD07D8E560",
+    "latitude": 38.288723,
+    "longitude": -111.242236,
+    "name": "Petroglyph Panel"
+  },
+  "rim-overlook-navajo-knobs": {
+    "address": "1503 SR-24, Torrey, UT 84773, United States",
+    "appleMapsID": "I7F65A4C18EB6BDE3",
+    "latitude": 38.288703,
+    "longitude": -111.227726,
+    "name": "Hickman Bridge Trail"
+  },
+  "rim-rock-patio": {
+    "address": "2523 SR-24, Teasdale, UT 84773, United States",
+    "appleMapsID": "I91060429F776108B",
+    "latitude": 38.319659,
+    "longitude": -111.381294,
+    "name": "The Rim Rock Patio"
+  },
+  "temple-of-the-sun": {
+    "address": "Wayne County, UT, United States",
+    "appleMapsID": "I509F5D5AFBD5F5E7",
+    "latitude": 38.44586,
+    "longitude": -111.19151,
+    "name": "Temple of the Sun"
+  },
+  "torrey-schoolhouse": {
+    "address": "150 N Center St, Torrey, UT 84773, United States",
+    "appleMapsID": "IF40381668F059B9B",
+    "latitude": 38.301303,
+    "longitude": -111.420704,
+    "name": "Torrey Schoolhouse Bed & Breakfast"
+  }
+}
