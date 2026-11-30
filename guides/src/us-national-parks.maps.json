@@ -1,0 +1,394 @@
+{
+  "acadia": {
+    "address": "20 McFarland Hill Dr, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IC7B922DE28CE60B8",
+    "latitude": 44.345949,
+    "longitude": -68.251533,
+    "name": "Acadia National Park"
+  },
+  "american-samoa": {
+    "address": "",
+    "appleMapsID": "IFF6C982D680FE680",
+    "latitude": -14.274443,
+    "longitude": -170.696938,
+    "name": "National Park of American Samoa Visitor Center"
+  },
+  "arches": {
+    "address": "Moab, UT 84532, United States",
+    "appleMapsID": "ID926A190B1FDFC3B",
+    "latitude": 38.726193,
+    "longitude": -109.563007,
+    "name": "Arches National Park"
+  },
+  "badlands": {
+    "address": "18062–18116 SD-44, Scenic, SD 57780, United States",
+    "appleMapsID": "I3774BE97B1792108",
+    "latitude": 43.712664,
+    "longitude": -102.548227,
+    "name": "Badlands National Park"
+  },
+  "biscayne": {
+    "address": "Homestead, FL 33033, United States",
+    "appleMapsID": "I8E35251911ABC7AE",
+    "latitude": 25.467192,
+    "longitude": -80.189944,
+    "name": "Biscayne National Park"
+  },
+  "black-canyon-of-the-gunnison": {
+    "address": "CO 81401, United States",
+    "appleMapsID": "I5BED5C020AA294A8",
+    "latitude": 38.571615,
+    "longitude": -107.727272,
+    "name": "Black Canyon of the Gunnison National Park"
+  },
+  "bryce-canyon": {
+    "address": "UT 84776, United States",
+    "appleMapsID": "I31222053156B6DCC",
+    "latitude": 37.576147,
+    "longitude": -112.182083,
+    "name": "Bryce Canyon National Park"
+  },
+  "canyonlands": {
+    "address": "UT 84532, United States",
+    "appleMapsID": "IAA2BB96D3CBED100",
+    "latitude": 38.245142,
+    "longitude": -109.880112,
+    "name": "Canyonlands National Park"
+  },
+  "capitol-reef": {
+    "address": "UT 84775, United States",
+    "appleMapsID": "I4BB32E8C0EA815F8",
+    "latitude": 38.044847,
+    "longitude": -111.150055,
+    "name": "Capitol Reef National Park"
+  },
+  "carlsbad-caverns": {
+    "address": "Carlsbad, NM 88220, United States",
+    "appleMapsID": "IFE48EE84E8CA590C",
+    "latitude": 32.145386,
+    "longitude": -104.537659,
+    "name": "Carlsbad Caverns National Park"
+  },
+  "channel-islands": {
+    "address": "Ventura, CA 93001, United States",
+    "appleMapsID": "IF5791E337188EA66",
+    "latitude": 33.99575,
+    "longitude": -119.803162,
+    "name": "Channel Islands National Park"
+  },
+  "chiricahua": {
+    "address": "13063 E Bonita Canyon Rd, Bowie, AZ 85643, United States",
+    "appleMapsID": "I73E5D7EE6C4430CE",
+    "latitude": 32.005537,
+    "longitude": -109.356611,
+    "name": "Chiricahua National Park"
+  },
+  "congaree": {
+    "address": "Hopkins, SC 29061, United States",
+    "appleMapsID": "ID854DA45121C7A9A",
+    "latitude": 33.791868,
+    "longitude": -80.748666,
+    "name": "Congaree National Park"
+  },
+  "crater-lake": {
+    "address": "OR 97626, United States",
+    "appleMapsID": "IEC44EDA7956F94EF",
+    "latitude": 42.940214,
+    "longitude": -122.175179,
+    "name": "Crater Lake National Park"
+  },
+  "cuyahoga-valley": {
+    "address": "Brecksville, OH 44141, United States",
+    "appleMapsID": "ID316039137882795",
+    "latitude": 41.263741,
+    "longitude": -81.572368,
+    "name": "Cuyahoga Valley National Park"
+  },
+  "death-valley": {
+    "address": "CA 92328, United States",
+    "appleMapsID": "IE360C1F6278C398A",
+    "latitude": 36.48766,
+    "longitude": -117.154324,
+    "name": "Death Valley National Park"
+  },
+  "denali": {
+    "address": "AK 99743, United States",
+    "appleMapsID": "I311A4F4D9C5BF64F",
+    "latitude": 63.302813,
+    "longitude": -150.908203,
+    "name": "Denali National Park & Preserve"
+  },
+  "dry-tortugas": {
+    "address": "Fort Jefferson Pathway, FL, United States",
+    "appleMapsID": "I6EA6FE5A6C9C7480",
+    "latitude": 24.648483,
+    "longitude": -82.88069,
+    "name": "Dry Tortugas National Park"
+  },
+  "gates-of-the-arctic": {
+    "address": "Fairbanks, AK 99701, United States",
+    "appleMapsID": "IADA5CC98348CC45D",
+    "latitude": 67.974634,
+    "longitude": -153.193359,
+    "name": "Gates of the Arctic National Park and Preserve"
+  },
+  "gateway-arch": {
+    "address": "Saint Louis, MO 63102, United States",
+    "appleMapsID": "ID907BB80A6283775",
+    "latitude": 38.624708,
+    "longitude": -90.185301,
+    "name": "Gateway Arch National Park"
+  },
+  "glacier": {
+    "address": "West Glacier, MT 59936, United States",
+    "appleMapsID": "I4E34A1BD4002DD06",
+    "latitude": 48.617558,
+    "longitude": -113.7604,
+    "name": "Glacier National Park"
+  },
+  "glacier-bay": {
+    "address": "AK, United States",
+    "appleMapsID": "I9CACAFA15100566C",
+    "latitude": 58.774047,
+    "longitude": -136.712241,
+    "name": "Glacier Bay National Park & Preserve"
+  },
+  "grand-teton": {
+    "address": "WY 83001, United States",
+    "appleMapsID": "IEF9C6984CBE0F94F",
+    "latitude": 43.811082,
+    "longitude": -110.649503,
+    "name": "Grand Teton National Park"
+  },
+  "great-sand-dunes": {
+    "address": "Mosca, CO 81146, United States",
+    "appleMapsID": "I18411A80DC88CDEB",
+    "latitude": 37.772886,
+    "longitude": -105.592346,
+    "name": "Great Sand Dunes National Park"
+  },
+  "great-smoky-mountains": {
+    "address": "107 Park Headquarters Rd, Gatlinburg, TN 37738, United States",
+    "appleMapsID": "I12750F31A0E08243",
+    "latitude": 35.597838,
+    "longitude": -83.499082,
+    "name": "Great Smoky Mountains National Park"
+  },
+  "haleakala": {
+    "address": "HI 96768, United States",
+    "appleMapsID": "IEF29F68B3B20ADC4",
+    "latitude": 20.707308,
+    "longitude": -156.154175,
+    "name": "Haleakalā National Park"
+  },
+  "hawaii-volcanoes": {
+    "address": "HI 96778, United States",
+    "appleMapsID": "IEEBB2AD4917780C6",
+    "latitude": 19.474361,
+    "longitude": -155.467529,
+    "name": "Hawaiʻi Volcanoes National Park"
+  },
+  "hot-springs": {
+    "address": "AR 71901, United States",
+    "appleMapsID": "ID5062C0F2DEA35C0",
+    "latitude": 34.525015,
+    "longitude": -93.069563,
+    "name": "Hot Springs National Park"
+  },
+  "indiana-dunes": {
+    "address": "Chesterton, IN 46304, United States",
+    "appleMapsID": "I2F6734509CA1817C",
+    "latitude": 41.638026,
+    "longitude": -87.095575,
+    "name": "Indiana Dunes National Park"
+  },
+  "isle-royale": {
+    "address": "MI 49931, United States",
+    "appleMapsID": "I71DBB7B82D0823CF",
+    "latitude": 48.017487,
+    "longitude": -88.827209,
+    "name": "Isle Royale National Park"
+  },
+  "katmai": {
+    "address": "AK 99613, United States",
+    "appleMapsID": "IE5C2ABBDECB09002",
+    "latitude": 58.577919,
+    "longitude": -155.058289,
+    "name": "Katmai National Park and Preserve"
+  },
+  "kenai-fjords": {
+    "address": "AK 99572, United States",
+    "appleMapsID": "I4D7A990B4E107209",
+    "latitude": 59.832222,
+    "longitude": -150.201309,
+    "name": "Kenai Fjords National Park"
+  },
+  "kings-canyon": {
+    "address": "Three Rivers, CA 93271, United States",
+    "appleMapsID": "I7A0F4D322670FDD0",
+    "latitude": 36.918842,
+    "longitude": -118.605901,
+    "name": "Kings Canyon National Park"
+  },
+  "kobuk-valley": {
+    "address": "AK, United States",
+    "appleMapsID": "I770B12CFF6FD376A",
+    "latitude": 67.397642,
+    "longitude": -159.107636,
+    "name": "Kobuk Valley National Park"
+  },
+  "lake-clark": {
+    "address": "AK 99501, United States",
+    "appleMapsID": "I8FE93F2183B6DBF",
+    "latitude": 60.655266,
+    "longitude": -153.407678,
+    "name": "Lake Clark National Park and Preserve"
+  },
+  "lassen-volcanic": {
+    "address": "CA 96063, United States",
+    "appleMapsID": "I5122592C138B7D51",
+    "latitude": 40.48456,
+    "longitude": -121.405792,
+    "name": "Lassen Volcanic National Park"
+  },
+  "mammoth-cave": {
+    "address": "KY 42259, United States",
+    "appleMapsID": "IA75D7A5D902CD0C3",
+    "latitude": 37.196326,
+    "longitude": -86.147182,
+    "name": "Mammoth Cave National Park"
+  },
+  "mesa-verde": {
+    "address": "CO 81328, United States",
+    "appleMapsID": "I2624948A2A292682",
+    "latitude": 37.23905,
+    "longitude": -108.462413,
+    "name": "Mesa Verde National Park"
+  },
+  "mount-rainier": {
+    "address": "Ashford, WA 98304, United States",
+    "appleMapsID": "I3F5E237C417EF4BE",
+    "latitude": 46.854344,
+    "longitude": -121.711236,
+    "name": "Mount Rainier National Park"
+  },
+  "new-river-gorge": {
+    "address": "WV 25936, United States",
+    "appleMapsID": "I43EB52C4A71235ED",
+    "latitude": 37.884609,
+    "longitude": -81.03653,
+    "name": "New River Gorge National Park and Preserve"
+  },
+  "olympic": {
+    "address": "Port Angeles, WA 98362, United States",
+    "appleMapsID": "I255829541DFF5A0",
+    "latitude": 47.765176,
+    "longitude": -123.549499,
+    "name": "Olympic National Park"
+  },
+  "pinnacles": {
+    "address": "CA 95043, United States",
+    "appleMapsID": "IDBD8FC23E929A7",
+    "latitude": 36.485349,
+    "longitude": -121.175766,
+    "name": "Pinnacles National Park"
+  },
+  "redwood": {
+    "address": "Crescent City, CA 95531, United States",
+    "appleMapsID": "I9C95DAEB32A225F3",
+    "latitude": 41.435112,
+    "longitude": -124.049315,
+    "name": "Redwood National and State Parks"
+  },
+  "rocky-mountain": {
+    "address": "1000 US-36, Estes Park, CO 80517, United States",
+    "appleMapsID": "I4F8EE2FAFC52DCA8",
+    "latitude": 40.35723,
+    "longitude": -105.699934,
+    "name": "Rocky Mountain National Park"
+  },
+  "saguaro": {
+    "address": "3693 S Old Spanish Trail, Tucson, AZ 85730, United States",
+    "appleMapsID": "IDB2D4DFCACCBD698",
+    "latitude": 32.177937,
+    "longitude": -110.613051,
+    "name": "Saguaro National Park"
+  },
+  "sequoia": {
+    "address": "Three Rivers, CA 93271, United States",
+    "appleMapsID": "IE75399B7B148BB38",
+    "latitude": 36.478729,
+    "longitude": -118.564452,
+    "name": "Sequoia National Park"
+  },
+  "shenandoah": {
+    "address": "3655 US-211 E, Luray, VA 22835, United States",
+    "appleMapsID": "I73739453EE55E7C6",
+    "latitude": 38.474019,
+    "longitude": -78.453369,
+    "name": "Shenandoah National Park"
+  },
+  "theodore-roosevelt": {
+    "address": "Medora, ND 58645, United States",
+    "appleMapsID": "I905A72E90E98EB76",
+    "latitude": 46.953592,
+    "longitude": -103.459223,
+    "name": "Theodore Roosevelt National Park South Unit"
+  },
+  "virgin-islands": {
+    "address": "USVI 00830, United States",
+    "appleMapsID": "IC13361051D9ACD10",
+    "latitude": 18.336788,
+    "longitude": -64.739913,
+    "name": "Virgin Islands National Park"
+  },
+  "voyageurs": {
+    "address": "MN 56649, United States",
+    "appleMapsID": "IFCB56AEB3A61219",
+    "latitude": 48.469222,
+    "longitude": -92.82649,
+    "name": "Voyageurs National Park"
+  },
+  "white-sands": {
+    "address": "NM 88310, United States",
+    "appleMapsID": "IACDFB04D9BA60970",
+    "latitude": 32.77111,
+    "longitude": -106.331241,
+    "name": "White Sands National Park"
+  },
+  "wind-cave": {
+    "address": "26611 US Highway 385, Hot Springs, SD 57747, United States",
+    "appleMapsID": "I8DF9ACDAB661A39",
+    "latitude": 43.556495,
+    "longitude": -103.478261,
+    "name": "Wind Cave Visitor Center"
+  },
+  "wrangell-st-elias": {
+    "address": "AK 99586, United States",
+    "appleMapsID": "IFE26A8E920E5D0DE",
+    "latitude": 61.47053,
+    "longitude": -142.76309,
+    "name": "Wrangell-St. Elias National Park & Preserve"
+  },
+  "yellowstone": {
+    "address": "WY 82414, United States",
+    "appleMapsID": "ICE88191F5D7094D0",
+    "latitude": 44.567237,
+    "longitude": -110.586471,
+    "name": "Yellowstone National Park"
+  },
+  "yosemite": {
+    "address": "Yosemite National Park, Yosemite National Park, CA 95389, United States",
+    "appleMapsID": "I8A24628DE9576A84",
+    "latitude": 37.848859,
+    "longitude": -119.557088,
+    "name": "Yosemite National Park"
+  },
+  "zion": {
+    "address": "Springdale, UT 84767, United States",
+    "appleMapsID": "I7793396AF3964CE2",
+    "latitude": 37.298215,
+    "longitude": -113.026321,
+    "name": "Zion National Park"
+  }
+}
