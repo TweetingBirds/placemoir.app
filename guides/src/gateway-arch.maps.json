@@ -20,6 +20,13 @@
     "longitude": -90.184808,
     "name": "Four Seasons Hotel St. Louis"
   },
+  "gateway-arch": {
+    "address": "Saint Louis, MO 63102, United States",
+    "appleMapsID": "ID907BB80A6283775",
+    "latitude": 38.624708,
+    "longitude": -90.185301,
+    "name": "Gateway Arch National Park"
+  },
   "indo": {
     "address": "1641D Tower Grove Ave, Saint Louis, MO 63110, United States",
     "appleMapsID": "I2F2F083D1A4C3C68",

@@ -140,11 +140,12 @@
       "address": "Gateway Arch National Park, St. Louis, MO 63102",
       "locality": "Gateway Arch grounds",
       "country": "United States",
-      "latitude": 38.62461,
-      "longitude": -90.18497,
+      "latitude": 38.624708,
+      "longitude": -90.185301,
       "wantToGo": true,
       "notes": "Ride a five-seat tram car up inside the 630-foot Arch for roughly eight minutes at the top. Buy timed tickets ahead at gatewayarch.com, since busy days sell out, and arrive early for the security check. The last tram goes up an hour before closing.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID907BB80A6283775"
     },
     {
       "id": "guide:gateway-arch/museum-at-the-gateway-arch",
