@@ -621,8 +621,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.11059,
-          36.25242
+          -117.0761,
+          36.2468
         ]
       },
       "properties": {
@@ -636,7 +636,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple's listing is 3 km from our pin"
+          "query": "Wildrose Charcoal Kilns"
         }
       }
     },
@@ -818,8 +818,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.11059,
-          36.25242
+          -117.0763,
+          36.2466
         ]
       },
       "properties": {
@@ -830,7 +830,7 @@
         "address": "Wildrose Canyon Rd, Death Valley, CA 92328",
         "locality": "Wildrose",
         "match": {
-          "skip": "Summit; Apple's trailhead listing is 3 km from our pin"
+          "query": "Wildrose Peak Trailhead"
         },
         "sources": [
           "nps"

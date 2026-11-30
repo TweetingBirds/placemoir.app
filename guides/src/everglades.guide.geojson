@@ -422,8 +422,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.60961,
-          25.38246
+          -80.5831,
+          25.3953
         ]
       },
       "properties": {
@@ -431,13 +431,13 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "Four miles past the main entrance, the start of the Anhinga and Gumbo Limbo trails. Rangers lead walks here, including night hikes on the Anhinga Trail. Programs change by season, so check the park calendar or call 305-242-7700.",
-        "address": "State Road 9336, Homestead, FL 33034",
+        "address": "40001 State Road 9336, Homestead, FL 33034",
         "locality": "Royal Palm",
         "sources": [
           "nps"
         ],
         "match": {
-          "skip": "Apple's listing is 3 km from our pin"
+          "query": "Royal Palm Visitor Center"
         }
       }
     },
