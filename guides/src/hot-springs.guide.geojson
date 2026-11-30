@@ -135,8 +135,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.05385,
-          34.51485
+          -93.054,
+          34.5146
         ]
       },
       "properties": {
@@ -147,7 +147,7 @@
         "address": "340 Central Ave, Hot Springs, AR 71901",
         "locality": "Hot Springs",
         "match": {
-          "query": "The Waters Hotel Hot Springs"
+          "query": "The Waters Hot Springs, Tapestry Collection by Hilton"
         },
         "sources": [
           "fodors",
@@ -163,8 +163,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.036,
-          34.5244
+          -93.0363,
+          34.5238
         ]
       },
       "properties": {
@@ -172,7 +172,7 @@
         "category": "campground",
         "section": "stay",
         "notes": "The park's only campground: 40 sites by Gulpha Creek, all with full RV hookups. Every site must be booked ahead on Recreation.gov, up to six months out. A burn ban is in effect, so cook on a gas or charcoal grill.",
-        "address": "305 Gorge Rd, Hot Springs, AR 71901",
+        "address": "305 Gulpha Gorge Road, Hot Springs, AR 71901",
         "locality": "Gulpha Gorge",
         "ids": {
           "wikidata": "Q63609014"
@@ -292,8 +292,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.0543,
-          34.50871
+          -93.0542,
+          34.5083
         ]
       },
       "properties": {
@@ -301,7 +301,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "New York-style pizza from a brick oven, with hand-made dough, a short walk south of Bathhouse Row on Central Avenue. Good for an easy dinner after a day in the park.",
-        "address": "831 Central Ave, Hot Springs, AR 71901",
+        "address": "833 Central Ave, Hot Springs, AR 71901",
         "locality": "Hot Springs",
         "sources": [
           "timeout",
@@ -549,7 +549,7 @@
         "address": "Gulpha Gorge Campground, Hot Springs, AR 71901",
         "locality": "Gulpha Gorge",
         "match": {
-          "query": "Sunset Trail Hot Springs"
+          "skip": "Long trail; Apple pins it 2 km from the Gulpha Gorge trailhead"
         },
         "sources": [
           "nps"

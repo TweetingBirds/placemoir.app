@@ -284,8 +284,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.24615,
-          30.20687
+          -103.2459,
+          30.2068
         ]
       },
       "properties": {
@@ -293,7 +293,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The Gage Hotel's dining room, cooking West Texas game, beef and seafood with herbs from the hotel garden on a menu that changes with the seasons. Dinner only, nightly from 6 to 9; book ahead, since it is the main dinner spot in town.",
-        "address": "102 NW 1st St, Marathon, TX 79842",
+        "address": "102 US-90, Marathon, TX 79842",
         "locality": "Marathon",
         "sources": [
           "fodors",
@@ -461,7 +461,10 @@
         "locality": "West Side",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Overlook; Apple lists only Mule Ears Rd"
+        }
       }
     },
     {
@@ -483,7 +486,10 @@
         "locality": "Castolon",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing for Castolon"
+        }
       }
     },
     {
@@ -551,7 +557,7 @@
         "address": "Chisos Basin Rd, mile 5.1, Big Bend National Park, TX 79834",
         "locality": "Chisos Basin",
         "match": {
-          "query": "Lost Mine Trailhead"
+          "query": "Lost Mine Trail Trailhead"
         },
         "sources": [
           "nps"
@@ -576,7 +582,7 @@
         "address": "Chisos Basin Trailhead, Big Bend National Park, TX 79834",
         "locality": "Chisos Basin",
         "match": {
-          "query": "Chisos Basin Trailhead"
+          "skip": "Starts at the Chisos Basin trailhead; no Apple listing for the trail"
         },
         "sources": [
           "nps"
@@ -601,7 +607,7 @@
         "address": "Chisos Basin Trailhead, Big Bend National Park, TX 79834",
         "locality": "Chisos Basin",
         "match": {
-          "query": "Chisos Basin Trailhead"
+          "skip": "Summit; the hike starts at the Chisos Basin trailhead"
         },
         "sources": [
           "nps"
@@ -651,7 +657,7 @@
         "address": "Boquillas Canyon Rd, Big Bend National Park, TX 79834",
         "locality": "Rio Grande Village",
         "match": {
-          "query": "Boquillas Canyon Trailhead"
+          "query": "Boquillas Canyon Trail Trailhead"
         },
         "sources": [
           "nps"
@@ -676,7 +682,7 @@
         "address": "Hot Springs Rd, Big Bend National Park, TX 79834",
         "locality": "Hot Springs",
         "match": {
-          "query": "Hot Springs Trailhead"
+          "query": "Hot Springs Historic Trailhead"
         },
         "sources": [
           "nps"
@@ -701,7 +707,7 @@
         "address": "Burro Mesa Spur Rd, Big Bend National Park, TX 79834",
         "locality": "West Side",
         "match": {
-          "query": "Burro Mesa Pouroff Trailhead"
+          "query": "Lower Burro Mesa Pouroff Trail Trailhead"
         },
         "sources": [
           "nps"
@@ -726,7 +732,7 @@
         "address": "Grapevine Hills Rd, Big Bend National Park, TX 79834",
         "locality": "Grapevine Hills",
         "match": {
-          "query": "Grapevine Hills Trailhead"
+          "query": "Grapevine Hills Trail Trailhead"
         },
         "sources": [
           "nps"

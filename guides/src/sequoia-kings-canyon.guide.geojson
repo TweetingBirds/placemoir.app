@@ -146,8 +146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.96261,
-          36.73995
+          -118.9608,
+          36.7405
         ]
       },
       "properties": {
@@ -155,7 +155,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "Cabins in Grant Grove Village, from tent cabins with no heat or power to cabins with a private bath. The simpler ones share a bathhouse and open only from spring to fall; ask which type you're booking if heat matters.",
-        "address": "86728 Highway 180, Kings Canyon National Park, CA 93633",
+        "address": "86728 CA-180, Miramonte, CA 93633",
         "locality": "Grant Grove",
         "sources": [
           "concessioner",
@@ -620,7 +620,10 @@
         "locality": "Grant Grove",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Overlook; Apple lists only the mountain and the grove"
+        }
       }
     },
     {
@@ -738,7 +741,7 @@
         "address": "Crescent Meadow Rd, Sequoia National Park, CA 93262",
         "locality": "Giant Forest",
         "match": {
-          "query": "Crescent Meadow Trailhead"
+          "query": "Crescent Meadow Picnic Area and Trailhead"
         },
         "sources": [
           "nps"

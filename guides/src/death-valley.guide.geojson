@@ -125,8 +125,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.14665,
-          36.60627
+          -117.1466,
+          36.6062
         ]
       },
       "properties": {
@@ -134,7 +134,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "The park's concession lodging: a rustic motel with renovated rooms, an RV park with full hookups, a pool, a store and 24-hour fuel. The Mesquite Flat dunes and Mosaic Canyon are minutes away. Non-guests can buy pool and shower passes.",
-        "address": "51880 Highway 190, Death Valley, CA 92328",
+        "address": "51880 CA-190, Death Valley, CA 92328",
         "locality": "Stovepipe Wells",
         "sources": [
           "concessioner",
@@ -266,8 +266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.14665,
-          36.60627
+          -117.1461,
+          36.606
         ]
       },
       "properties": {
@@ -275,7 +275,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The sit-down restaurant at Stovepipe Wells, serving American breakfast and a long lunch-and-dinner service with vegetarian and vegan choices. A good refuel after a morning on the dunes; the general store next door sells grab-and-go food for the trail.",
-        "address": "51880 Highway 190, Death Valley, CA 92328",
+        "address": "51880 Hwy 190, Death Valley, CA 92328",
         "locality": "Stovepipe Wells",
         "sources": [
           "concessioner",
@@ -315,8 +315,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.46859,
-          36.33969
+          -117.4687,
+          36.3396
         ]
       },
       "properties": {
@@ -324,13 +324,16 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "Burgers, steaks, ribs and fish and chips, with American craft beers, eaten on the porch looking across Panamint Valley. Open all day from October through May; in summer there's no breakfast and lunch and dinner hours are shorter.",
-        "address": "Highway 190, Panamint Springs, CA",
+        "address": "40440 CA-190, Inyokern, CA 93545",
         "locality": "Panamint Springs",
         "sources": [
           "official",
           "frommers",
           "fodors"
-        ]
+        ],
+        "match": {
+          "query": "Panamint Springs Restaurant"
+        }
       }
     },
     {
@@ -374,7 +377,10 @@
         "locality": "Badwater Road",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Natural feature; Apple lists only the salt flat's center, 2 km away"
+        }
       }
     },
     {
@@ -396,7 +402,10 @@
         "locality": "Badwater Road",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Natural feature; Apple lists it 5 km from the parking area"
+        }
       }
     },
     {
@@ -625,7 +634,10 @@
         "locality": "Wildrose",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is 3 km from our pin"
+        }
       }
     },
     {
@@ -818,7 +830,7 @@
         "address": "Wildrose Canyon Rd, Death Valley, CA 92328",
         "locality": "Wildrose",
         "match": {
-          "query": "Wildrose Peak Trailhead"
+          "skip": "Summit; Apple's trailhead listing is 3 km from our pin"
         },
         "sources": [
           "nps"

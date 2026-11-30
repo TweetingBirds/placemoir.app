@@ -77,7 +77,7 @@
         "type": "Point",
         "coordinates": [
           -86.1012,
-          37.18597
+          37.186
         ]
       },
       "properties": {
@@ -85,7 +85,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "The park's only lodging, across a footbridge from the visitor center: modern hotel rooms and historic cottages, all within walking distance of cave tours and trails. The cottages have air-conditioning but no TV or Wi-Fi. The Green River Grill is inside; book rooms ahead.",
-        "address": "2811 Entrance Rd, Mammoth Cave, KY 42259",
+        "address": "171 Hotel Road, Mammoth Cave, KY 42259",
         "locality": "Mammoth Cave",
         "ids": {
           "wikidata": "Q66536291"
@@ -263,7 +263,7 @@
         "address": "1 Mammoth Cave Pkwy, Mammoth Cave, KY 42259",
         "locality": "Mammoth Cave",
         "match": {
-          "query": "Mammoth Cave Railroad Engine No. 4"
+          "skip": "Apple has no listing for the train exhibit"
         },
         "sources": [
           "nps"
@@ -276,8 +276,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.09292,
-          37.16366
+          -86.093,
+          37.1636
         ]
       },
       "properties": {
@@ -292,7 +292,10 @@
         },
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Doyle Valley Overlook Parking"
+        }
       }
     },
     {
@@ -316,7 +319,7 @@
           "wikidata": "Q5582963"
         },
         "match": {
-          "query": "Good Spring Church"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"
@@ -394,7 +397,7 @@
         "address": "Green River Ferry Rd, Mammoth Cave, KY 42259",
         "locality": "Mammoth Cave",
         "match": {
-          "query": "Echo River Springs Trailhead"
+          "query": "Echo River Spring Trail Trailhead"
         },
         "sources": [
           "nps"

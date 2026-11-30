@@ -321,7 +321,10 @@
           "washingtonian",
           "nova-mag",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's search returns a different inn 53 km away"
+        }
       }
     },
     {
@@ -433,8 +436,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.2205,
-          38.653
+          -78.2132,
+          38.6522
         ]
       },
       "properties": {
@@ -442,7 +445,7 @@
         "category": "brewery",
         "section": "eat",
         "notes": "A farm brewery near the Route 522 and 231 junction making wild-fermented, barrel-aged beer, natural cider and wine, with mountain views and food from the Sumac wood-fired kitchen. Hours change with the seasons, so check before you drive.",
-        "address": "278 Red Banks Ln, Sperryville, VA 22740",
+        "address": "3863 Sperryville Pike, Sperryville, VA 22740",
         "locality": "Sperryville",
         "sources": [
           "washingtonian",
@@ -631,7 +634,10 @@
         },
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple lists only Rapidan Rd"
+        }
       }
     },
     {
@@ -730,7 +736,7 @@
         "address": "Old Rag Parking Area, Nethers Rd, Etlan, VA 22719",
         "locality": "Old Rag",
         "match": {
-          "query": "Old Rag Trailhead"
+          "skip": "Summit; Apple's trailhead listing is 8 km away"
         },
         "sources": [
           "nps"
@@ -780,7 +786,7 @@
         "address": "Skyline Dr, Milepost 46.5, Luray, VA 22835",
         "locality": "Central District",
         "match": {
-          "query": "Upper Hawksbill Trailhead"
+          "skip": "Summit; Apple lists only the Upper Hawksbill parking"
         },
         "sources": [
           "nps"
@@ -830,7 +836,7 @@
         "address": "Skyline Dr, Milepost 42.6, Luray, VA 22835",
         "locality": "Central District",
         "match": {
-          "query": "Whiteoak Canyon Trailhead"
+          "skip": "Apple's White Oak Canyon listing is the lower trailhead, 6 km away"
         },
         "sources": [
           "nps"
@@ -855,7 +861,7 @@
         "address": "Skyline Dr, Milepost 43, Luray, VA 22835",
         "locality": "Central District",
         "match": {
-          "query": "Limberlost Trailhead"
+          "query": "Limberlost Trail Trailhead"
         },
         "sources": [
           "nps"
@@ -880,7 +886,7 @@
         "address": "Skyline Dr, Milepost 56.4, Elkton, VA 22827",
         "locality": "Central District",
         "match": {
-          "query": "Bearfence Mountain Trailhead"
+          "query": "Bearfence Loop Trail Trailhead"
         },
         "sources": [
           "nps"
@@ -905,7 +911,7 @@
         "address": "Skyline Dr, Milepost 31.5, Luray, VA 22835",
         "locality": "Central District",
         "match": {
-          "query": "Marys Rock Trailhead"
+          "query": "Marys Rock Summit Trailhead"
         },
         "sources": [
           "nps"

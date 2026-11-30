@@ -93,8 +93,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.54965,
-          37.69153
+          -105.5436,
+          37.6922
         ]
       },
       "properties": {
@@ -102,7 +102,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "The closest motel rooms to the dunes, on the hill just south of the park entrance, most with patios facing the dunefield, and microwaves and fridges inside. Open mid-March through October. Wi-Fi is spotty, and only some rooms take dogs, so ask when you book.",
-        "address": "7900 State Highway 150, Mosca, CO 81146",
+        "address": "7900 SH-150, Mosca, CO 81146",
         "locality": "Mosca",
         "sources": [
           "frommers",
@@ -375,7 +375,7 @@
           "wikidata": "Q49926972"
         },
         "match": {
-          "query": "Dunes Parking Area"
+          "skip": "Natural feature, not in Apple Maps"
         },
         "sources": [
           "nps"
@@ -413,8 +413,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.43158,
-          37.4241
+          -105.4317,
+          37.424
         ]
       },
       "properties": {
@@ -422,7 +422,7 @@
         "category": "museum",
         "section": "see",
         "notes": "Five adobe buildings survive from this 1858-1883 Army post, now set up as period quarters and exhibits on the valley's history. Run by History Colorado; open daily (10 to 4 in winter) except Thanksgiving and Christmas. Leashed dogs are welcome. About 30 miles southeast of the park.",
-        "address": "29477 CO-159, Fort Garland, CO 81133",
+        "address": "29477 Highway 159, Fort Garland, CO 81133",
         "locality": "Fort Garland",
         "ids": {
           "wikidata": "Q117817397"
@@ -551,7 +551,7 @@
         "address": "Montville Trailhead, Great Sand Dunes National Park, Mosca, CO 81146",
         "locality": "Dunes Area",
         "match": {
-          "query": "Montville Nature Trail"
+          "query": "Montville Nature Loop Trail"
         },
         "sources": [
           "nps"

@@ -208,8 +208,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.3886,
-          25.85753
+          -81.3873,
+          25.8583
         ]
       },
       "properties": {
@@ -217,7 +217,7 @@
         "category": "inn",
         "section": "stay",
         "notes": "A historic lodge on the Barron River with simple rooms and a restaurant whose screened porch sits over the water. Its website was down when we checked, so call ahead to book a room or a table, and bring cash for dinner.",
-        "address": "200 Riverside Dr, Everglades City, FL 34139",
+        "address": "200 W Broadway, Everglades City, FL 34139",
         "locality": "Everglades City",
         "sources": [
           "frommers",
@@ -377,8 +377,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.38552,
-          25.86571
+          -81.3858,
+          25.8662
         ]
       },
       "properties": {
@@ -386,7 +386,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A rustic waterfront seafood grill in Everglades City, open each year from October through May, with stone crab in season and salads from its own garden. Come on a weekend for live music.",
-        "address": "208 Camellia St W, Everglades City, FL 34139",
+        "address": "202 Camellia St W, Everglades City, FL 34139",
         "locality": "Everglades City",
         "sources": [
           "frommers",
@@ -435,7 +435,10 @@
         "locality": "Royal Palm",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is 3 km from our pin"
+        }
       }
     },
     {
@@ -466,8 +469,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.68444,
-          25.37361
+          -80.6846,
+          25.3696
         ]
       },
       "properties": {
@@ -475,10 +478,10 @@
         "category": "historic-site",
         "section": "see",
         "notes": "A Cold War missile base built after the Cuban Missile Crisis, with missile barns, a dog kennel and a real missile. Most days from early December to late March it's open 10 am to 2 pm; the rest of the year, go with the Everglades Institute.",
-        "address": "State Road 9336, Homestead, FL 33034",
+        "address": "40001 State Road 9336, Homestead, FL 33034",
         "locality": "Pine Island",
         "match": {
-          "query": "Nike Missile Site HM-69"
+          "query": "HM69 Nike Missile Base"
         },
         "sources": [
           "nps"
@@ -513,7 +516,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.7663,
+          -80.7665,
           25.6561
         ]
       },
@@ -526,7 +529,10 @@
         "locality": "Shark Valley",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Shark Valley Lookout Tower"
+        }
       }
     },
     {
@@ -688,7 +694,7 @@
         "address": "State Road 9336, Homestead, FL 33034",
         "locality": "Flamingo",
         "match": {
-          "query": "West Lake Trail"
+          "query": "West Lake Boardwalk"
         },
         "sources": [
           "nps"
@@ -713,7 +719,7 @@
         "address": "State Road 9336, Homestead, FL 33034",
         "locality": "Flamingo",
         "match": {
-          "query": "Snake Bight Trail"
+          "query": "Snake Bight Tram Trail"
         },
         "sources": [
           "nps"
@@ -726,8 +732,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.766,
-          25.756
+          -80.7664,
+          25.7557
         ]
       },
       "properties": {
@@ -735,7 +741,7 @@
         "category": "trailhead",
         "section": "hike",
         "notes": "A short, wheelchair-accessible boardwalk through sawgrass slough and hardwood forest, just behind the Shark Valley Visitor Center. Otter Cave Hammock, a rough limestone path nearby, can flood in summer; ask at the desk.",
-        "address": "36000 SW 8th St, Miami, FL 33194",
+        "address": "5300 SW Eighth St, Homestead, FL 33030",
         "locality": "Shark Valley",
         "match": {
           "query": "Bobcat Boardwalk Trail"
