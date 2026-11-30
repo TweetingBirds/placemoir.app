@@ -1,0 +1,673 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "canyonlands",
+    "status": "draft",
+    "kind": "park",
+    "name": "Canyonlands from Island in the Sky to the Needles",
+    "description": "Three days in Utah's canyon country: sunrise at Mesa Arch and the overlooks of Island in the Sky, the spires and slickrock trails of the Needles, a long drive out to Horseshoe Canyon's rock art, and dinner back on Main Street in Moab.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Utah",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "arches"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/cany/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "visit-utah",
+        "name": "Visit Utah",
+        "url": "https://www.visitutah.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "island-in-the-sky-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.88813,
+          38.38338
+        ]
+      },
+      "properties": {
+        "name": "Island in the Sky (Willow Flat) Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Twelve first-come, first-served sites on the mesa, open all year and a short drive from Green River Overlook. There is no water at the campground, and sites fill most days from spring through fall, so arrive early.",
+        "address": "Willow Flat Rd, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "match": {
+          "query": "Willow Flat Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "needles-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.80122,
+          38.1466
+        ]
+      },
+      "properties": {
+        "name": "The Needles Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Twenty-six sites at the end of UT 211, with the Big Spring and Elephant Canyon loop starting from the campground. Loop B can be booked on Recreation.gov for mid-March to mid-November; Loop A is first-come, first-served and stays open in winter.",
+        "address": "Needles Campground Rd, Monticello, UT 84535",
+        "locality": "The Needles",
+        "match": {
+          "query": "Needles Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-stone-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55045,
+          38.56641
+        ]
+      },
+      "properties": {
+        "name": "Red Stone Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A low-priced, lodge-style motel on Moab's Main Street, an easy walk from restaurants. Rooms have kitchenettes and you can keep your bike inside; there's a hot tub. Island in the Sky is about 40 minutes away.",
+        "address": "535 S Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moab-diner",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55072,
+          38.57143
+        ]
+      },
+      "properties": {
+        "name": "Moab Diner & Ice Cream Shoppe",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A retro Main Street diner with its own ice cream counter. Eat well and pack a lunch here before you drive out, because there is no food for sale in the park beyond a few snacks at the visitor centers.",
+        "address": "189 S Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "match": {
+          "query": "Moab Diner"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "visit-utah"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sabaku-sushi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.54902,
+          38.57322
+        ]
+      },
+      "properties": {
+        "name": "Sabaku Sushi",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A sushi bar on Center Street, a block east of Main, and a change from burgers after a day on the trails. Dinner only, Tuesday to Saturday; book a table on its website for busy spring and fall weekends.",
+        "address": "90 E Center St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "frommers",
+          "fodors",
+          "visit-utah",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "antica-forma",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55082,
+          38.57773
+        ]
+      },
+      "properties": {
+        "name": "Antica Forma",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Neapolitan-style pizza from a wood-fired oven on the north end of Main Street, with handmade pasta too. Open daily for lunch and dinner, a good stop on the way back from Island in the Sky.",
+        "address": "267 N Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "fodors",
+          "visit-utah",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moab-brewery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55017,
+          38.56504
+        ]
+      },
+      "properties": {
+        "name": "Moab Brewery",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "Brewing in Moab since 1996, with its own beer and spirits and a scratch-cooked menu at the south end of Main Street. The restaurant and package agency both open daily at 11, so you can buy beer to take back to camp.",
+        "address": "686 S Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "frommers",
+          "visit-utah",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "island-in-the-sky-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.82099,
+          38.45991
+        ]
+      },
+      "properties": {
+        "name": "Island in the Sky Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The first stop on the mesa: rangers, maps, backcountry permits and year-round water. Open daily most of the year with shorter winter hours. Use a map to get here, as GPS can send you the wrong way.",
+        "address": "UT-313, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shafer-trail-viewpoint",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.82156,
+          38.44826
+        ]
+      },
+      "properties": {
+        "name": "Shafer Trail Viewpoint",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Just under a mile past the visitor center, look straight down on the Shafer Trail switchbacking 1,500 feet down the cliffs to the canyon floor, an old uranium-truck road now driven in high-clearance 4WD.",
+        "address": "Grand View Point Rd, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "white-rim-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.82156,
+          38.44826
+        ]
+      },
+      "properties": {
+        "name": "White Rim Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A 100-mile 4WD and bike loop on the bench below the mesa, usually two to four days. Every trip, even a day ride, needs a permit, and vehicles must be high-clearance 4WD with low range. In late 2026 NPS advised against the muddy west side; check road status.",
+        "address": "Shafer Trail, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "match": {
+          "skip": "A backcountry road loop, not a single place; pinned at the Shafer Trail Viewpoint"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-river-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.88951,
+          38.37839
+        ]
+      },
+      "properties": {
+        "name": "Green River Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The best mesa-top view of the Green River, 1,300 feet down, with the Maze and the White Rim beyond. Close to the campground and one of the park's best sunset spots.",
+        "address": "Green River Overlook Rd, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-view-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.85662,
+          38.31076
+        ]
+      },
+      "properties": {
+        "name": "Grand View Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The end of the Island in the Sky road, at 6,080 feet, over a maze of canyons toward the Needles and the Maze. A short sidewalk reaches the first view; the rim trail goes a mile further. Remodel work has affected the overlook in late summer and early fall in recent years.",
+        "address": "Grand View Point Rd, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "match": {
+          "query": "Grand View Point Overlook"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "needles-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.75941,
+          38.1681
+        ]
+      },
+      "properties": {
+        "name": "The Needles Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Permits, maps and rangers at the end of the long drive in on UT 211, closest to Monticello. Open daily spring through fall; it closes in winter, from December to mid-February, but restrooms and water stay open and permits are self-registered outside.",
+        "address": "UT-211, Monticello, UT 84535",
+        "locality": "The Needles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wooden-shoe-arch-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.78144,
+          38.15053
+        ]
+      },
+      "properties": {
+        "name": "Wooden Shoe Arch Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A roadside pullout facing an arch that looks just like a Dutch clog. Spring through fall, green cottonwoods in front make it a good photo.",
+        "address": "Needles Park Rd, Monticello, UT 84535",
+        "locality": "The Needles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-spring-canyon-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.81694,
+          38.17822
+        ]
+      },
+      "properties": {
+        "name": "Big Spring Canyon Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The end of the paved Needles road, looking over banded sandstone benches and spires in a bend of the canyon. The Confluence Overlook Trail starts here.",
+        "address": "Needles Park Rd, Monticello, UT 84535",
+        "locality": "The Needles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hans-flat-ranger-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.17837,
+          38.25601
+        ]
+      },
+      "properties": {
+        "name": "Hans Flat Ranger Station",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The gateway to the Maze, 46 dirt-road miles from UT 24, open 8 to 4 daily but closed over the winter holidays. Recent storms rutted the road, so high-clearance 4WD is advised. No gas, food or water beyond here.",
+        "address": "Hans Flat Rd, Hanksville, UT 84734",
+        "locality": "The Maze",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mesa-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.86816,
+          38.38918
+        ]
+      },
+      "properties": {
+        "name": "Mesa Arch",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.6-mile loop to an arch on the cliff edge that frames the La Sal Mountains. It's the classic sunrise spot, so expect company at dawn. Walk clockwise for fewer stairs, and stay off the arch.",
+        "address": "Grand View Point Rd, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "match": {
+          "query": "Mesa Arch Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "upheaval-dome",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.92612,
+          38.42632
+        ]
+      },
+      "properties": {
+        "name": "Upheaval Dome",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, steep climb to a view down into a colorful, crater-like dome, with exhibits on its geology at the end. The second overlook, 1.2 miles round trip, adds views into Upheaval Canyon. The much harder Syncline Loop starts here too.",
+        "address": "Upheaval Dome Rd, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "match": {
+          "query": "Upheaval Dome Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aztec-butte",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.88204,
+          38.3935
+        ]
+      },
+      "properties": {
+        "name": "Aztec Butte",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A sandy 1.4-mile hike that splits to two buttes: one for the view, the other to stone granaries built by Indigenous people centuries ago. Expect slickrock scrambling, and view the structures without touching.",
+        "address": "Upheaval Dome Rd, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "match": {
+          "query": "Aztec Butte Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "white-rim-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.84952,
+          38.32286
+        ]
+      },
+      "properties": {
+        "name": "White Rim Overlook Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.8-mile walk to a point over Monument Basin and the Colorado River, best in late afternoon. A good choice when the Grand View lot is full, but parking is tight too.",
+        "address": "Grand View Point Rd, Moab, UT 84532",
+        "locality": "Island in the Sky",
+        "match": {
+          "query": "White Rim Overlook Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cave-spring",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.75151,
+          38.1572
+        ]
+      },
+      "properties": {
+        "name": "Cave Spring Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.6-mile Needles loop past a historic cowboy camp and ancient rock paintings, with two ladders to climb along the way. Look at the markings without touching them.",
+        "address": "Cave Spring Rd, Monticello, UT 84535",
+        "locality": "The Needles",
+        "match": {
+          "query": "Cave Spring Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pothole-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.80639,
+          38.17039
+        ]
+      },
+      "properties": {
+        "name": "Pothole Point",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.6-mile loop following cairns over slickrock dimpled with potholes, some holding surprising aquatic life, with views of the Needles spires. Bring traction in icy winter weather.",
+        "address": "Needles Park Rd, Monticello, UT 84535",
+        "locality": "The Needles",
+        "match": {
+          "query": "Pothole Point Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "slickrock-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.81459,
+          38.17707
+        ]
+      },
+      "properties": {
+        "name": "Slickrock Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.4-mile walk across bare sandstone to 360-degree views into Big Spring and Little Spring canyons, with the La Sal and Abajo mountains behind. Pick up the geology guide at the visitor center.",
+        "address": "Needles Park Rd, Monticello, UT 84535",
+        "locality": "The Needles",
+        "match": {
+          "query": "Slickrock Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chesler-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.82733,
+          38.14156
+        ]
+      },
+      "properties": {
+        "name": "Chesler Park",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A popular Needles day hike, 5.8 miles round trip to a pass over a grassy park ringed by spires; add the Joint Trail's narrow cracks for a longer loop. If the Elephant Hill road is too muddy, start from Campground Loop A.",
+        "address": "Elephant Hill Rd, Monticello, UT 84535",
+        "locality": "The Needles",
+        "match": {
+          "query": "Elephant Hill Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "horseshoe-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.2004,
+          38.47383
+        ]
+      },
+      "properties": {
+        "name": "Horseshoe Canyon (Great Gallery)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 7-mile round trip down into a separate part of the park to the Great Gallery, life-sized ancient painted figures. The dirt road in is often 2WD when dry, but after the fall 2026 storms NPS advises high-clearance 4WD; check road status. Bring a gallon of water each.",
+        "address": "Horseshoe Canyon Rd, Green River, UT 84525",
+        "locality": "The Maze",
+        "match": {
+          "query": "Horseshoe Canyon Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

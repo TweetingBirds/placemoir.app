@@ -1,0 +1,633 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "arches",
+    "status": "draft",
+    "kind": "park",
+    "name": "Arches from Park Avenue to Devils Garden",
+    "description": "Two or three days among Utah's stone arches: sunrise on the trail to Delicate Arch, a permit day in the Fiery Furnace maze, a walk out to Landscape Arch, and burgers and pizza back in Moab.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Utah",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "canyonlands",
+      "capitol-reef"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/arch/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "michelin",
+        "name": "Michelin Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "visit-utah",
+        "name": "Visit Utah (Utah Office of Tourism)",
+        "url": "https://www.visitutah.com"
+      },
+      {
+        "id": "sltrib",
+        "name": "The Salt Lake Tribune",
+        "url": "https://www.sltrib.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "devils-garden-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.59104,
+          38.7804
+        ]
+      },
+      "properties": {
+        "name": "Devils Garden Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only campground, among sandstone fins at the far end of the scenic drive. Sites are reserved from March through October and are usually all taken; in winter they go first-come, first-served.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Devils Garden",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ulum-moab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.407,
+          38.276
+        ]
+      },
+      "properties": {
+        "name": "ULUM Moab",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Upscale suite tents on open desert south of Moab, steps from Looking Glass Arch, with hot and cool dipping pools. It opens late March to late October only, and Arches is a longer drive from here than from town.",
+        "address": "147 S Looking Glass Rd, La Sal, UT 84532",
+        "locality": "South of Moab",
+        "match": {
+          "query": "ULUM Moab"
+        },
+        "sources": [
+          "michelin",
+          "afar",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desert-bistro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55277,
+          38.5728
+        ]
+      },
+      "properties": {
+        "name": "Desert Bistro",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Moab's special-occasion dinner, a block off Main Street. It serves dinner only, nightly in season, and closes for most of December to February before its season reopens in March, so check its calendar and book a table.",
+        "address": "36 S 100 W, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "fodors",
+          "visit-utah",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "milts-stop-and-eat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.54192,
+          38.56709
+        ]
+      },
+      "properties": {
+        "name": "Milt's Stop & Eat",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Moab's oldest restaurant, serving burgers and malts since 1954 and open daily from 11. You can order ahead online and pick up, handy after a long day in the park.",
+        "address": "356 Mill Creek Dr, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "visit-utah",
+          "sltrib",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jailhouse-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55085,
+          38.5749
+        ]
+      },
+      "properties": {
+        "name": "Jailhouse Cafe",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A long-running breakfast cafe on Main Street in downtown Moab. Eat early here, then make the five-mile drive north to the park before the entrance line builds.",
+        "address": "101 N Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "visit-utah",
+          "sltrib"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moab-diner",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55072,
+          38.57143
+        ]
+      },
+      "properties": {
+        "name": "Moab Diner",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A no-fuss diner in the middle of town on Main Street. A safe pick when everyone in the car wants something different.",
+        "address": "189 S Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "visit-utah",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "antica-forma",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55082,
+          38.57773
+        ]
+      },
+      "properties": {
+        "name": "Antica Forma",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Neapolitan pizza from a wood-fired oven at the north end of Main Street. A good, relaxed dinner after a hot day on the trails.",
+        "address": "267 N Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "visit-utah",
+          "sltrib",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moab-brewery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55017,
+          38.56504
+        ]
+      },
+      "properties": {
+        "name": "Moab Brewery",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "The town's brewpub since 1996, with scratch cooking and its own beer and spirits. It opens daily at 11, and its package agency sells the house beer to take back to camp.",
+        "address": "686 S Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "visit-utah",
+          "sltrib",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunset-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.5545,
+          38.588
+        ]
+      },
+      "properties": {
+        "name": "Sunset Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Steak dinners in the former home of uranium king Charlie Steen, up on the hill above town with a view from every table. Dinner Monday to Saturday; walk-ins are welcome, and it runs a free shuttle from Moab lodgings.",
+        "address": "900 N Main St, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "visit-utah",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arches-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.61985,
+          38.61659
+        ]
+      },
+      "properties": {
+        "name": "Arches Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "At the park entrance: rangers, conditions, water around the clock, and Fiery Furnace permit pickup. The free Moab-Arches Shuttle from town runs in spring and fall only (back March 1, 2027) and needs a park pass.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Park entrance",
+        "match": {
+          "query": "Arches National Park Visitor Center"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-sal-mountains-viewpoint",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.59128,
+          38.62697
+        ]
+      },
+      "properties": {
+        "name": "La Sal Mountains Viewpoint",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A slickrock bench by the road with the La Sal Mountains to the east and Three Gossips, Sheep Rock and The Organ close by. You can see the same view from the paved lot if the rock is icy.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Courthouse Towers",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "balanced-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.56417,
+          38.70056
+        ]
+      },
+      "properties": {
+        "name": "Balanced Rock",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A 128-foot tower with a huge boulder on top, right beside the road. Walk the short loop around its base, then come back after dark: it's one of the park's recommended stargazing spots.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Balanced Rock",
+        "match": {
+          "query": "Balanced Rock"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "garden-of-eden-viewpoint",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.54744,
+          38.69853
+        ]
+      },
+      "properties": {
+        "name": "Garden of Eden Viewpoint",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A pullout on the road into The Windows section, and one of the spots rangers suggest for stargazing. Give your eyes 20 to 30 minutes to adjust, and bring a red light.",
+        "address": "The Windows Rd, Moab, UT 84532",
+        "locality": "The Windows",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "panorama-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.55413,
+          38.71935
+        ]
+      },
+      "properties": {
+        "name": "Panorama Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A roadside picnic area with tables and toilets, and another of the park's suggested stargazing spots. The farther north you drive from Moab's lights, the darker the sky gets.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Salt Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wolfe-ranch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.51972,
+          38.73642
+        ]
+      },
+      "properties": {
+        "name": "Wolfe Ranch",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A homesteader's one-room cabin from the early 1900s at the start of the Delicate Arch trail, with a panel of Ute rock art a short walk on. Worth a stop even if you aren't making the climb.",
+        "address": "Delicate Arch Rd, Moab, UT 84532",
+        "locality": "Delicate Arch",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skyline-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.59012,
+          38.77442
+        ]
+      },
+      "properties": {
+        "name": "Skyline Arch",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A big arch next to the road near the campground. A boulder dropped out of it in 1940 and doubled the opening; a short walk gets you to the rubble at its base.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Devils Garden",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "park-avenue-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.59979,
+          38.62529
+        ]
+      },
+      "properties": {
+        "name": "Park Avenue Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved few steps to a view down a canyon walled like a city street, then a steep drop and a mile on to Courthouse Towers. Walk back the way you came rather than along the road.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Courthouse Towers",
+        "match": {
+          "query": "Park Avenue Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "windows-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.5371,
+          38.68697
+        ]
+      },
+      "properties": {
+        "name": "The Windows",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy loop from the Windows lot to North and South Window and Turret Arch. The first stretch is flat and firm; then come steps and uneven rock. There's no water at the trailhead.",
+        "address": "The Windows Rd, Moab, UT 84532",
+        "locality": "The Windows",
+        "match": {
+          "query": "Windows Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "double-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.54028,
+          38.69139
+        ]
+      },
+      "properties": {
+        "name": "Double Arch",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, hard-packed path to one of the biggest arches in the park, and one of the easiest to reach. The very end gets sloped and sandy.",
+        "address": "The Windows Rd, Moab, UT 84532",
+        "locality": "The Windows",
+        "match": {
+          "query": "Double Arch Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "delicate-arch-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.52048,
+          38.73508
+        ]
+      },
+      "properties": {
+        "name": "Delicate Arch Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Three miles round trip and a steady 480-foot climb to Utah's most famous arch. Go at sunrise rather than sunset to skip the crowds and heat; carry plenty of water. No climb? Try the viewpoints up the road.",
+        "address": "Wolfe Ranch, Delicate Arch Rd, Moab, UT 84532",
+        "locality": "Delicate Arch",
+        "match": {
+          "query": "Delicate Arch Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fiery-furnace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.56466,
+          38.74229
+        ]
+      },
+      "properties": {
+        "name": "Fiery Furnace",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A maze of sandstone fins you can only enter with a ranger-led hike or a self-guided permit, both booked on Recreation.gov. Permits go two to seven days ahead; ranger hikes run spring to fall. Everyone must watch the orientation video at the visitor center.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Fiery Furnace",
+        "match": {
+          "query": "Fiery Furnace Viewpoint"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sand-dune-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.58123,
+          38.76276
+        ]
+      },
+      "properties": {
+        "name": "Sand Dune Arch",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, flat walk through deep sand to an arch tucked between tall sandstone walls. Keep going across the grassland to Broken Arch for a longer loop through the campground.",
+        "address": "Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Devils Garden",
+        "match": {
+          "query": "Sand Dune Arch Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "devils-garden-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.59503,
+          38.78281
+        ]
+      },
+      "properties": {
+        "name": "Devils Garden Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.9 miles round trip to Landscape Arch, the longest in North America. Beyond it the trail scrambles over fins to Double O Arch. The lot at the end of the road fills early; there's seasonal water.",
+        "address": "Devils Garden Trailhead, Arches Scenic Dr, Moab, UT 84532",
+        "locality": "Devils Garden",
+        "match": {
+          "query": "Devils Garden Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
