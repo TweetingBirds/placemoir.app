@@ -291,8 +291,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -90.30777,
-          38.63902
+          -90.3076,
+          38.6384
         ]
       },
       "properties": {
@@ -300,7 +300,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "An Italian dinner spot in the DeMun neighborhood, a 2026 Beard finalist for Outstanding Hospitality. Book on OpenTable or by phone; patio tables and walk-ins are first come. Free parking in the lot just south.",
-        "address": "706 DeMun Ave, Clayton, MO 63105",
+        "address": "706 De Mun Ave, Clayton, MO 63105",
         "locality": "DeMun",
         "sources": [
           "infatuation",
@@ -334,7 +334,10 @@
         "sources": [
           "nps",
           "gateway-arch-park"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's search returns Gateway Helicopter Tours"
+        }
       }
     },
     {
@@ -437,7 +440,10 @@
         "sources": [
           "nps",
           "gateway-arch-park"
-        ]
+        ],
+        "match": {
+          "skip": "Apple returns only the Arch itself, no riverboats listing"
+        }
       }
     },
     {

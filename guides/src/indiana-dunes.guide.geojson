@@ -171,7 +171,10 @@
         "sources": [
           "nps",
           "indiana-dunes-tourism"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -394,7 +397,7 @@
         "address": "1215 IN-49, Porter, IN 46304",
         "locality": "Porter",
         "match": {
-          "query": "Dorothy Buell Memorial Visitor Center"
+          "query": "Indiana Dunes Visitor Center"
         },
         "sources": [
           "nps"
@@ -466,7 +469,7 @@
         "address": "Mineral Springs Rd, Porter, IN 46304",
         "locality": "Porter",
         "match": {
-          "query": "Bailly-Chellberg Trailhead"
+          "query": "Bailly-Chellberg Lot (Main) Trailhead"
         },
         "sources": [
           "nps"
@@ -561,7 +564,7 @@
         "address": "1600 N 25 E, Chesterton, IN 46304",
         "locality": "Indiana Dunes State Park",
         "match": {
-          "query": "3 Dune Challenge"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "in-dnr"
@@ -636,7 +639,7 @@
         "address": "Broadway Ave, Beverly Shores, IN 46301",
         "locality": "Beverly Shores",
         "match": {
-          "query": "Great Marsh Trailhead"
+          "query": "Great Marsh Trail South Trailhead"
         },
         "sources": [
           "nps"

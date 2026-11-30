@@ -247,8 +247,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.16115,
-          48.58471
+          -93.1611,
+          48.5847
         ]
       },
       "properties": {
@@ -256,7 +256,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "The park's only visitor center open in winter, with exhibits, the park film and a boat launch that becomes the start of the ice road. From January to March it rents snowshoes and cross-country skis a few days a week; reserve online.",
-        "address": "1797 Township Rd 342, International Falls, MN 56649",
+        "address": "1797 Town Rd, Kabetogama, MN 56649",
         "locality": "Rainy Lake",
         "sources": [
           "nps"
@@ -519,7 +519,7 @@
         "address": "Mead Wood Rd, Orr, MN 55771",
         "locality": "Ash River",
         "match": {
-          "query": "Kab-Ash Trailhead"
+          "skip": "Apple pins the trail 3 km from the trailhead"
         },
         "sources": [
           "nps"

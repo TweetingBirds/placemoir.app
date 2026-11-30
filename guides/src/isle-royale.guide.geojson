@@ -196,7 +196,7 @@
         "address": "Rock Harbor Lodge, Rock Harbor, Isle Royale National Park, MI",
         "locality": "Rock Harbor",
         "match": {
-          "query": "Lighthouse Restaurant Rock Harbor"
+          "skip": "Apple has no listing on the island"
         },
         "sources": [
           "concessioner",
@@ -344,7 +344,7 @@
         "address": "Rock Harbor Channel, Isle Royale National Park, MI",
         "locality": "Rock Harbor",
         "match": {
-          "query": "Edisen Fishery"
+          "skip": "Apple lists only a trail of that name"
         },
         "sources": [
           "nps",
@@ -421,7 +421,7 @@
         "address": "Rock Harbor Trail, Isle Royale National Park, MI",
         "locality": "Rock Harbor",
         "match": {
-          "query": "Suzy's Cave"
+          "skip": "Natural feature; Apple's listing is 2.5 km off"
         },
         "sources": [
           "nps"

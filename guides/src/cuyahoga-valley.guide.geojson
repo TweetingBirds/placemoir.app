@@ -555,8 +555,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.51027,
-          41.22341
+          -81.5106,
+          41.2237
         ]
       },
       "properties": {
@@ -564,7 +564,7 @@
         "category": "trailhead",
         "section": "hike",
         "notes": "A rocky loop of about two miles under the Ritchie Ledges, mossy cliffs of Sharon Conglomerate, with a sunset overlook. Climbing is banned and Ice Box Cave is closed to protect bats. The area closes at dusk.",
-        "address": "701 Truxell Rd, Peninsula, OH 44264",
+        "address": "900 Truxell Rd, Peninsula, OH 44264",
         "locality": "Virginia Kendall",
         "match": {
           "query": "Ledges Trailhead"
@@ -630,8 +630,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.55719,
-          41.275
+          -81.556,
+          41.2711
         ]
       },
       "properties": {
@@ -639,10 +639,10 @@
         "category": "trailhead",
         "section": "hike",
         "notes": "A hilly 1.5-mile trail past the old Stanford farm to Brandywine Falls, a good way in when the falls lot is full. Start at the end of Stanford Road, or walk from Boston Mill Visitor Center for about 5 miles round trip.",
-        "address": "6166 Stanford Rd, Peninsula, OH 44264",
+        "address": "6093 Stanford Rd, Peninsula, OH 44264",
         "locality": "Boston",
         "match": {
-          "query": "Stanford Trailhead"
+          "query": "Stanford House Trailhead"
         },
         "sources": [
           "nps"

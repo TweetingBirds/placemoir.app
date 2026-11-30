@@ -142,8 +142,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.52446,
-          46.91479
+          -103.5242,
+          46.9149
         ]
       },
       "properties": {
@@ -151,7 +151,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The sit-down restaurant inside the Rough Riders Hotel and Medora's fine-dining room, with steaks, walleye and bison osso bucco. Open all year: breakfast Tuesday to Sunday, dinner Tuesday to Saturday. TR's Tavern in the hotel pours cocktails and local beer.",
-        "address": "301 3rd Ave, Medora, ND 58645",
+        "address": "310 Third St, Medora, ND 58645",
         "locality": "Medora",
         "match": {
           "query": "Theodore's Dining Room"
@@ -193,7 +193,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.52621,
+          -103.5262,
           46.9165
         ]
       },
@@ -202,7 +202,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "Start at the park's main entrance in Medora for rangers, backcountry permits, a museum and the 17-minute park film. Roosevelt's Maltese Cross Cabin stands just outside and is open for self-guided visits all year. Use this street address in phone maps to find it.",
-        "address": "201 East River Road N, Medora, ND 58645",
+        "address": "250 Main St, Medora, ND 58645",
         "locality": "South Unit",
         "sources": [
           "nps"
@@ -365,7 +365,7 @@
         "address": "Forest Hwy 2, Medora, ND 58645",
         "locality": "Elkhorn Ranch Unit",
         "match": {
-          "query": "Elkhorn Ranch"
+          "skip": "Apple has no listing (returns one in Colorado)"
         },
         "sources": [
           "nps"

@@ -108,8 +108,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.3796,
-          43.76406
+          -103.3811,
+          43.7645
         ]
       },
       "properties": {
@@ -117,7 +117,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "A 1920 stone-and-wood lodge in Custer State Park that was Calvin Coolidge's Summer White House in 1927, with historic rooms, newer wings and cabins by Coolidge Creek. Buffalo Safari Jeep tours start here. Dining runs early May to mid-October; Creekside Lodge next door is open all year.",
-        "address": "13389 US Highway 16A, Custer, SD 57730",
+        "address": "13389 US-16A, Custer, SD 57730",
         "locality": "Custer State Park",
         "ids": {
           "wikidata": "Q106714477"
@@ -135,8 +135,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.56648,
-          43.84484
+          -103.5667,
+          43.8449
         ]
       },
       "properties": {
@@ -144,7 +144,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "A 1937 lodge and hillside cabins at about 6,145 feet, at the top of the Needles Highway in the northwest corner of Custer State Park. Lodge, store and dining room are open May through October. It sits on the far side of Custer State Park from Wind Cave, so pair it with a Needles day.",
-        "address": "24572 SD Highway 87, Custer, SD 57730",
+        "address": "24572 US Hwy 87, Custer, SD 57730",
         "locality": "Custer State Park",
         "ids": {
           "wikidata": "Q106714926"
@@ -405,7 +405,7 @@
         "address": "Rankin Ridge Rd, off SD Highway 87, Hot Springs, SD 57747",
         "locality": "Wind Cave",
         "match": {
-          "query": "Rankin Ridge Nature Trail"
+          "query": "Rankin Ridge Trail Trailhead"
         },
         "sources": [
           "nps"
@@ -430,7 +430,7 @@
         "address": "US Highway 385, Hot Springs, SD 57747",
         "locality": "Wind Cave",
         "match": {
-          "query": "Wind Cave Canyon Trailhead"
+          "query": "Wind Cave Canyon Trail Trailhead"
         },
         "sources": [
           "nps"

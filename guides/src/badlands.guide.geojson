@@ -76,8 +76,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.94441,
-          43.74786
+          -101.9452,
+          43.7479
         ]
       },
       "properties": {
@@ -85,7 +85,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "The only lodging inside the park: cabins a short walk from the Ben Reifel Visitor Center, with the park's one restaurant and a store in the main building. It runs mid-April to mid-October and is closed until the 2027 season; book a cabin early for summer.",
-        "address": "20681 SD-240, Interior, SD 57750",
+        "address": "20681 South Dakota Highway 240, Interior, SD 57750",
         "locality": "Cedar Pass",
         "sources": [
           "concessioner",
@@ -158,7 +158,7 @@
         "address": "20681 SD-240, Interior, SD 57750",
         "locality": "Cedar Pass",
         "match": {
-          "query": "Cedar Pass Lodge Restaurant"
+          "skip": "Apple lists only Cedar Pass Lodge, not its restaurant"
         },
         "sources": [
           "concessioner",
@@ -202,8 +202,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -101.94165,
-          43.74907
+          -101.9416,
+          43.7491
         ]
       },
       "properties": {
@@ -211,7 +211,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "The main visitor center, open all year: rangers, exhibits, the park film and drinking water. From about late May into fall you can watch paleontologists prepare fossils in the working lab. Ask here about trails and Sage Creek Rim Road conditions.",
-        "address": "25216 Ben Reifel Rd, Interior, SD 57750",
+        "address": "20695 SD-240, Interior, SD 57750",
         "locality": "Cedar Pass",
         "sources": [
           "nps"
@@ -224,7 +224,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.49655,
+          -102.4965,
           43.5116
         ]
       },
@@ -233,7 +233,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "The South Unit's visitor center on the Pine Ridge Reservation, where rangers talk about the Badlands in Lakota history. Open seasonally, usually late May to late September. The South Unit is Oglala Sioux Tribe land the park manages under a 1976 agreement, and no road crosses it.",
-        "address": "2734 BIA 2, Porcupine, SD 57772",
+        "address": "2734 Indian Route 2, Porcupine, SD 57772",
         "locality": "South Unit",
         "sources": [
           "nps"
@@ -306,7 +306,10 @@
         "locality": "North Unit",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Overlook; Apple's listing is 2 km from the pullout"
+        }
       }
     },
     {
