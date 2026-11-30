@@ -166,7 +166,7 @@
         "address": "WV-25, Thurmond, WV 25936",
         "locality": "Thurmond",
         "match": {
-          "query": "Stone Cliff Campground"
+          "query": "Stone Cliff Beach Campground"
         },
         "sources": [
           "nps"
@@ -218,7 +218,10 @@
           "local-palate",
           "wv-tourism",
           "blue-ridge-outdoors"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -442,7 +445,10 @@
         },
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is 3 km off, on the rail trail"
+        }
       }
     },
     {
@@ -563,7 +569,7 @@
         "address": "Fern Creek Trailhead, Lansing-Edmond Rd, Lansing, WV 25862",
         "locality": "Canyon Rim",
         "match": {
-          "query": "Fern Creek Trailhead"
+          "skip": "Apple has no listing for the trail or the Fern Creek trailhead"
         },
         "sources": [
           "nps"

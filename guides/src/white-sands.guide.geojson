@@ -181,8 +181,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.17239,
-          32.77966
+          -106.1725,
+          32.7797
         ]
       },
       "properties": {
@@ -190,7 +190,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "Start at the historic visitor center, built by WPA crews from 1936 to 1940: rangers, exhibits, a 17-minute film, and a gift shop with packaged snacks, water and sled saucers. Fill your bottles here, as there's no water in the dunefield. The park closes on Thanksgiving and Christmas.",
-        "address": "19955 Highway 70 West, Alamogordo, NM 88310",
+        "address": "19955 US-70 W, Alamogordo, NM 88310",
         "locality": "White Sands",
         "ids": {
           "wikidata": "Q68453237"
@@ -318,7 +318,7 @@
         "address": "Dunes Drive, Alamogordo, NM 88310",
         "locality": "White Sands",
         "match": {
-          "query": "Alkali Flat Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"

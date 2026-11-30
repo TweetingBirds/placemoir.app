@@ -108,8 +108,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.83296,
-          31.99378
+          -104.8329,
+          31.995
         ]
       },
       "properties": {
@@ -117,7 +117,7 @@
         "category": "campground",
         "section": "stay",
         "notes": "A small, quiet campground in a forested canyon on the north side, reached by NM 137, about two hours by road from Pine Springs. Cooler in summer and sheltered from wind. Nine tent and four RV sites, all reservable. Wood and charcoal fires are banned.",
-        "address": "361 Dog Canyon Rd, Salt Flat, TX 79847",
+        "address": "400 Pine Canyon Dr, Salt Flat, TX 79847",
         "locality": "Dog Canyon",
         "ids": {
           "wikidata": "Q63565521"
@@ -294,8 +294,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.80116,
-          31.90779
+          -104.8012,
+          31.9074
         ]
       },
       "properties": {
@@ -303,10 +303,10 @@
         "category": "museum",
         "section": "see",
         "notes": "An old ranch house under big shade trees, a mile and a half from the visitor center, now a small history museum open when staff are on hand. The grounds and picnic tables are always open; come at dawn or dusk with binoculars for birds and deer.",
-        "address": "Frijole Ranch Rd, Salt Flat, TX 79847",
+        "address": "100 Frijole Ranch Rd, Salt Flat, TX 79847",
         "locality": "Frijole Ranch",
         "match": {
-          "query": "Frijole Ranch History Museum"
+          "query": "Frijole Ranch Museum"
         },
         "sources": [
           "nps"
@@ -409,7 +409,7 @@
         "address": "Pine Springs Trailhead, Salt Flat, TX 79847",
         "locality": "Pine Springs",
         "match": {
-          "query": "Pine Springs Trailhead"
+          "skip": "Starts at Pine Springs; Apple's search returns Tennessee"
         },
         "sources": [
           "nps"

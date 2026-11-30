@@ -339,7 +339,7 @@
           "wikidata": "Q105037368"
         },
         "match": {
-          "query": "South Cedar Creek Canoe Launch"
+          "query": "South Cedar Creek Canoe Landing Parking"
         },
         "sources": [
           "nps"
@@ -352,8 +352,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.86023,
-          33.84059
+          -80.8612,
+          33.8405
         ]
       },
       "properties": {
@@ -364,7 +364,7 @@
         "address": "Old Bluff Rd, Hopkins, SC 29061",
         "locality": "Congaree National Park",
         "match": {
-          "query": "Bannister's Bridge Canoe Launch"
+          "query": "Banniser Bridge Canoe Access"
         },
         "sources": [
           "nps"
@@ -417,7 +417,7 @@
         "address": "Boardwalk Loop Trail, Hopkins, SC 29061",
         "locality": "Congaree National Park",
         "match": {
-          "query": "Weston Lake Loop Trail"
+          "skip": "Apple lists only the boardwalk"
         },
         "sources": [
           "nps"

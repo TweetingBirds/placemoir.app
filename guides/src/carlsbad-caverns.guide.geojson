@@ -297,7 +297,10 @@
         },
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Overlook; Apple has no listing"
+        }
       }
     },
     {
@@ -346,7 +349,7 @@
           "wikidata": "Q96102312"
         },
         "match": {
-          "query": "Natural Entrance Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"
@@ -396,7 +399,7 @@
         "address": "Natural Entrance, Carlsbad Caverns Hwy, Carlsbad, NM 88220",
         "locality": "Carlsbad Caverns",
         "match": {
-          "query": "Old Guano Road Trail"
+          "skip": "Apple pins the trail 3 km from the Natural Entrance"
         },
         "sources": [
           "nps"

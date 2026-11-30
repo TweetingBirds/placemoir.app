@@ -320,8 +320,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.75944,
-          24.55611
+          -81.7569,
+          24.5539
         ]
       },
       "properties": {
@@ -329,7 +329,7 @@
         "category": "airport",
         "section": "see",
         "notes": "The only seaplane to the park: 40 minutes each way, with half-day trips (2.5 hours on the island) or full days. Planes carry 10 passengers and no campers. Check in 30 minutes before your flight; the $15 park fee is collected then.",
-        "address": "3471 S Roosevelt Blvd, Key West, FL 33040",
+        "address": "2784 N Roosevelt Blvd, Key West, FL 33040",
         "locality": "Key West",
         "match": {
           "query": "Key West Seaplane Adventures"
@@ -421,8 +421,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.92055,
-          24.63334
+          -82.9206,
+          24.6333
         ]
       },
       "properties": {
@@ -437,7 +437,10 @@
         },
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "query": "Loggerhead Lighthouse"
+        }
       }
     },
     {
