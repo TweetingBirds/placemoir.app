@@ -1,0 +1,800 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "everglades",
+    "status": "draft",
+    "kind": "park",
+    "name": "Everglades from Shark Valley to Flamingo",
+    "description": "Three corners of the River of Grass that don't connect by road: the tram loop at Shark Valley, alligators on the Anhinga Trail and a night on Florida Bay at Flamingo, and stone crab and boat tours in Everglades City.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Florida",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/ever/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      },
+      {
+        "id": "gmcvb",
+        "name": "Greater Miami Convention & Visitors Bureau",
+        "url": "https://www.miamiandbeaches.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "paradise-coast",
+        "name": "Naples, Marco Island, Everglades CVB (Paradise Coast)",
+        "url": "https://www.paradisecoast.com"
+      },
+      {
+        "id": "infatuation",
+        "name": "The Infatuation",
+        "url": "https://www.theinfatuation.com"
+      },
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "flamingo-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.923,
+          25.1415
+        ]
+      },
+      "properties": {
+        "name": "Flamingo Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The only hotel in the park: 24 rooms built from shipping containers at the end of the main road, 38 miles past the Homestead entrance. Every room has a kitchenette and a balcony facing Florida Bay. Winter is the busy season, so book ahead through the park's concessioner.",
+        "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "sources": [
+          "nps",
+          "timeout",
+          "gmcvb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flamingo-eco-tents",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.94182,
+          25.1362
+        ]
+      },
+      "properties": {
+        "name": "Flamingo Eco-Tents",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Twenty safari-style tents at Flamingo, a step up from a campsite. From November 1 to April 30 they come furnished; the summer tents (May to October) are bare, so bring your own bedding and plenty of bug spray.",
+        "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "match": {
+          "query": "Flamingo Adventures"
+        },
+        "sources": [
+          "nps",
+          "gmcvb",
+          "timeout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flamingo-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.94182,
+          25.1362
+        ]
+      },
+      "properties": {
+        "name": "Flamingo Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A big campground on Florida Bay with over 230 drive-up sites, 41 with electric hookups in T Loop, plus walk-in sites by the water when weather allows. Reservations are strongly encouraged in winter; in the quiet summer and fall you can usually just show up.",
+        "address": "Flamingo Campground, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "long-pine-key-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.65464,
+          25.39927
+        ]
+      },
+      "properties": {
+        "name": "Long Pine Key Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "108 drive-up sites for tents and RVs in the pinelands, a few miles past the Homestead entrance. Open November to April only, with some sites bookable and the rest first come, first served. Rangers give evening talks at the amphitheater; check the park calendar.",
+        "address": "Long Pine Key Rd, Homestead, FL 33034",
+        "locality": "Pine Island",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ivey-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.38361,
+          25.86743
+        ]
+      },
+      "properties": {
+        "name": "Ivey House Everglades Adventures Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A small hotel in Everglades City with king and queen rooms set around a screened courtyard and pool. Seasonal kayak tours leave right from the hotel, and the park's Gulf Coast visitor center is a short drive south.",
+        "address": "605 Buckner Ave N, Everglades City, FL 34139",
+        "locality": "Everglades City",
+        "sources": [
+          "fodors",
+          "timeout",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rod-and-gun-club",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3886,
+          25.85753
+        ]
+      },
+      "properties": {
+        "name": "Everglades Rod & Gun Club",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A historic lodge on the Barron River with simple rooms and a restaurant whose screened porch sits over the water. Its website was down when we checked, so call ahead to book a room or a table, and bring cash for dinner.",
+        "address": "200 Riverside Dr, Everglades City, FL 34139",
+        "locality": "Everglades City",
+        "sources": [
+          "frommers",
+          "paradise-coast"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flamingo-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.923,
+          25.1415
+        ]
+      },
+      "properties": {
+        "name": "Flamingo Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The one restaurant inside the park, next to Flamingo Lodge, open daily for breakfast, lunch and dinner, with a full bar and South Florida dishes. It's 38 miles from the entrance, so plan meals around it or pack a cooler.",
+        "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "match": {
+          "query": "Flamingo Restaurant Everglades"
+        },
+        "sources": [
+          "nps",
+          "timeout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "robert-is-here",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.50161,
+          25.44764
+        ]
+      },
+      "properties": {
+        "name": "Robert Is Here",
+        "category": "market",
+        "section": "eat",
+        "notes": "A family farm stand on the road to the main entrance for more than 60 years, selling local fruit, homemade sauces and jams, and thick fruit milkshakes. Stop for a shake on the way back from Royal Palm.",
+        "address": "19200 SW 344th St, Homestead, FL 33034",
+        "locality": "Homestead",
+        "sources": [
+          "infatuation",
+          "fodors",
+          "gmcvb",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shivers-bbq",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.43904,
+          25.50661
+        ]
+      },
+      "properties": {
+        "name": "Shiver's BBQ",
+        "category": "barbecue",
+        "section": "eat",
+        "notes": "A Homestead barbecue joint smoking ribs since 1950, with shared tables and a takeout window. Order baby back ribs to go for a picnic on the way to the park.",
+        "address": "28001 S Dixie Hwy, Homestead, FL 33033",
+        "locality": "Homestead",
+        "sources": [
+          "infatuation",
+          "gmcvb",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chefs-on-the-run",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.47676,
+          25.46989
+        ]
+      },
+      "properties": {
+        "name": "Chefs On The Run",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A small Puerto Rican restaurant in downtown Homestead, known for mofongo with a choice of toppings and a long list of burgers. A filling dinner after a long day out at Flamingo.",
+        "address": "10 E Mowry Dr, Homestead, FL 33030",
+        "locality": "Homestead",
+        "sources": [
+          "infatuation",
+          "gmcvb",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pit-bar-b-q",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.45504,
+          25.76083
+        ]
+      },
+      "properties": {
+        "name": "The Pit Bar-B-Q",
+        "category": "barbecue",
+        "section": "eat",
+        "notes": "An old roadside barbecue stop on the Tamiami Trail, about half an hour east of Shark Valley, serving smoked ribs, barbecued chicken and gator. An easy lunch before or after the tram tour.",
+        "address": "16400 SW 8th St, Miami, FL 33194",
+        "locality": "Tamiami Trail",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "city-seafood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3875,
+          25.86
+        ]
+      },
+      "properties": {
+        "name": "City Seafood",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A seafood market and casual cafe on the Barron River, with picnic tables by the water and stone crab claws from its own boats. Stone crab is in season from mid-October to May; the market sells seafood to take home too.",
+        "address": "702 Begonia St, Everglades City, FL 34139",
+        "locality": "Everglades City",
+        "sources": [
+          "paradise-coast",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "camellia-street-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.38552,
+          25.86571
+        ]
+      },
+      "properties": {
+        "name": "Camellia Street Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A rustic waterfront seafood grill in Everglades City, open each year from October through May, with stone crab in season and salads from its own garden. Come on a weekend for live music.",
+        "address": "208 Camellia St W, Everglades City, FL 34139",
+        "locality": "Everglades City",
+        "sources": [
+          "frommers",
+          "paradise-coast"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ernest-f-coe-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.58311,
+          25.39531
+        ]
+      },
+      "properties": {
+        "name": "Ernest F. Coe Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The main entrance near Homestead, open every day of the year, with exhibits, a film and rangers to help plan the drive to Royal Palm and Flamingo. The park is cashless, so pay the entrance fee by card.",
+        "address": "40001 State Road 9336, Homestead, FL 33034",
+        "locality": "Homestead Entrance",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "royal-palm-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.60961,
+          25.38246
+        ]
+      },
+      "properties": {
+        "name": "Royal Palm Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Four miles past the main entrance, the start of the Anhinga and Gumbo Limbo trails. Rangers lead walks here, including night hikes on the Anhinga Trail. Programs change by season, so check the park calendar or call 305-242-7700.",
+        "address": "State Road 9336, Homestead, FL 33034",
+        "locality": "Royal Palm",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pa-hay-okee-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.78368,
+          25.44125
+        ]
+      },
+      "properties": {
+        "name": "Pa-hay-okee Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A short boardwalk loop to a raised, roofed platform over the open sawgrass, 13 miles from the entrance. It reopened in winter 2026 after a full renovation with a wider boardwalk and better accessible parking.",
+        "address": "State Road 9336, Homestead, FL 33034",
+        "locality": "Pine Island",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nike-missile-site-hm69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.68444,
+          25.37361
+        ]
+      },
+      "properties": {
+        "name": "Nike Missile Site HM-69",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A Cold War missile base built after the Cuban Missile Crisis, with missile barns, a dog kennel and a real missile. Most days from early December to late March it's open 10 am to 2 pm; the rest of the year, go with the Everglades Institute.",
+        "address": "State Road 9336, Homestead, FL 33034",
+        "locality": "Pine Island",
+        "match": {
+          "query": "Nike Missile Site HM-69"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shark-valley-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.76536,
+          25.75696
+        ]
+      },
+      "properties": {
+        "name": "Shark Valley Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "On the Tamiami Trail west of Miami, the start of a 15-mile paved loop into the sawgrass. The gate is open 8:30 am to 6 pm. Book the two-hour tram tour ahead from November to April, when it books up early.",
+        "address": "36000 SW 8th St, Miami, FL 33194",
+        "locality": "Shark Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shark-valley-observation-tower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7663,
+          25.6561
+        ]
+      },
+      "properties": {
+        "name": "Shark Valley Observation Tower",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Halfway around the Shark Valley loop, a ramp climbs to the highest point you can reach on foot in the park, with views for miles over the River of Grass. Get here by tram, by bike or on a long walk.",
+        "address": "Shark Valley Tram Rd, Miami, FL 33194",
+        "locality": "Shark Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "guy-bradley-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9241,
+          25.14088
+        ]
+      },
+      "properties": {
+        "name": "Guy Bradley Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Flamingo's visitor center on Florida Bay, restored in its pink Mission 66 style. Open 8 to 5 daily from mid-November to April; in summer it closes Wednesdays and Thursdays. Rangers here help with wilderness permit reservations.",
+        "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flamingo-boat-tours",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.92426,
+          25.14147
+        ]
+      },
+      "properties": {
+        "name": "Flamingo Boat Tours",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Two 90-minute narrated tours leave the Flamingo marina: one up the Buttonwood Canal to Whitewater Bay all year, the other out on Florida Bay from November 1 to April 30 only. Buy tickets at the marina or online.",
+        "address": "Flamingo Marina, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "match": {
+          "query": "Flamingo Marina"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gulf-coast-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.38594,
+          25.84576
+        ]
+      },
+      "properties": {
+        "name": "Marjory Stoneman Douglas Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The Gulf Coast entrance's new visitor center, opened in 2026 and open daily 9 to 5, with a kayak launch. This side of the park is reached only by water: paddle to Sandfly Island, or book the park-authorized 90-minute Ten Thousand Islands boat tour.",
+        "address": "815 Oyster Bar Ln, Everglades City, FL 34139",
+        "locality": "Gulf Coast",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "museum-of-the-everglades",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.38556,
+          25.85667
+        ]
+      },
+      "properties": {
+        "name": "Museum of the Everglades",
+        "category": "museum",
+        "section": "see",
+        "notes": "Exhibits on 2,000 years of people in the region, in a restored 1927 laundry from the days when Everglades City was the base for building the Tamiami Trail. Open Tuesday to Saturday, 9 to 4.",
+        "address": "105 W Broadway Ave, Everglades City, FL 34139",
+        "locality": "Everglades City",
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anhinga-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.60867,
+          25.38206
+        ]
+      },
+      "properties": {
+        "name": "Anhinga Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.8-mile paved path and boardwalk over a sawgrass marsh, the park's best bet for alligators, turtles and wading birds, especially in winter. The shaded 0.4-mile Gumbo Limbo Trail starts at the same lot. Both are wheelchair accessible.",
+        "address": "Royal Palm Visitor Center, State Road 9336, Homestead, FL 33034",
+        "locality": "Royal Palm",
+        "match": {
+          "query": "Anhinga Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mahogany-hammock-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.83361,
+          25.32194
+        ]
+      },
+      "properties": {
+        "name": "Mahogany Hammock Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A half-mile boardwalk loop through a dense tropical hammock of gumbo-limbos and air plants, past the largest living mahogany tree in the US. It's 20 miles from the entrance, a good stop on the drive to Flamingo.",
+        "address": "State Road 9336, Homestead, FL 33034",
+        "locality": "Pine Island",
+        "match": {
+          "query": "Mahogany Hammock Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.85138,
+          25.2144
+        ]
+      },
+      "properties": {
+        "name": "West Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A half-mile boardwalk through four kinds of mangrove trees to the edge of West Lake, seven miles north of Flamingo on the main road. Wheelchair accessible, with portable toilets at the lot.",
+        "address": "State Road 9336, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "match": {
+          "query": "West Lake Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "snake-bight-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.87423,
+          25.20105
+        ]
+      },
+      "properties": {
+        "name": "Snake Bight Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.6-mile path (one way) through tropical hardwood hammock to a boardwalk on Florida Bay; bikes are allowed except on the boardwalk. Time it for high tide for the birds. The trail is passable but not maintained.",
+        "address": "State Road 9336, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "match": {
+          "query": "Snake Bight Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bobcat-boardwalk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.766,
+          25.756
+        ]
+      },
+      "properties": {
+        "name": "Bobcat Boardwalk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, wheelchair-accessible boardwalk through sawgrass slough and hardwood forest, just behind the Shark Valley Visitor Center. Otter Cave Hammock, a rough limestone path nearby, can flood in summer; ask at the desk.",
+        "address": "36000 SW 8th St, Miami, FL 33194",
+        "locality": "Shark Valley",
+        "match": {
+          "query": "Bobcat Boardwalk Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shark-valley-tram-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.76623,
+          25.75741
+        ]
+      },
+      "properties": {
+        "name": "Shark Valley Tram Road",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat, paved 15-mile loop shared by trams, walkers and bikes, with alligators and wading birds along the way. Bikes rent at the visitor center until 4 pm and must be back by 5; the gate closes to cars at 6.",
+        "address": "36000 SW 8th St, Miami, FL 33194",
+        "locality": "Shark Valley",
+        "match": {
+          "skip": "A loop road, not a single place; pinned at the visitor center"
+        },
+        "sources": [
+          "nps",
+          "concessioner"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hells-bay-canoe-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.82346,
+          25.23295
+        ]
+      },
+      "properties": {
+        "name": "Hells Bay Canoe Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A sheltered paddle through mangrove creeks and ponds to a string of small bays, marked by more than 160 poles. Motors are banned to Lard Can, and any overnight needs a wilderness permit. Rent canoes or kayaks at Flamingo.",
+        "address": "State Road 9336, Homestead, FL 33034",
+        "locality": "Flamingo",
+        "match": {
+          "query": "Hells Bay Canoe Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
