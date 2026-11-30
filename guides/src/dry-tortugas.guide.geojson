@@ -1,0 +1,522 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "dry-tortugas",
+    "status": "draft",
+    "kind": "park",
+    "name": "Dry Tortugas from Key West to Fort Jefferson",
+    "description": "Seventy miles of open water west of Key West: the early ferry or a seaplane out to Fort Jefferson, snorkeling along the moat wall, a night in a tent on Garden Key, and Key West dinners on either side of the trip.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Florida",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "biscayne",
+      "everglades"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/drto/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      },
+      {
+        "id": "michelin",
+        "name": "MICHELIN Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "garden-key-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.87341,
+          24.62701
+        ]
+      },
+      "properties": {
+        "name": "Garden Key Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Eight primitive sites a short walk from the dock, plus a shared overflow area, first come, first served at $15 a night. The ferry takes only 10 campers a day and sells out months ahead. Bring a tent, all water and charcoal; gas canisters can't go on the ferry.",
+        "address": "Garden Key, Dry Tortugas National Park, FL 33040",
+        "locality": "Garden Key",
+        "match": {
+          "query": "Garden Key Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marquesa-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.80142,
+          24.55676
+        ]
+      },
+      "properties": {
+        "name": "The Marquesa Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A cluster of 1880s Conch houses turned hotel in Old Town, set around courtyards and three small pools, close to Duval but well away from its noise. Café Marquesa is downstairs, so dinner is a few steps away after the ferry gets back.",
+        "address": "600 Fleming St, Key West, FL 33040",
+        "locality": "Key West",
+        "sources": [
+          "frommers",
+          "timeout",
+          "michelin",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ocean-key-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.80968,
+          24.56061
+        ]
+      },
+      "properties": {
+        "name": "Ocean Key Resort & Spa",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A waterfront resort at the very end of Duval Street, next to Mallory Square's sunset crowds, where every room has a private balcony. The ferry dock is about a ten-minute walk east along the harbor, handy for the early check-in.",
+        "address": "0 Duval St, Key West, FL 33040",
+        "locality": "Key West",
+        "sources": [
+          "frommers",
+          "timeout",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "casa-marina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.79001,
+          24.54847
+        ]
+      },
+      "properties": {
+        "name": "Casa Marina Key West",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Henry Flagler's grand 1920s resort on the Atlantic side of the island, fully renovated in 2024, with what it bills as the largest private beach in Key West. It's a quick ride, not a walk, to the ferry dock, so plan a taxi for the early check-in.",
+        "address": "1500 Reynolds St, Key West, FL 33040",
+        "locality": "Key West",
+        "sources": [
+          "frommers",
+          "timeout",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blue-heaven",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.80327,
+          24.55221
+        ]
+      },
+      "properties": {
+        "name": "Blue Heaven",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Island cooking served outdoors under the trees, with roosters wandering between the tables, and a MICHELIN Guide listing. Breakfast and lunch are walk-in only and lines can run long; for dinner, phone ahead for one of the few reservations.",
+        "address": "729 Thomas St, Key West, FL 33040",
+        "locality": "Key West",
+        "sources": [
+          "frommers",
+          "timeout",
+          "michelin",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "louies-backyard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.79304,
+          24.54749
+        ]
+      },
+      "properties": {
+        "name": "Louie's Backyard",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Open since 1971, on the island's quiet south shore, with dining terraces stepping down to the Atlantic. Reservations are highly recommended for lunch or dinner; for something easier, take a drink at the Afterdeck Bar on the water.",
+        "address": "700 Waddell Ave, Key West, FL 33040",
+        "locality": "Key West",
+        "sources": [
+          "frommers",
+          "timeout",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cafe-marquesa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.80142,
+          24.55676
+        ]
+      },
+      "properties": {
+        "name": "Café Marquesa",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Marquesa Hotel's fine-dining room, with a coastal menu that changes with the seasons. Dinner is served daily from 5 to 9 pm (it does breakfast too); reserve if you want to mark the end of a day at the fort.",
+        "address": "600 Fleming St, Key West, FL 33040",
+        "locality": "Key West",
+        "match": {
+          "query": "Cafe Marquesa"
+        },
+        "sources": [
+          "frommers",
+          "timeout",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bos-fish-wagon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.80091,
+          24.56037
+        ]
+      },
+      "properties": {
+        "name": "B.O.'s Fish Wagon",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An open-air seafood shack on Caroline Street, built from salvaged fishing gear, a few blocks from the ferry dock. The fish sandwich is the order; check the chalkboard for the day's catch, which sets the price.",
+        "address": "801 Caroline St, Key West, FL 33040",
+        "locality": "Key West",
+        "sources": [
+          "frommers",
+          "timeout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-siboney",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.79308,
+          24.55215
+        ]
+      },
+      "properties": {
+        "name": "El Siboney",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-owned Cuban dining room on a quiet Old Town street, serving generous classic plates since 1984 at fair prices. Want the paella Valenciana? Call at least an hour ahead so it's ready when you sit down.",
+        "address": "900 Catherine St, Key West, FL 33040",
+        "locality": "Key West",
+        "sources": [
+          "frommers",
+          "timeout",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yankee-freedom-ferry",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.8011,
+          24.5625
+        ]
+      },
+      "properties": {
+        "name": "Yankee Freedom Ferry",
+        "category": "station",
+        "section": "see",
+        "notes": "The park's ferry: a fast catamaran that leaves Key West at 8 am and docks at the fort about 10:15, with breakfast, lunch, snorkel gear, a fort tour and the entrance fee in the ticket. Check in by 7 am with photo ID; campers by 6 am.",
+        "address": "100 Grinnell St, Key West, FL 33040",
+        "locality": "Key West",
+        "match": {
+          "query": "Yankee Freedom III"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "key-west-seaplane",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.75944,
+          24.55611
+        ]
+      },
+      "properties": {
+        "name": "Key West Seaplane Adventures",
+        "category": "airport",
+        "section": "see",
+        "notes": "The only seaplane to the park: 40 minutes each way, with half-day trips (2.5 hours on the island) or full days. Planes carry 10 passengers and no campers. Check in 30 minutes before your flight; the $15 park fee is collected then.",
+        "address": "3471 S Roosevelt Blvd, Key West, FL 33040",
+        "locality": "Key West",
+        "match": {
+          "query": "Key West Seaplane Adventures"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fort-jefferson",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.87306,
+          24.62778
+        ]
+      },
+      "properties": {
+        "name": "Fort Jefferson",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A huge, never-finished brick fort built from 1846 to 1875, with some 2,000 arches; Dr. Samuel Mudd was held here. Open sunrise to sunset, with a visitor center and bookstore on Garden Key. Bring all your food and water: the park sells none and has no cell service.",
+        "address": "Garden Key, Dry Tortugas National Park, FL 33040",
+        "locality": "Garden Key",
+        "ids": {
+          "wikidata": "Q88428"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tortugas-harbor-light",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.87226,
+          24.62815
+        ]
+      },
+      "properties": {
+        "name": "Tortugas Harbor Light",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The light tower finished in 1876 on one of the fort's bastions, successor to the 1826 Garden Key light. It is dark for now while under repair, with no date set to relight it, so boaters shouldn't count on it.",
+        "address": "Garden Key, Dry Tortugas National Park, FL 33040",
+        "locality": "Garden Key",
+        "match": {
+          "skip": "Part of Fort Jefferson; Apple Maps has no separate place"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "garden-key-swim-beaches",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.874,
+          24.62589
+        ]
+      },
+      "properties": {
+        "name": "Garden Key Swim Beaches",
+        "category": "beach",
+        "section": "see",
+        "notes": "North, South and East beaches slope gently into the buoyed swim area, an easy place for first-time snorkelers. There are no lifeguards; never swim alone, and don't swim in the moat or stand on coral.",
+        "address": "Garden Key, Dry Tortugas National Park, FL 33040",
+        "locality": "Garden Key",
+        "match": {
+          "skip": "Beaches on a small island; pinned at the south swim area"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "loggerhead-key",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.92055,
+          24.63334
+        ]
+      },
+      "properties": {
+        "name": "Loggerhead Key and Lighthouse",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park's largest island, three miles west of the fort, with an 1858 lighthouse and Little Africa reef off its swim beach. Open sunrise to sunset for day use, with buildings and docks closed. No public transport runs here: come by private boat, or bring a kayak on the ferry (arrange it ahead).",
+        "address": "Loggerhead Key, Dry Tortugas National Park, FL 33040",
+        "locality": "Loggerhead Key",
+        "ids": {
+          "wikidata": "Q3257895"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "windjammer-wreck",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.94246,
+          24.62355
+        ]
+      },
+      "properties": {
+        "name": "Windjammer Wreck (Avanti)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The Avanti, an iron-hulled three-masted ship lost on Loggerhead Reef while carrying lumber, now a shallow wreck snorkelers and divers can share. Private boat or charter only; get the underwater map at the visitor center. The mooring ball is off-station, so call the park on VHF 16 first.",
+        "address": "Loggerhead Reef, Dry Tortugas National Park, FL 33040",
+        "locality": "Loggerhead Key",
+        "match": {
+          "skip": "An underwater wreck; pinned at the NPS wreck point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moat-wall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.8752,
+          24.6278
+        ]
+      },
+      "properties": {
+        "name": "Moat Wall Walk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat walk on top of the seawall that rings the fort, with the moat on one side and open water on the other. Sections damaged by the 2024 hurricanes are closed for repair, so follow the signs. Snorkel along the outside of the wall at night with a strong light.",
+        "address": "Garden Key, Dry Tortugas National Park, FL 33040",
+        "locality": "Garden Key",
+        "match": {
+          "skip": "A seawall walk around the fort, not a single place"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bush-key-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.86717,
+          24.62816
+        ]
+      },
+      "properties": {
+        "name": "Bush Key Shoreline Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile out-and-back along the beach of a wild bird island next to Garden Key, reached by a sandbar when sands allow or by kayak. Most of it is open now; a north section and the plants stay closed for nesting frigatebirds. Wear shoes for the coral rubble.",
+        "address": "Bush Key, Dry Tortugas National Park, FL 33040",
+        "locality": "Bush Key",
+        "ids": {
+          "wikidata": "Q2928705"
+        },
+        "match": {
+          "skip": "A beach walk on an island with no trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
