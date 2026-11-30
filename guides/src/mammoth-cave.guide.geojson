@@ -447,7 +447,7 @@
         "address": "Historic Entrance Trail, Mammoth Cave, KY 42259",
         "locality": "Mammoth Cave",
         "match": {
-          "query": "River Styx Spring Trail"
+          "skip": "Apple's search returns it only on some runs"
         },
         "sources": [
           "nps"
