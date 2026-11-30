@@ -224,11 +224,12 @@
       "address": "40001 State Road 9336, Homestead, FL 33034",
       "locality": "Royal Palm",
       "country": "United States",
-      "latitude": 25.3953,
-      "longitude": -80.5831,
+      "latitude": 25.395316,
+      "longitude": -80.58309,
       "wantToGo": true,
       "notes": "Four miles past the main entrance, the start of the Anhinga and Gumbo Limbo trails. Rangers lead walks here, including night hikes on the Anhinga Trail. Programs change by season, so check the park calendar or call 305-242-7700.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ICBB342CEDEF0AE62"
     },
     {
       "id": "guide:everglades/pa-hay-okee-overlook",

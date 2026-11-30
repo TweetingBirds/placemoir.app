@@ -180,6 +180,20 @@
     "longitude": -117.450747,
     "name": "Ubehebe Craters"
   },
+  "wildrose-charcoal-kilns": {
+    "address": "Wildrose Peak, Death Valley, CA 92328, United States",
+    "appleMapsID": "IB37522B21C4A3081",
+    "latitude": 36.246848,
+    "longitude": -117.076058,
+    "name": "Wildrose Charcoal Kilns"
+  },
+  "wildrose-peak": {
+    "address": "Wildrose Peak Trail, Death Valley, CA 92328, United States",
+    "appleMapsID": "I4DE9FDB2DDC22C4",
+    "latitude": 36.246601,
+    "longitude": -117.076321,
+    "name": "Wildrose Peak Trailhead"
+  },
   "zabriskie-point": {
     "address": "Death Valley, CA, United States",
     "appleMapsID": "IDB4CE4CB3D44708",

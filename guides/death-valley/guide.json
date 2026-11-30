@@ -346,11 +346,12 @@
       "address": "Wildrose Canyon Rd, Death Valley, CA 92328",
       "locality": "Wildrose",
       "country": "United States",
-      "latitude": 36.2468,
-      "longitude": -117.0761,
+      "latitude": 36.246848,
+      "longitude": -117.076058,
       "wantToGo": true,
       "notes": "Ten stone beehive kilns from 1877 lined up in a high canyon, up Emigrant Canyon Road with a gravel finish. Allow at least 1.5 hours for the detour. Crews repair the kilns in spring and fall, so expect fencing. Watch for burros on the road.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB37522B21C4A3081"
     },
     {
       "id": "guide:death-valley/keane-wonder-mine",
@@ -456,11 +457,12 @@
       "address": "Wildrose Canyon Rd, Death Valley, CA 92328",
       "locality": "Wildrose",
       "country": "United States",
-      "latitude": 36.2466,
-      "longitude": -117.0763,
+      "latitude": 36.246601,
+      "longitude": -117.076321,
       "wantToGo": true,
       "notes": "A strenuous climb through pinyon and juniper from the Charcoal Kilns to a summit looking over Death Valley and the Sierra Nevada. It's the park's suggestion when the valley is too hot; in winter, snow can block the road or the trail.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I4DE9FDB2DDC22C4"
     },
     {
       "id": "guide:death-valley/telescope-peak",
