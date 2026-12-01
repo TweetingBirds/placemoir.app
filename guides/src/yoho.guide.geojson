@@ -722,7 +722,7 @@
         "locality": "Lake O'Hara",
         "countryCode": "CA",
         "match": {
-          "query": "Lake Oesa Trail"
+          "skip": "Matched on the first run; on the rerun Apple returned it as \"Oesa Lake Trail\""
         },
         "sources": [
           "parks-canada"

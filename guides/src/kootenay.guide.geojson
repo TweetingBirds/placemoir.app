@@ -407,7 +407,7 @@
         "locality": "Radium Hot Springs",
         "countryCode": "CA",
         "match": {
-          "query": "Radium Hot Springs"
+          "skip": "Apple's search sometimes returns the town instead of the pools"
         },
         "sources": [
           "parks-canada"
