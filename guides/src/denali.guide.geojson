@@ -318,8 +318,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.78723,
-          63.6075
+          -148.8153,
+          63.5662
         ]
       },
       "properties": {
@@ -327,7 +327,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "Breakfast through dinner by Carlo Creek, about 15 minutes south of the park, with Alaska beer and cocktails; cabins on the same property. A handy stop on the way in from Cantwell. Closed in winter; it reopens May 14, 2027.",
-        "address": "Mile 224 Parks Hwy, Cantwell, AK 99729",
+        "address": "224 George Parks Hwy, Healy, AK 99743",
         "locality": "Carlo Creek",
         "sources": [
           "official",
@@ -335,7 +335,7 @@
           "fodors"
         ],
         "match": {
-          "skip": "Apple's listing is 5 km from our pin"
+          "query": "McKinley Creekside Cafe"
         }
       }
     },
