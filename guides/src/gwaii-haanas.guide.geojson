@@ -187,8 +187,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -131.99874,
-          53.24887
+          -131.9735,
+          53.2759
         ]
       },
       "properties": {
@@ -196,7 +196,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "Chef Keenawaii Roberta Olson cooks multi-course Haida meals from island-grown and wild-harvested food in Skidegate, for two to 25 guests a sitting, all year. It runs on advance reservations only, so book before you fly or sail over.",
-        "address": "237 Hwy 16, Skidegate, BC V0T 1S1",
+        "address": "237 Trans Canada Highway 16, Skidegate, BC V0T 1S1",
         "locality": "HlG̱aagilda Skidegate",
         "countryCode": "CA",
         "sources": [
@@ -206,7 +206,7 @@
           "hellobc"
         ],
         "match": {
-          "skip": "Apple's listing is 3.4 km from our pin, in Sandspit"
+          "query": "Keenawaii's Kitchen"
         }
       }
     },

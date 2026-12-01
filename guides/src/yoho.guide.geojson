@@ -307,8 +307,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.5265,
-          51.4045
+          -116.5303,
+          51.3819
         ]
       },
       "properties": {
@@ -320,7 +320,7 @@
         "locality": "Emerald Lake",
         "countryCode": "CA",
         "match": {
-          "skip": "Apple's listing is 2.5 km from our pin"
+          "query": "Natural Bridge"
         },
         "sources": [
           "parks-canada"
