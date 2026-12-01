@@ -196,11 +196,12 @@
       "address": "404 Cameron Falls Dr, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.052,
-      "longitude": -113.9135,
+      "latitude": 49.050491,
+      "longitude": -113.909222,
       "wantToGo": true,
       "notes": "Parks Canada's centre in the village, opened in 2023 to replace the one lost in the 2017 Kenow Wildfire. Get passes, permits and trail reports, and see the exhibits made with Blackfoot nations. Open daily 9 to 4:30 except Christmas.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I98C56B706C0C9357"
     },
     {
       "id": "guide:waterton-lakes/cameron-falls",
@@ -370,8 +371,8 @@
       "address": "Cameron Lake, Akamina Pkwy, Waterton Park, AB T0K 2M0",
       "locality": "Akamina Parkway",
       "country": "Canada",
-      "latitude": 49.019438,
-      "longitude": -114.043633,
+      "latitude": 49.0195,
+      "longitude": -114.044,
       "wantToGo": true,
       "notes": "A one-way traverse of 20.1 km, about 8 hours, from Cameron Lake over the Summit past the Carthew Lakes and down to Cameron Falls in the village. Leave a car in town or arrange a ride to the start, and set off early.",
       "section": "Hike"

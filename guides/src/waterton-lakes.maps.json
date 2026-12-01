@@ -41,12 +41,6 @@
     "longitude": -114.044968,
     "name": "Cameron Lake Day Use Area"
   },
-  "carthew-alderson-trail": {
-    "address": "Improvement District No. 4 Waterton AB, Canada",
-    "latitude": 49.019438,
-    "longitude": -114.043633,
-    "name": "Summit / Carthew-Alderson Trailhead"
-  },
   "crandell-mountain-lodge": {
     "address": "102 Mount View Rd, Waterton Park AB T0K 2M0, Canada",
     "appleMapsID": "I6FD836CFF8ADA3B8",
@@ -109,6 +103,13 @@
     "latitude": 49.052999,
     "longitude": -113.909997,
     "name": "Waterton Glacier Suites"
+  },
+  "waterton-lakes-visitor-centre": {
+    "address": "404 Cameron Falls Drive, Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "I98C56B706C0C9357",
+    "latitude": 49.050491,
+    "longitude": -113.909222,
+    "name": "Waterton Lakes"
   },
   "waterton-shoreline-cruise": {
     "address": "Waterton Park AB T0K 2M0, Canada",
