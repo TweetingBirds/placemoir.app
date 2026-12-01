@@ -89,5 +89,12 @@
     "latitude": 53.964064,
     "longitude": -106.072311,
     "name": "Waskesiu River Trail"
+  },
+  "waskesiu-visitor-centre": {
+    "address": "Highway 264, Waskesiu Lake SK, Canada",
+    "appleMapsID": "I324C3F54FD6BC6B3",
+    "latitude": 53.963461,
+    "longitude": -106.071707,
+    "name": "Prince Albert National Park-Visitor Centre"
   }
 }
