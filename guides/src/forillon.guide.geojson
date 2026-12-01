@@ -184,8 +184,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.22278,
-          48.82944
+          -64.2246,
+          48.8291
         ]
       },
       "properties": {
@@ -193,14 +193,14 @@
         "category": "campground",
         "section": "stay",
         "notes": "A semi-wooded campground near the sea in the North Area, next to the visitor and discovery centre and a playground. About 40 sites have power. If you arrive after hours, look for your name and site number posted at the entrance kiosk, then register by 10:30 the next morning.",
-        "address": "Chemin du Cap-Bon-Ami, Gaspé, QC",
+        "address": "122 Boul de Gaspé, Gaspé, QC G4X 1A9",
         "locality": "North Area",
         "countryCode": "CA",
         "ids": {
           "wikidata": "Q113261257"
         },
         "match": {
-          "query": "Camping Des-Rosiers"
+          "query": "Des-Rosiers Campground"
         },
         "sources": [
           "parks-canada"
@@ -336,7 +336,7 @@
           "wikidata": "Q139862108"
         },
         "match": {
-          "query": "Fort Péninsule"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -378,8 +378,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.21889,
-          48.78667
+          -64.218,
+          48.7869
         ]
       },
       "properties": {
@@ -394,7 +394,7 @@
           "wikidata": "Q112871211"
         },
         "match": {
-          "query": "Maison Blanchette"
+          "query": "Xavier Blanchette House"
         },
         "sources": [
           "parks-canada"
@@ -436,8 +436,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.2215,
-          48.7905
+          -64.2246,
+          48.7921
         ]
       },
       "properties": {
@@ -445,7 +445,7 @@
         "category": "attraction",
         "section": "see",
         "notes": "Croisières Baie de Gaspé runs 2.5-hour trips daily from early June to late October, on a 47-seat boat or two 12-seat Zodiacs, looking for humpback and blue whales and white-sided dolphins. Suits are provided but bring warm layers. Park entry fees apply in season.",
-        "address": "2448A Boulevard de Grande-Grève, Gaspé, QC",
+        "address": "2448 Grande-Greve Blvd, Gaspé, QC G4X 6L7",
         "locality": "South Area",
         "countryCode": "CA",
         "match": {
@@ -475,7 +475,7 @@
         "locality": "North Area",
         "countryCode": "CA",
         "match": {
-          "query": "Croisière Forillon"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -504,7 +504,7 @@
           "wikidata": "Q115064873"
         },
         "match": {
-          "query": "Sentier Les Graves"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -533,7 +533,7 @@
           "wikidata": "Q115064916"
         },
         "match": {
-          "query": "Sentier du Mont-Saint-Alban"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -591,7 +591,7 @@
           "wikidata": "Q139862217"
         },
         "match": {
-          "query": "Sentier Le Castor"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -617,7 +617,7 @@
         "locality": "North Area",
         "countryCode": "CA",
         "match": {
-          "query": "Sentier Du Banc"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -646,7 +646,7 @@
           "wikidata": "Q139862093"
         },
         "match": {
-          "query": "Sentier La Taïga"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -675,7 +675,7 @@
           "wikidata": "Q115064929"
         },
         "match": {
-          "query": "Sentier Prélude-à-Forillon"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

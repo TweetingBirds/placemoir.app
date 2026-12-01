@@ -125,8 +125,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -53.75352,
-          48.63496
+          -53.7536,
+          48.635
         ]
       },
       "properties": {
@@ -134,7 +134,7 @@
         "category": "inn",
         "section": "stay",
         "notes": "Five rooms above Powell's Cove, the harbour of Happy Adventure on the Eastport Peninsula. Every room looks over the water and breakfast is included; Chucky's restaurant is downstairs and the owners run the park's boat tours. Ask for one of the four upstairs rooms, which have balconies.",
-        "address": "8 Harbourview Rd, Happy Adventure, NL A0G 1Z0",
+        "address": "8 Harbour View Rd, Happy Adventure, NL A0G 1Z0",
         "locality": "Happy Adventure",
         "countryCode": "CA",
         "sources": [
@@ -166,7 +166,10 @@
           "frommers",
           "nl-tourism",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -175,8 +178,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -53.75352,
-          48.63496
+          -53.7536,
+          48.635
         ]
       },
       "properties": {
@@ -184,11 +187,11 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The Happy Adventure Inn's dining room, looking over the harbour where much of its seafood comes ashore. Expect cod, snow crab, moose burgers and steaks, and the fish and chips from Chucky's old St. John's shop. Seats are few, so phone ahead to reserve.",
-        "address": "8 Harbourview Rd, Happy Adventure, NL A0G 1Z0",
+        "address": "8 Harbour View Rd, Eastport, NL A0G 1Z0",
         "locality": "Happy Adventure",
         "countryCode": "CA",
         "match": {
-          "query": "Chucky's Seafood & Wild Game Restaurant"
+          "query": "Chucky's Restaurant"
         },
         "sources": [
           "tandl",
@@ -295,7 +298,7 @@
         "locality": "Terra Nova National Park",
         "countryCode": "CA",
         "match": {
-          "query": "Coastal Trail Terra Nova"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -347,7 +350,7 @@
         "locality": "Terra Nova National Park",
         "countryCode": "CA",
         "match": {
-          "query": "Malady Head Trail"
+          "skip": "Apple lists only Malady Head Brook"
         },
         "sources": [
           "parks-canada"
@@ -399,7 +402,7 @@
         "locality": "Terra Nova National Park",
         "countryCode": "CA",
         "match": {
-          "query": "Ochre Hill Trail"
+          "skip": "Apple lists only Ochre Hill Ponds"
         },
         "sources": [
           "parks-canada"

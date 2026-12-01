@@ -85,8 +85,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.95224,
-          45.59545
+          -64.9519,
+          45.5964
         ]
       },
       "properties": {
@@ -94,7 +94,7 @@
         "category": "campground",
         "section": "stay",
         "notes": "The park's year-round campground, on the hill above Alma with views of the bay, and the home of its 5 yurts and 10 oTENTiks. Walk down to the village for dinner. In winter, tent sites are first come, first served, but the heated yurts and oTENTiks can be booked.",
-        "address": "11 Headquarters Campground Rd, Alma, NB E4H 4S7",
+        "address": "8 Route 114, Fundy National Park, NB E4H 4X6",
         "locality": "Headquarters Area",
         "countryCode": "CA",
         "sources": [
@@ -121,7 +121,7 @@
         "locality": "Fundy Highlands",
         "countryCode": "CA",
         "match": {
-          "query": "Chignecto Campground Fundy"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",
@@ -211,8 +211,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.949,
-          45.6035
+          -64.9398,
+          45.6022
         ]
       },
       "properties": {
@@ -220,7 +220,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "Cottages and suites at the edge of Alma, next to the park. Tourism New Brunswick lists it as open all year, which helps if you want a winter visit; it has no website we could find, so call to book and confirm.",
-        "address": "41 Foster Rd, Alma, NB",
+        "address": "4-41 Foster Rd, Alma, NB E4H 1G9",
         "locality": "Alma",
         "countryCode": "CA",
         "sources": [
@@ -320,7 +320,7 @@
         "locality": "Alma",
         "countryCode": "CA",
         "match": {
-          "query": "Tides Restaurant Parkland Village Inn"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "fodors",
@@ -415,8 +415,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.0131,
-          45.5507
+          -65.013,
+          45.5506
         ]
       },
       "properties": {
@@ -431,7 +431,7 @@
           "wikidata": "Q3397087"
         },
         "match": {
-          "query": "Point Wolfe Covered Bridge"
+          "query": "Point Wolfe Bridge"
         },
         "sources": [
           "parks-canada"
@@ -616,7 +616,7 @@
         "locality": "Headquarters Area",
         "countryCode": "CA",
         "match": {
-          "query": "Matthews Head Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

@@ -361,7 +361,7 @@
         "locality": "Norris Point",
         "countryCode": "CA",
         "match": {
-          "query": "The Black Spruce Neddies Harbour Inn"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "fodors",
@@ -439,7 +439,7 @@
         "locality": "Rocky Harbour",
         "countryCode": "CA",
         "match": {
-          "query": "Gros Morne National Park Visitor Centre"
+          "skip": "Apple's visitor centre listing is 3.3 km from our pin"
         },
         "sources": [
           "parks-canada"
@@ -465,7 +465,7 @@
         "locality": "Woody Point",
         "countryCode": "CA",
         "match": {
-          "query": "Discovery Centre Gros Morne"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -566,7 +566,7 @@
         "locality": "Broom Point",
         "countryCode": "CA",
         "match": {
-          "query": "Broom Point"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -645,7 +645,7 @@
         "locality": "Woody Point",
         "countryCode": "CA",
         "match": {
-          "query": "Tablelands Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -697,7 +697,7 @@
         "locality": "Rocky Harbour",
         "countryCode": "CA",
         "match": {
-          "query": "Gros Morne Mountain Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -723,7 +723,7 @@
         "locality": "Trout River",
         "countryCode": "CA",
         "match": {
-          "query": "Green Gardens Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

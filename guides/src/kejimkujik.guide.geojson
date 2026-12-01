@@ -162,8 +162,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.73892,
-          43.96493
+          -64.7358,
+          43.9657
         ]
       },
       "properties": {
@@ -171,7 +171,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A big, busy, year-round resort on its own beach outside Liverpool, with rooms, oceanfront cottages, treehouses and lakeside glomes, pools, a 1929 Donald Ross nine-hole course and live music in the lounge most nights. Kids love the resident bunnies. Weekends usually need a two-night stay.",
-        "address": "75 White Point Beach Resort Rd, White Point, NS B0T 1G0",
+        "address": "2-75 White Point Beach Resort Rd, Hunts Point, NS B0T 1G0",
         "locality": "White Point",
         "countryCode": "CA",
         "sources": [
@@ -200,7 +200,7 @@
         "locality": "Summerville Beach",
         "countryCode": "CA",
         "match": {
-          "query": "Quarterdeck Beachside Villas"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "frommers",
@@ -252,7 +252,7 @@
         "locality": "Liverpool",
         "countryCode": "CA",
         "match": {
-          "query": "Main & Mersey"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "fodors",
@@ -542,7 +542,7 @@
         "locality": "Kejimkujik Seaside",
         "countryCode": "CA",
         "match": {
-          "query": "Harbour Rocks Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",
@@ -569,7 +569,7 @@
         "locality": "Kejimkujik Seaside",
         "countryCode": "CA",
         "match": {
-          "query": "Port Joli Head Trail"
+          "skip": "Apple lists only the village of Port Joli, 3 km away"
         },
         "sources": [
           "parks-canada",
