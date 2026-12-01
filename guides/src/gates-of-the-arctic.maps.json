@@ -1,0 +1,78 @@
+{
+  "anaktuvuk-pass-ranger-station": {
+    "address": "3030 Main St, Barrow, AK 99704, United States",
+    "appleMapsID": "I9645BAA1E93E9E46",
+    "latitude": 68.142206,
+    "longitude": -151.736984,
+    "name": "Anaktuvuk Pass Ranger Station"
+  },
+  "arctic-interagency-visitor-center": {
+    "address": "Dalton Hwy, Coldfoot, AK 99701, United States",
+    "appleMapsID": "I5F084636196A89C1",
+    "latitude": 67.252296,
+    "longitude": -150.187157,
+    "name": "Arctic Interagency Visitor Center"
+  },
+  "bettles-ranger-station": {
+    "address": "Airport Rd, Nenana, AK 99760, United States",
+    "appleMapsID": "I30253633F878A04F",
+    "latitude": 66.918019,
+    "longitude": -151.514103,
+    "name": "Bettles Ranger Station and Visitor Center"
+  },
+  "brooks-range-aviation": {
+    "address": "Airport Rd, Nenana, AK 99760, United States",
+    "appleMapsID": "I6057E626064480F0",
+    "latitude": 66.918459,
+    "longitude": -151.515101,
+    "name": "Brooks Range Aviation"
+  },
+  "coldfoot-camp": {
+    "address": "Mile 175 Dalton Highway, Coldfoot, AK 99704, United States",
+    "appleMapsID": "IDEAFC2498ECBF522",
+    "latitude": 67.251884,
+    "longitude": -150.17749,
+    "name": "Coldfoot Camp"
+  },
+  "coyote-air": {
+    "address": "Coldfoot, AK 99709, United States",
+    "appleMapsID": "IBA7DDE2B9244F9D6",
+    "latitude": 67.255117,
+    "longitude": -150.187098,
+    "name": "Coyote Air Services"
+  },
+  "fairbanks-public-lands-center": {
+    "address": "101 Dunkel St, Fairbanks, AK 99701, United States",
+    "appleMapsID": "ID70A6C96932F1E7B",
+    "latitude": 64.845886,
+    "longitude": -147.712081,
+    "name": "Morris Thompson Cultural And Visitors Center"
+  },
+  "marion-creek-campground": {
+    "address": "Dalton Hwy, Fairbanks, AK 99790, United States",
+    "appleMapsID": "I4ABA352678D87E1D",
+    "latitude": 67.317325,
+    "longitude": -150.162589,
+    "name": "Marion Creek Campground"
+  },
+  "truckers-cafe": {
+    "address": "Mile 175 Dalton Highway, Coldfoot, AK 99704, United States",
+    "appleMapsID": "IDEAFC2498ECBF522",
+    "latitude": 67.251884,
+    "longitude": -150.17749,
+    "name": "Coldfoot Camp"
+  },
+  "wiseman": {
+    "address": "Wiseman, AK, United States",
+    "latitude": 67.40929,
+    "longitude": -150.110406,
+    "name": "Wiseman"
+  },
+  "wright-air-service": {
+    "address": "3842 S University Ave, Fairbanks, AK 99709, United States",
+    "appleMapsID": "I4C778E7264A9A810",
+    "latitude": 64.808747,
+    "longitude": -147.852358,
+    "name": "Wright Air Service"
+  }
+}

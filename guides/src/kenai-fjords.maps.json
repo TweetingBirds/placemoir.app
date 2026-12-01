@@ -1,0 +1,105 @@
+{
+  "alaska-sealife-center": {
+    "address": "301 Railway Ave, Seward, AK 99664, United States",
+    "appleMapsID": "I237659067AA6B2F9",
+    "latitude": 60.100094,
+    "longitude": -149.440752,
+    "name": "Alaska SeaLife Center"
+  },
+  "breeze-inn": {
+    "address": "303 N Harbor Drive, Seward, AK 99664, United States",
+    "appleMapsID": "IE356841E4EB4F596",
+    "latitude": 60.117919,
+    "longitude": -149.440423,
+    "name": "Breeze Inn"
+  },
+  "chinooks": {
+    "address": "1404 Fourth Ave, Seward, AK 99664, United States",
+    "appleMapsID": "I3984B7334F804C62",
+    "latitude": 60.119054,
+    "longitude": -149.439272,
+    "name": "Chinooks"
+  },
+  "exit-glacier-campground": {
+    "address": "Campground Access Trail, Seward, AK 99664, United States",
+    "appleMapsID": "I2829A10465B3B77B",
+    "latitude": 60.190968,
+    "longitude": -149.61812,
+    "name": "Exit Glacier Campground"
+  },
+  "exit-glacier-nature-center": {
+    "address": "Glacier View Loop Trail, Seward, AK 99664, United States",
+    "appleMapsID": "I95C4C1377F8430DF",
+    "latitude": 60.188375,
+    "longitude": -149.63152,
+    "name": "Exit Glacier Nature Center"
+  },
+  "glacier-overlook-trail": {
+    "address": "Glacier Overlook Trail, Seward, AK 99664, United States",
+    "latitude": 60.184528,
+    "longitude": -149.637535,
+    "name": "Glacier Overlook Trail"
+  },
+  "glacier-view-loop": {
+    "address": "Glacier View Loop Trail, Seward, AK 99664, United States",
+    "latitude": 60.184433,
+    "longitude": -149.633029,
+    "name": "Glacier View Loop Trail"
+  },
+  "harding-icefield-trail": {
+    "address": "Kenai Peninsula Borough, AK, United States",
+    "appleMapsID": "I8E466DF12EF44A3B",
+    "latitude": 60.184055,
+    "longitude": -149.638028,
+    "name": "Harding Icefield Trail"
+  },
+  "hotel-seward": {
+    "address": "221 Fifth Ave, Seward, AK 99664, United States",
+    "appleMapsID": "I3614DC68A99FEE11",
+    "latitude": 60.102,
+    "longitude": -149.43927,
+    "name": "Hotel Seward"
+  },
+  "kenai-fjords-tours": {
+    "address": "1304 W. Fourth Ave, Seward, AK 99664, United States",
+    "appleMapsID": "IB7D0533ED684382E",
+    "latitude": 60.117295,
+    "longitude": -149.439259,
+    "name": "Kenai Fjords Tours"
+  },
+  "kenai-fjords-visitor-center": {
+    "address": "1212 4th Ave, Seward, AK 99664, United States",
+    "appleMapsID": "IDC7452DA7F0A272E",
+    "latitude": 60.116275,
+    "longitude": -149.439743,
+    "name": "Kenai Fjords National Park Visitor Center"
+  },
+  "kenai-fjords-wilderness-lodge": {
+    "address": "Fox Island, AK, United States",
+    "appleMapsID": "I68273B4AFE9D1D1",
+    "latitude": 59.928561,
+    "longitude": -149.341381,
+    "name": "Kenai Fjords Wilderness Lodge"
+  },
+  "lone-chicharron": {
+    "address": "215B 4th Ave, Seward, AK 99664, United States",
+    "appleMapsID": "I6D522748F041C346",
+    "latitude": 60.101687,
+    "longitude": -149.440853,
+    "name": "The Lone Chicharrón Taqueria"
+  },
+  "major-marine-tours": {
+    "address": "1412 Fourth Ave, Seward, AK 99664, United States",
+    "appleMapsID": "I5686798B1FD2CAF0",
+    "latitude": 60.119896,
+    "longitude": -149.439391,
+    "name": "Major Marine Tours"
+  },
+  "seward-windsong-lodge": {
+    "address": "31772 Herman Leirer Rd, Seward, AK 99664, United States",
+    "appleMapsID": "I3000E86C878576AA",
+    "latitude": 60.152651,
+    "longitude": -149.433272,
+    "name": "Windsong Lodge"
+  }
+}

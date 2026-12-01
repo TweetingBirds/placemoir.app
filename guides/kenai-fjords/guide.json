@@ -28,11 +28,12 @@
       "address": "Herman Leirer Rd, Seward, AK 99664",
       "locality": "Exit Glacier",
       "country": "United States",
-      "latitude": 60.19097,
+      "latitude": 60.190968,
       "longitude": -149.61812,
       "wantToGo": true,
       "notes": "The park's only campground: 12 walk-in tent sites a short way before the nature center, free and first-come, with a 14-day limit. Cook and store food only in the shared shelter. No RVs or sleeping in cars. In July and August it often fills by early evening.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I2829A10465B3B77B"
     },
     {
       "id": "guide:kenai-fjords/kenai-fjords-glacier-lodge",
@@ -54,11 +55,12 @@
       "address": "Fox Island, Resurrection Bay, Seward, AK 99664",
       "locality": "Resurrection Bay",
       "country": "United States",
-      "latitude": 59.92722,
-      "longitude": -149.32889,
+      "latitude": 59.928561,
+      "longitude": -149.341381,
       "wantToGo": true,
       "notes": "Cabins on Fox Island in Resurrection Bay, just outside the park and 45 minutes by boat from Seward. Every stay includes a guided sea kayak outing, and the trip home is a long cruise into the fjords. Pack light: extra bags can wait at the Seward office.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I68273B4AFE9D1D1"
     },
     {
       "id": "guide:kenai-fjords/seward-windsong-lodge",
@@ -67,11 +69,12 @@
       "address": "31772 Herman Leirer Rd, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.15101,
-      "longitude": -149.43119,
+      "latitude": 60.152651,
+      "longitude": -149.433272,
       "wantToGo": true,
       "notes": "Lodge rooms in the spruce by the Resurrection River, about four miles from downtown on the road to Exit Glacier, with Resurrection Roadhouse on site. Hourly shuttles run to town and the harbor in season. Open May 13 to September 14 in 2027.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3000E86C878576AA"
     },
     {
       "id": "guide:kenai-fjords/hotel-seward",
@@ -80,11 +83,12 @@
       "address": "221 5th Ave, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.1014,
-      "longitude": -149.43891,
+      "latitude": 60.102,
+      "longitude": -149.43927,
       "wantToGo": true,
       "notes": "A downtown hotel, in business since 1905, a short walk from the Alaska SeaLife Center, shops and restaurants. Handy if you are arriving by train or cruise ship and don't want a car.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3614DC68A99FEE11"
     },
     {
       "id": "guide:kenai-fjords/breeze-inn",
@@ -93,11 +97,12 @@
       "address": "303 N Harbor Dr, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.11855,
-      "longitude": -149.44023,
+      "latitude": 60.117919,
+      "longitude": -149.440423,
       "wantToGo": true,
       "notes": "A hotel in the heart of the small boat harbor, close to the tour docks, and one of the few in Seward open all year. Its restaurant and lounge serve breakfast, lunch and dinner daily, so an early boat departure is easy.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE356841E4EB4F596"
     },
     {
       "id": "guide:kenai-fjords/chinooks",
@@ -106,11 +111,12 @@
       "address": "1404 4th Ave, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.11893,
-      "longitude": -149.43996,
+      "latitude": 60.119054,
+      "longitude": -149.439272,
       "wantToGo": true,
       "notes": "A locally owned seafood restaurant in the middle of the harbor, with Alaska beers and cocktails. Dinner only in summer, and it takes reservations just for groups of 10 or more, so go early. It stays open in winter but closes January and February.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I3984B7334F804C62"
     },
     {
       "id": "guide:kenai-fjords/the-cookery",
@@ -132,11 +138,12 @@
       "address": "215 4th Ave, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.1013,
-      "longitude": -149.44063,
+      "latitude": 60.101687,
+      "longitude": -149.440853,
       "wantToGo": true,
       "notes": "Seward's first taqueria, opened in 2019 by the owners of The Cookery across the alley. Street tacos come with cabbage, cilantro and onion and are served family style. Ask for an extra plate if you are sharing; check hours before you go.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I6D522748F041C346"
     },
     {
       "id": "guide:kenai-fjords/kenai-fjords-visitor-center",
@@ -145,11 +152,12 @@
       "address": "1212 4th Ave, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.11627,
-      "longitude": -149.43974,
+      "latitude": 60.116275,
+      "longitude": -149.439743,
       "wantToGo": true,
       "notes": "The park's main visitor center sits outside the park at the Seward small boat harbor: a film, exhibits, a bookstore and rangers. Open daily 9 to 5:30 from Memorial Day weekend to Labor Day. Look up for the traditional Sugpiaq qayaq hanging inside.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IDC7452DA7F0A272E"
     },
     {
       "id": "guide:kenai-fjords/exit-glacier-nature-center",
@@ -158,11 +166,12 @@
       "address": "24620 Herman Leirer Rd, Seward, AK 99664",
       "locality": "Exit Glacier",
       "country": "United States",
-      "latitude": 60.18833,
-      "longitude": -149.63165,
+      "latitude": 60.188375,
+      "longitude": -149.63152,
       "wantToGo": true,
       "notes": "Where every Exit Glacier trail begins: exhibits, a bookstore and rangers to check your hiking plans, open 9:30 to 5 from Memorial Day weekend to Labor Day. There is no cell service, and the lot fills from mid-morning to mid-afternoon in summer.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I95C4C1377F8430DF"
     },
     {
       "id": "guide:kenai-fjords/herman-leirer-road",
@@ -197,11 +206,12 @@
       "address": "301 Railway Ave, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.10004,
-      "longitude": -149.44195,
+      "latitude": 60.100094,
+      "longitude": -149.440752,
       "wantToGo": true,
       "notes": "A public aquarium that is also a marine research and wildlife rescue center, at the downtown end of the waterfront path. Good on a day too rough for boats. Open all year; from fall to spring it keeps shorter hours and closes some weekdays, so check first.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I237659067AA6B2F9"
     },
     {
       "id": "guide:kenai-fjords/major-marine-tours",
@@ -210,11 +220,12 @@
       "address": "1412 4th Ave, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.11942,
-      "longitude": -149.43991,
+      "latitude": 60.119896,
+      "longitude": -149.439391,
       "wantToGo": true,
       "notes": "A family-owned Seward company running glacier and wildlife cruises of four to eight and a half hours, from big catamarans to small boats. The 2027 season runs March 20 to October 10. If you get seasick, pick a shorter trip in Resurrection Bay.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I5686798B1FD2CAF0"
     },
     {
       "id": "guide:kenai-fjords/kenai-fjords-tours",
@@ -223,11 +234,12 @@
       "address": "1304 4th Ave, Seward, AK 99664",
       "locality": "Seward",
       "country": "United States",
-      "latitude": 60.11721,
-      "longitude": -149.43999,
+      "latitude": 60.117295,
+      "longitude": -149.439259,
       "wantToGo": true,
       "notes": "Seward's original glacier and wildlife cruise company, with trips from a three-hour bay run to a full day in Northwestern Fjord. One noon departure is timed to the morning train from Anchorage. Dress for cold wind on deck, even on a sunny day.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB7D0533ED684382E"
     },
     {
       "id": "guide:kenai-fjords/aialik-bay",
@@ -288,11 +300,12 @@
       "address": "Herman Leirer Rd, Seward, AK 99664",
       "locality": "Exit Glacier",
       "country": "United States",
-      "latitude": 60.184,
-      "longitude": -149.63776,
+      "latitude": 60.184055,
+      "longitude": -149.638028,
       "wantToGo": true,
       "notes": "A 7.8-mile round trip from the valley floor to a view over the icefield, gaining about 1,000 feet a mile. Allow 6 to 8 hours. Snow can cover the upper trail into July. Black bears are seen most days; carry bear spray and at least 2 liters of water.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I8E466DF12EF44A3B"
     },
     {
       "id": "guide:kenai-fjords/glacier-view-loop",
@@ -301,8 +314,8 @@
       "address": "Herman Leirer Rd, Seward, AK 99664",
       "locality": "Exit Glacier",
       "country": "United States",
-      "latitude": 60.18829,
-      "longitude": -149.63134,
+      "latitude": 60.184433,
+      "longitude": -149.633029,
       "wantToGo": true,
       "notes": "A one-mile accessible loop from the nature center through cottonwood forest to a wide view of Exit Glacier coming down from the icefield. The easiest way to see the glacier. No pets or bikes on the trails.",
       "section": "Hike"
@@ -314,8 +327,8 @@
       "address": "Herman Leirer Rd, Seward, AK 99664",
       "locality": "Exit Glacier",
       "country": "United States",
-      "latitude": 60.18017,
-      "longitude": -149.64539,
+      "latitude": 60.184528,
+      "longitude": -149.637535,
       "wantToGo": true,
       "notes": "From the kiosk on the Glacier View Loop, a moderately strenuous 0.6 miles more to the Exit Glacier Overlook. The trail stays out of the flood-prone canyon below the ice, so keep to it.",
       "section": "Hike"

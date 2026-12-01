@@ -28,11 +28,12 @@
       "address": "15 Kennicott Millsite, Kennicott, AK 99588",
       "locality": "Kennecott",
       "country": "United States",
-      "latitude": 61.484,
-      "longitude": -142.888,
+      "latitude": 61.481958,
+      "longitude": -142.885619,
       "wantToGo": true,
       "notes": "The only lodge in the Kennecott mill town, with the trails and mill tours starting across the road and the glacier valley below. Lunch in the dining room is open to all; dinner is one set seating, and non-guests must call the day before. The 2027 season runs May 29 to September 6.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IDBADE53BEED44CAC"
     },
     {
       "id": "guide:wrangell-st-elias/ma-johnsons-hotel",
@@ -41,11 +42,12 @@
       "address": "McCarthy, AK 99588",
       "locality": "McCarthy",
       "country": "United States",
-      "latitude": 61.4338,
-      "longitude": -142.922,
+      "latitude": 61.432699,
+      "longitude": -142.923047,
       "wantToGo": true,
       "notes": "A restored boarding house in the middle of McCarthy, furnished with pieces from the town's mining days. Rooms are small, as they were then. A Copper Town Shuttle pass is included, so you can leave the car at the footbridge. Bookings are for May through September.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I246D3C43627A9F74"
     },
     {
       "id": "guide:wrangell-st-elias/copper-river-princess",
@@ -54,11 +56,12 @@
       "address": "1 Brenwick Craig Road, Copper Center, AK 99573",
       "locality": "Copper Center",
       "country": "United States",
-      "latitude": 61.9549,
-      "longitude": -145.3404,
+      "latitude": 61.954854,
+      "longitude": -145.340366,
       "wantToGo": true,
       "notes": "An 85-room lodge near where the Klutina meets the Copper River, about four miles from the park's main visitor center. A two-story wall of windows looks out to Mount Drum, Mount Wrangell and Mount Blackburn. A good first night before the long drive to Chitina and the McCarthy Road.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I10A7F72C7F5AEDB9"
     },
     {
       "id": "guide:wrangell-st-elias/kendesnii-campground",
@@ -80,11 +83,12 @@
       "address": "McCarthy, AK 99588",
       "locality": "McCarthy",
       "country": "United States",
-      "latitude": 61.4336,
-      "longitude": -142.9218,
+      "latitude": 61.432699,
+      "longitude": -142.923047,
       "wantToGo": true,
       "notes": "McCarthy Lodge's dining room, about ten tables, cooking with Copper River red salmon and other local ingredients alongside a long wine list. Breakfast and dinner in summer; it sells out most busy nights, so reserve when you book your room.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I246D3C43627A9F74"
     },
     {
       "id": "guide:wrangell-st-elias/golden-saloon",
@@ -93,11 +97,12 @@
       "address": "McCarthy, AK 99588",
       "locality": "McCarthy",
       "country": "United States",
-      "latitude": 61.43355,
-      "longitude": -142.9217,
+      "latitude": 61.433025,
+      "longitude": -142.923417,
       "wantToGo": true,
       "notes": "McCarthy Lodge's saloon and music venue, with pub food, beer and live music. Thursday is open mic night, the easiest way to meet the people who live out here.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I2803ED1672458544"
     },
     {
       "id": "guide:wrangell-st-elias/the-potato",
@@ -106,11 +111,12 @@
       "address": "McCarthy, AK 99588",
       "locality": "McCarthy",
       "country": "United States",
-      "latitude": 61.4335,
-      "longitude": -142.9225,
+      "latitude": 61.43412,
+      "longitude": -142.920762,
       "wantToGo": true,
       "notes": "A casual, seasonal spot in McCarthy, handy for a quick meal before catching the shuttle up to Kennecott. It has no website, so ask in town for the day's hours.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IB67A4C2E0A732DD3"
     },
     {
       "id": "guide:wrangell-st-elias/wrangell-st-elias-visitor-center",
@@ -119,11 +125,12 @@
       "address": "Mile 106.8 Richardson Hwy, Copper Center, AK 99573",
       "locality": "Copper Center",
       "country": "United States",
-      "latitude": 62.02005,
-      "longitude": -145.36344,
+      "latitude": 62.020046,
+      "longitude": -145.363444,
       "wantToGo": true,
       "notes": "The main visitor center, with the park film, exhibits, rangers and the Ahtna Cultural Center on the same campus. Open daily 9 to 5 in summer; the gate is locked at 5 pm and there is no overnight parking. Chitina, where the McCarthy Road begins, is about 1 hour 15 minutes away.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I968710EE1C503EC9"
     },
     {
       "id": "guide:wrangell-st-elias/chitina-ranger-station",
@@ -132,11 +139,12 @@
       "address": "Mile 33 Edgerton Hwy, Chitina, AK 99566",
       "locality": "Chitina",
       "country": "United States",
-      "latitude": 61.51595,
-      "longitude": -144.43823,
+      "latitude": 61.515949,
+      "longitude": -144.438232,
       "wantToGo": true,
       "notes": "A 1910 log cabin at the start of the McCarthy Road, with history exhibits and current road information. It opens only on some summer Fridays and Saturdays, staffing permitting, so call ahead. There is no gas in Chitina or on the road; fill up in Glennallen, Copper Center or Kenny Lake.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IFFE7C648CAB660F0"
     },
     {
       "id": "guide:wrangell-st-elias/mccarthy-road",
@@ -197,8 +205,8 @@
       "address": "Kennecott Mill Town, McCarthy, AK 99588",
       "locality": "Kennecott",
       "country": "United States",
-      "latitude": 61.4864,
-      "longitude": -142.8864,
+      "latitude": 61.486389,
+      "longitude": -142.886389,
       "wantToGo": true,
       "notes": "A copper company town abandoned in 1938, with many of its red buildings now owned by the NPS and being stabilized. Wander the grounds freely; going inside the 14-story mill takes a guided tour. It's five miles from the end of the road, by shuttle, bike or on foot; no public vehicle access.",
       "section": "See"
@@ -210,11 +218,12 @@
       "address": "Blackburn School, Kennecott Mill Town, McCarthy, AK 99588",
       "locality": "Kennecott",
       "country": "United States",
-      "latitude": 61.48109,
-      "longitude": -142.88513,
+      "latitude": 61.481262,
+      "longitude": -142.885258,
       "wantToGo": true,
       "notes": "In the old Blackburn School, with exhibits, ranger talks, a bookstore and backcountry trip planning. Open daily 9 to 5 from late May to mid-September. Ask here about the current route onto Root Glacier.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID1CF09E55498D6E0"
     },
     {
       "id": "guide:wrangell-st-elias/kennecott-mill-tour",
@@ -223,11 +232,12 @@
       "address": "100 Main St, McCarthy, AK 99588",
       "locality": "McCarthy",
       "country": "United States",
-      "latitude": 61.43307,
-      "longitude": -142.92292,
+      "latitude": 61.431591,
+      "longitude": -142.926829,
       "wantToGo": true,
       "notes": "The park concessioner's two-hour tour is the only way inside the concentration mill, with steep stairs and ladders and views from the top floors. Several starts a day in summer; book ahead. The same outfit runs guided Root Glacier hikes and ice climbing.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I42901F8EDEE34B86"
     },
     {
       "id": "guide:wrangell-st-elias/kennicott-wilderness-guides",
@@ -262,11 +272,12 @@
       "address": "Mile 0.5 Nabesna Rd, Slana, AK 99586",
       "locality": "Nabesna Road",
       "country": "United States",
-      "latitude": 62.70963,
-      "longitude": -143.98186,
+      "latitude": 62.709607,
+      "longitude": -143.981828,
       "wantToGo": true,
       "notes": "The stop for the north side of the park, open daily 9 to 5 from late May to about September 20. Get current Nabesna Road conditions here and the free permit needed for ORVs on the designated trails.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I83D31DD4E06EB221"
     },
     {
       "id": "guide:wrangell-st-elias/nabesna-road",
@@ -288,8 +299,8 @@
       "address": "Kennecott Mill Town, McCarthy, AK 99588",
       "locality": "Kennecott",
       "country": "United States",
-      "latitude": 61.48711,
-      "longitude": -142.89086,
+      "latitude": 61.500978,
+      "longitude": -142.895419,
       "wantToGo": true,
       "notes": "A mostly level walk north from the mill town past the Kennicott Glacier to the Root Glacier. Landslide hazards closed the old glacier access in 2026; the new route turns off just past the Amazon Creek footbridge, about 2.5 miles one way. Put traction on before stepping onto the ice.",
       "section": "Hike"
@@ -340,8 +351,8 @@
       "address": "Mile 106.8 Richardson Hwy, Copper Center, AK 99573",
       "locality": "Copper Center",
       "country": "United States",
-      "latitude": 62.02096,
-      "longitude": -145.36238,
+      "latitude": 62.022026,
+      "longitude": -145.364803,
       "wantToGo": true,
       "notes": "An easy half-mile loop at the main visitor center with views of the Wrangell Mountains. Add the steeper half-mile Copper River Bluff Trail for an overlook of the river.",
       "section": "Hike"
@@ -353,8 +364,8 @@
       "address": "Mile 42 Nabesna Rd, Slana, AK 99586",
       "locality": "Nabesna Road",
       "country": "United States",
-      "latitude": 62.38902,
-      "longitude": -142.99977,
+      "latitude": 62.387196,
+      "longitude": -143.003989,
       "wantToGo": true,
       "notes": "A short, steep climb at the end of the Nabesna Road to a 1940s gold mine and wide views of the Nabesna River. Drive past the private lodge and airstrip to the public gravel lot, and avoid the Nabesna Mine, whose tailings are contaminated.",
       "section": "Hike"

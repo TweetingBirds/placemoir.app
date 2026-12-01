@@ -1,0 +1,76 @@
+{
+  "annie-mae-lodge": {
+    "address": "2 Grandpas Farm Rd, Gustavus, AK 99827, United States",
+    "appleMapsID": "IE928E814271EFB",
+    "latitude": 58.406737,
+    "longitude": -135.762797,
+    "name": "The Annie Mae Lodge"
+  },
+  "bartlett-cove-campground": {
+    "address": "Campground Trail, Gustavus, AK 99827, United States",
+    "appleMapsID": "I8C9475F05F279603",
+    "latitude": 58.450781,
+    "longitude": -135.8944,
+    "name": "Bartlett Cove Campground"
+  },
+  "bartlett-river-trail": {
+    "address": "Bartlett River Trail, Gustavus, AK, United States",
+    "latitude": 58.461763,
+    "longitude": -135.858227,
+    "name": "Bartlett River Trail"
+  },
+  "bear-track-inn": {
+    "address": "5021 Rink Creek Rd, Gustavus, AK 99827, United States",
+    "appleMapsID": "I63444BB0605D654",
+    "latitude": 58.432141,
+    "longitude": -135.641801,
+    "name": "Bear Track Inn"
+  },
+  "fairweather-dining-room": {
+    "address": "179 Bartlett Cove, Gustavus, AK 99826, United States",
+    "appleMapsID": "I13F3691A15F720EC",
+    "latitude": 58.454623,
+    "longitude": -135.882549,
+    "name": "Fairweather Dining Room at Glacier Bay Lodge"
+  },
+  "forest-loop-trail": {
+    "address": "Forest Trail, Gustavus, AK, United States",
+    "latitude": 58.451056,
+    "longitude": -135.886503,
+    "name": "Forest Trail"
+  },
+  "glacier-bay-lodge": {
+    "address": "179 Bartlett Cove, Gustavus, AK 99826, United States",
+    "appleMapsID": "ICC636B7FFE75EE0B",
+    "latitude": 58.454598,
+    "longitude": -135.882541,
+    "name": "Glacier Bay Lodge & Tours"
+  },
+  "glacier-bay-visitor-center": {
+    "address": "Lodge Access Trail, Gustavus, AK, United States",
+    "appleMapsID": "IA483981172702F33",
+    "latitude": 58.4547,
+    "longitude": -135.8827,
+    "name": "Glacier Bay National Park Visitor Center"
+  },
+  "huna-tribal-house": {
+    "address": "Tlingit Trail, Gustavus, AK, United States",
+    "appleMapsID": "I8D346BCA5F129B16",
+    "latitude": 58.455489,
+    "longitude": -135.880142,
+    "name": "Huna Tribal House"
+  },
+  "tlingit-trail": {
+    "address": "Tlingit Trail, Gustavus, AK, United States",
+    "latitude": 58.454935,
+    "longitude": -135.886327,
+    "name": "Tlingit Trail"
+  },
+  "visitor-information-station": {
+    "address": "Tlingit Trail, Gustavus, AK, United States",
+    "appleMapsID": "I406FEF4B2CFD9AD2",
+    "latitude": 58.454321,
+    "longitude": -135.885156,
+    "name": "Glacier Bay Visitor Information Station"
+  }
+}

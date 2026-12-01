@@ -1,0 +1,50 @@
+{
+  "brooks-camp-campground": {
+    "address": "Lake And Peninsula, AK, United States",
+    "appleMapsID": "I6307FC8D789B0205",
+    "latitude": 58.559786,
+    "longitude": -155.777535,
+    "name": "Brooks Camp"
+  },
+  "brooks-camp-visitor-center": {
+    "address": "Visitor Center Trail, AK, United States",
+    "appleMapsID": "I8D0F7AC1B8B44FC",
+    "latitude": 58.556137,
+    "longitude": -155.778221,
+    "name": "Brooks Camp Visitor Center"
+  },
+  "brooks-falls-platform": {
+    "address": "Katmai National Park and Preserve, Brooks River AK 99603, United States",
+    "appleMapsID": "ID0DEFCA89BAF4E74",
+    "latitude": 58.555161,
+    "longitude": -155.791154,
+    "name": "Brooks Falls"
+  },
+  "brooks-falls-trail": {
+    "address": "Brooks Falls Trail, AK, United States",
+    "appleMapsID": "IA4F477F262DD9985",
+    "latitude": 58.550865,
+    "longitude": -155.781925,
+    "name": "Brooks Falls Trailhead"
+  },
+  "cultural-site-trail": {
+    "address": "Lake And Peninsula, AK, United States",
+    "appleMapsID": "I6307FC8D789B0205",
+    "latitude": 58.559786,
+    "longitude": -155.777535,
+    "name": "Brooks Camp"
+  },
+  "dumpling-mountain-trail": {
+    "address": "Dumpling Mountain Trail, AK, United States",
+    "latitude": 58.561231,
+    "longitude": -155.778326,
+    "name": "Dumpling Mountain Trail"
+  },
+  "king-salmon-visitor-center": {
+    "address": "Alaska Peninsula Hwy, King Salmon, AK, United States",
+    "appleMapsID": "I686EA819E9FC61CB",
+    "latitude": 58.682832,
+    "longitude": -156.668507,
+    "name": "King Salmon Visitor Center"
+  }
+}

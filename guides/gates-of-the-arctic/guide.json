@@ -28,11 +28,12 @@
       "address": "Mile 175 Dalton Hwy, Coldfoot, AK 99701",
       "locality": "Coldfoot",
       "country": "United States",
-      "latitude": 67.25139,
-      "longitude": -150.17611,
+      "latitude": 67.251884,
+      "longitude": -150.17749,
       "wantToGo": true,
       "notes": "The year-round truck stop at Mile 175, with fuel, a cafe and a saloon. Rooms are refurbished pipeline-camp trailers with two twin beds and a private bath. Summer tent camping is free if you check in at the front desk first.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IDEAFC2498ECBF522"
     },
     {
       "id": "guide:gates-of-the-arctic/marion-creek-campground",
@@ -41,11 +42,12 @@
       "address": "Mile 180 Dalton Hwy, Coldfoot, AK 99701",
       "locality": "Coldfoot",
       "country": "United States",
-      "latitude": 67.31679,
-      "longitude": -150.15905,
+      "latitude": 67.317325,
+      "longitude": -150.162589,
       "wantToGo": true,
       "notes": "A BLM campground in spruce forest five miles north of Coldfoot, with 27 first-come sites, water, vault toilets and Brooks Range views. Open mid-May to the end of September, snow permitting; download the Recreation.gov app before you lose signal, since you pay on site.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I4ABA352678D87E1D"
     },
     {
       "id": "guide:gates-of-the-arctic/truckers-cafe",
@@ -54,11 +56,12 @@
       "address": "Mile 175 Dalton Hwy, Coldfoot, AK 99701",
       "locality": "Coldfoot",
       "country": "United States",
-      "latitude": 67.25139,
-      "longitude": -150.17611,
+      "latitude": 67.251884,
+      "longitude": -150.17749,
       "wantToGo": true,
       "notes": "The only restaurant for a long way in either direction, inside Coldfoot Camp. In summer it serves breakfast and dinner buffets, with a menu the rest of the year. Order a sack lunch the night before to carry on the road or a hike.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDEAFC2498ECBF522"
     },
     {
       "id": "guide:gates-of-the-arctic/fairbanks-public-lands-center",
@@ -67,11 +70,12 @@
       "address": "101 Dunkel St, Fairbanks, AK 99701",
       "locality": "Fairbanks",
       "country": "United States",
-      "latitude": 64.84609,
-      "longitude": -147.71271,
+      "latitude": 64.845886,
+      "longitude": -147.712081,
       "wantToGo": true,
       "notes": "The park's year-round information desk, inside the Morris Thompson Cultural & Visitors Center downtown. Get a backcountry orientation, trip-planning help and a free bear-resistant food container before you fly north; containers go first come, first served.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID70A6C96932F1E7B"
     },
     {
       "id": "guide:gates-of-the-arctic/arctic-interagency-visitor-center",
@@ -80,11 +84,12 @@
       "address": "Mile 175 Dalton Hwy, Coldfoot, AK 99701",
       "locality": "Coldfoot",
       "country": "United States",
-      "latitude": 67.25273,
-      "longitude": -150.18695,
+      "latitude": 67.252296,
+      "longitude": -150.187157,
       "wantToGo": true,
       "notes": "Run by the BLM, Fish and Wildlife Service and Park Service across the highway from Coldfoot Camp, with exhibits, films, evening programs and short nature trails. Open in summer only, from late May into September. Stop for an orientation and bear canister before hiking or flying in.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I5F084636196A89C1"
     },
     {
       "id": "guide:gates-of-the-arctic/bettles-ranger-station",
@@ -93,11 +98,12 @@
       "address": "Airport Rd, Bettles, AK 99726",
       "locality": "Bettles",
       "country": "United States",
-      "latitude": 66.91921,
-      "longitude": -151.51407,
+      "latitude": 66.918019,
+      "longitude": -151.514103,
       "wantToGo": true,
       "notes": "A small summer visitor center across Airport Road from the Bettles airstrip, about 20 miles south of the park. Rangers give backcountry orientations and loan bear-resistant food containers; call ahead, since hours are short and change.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I30253633F878A04F"
     },
     {
       "id": "guide:gates-of-the-arctic/anaktuvuk-pass-ranger-station",
@@ -106,11 +112,12 @@
       "address": "3030 Main St, Anaktuvuk Pass, AK 99721",
       "locality": "Anaktuvuk Pass",
       "country": "United States",
-      "latitude": 68.14221,
-      "longitude": -151.73701,
+      "latitude": 68.142206,
+      "longitude": -151.736984,
       "wantToGo": true,
       "notes": "The only staffed park facility inside the boundary, on Main Street in this Nunamiut village. Usually open weekdays in summer, but rangers are often out in the field. Ask about routes and borrow a bear canister; the outdoor display is up all year.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I9645BAA1E93E9E46"
     },
     {
       "id": "guide:gates-of-the-arctic/simon-paneak-memorial-museum",
@@ -132,8 +139,8 @@
       "address": "Wiseman, AK 99790",
       "locality": "Wiseman",
       "country": "United States",
-      "latitude": 67.40944,
-      "longitude": -150.10972,
+      "latitude": 67.40929,
+      "longitude": -150.110406,
       "wantToGo": true,
       "notes": "A 1908 gold-rush village of old log cabins, three miles off the Dalton north of Coldfoot. Bob Marshall based his 1930s Brooks Range trips here and wrote Arctic Village about it. People still live here, so respect their privacy and ask before taking photos.",
       "section": "See"
@@ -158,11 +165,12 @@
       "address": "Coldfoot Airport, Coldfoot, AK 99701",
       "locality": "Coldfoot",
       "country": "United States",
-      "latitude": 67.2522,
-      "longitude": -150.204,
+      "latitude": 67.255117,
+      "longitude": -150.187098,
       "wantToGo": true,
       "notes": "A family-run air taxi at the Coldfoot runway, flying Beavers and Cessna 185s for drop-offs, pickups and flightseeing over Gates of the Arctic and Kobuk Valley. Weather sets the schedule, so leave spare days in your plan.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IBA7DDE2B9244F9D6"
     },
     {
       "id": "guide:gates-of-the-arctic/brooks-range-aviation",
@@ -171,11 +179,12 @@
       "address": "Bettles Airport, Bettles, AK 99726",
       "locality": "Bettles",
       "country": "United States",
-      "latitude": 66.91389,
-      "longitude": -151.52917,
+      "latitude": 66.918459,
+      "longitude": -151.515101,
       "wantToGo": true,
       "notes": "A Bettles air taxi for backpackers, river floaters and flightseers headed into Gates of the Arctic, Noatak and Kobuk Valley. Talk through your drop-off and pickup spots with them before you settle on a route.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I6057E626064480F0"
     },
     {
       "id": "guide:gates-of-the-arctic/wright-air-service",
@@ -184,11 +193,12 @@
       "address": "3842 University Ave S, Fairbanks, AK 99709",
       "locality": "Fairbanks",
       "country": "United States",
-      "latitude": 64.80862,
-      "longitude": -147.85059,
+      "latitude": 64.808747,
+      "longitude": -147.852358,
       "wantToGo": true,
       "notes": "The Fairbanks airline with daily scheduled flights to Bettles and Anaktuvuk Pass and service to Coldfoot, plus charters. Check in an hour and a half before departure, and mind the 40-pound baggage allowance when packing food for a long trip.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I4C778E7264A9A810"
     },
     {
       "id": "guide:gates-of-the-arctic/anaktuvuk-pass-walk-in",

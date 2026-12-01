@@ -28,11 +28,12 @@
       "address": "179 Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.45466,
-      "longitude": -135.88241,
+      "latitude": 58.454598,
+      "longitude": -135.882541,
       "wantToGo": true,
       "notes": "The park's only hotel, opened in 1966 under the spruce at Bartlett Cove, with the visitor center upstairs and the day boat at its dock. Open late May to early September (May 27 to Sept 7 in 2027). Guests ride the lodge shuttle from the Gustavus airport free.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ICC636B7FFE75EE0B"
     },
     {
       "id": "guide:glacier-bay/bartlett-cove-campground",
@@ -41,11 +42,12 @@
       "address": "Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.4518,
-      "longitude": -135.8885,
+      "latitude": 58.450781,
+      "longitude": -135.8944,
       "wantToGo": true,
       "notes": "A free walk-in tent campground on the shore a quarter mile south of the dock, with bear-proof food caches, firewood and a warming shelter. No reservations: get a permit and a short orientation at the Visitor Information Station, then cook only below the high-tide line.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8C9475F05F279603"
     },
     {
       "id": "guide:glacier-bay/bear-track-inn",
@@ -54,11 +56,12 @@
       "address": "5021 Rink Creek Rd, Gustavus, AK 99826",
       "locality": "Gustavus",
       "country": "United States",
-      "latitude": 58.43172,
-      "longitude": -135.64446,
+      "latitude": 58.432141,
+      "longitude": -135.641801,
       "wantToGo": true,
       "notes": "A family-run log lodge outside Gustavus, open in summer, with 14 rooms that each have a private bath and two queens. Breakfast and dinner in its Excursion Restaurant come with the stay, plus a packed lunch, and the staff will set up glacier, whale or fishing trips for you.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I63444BB0605D654"
     },
     {
       "id": "guide:glacier-bay/annie-mae-lodge",
@@ -67,11 +70,12 @@
       "address": "2 Grandpa's Farm Rd, Gustavus, AK 99826",
       "locality": "Gustavus",
       "country": "United States",
-      "latitude": 58.40642,
-      "longitude": -135.76167,
+      "latitude": 58.406737,
+      "longitude": -135.762797,
       "wantToGo": true,
       "notes": "A country-style lodge in a wildflower meadow on the Good River, now rented room by room to independent travelers: no meals, no transfers and no host on site. Deluxe rooms have a fridge, freezer and microwave, so stock up on groceries in town.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE928E814271EFB"
     },
     {
       "id": "guide:glacier-bay/fairweather-dining-room",
@@ -80,11 +84,12 @@
       "address": "179 Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.45466,
-      "longitude": -135.88241,
+      "latitude": 58.454623,
+      "longitude": -135.882549,
       "wantToGo": true,
       "notes": "The lodge restaurant and the only one in the park, serving breakfast, lunch and dinner in summer, with halibut and salmon on the menu and lunch out on the deck too. It's cash-free, so bring a card. There are no groceries in Bartlett Cove; shop in Gustavus.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I13F3691A15F720EC"
     },
     {
       "id": "guide:glacier-bay/glacier-bay-visitor-center",
@@ -93,11 +98,12 @@
       "address": "179 Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.45466,
-      "longitude": -135.88241,
+      "latitude": 58.4547,
+      "longitude": -135.8827,
       "wantToGo": true,
       "notes": "Upstairs in the lodge: exhibits on the park's natural and cultural history, an Alaska Geographic bookstore, and films and an evening ranger program in the auditorium. Rangers staff the desk at midday in summer, a good time to ask about wildlife sightings up-bay.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA483981172702F33"
     },
     {
       "id": "guide:glacier-bay/visitor-information-station",
@@ -106,11 +112,12 @@
       "address": "Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.45432,
-      "longitude": -135.88516,
+      "latitude": 58.454321,
+      "longitude": -135.885156,
       "wantToGo": true,
       "notes": "The small building at the head of the public dock where campers, kayakers and boaters get permits and the required orientation. From May through September every overnight backcountry user needs the free permit and orientation given here, and it lends bear-resistant food canisters at no charge.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I406FEF4B2CFD9AD2"
     },
     {
       "id": "guide:glacier-bay/huna-tribal-house",
@@ -119,11 +126,12 @@
       "address": "Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.45549,
-      "longitude": -135.88016,
+      "latitude": 58.455489,
+      "longitude": -135.880142,
       "wantToGo": true,
       "notes": "A cedar clan house on the Bartlett Cove shore, dedicated in 2016, the first permanent one in Glacier Bay since glaciers overran the Huna Lingít villages in the 1700s. Stop for the carved front and the Raven and Eagle totem poles; summer visitor hours let you see the carved screen inside.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I8D346BCA5F129B16"
     },
     {
       "id": "guide:glacier-bay/glacier-bay-day-tour",
@@ -197,8 +205,8 @@
       "address": "Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.4545,
-      "longitude": -135.883,
+      "latitude": 58.451056,
+      "longitude": -135.886503,
       "wantToGo": true,
       "notes": "A one-mile loop of dirt, gravel and boardwalk through spruce and hemlock rainforest, past ponds and down to the beach. Start in front of the lodge; in summer a ranger leads a 90-minute walk from the lodge doors at 1:30 pm. Wear boots, since it's often muddy.",
       "section": "Hike"
@@ -210,8 +218,8 @@
       "address": "Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.455,
-      "longitude": -135.883,
+      "latitude": 58.454935,
+      "longitude": -135.886327,
       "wantToGo": true,
       "notes": "An easy half mile along the forested shore in front of the lodge, past a Lingít dugout canoe, a whale skeleton, native plant signs and the Huna Tribal House. Start at the Visitor Information Station by the dock.",
       "section": "Hike"
@@ -223,8 +231,8 @@
       "address": "Bartlett Cove Rd, Gustavus, AK 99826",
       "locality": "Bartlett Cove",
       "country": "United States",
-      "latitude": 58.4505,
-      "longitude": -135.876,
+      "latitude": 58.461763,
+      "longitude": -135.858227,
       "wantToGo": true,
       "notes": "Four miles round trip, 4 to 5 hours, along an intertidal lagoon and through forest to the Bartlett River estuary. In late summer salmon run up the river and harbor seals follow; watch the beach for bears, moose and coyotes. A few spots turn muddy after rain.",
       "section": "Hike"

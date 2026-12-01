@@ -1,0 +1,36 @@
+{
+  "kiana": {
+    "address": "Kiana, AK, United States",
+    "latitude": 66.971974,
+    "longitude": -160.432951,
+    "name": "Kiana"
+  },
+  "kotzebue-air-taxis": {
+    "address": "Kotzebue, AK 99752, United States",
+    "appleMapsID": "ID4FBC9631EFB53F7",
+    "latitude": 66.883872,
+    "longitude": -162.610703,
+    "name": "Ralph Wien Memorial Airport"
+  },
+  "northwest-arctic-heritage-center": {
+    "address": "171 Third Ave, Kotzebue, AK, United States",
+    "appleMapsID": "IAB85CE592D1BD105",
+    "latitude": 66.892539,
+    "longitude": -162.605111,
+    "name": "Northwest Arctic Heritage Center"
+  },
+  "nullagvik-hotel": {
+    "address": "308 Shore Ave, Kotzebue, AK 99752, United States",
+    "appleMapsID": "I7E28A0E4DB7BC244",
+    "latitude": 66.897303,
+    "longitude": -162.601417,
+    "name": "Nullagvik Hotel"
+  },
+  "sulianich-art-center": {
+    "address": "205 Third Ave, Kotzebue, AK 99752, United States",
+    "appleMapsID": "IBEF7A81EE8C8D9B6",
+    "latitude": 66.892788,
+    "longitude": -162.602717,
+    "name": "Sulianich Art Center"
+  }
+}

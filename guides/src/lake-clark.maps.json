@@ -1,0 +1,57 @@
+{
+  "beaver-pond-trail": {
+    "address": "Beaver Pond Trail, Port Alsworth, AK, United States",
+    "latitude": 60.193564,
+    "longitude": -154.292727,
+    "name": "Beaver Pond Trail"
+  },
+  "farm-lodge": {
+    "address": "Ridge Rd, Port Alsworth, AK 99653, United States",
+    "appleMapsID": "I2443056B2032CD23",
+    "latitude": 60.204215,
+    "longitude": -154.315694,
+    "name": "The Farm Lodge"
+  },
+  "natron-air": {
+    "address": "619 Funny River Rd, Soldotna, AK 99669, United States",
+    "appleMapsID": "I62EDB89DFA703A04",
+    "latitude": 60.478151,
+    "longitude": -151.034276,
+    "name": "Natron Air"
+  },
+  "port-alsworth-visitor-center": {
+    "address": "Spruce Rd, Port Alsworth, AK, United States",
+    "appleMapsID": "IA2090D3A88C35864",
+    "latitude": 60.197373,
+    "longitude": -154.322665,
+    "name": "Port Alsworth Visitor Center"
+  },
+  "proenneke-cabin": {
+    "address": "Twin Lakes, AK, United States",
+    "appleMapsID": "IE7291E938DF54D11",
+    "latitude": 60.64501,
+    "longitude": -153.82096,
+    "name": "Proenneke's Cabin"
+  },
+  "redoubt-mountain-lodge": {
+    "address": "Tyonek, AK 99682, United States",
+    "appleMapsID": "I16FA705450C9C477",
+    "latitude": 60.360698,
+    "longitude": -152.864658,
+    "name": "Redoubt Mountain Lodge"
+  },
+  "smokey-bay-air": {
+    "address": "2100 Kachemak Dr, Homer, AK 99603, United States",
+    "appleMapsID": "I1DC8B2263BDDDA21",
+    "latitude": 59.639368,
+    "longitude": -151.486639,
+    "name": "Smokey Bay Air!"
+  },
+  "tanalian-falls-trail": {
+    "address": "Tanalian Falls Trail, Port Alsworth, AK, United States",
+    "appleMapsID": "IDF87E44F23121C07",
+    "latitude": 60.197034,
+    "longitude": -154.312429,
+    "name": "Tanalian Falls Trail / Kontrashibuna Lake Trail Trailhead"
+  }
+}

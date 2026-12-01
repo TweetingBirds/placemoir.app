@@ -27,11 +27,12 @@
       "address": "308 Shore Ave, Kotzebue, AK 99752",
       "locality": "Kotzebue",
       "country": "United States",
-      "latitude": 66.8973,
-      "longitude": -162.6014,
+      "latitude": 66.897303,
+      "longitude": -162.601417,
       "wantToGo": true,
       "notes": "The NANA-owned hotel on Kotzebue's waterfront, whose Iñupiaq name means a place to sleep. There are 71 rooms and 4 suites, a restaurant and an observation room over the Sound. Park flights wait on the weather, so ask about extra nights when you book.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I7E28A0E4DB7BC244"
     },
     {
       "id": "guide:kobuk-valley/northwest-arctic-heritage-center",
@@ -40,11 +41,12 @@
       "address": "171 3rd Ave, Kotzebue, AK 99752",
       "locality": "Kotzebue",
       "country": "United States",
-      "latitude": 66.89254,
-      "longitude": -162.60511,
+      "latitude": 66.892539,
+      "longitude": -162.605111,
       "wantToGo": true,
       "notes": "The park's visitor center and headquarters, five minutes' walk from the airport, with a free museum on Arctic wildlife and Iñupiaq life, films and wifi. Open weekdays all year. Ask rangers about routes and borrow a bear-resistant food container before you fly out.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IAB85CE592D1BD105"
     },
     {
       "id": "guide:kobuk-valley/sulianich-art-center",
@@ -53,11 +55,12 @@
       "address": "205 3rd Ave, Kotzebue, AK 99752",
       "locality": "Kotzebue",
       "country": "United States",
-      "latitude": 66.89352,
-      "longitude": -162.6015,
+      "latitude": 66.892788,
+      "longitude": -162.602717,
       "wantToGo": true,
       "notes": "A nonprofit art center run with the Northwest Arctic Borough, selling work by artists from across Northwest Alaska. Open Tuesday to Saturday, 11 to 5:30; a good stop on a weather day.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IBEF7A81EE8C8D9B6"
     },
     {
       "id": "guide:kobuk-valley/kotzebue-air-taxis",
@@ -66,11 +69,12 @@
       "address": "Ralph Wien Memorial Airport, Kotzebue, AK 99752",
       "locality": "Kotzebue",
       "country": "United States",
-      "latitude": 66.8847,
-      "longitude": -162.599,
+      "latitude": 66.883872,
+      "longitude": -162.610703,
       "wantToGo": true,
       "notes": "Airlines fly in from Anchorage, and park-authorized charter pilots fly on to the park about 80 miles east. Flightseeing often runs $1,000 an hour or more, and a day trip with a landing on the dunes is the classic outing. Leave spare days for weather.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID4FBC9631EFB53F7"
     },
     {
       "id": "guide:kobuk-valley/great-kobuk-sand-dunes",
@@ -105,8 +109,8 @@
       "address": "Kiana, AK 99749",
       "locality": "Kiana",
       "country": "United States",
-      "latitude": 66.9717,
-      "longitude": -160.43,
+      "latitude": 66.971974,
+      "longitude": -160.432951,
       "wantToGo": true,
       "notes": "The Iñupiaq village downriver from the park where most Kobuk floats end, with small scheduled planes back to Kotzebue. Supplies here are minimal, so carry what you need. People live here year-round, so respect their privacy and keep off private land.",
       "section": "See"
