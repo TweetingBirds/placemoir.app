@@ -383,7 +383,10 @@
         "sources": [
           "nps",
           "concessioner"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -404,7 +407,7 @@
         "address": "Bartlett Cove Rd, Gustavus, AK 99826",
         "locality": "Bartlett Cove",
         "match": {
-          "query": "Forest Loop Trail"
+          "query": "Forest Trail"
         },
         "sources": [
           "nps"

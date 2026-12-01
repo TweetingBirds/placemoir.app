@@ -135,8 +135,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -145.34023,
-          61.95482
+          -145.3404,
+          61.9549
         ]
       },
       "properties": {
@@ -144,7 +144,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "An 85-room lodge near where the Klutina meets the Copper River, about four miles from the park's main visitor center. A two-story wall of windows looks out to Mount Drum, Mount Wrangell and Mount Blackburn. A good first night before the long drive to Chitina and the McCarthy Road.",
-        "address": "1 Brenwick-Craig Rd, Copper Center, AK 99573",
+        "address": "1 Brenwick Craig Road, Copper Center, AK 99573",
         "locality": "Copper Center",
         "sources": [
           "official",
@@ -172,7 +172,10 @@
         "locality": "Nabesna Road",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple lists only the campground access road"
+        }
       }
     },
     {
@@ -346,7 +349,7 @@
           "wikidata": "Q111865430"
         },
         "match": {
-          "query": "Kuskulana River Bridge"
+          "skip": "Apple lists only the river, 4 km away"
         },
         "sources": [
           "nps"
@@ -374,7 +377,7 @@
           "wikidata": "Q136821308"
         },
         "match": {
-          "query": "Gilahina River Trestle Bridge"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"
@@ -402,7 +405,10 @@
           "nps",
           "adn",
           "afar"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -411,8 +417,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -142.88754,
-          61.48339
+          -142.8864,
+          61.4864
         ]
       },
       "properties": {
@@ -426,7 +432,7 @@
           "wikidata": "Q995915"
         },
         "match": {
-          "query": "Kennecott Mines"
+          "query": "Kennicott"
         },
         "sources": [
           "nps",
@@ -504,7 +510,10 @@
         "sources": [
           "official",
           "adn"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -529,7 +538,10 @@
           "adn",
           "afar",
           "frommers"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -625,7 +637,7 @@
         "address": "Kennecott Mill Town, McCarthy, AK 99588",
         "locality": "Kennecott",
         "match": {
-          "query": "Bonanza Mine Trail"
+          "skip": "Apple pins the trail 2.6 km from the trailhead"
         },
         "sources": [
           "nps"
@@ -675,7 +687,7 @@
         "address": "Mile 34.8 McCarthy Rd, Chitina, AK 99566",
         "locality": "McCarthy Road",
         "match": {
-          "query": "Crystalline Hills Trailhead"
+          "skip": "Apple's trailhead listing is 7 km away"
         },
         "sources": [
           "nps"

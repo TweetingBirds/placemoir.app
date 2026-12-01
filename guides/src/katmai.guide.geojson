@@ -79,7 +79,7 @@
         "address": "Brooks Camp, King Salmon, AK 99613",
         "locality": "Brooks Camp",
         "match": {
-          "query": "Brooks Lodge"
+          "skip": "Apple lists only the Brooks Camp foot trail"
         },
         "sources": [
           "concessioner",
@@ -127,7 +127,7 @@
         "address": "Brooks Camp, King Salmon, AK 99613",
         "locality": "Brooks Camp",
         "match": {
-          "query": "Brooks Lodge"
+          "skip": "Apple lists only the Brooks Camp foot trail"
         },
         "sources": [
           "concessioner",
@@ -351,7 +351,7 @@
         "address": "King Salmon Airport, King Salmon, AK 99613",
         "locality": "King Salmon",
         "match": {
-          "query": "Katmai Air"
+          "skip": "Apple lists only the company's Anchorage office"
         },
         "sources": [
           "nps",

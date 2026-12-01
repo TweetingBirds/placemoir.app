@@ -141,7 +141,7 @@
         "address": "Silver Salmon Creek, Lake Clark National Park, AK",
         "locality": "Cook Inlet coast",
         "match": {
-          "query": "Silver Salmon Creek Lodge"
+          "skip": "Apple lists only a land parcel at Silver Salmon Creek"
         },
         "sources": [
           "official",
@@ -168,7 +168,7 @@
         "address": "Lake Clark, Port Alsworth, AK 99653",
         "locality": "Lake Clark",
         "match": {
-          "query": "Priest Rock Cabin"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"
@@ -193,7 +193,7 @@
         "address": "Lake Clark, Port Alsworth, AK 99653",
         "locality": "Lake Clark",
         "match": {
-          "query": "Joe Thompson Cabin"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"
@@ -268,7 +268,7 @@
         "address": "Upper Twin Lake, Port Alsworth, AK 99653",
         "locality": "Twin Lakes",
         "match": {
-          "query": "Richard Proenneke Site"
+          "query": "Proenneke's Cabin"
         },
         "sources": [
           "nps"
@@ -420,7 +420,7 @@
         "address": "Tanalian Trails, Port Alsworth, AK 99653",
         "locality": "Port Alsworth",
         "match": {
-          "query": "Tanalian Falls Trailhead"
+          "query": "Tanalian Falls Trail / Kontrashibuna Lake Trail Trailhead"
         },
         "sources": [
           "nps"

@@ -63,8 +63,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -162.60248,
-          66.89692
+          -162.6014,
+          66.8973
         ]
       },
       "properties": {
@@ -72,7 +72,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "The NANA-owned hotel on Kotzebue's waterfront, whose Iñupiaq name means a place to sleep. There are 71 rooms and 4 suites, a restaurant and an observation room over the Sound. Park flights wait on the weather, so ask about extra nights when you book.",
-        "address": "306 Shore Ave, Kotzebue, AK 99752",
+        "address": "308 Shore Ave, Kotzebue, AK 99752",
         "locality": "Kotzebue",
         "sources": [
           "official",

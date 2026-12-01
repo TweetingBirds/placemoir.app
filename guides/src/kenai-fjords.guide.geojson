@@ -115,7 +115,7 @@
         "address": "Pedersen Lagoon, Aialik Bay, AK",
         "locality": "Kenai Fjords coast",
         "match": {
-          "query": "Kenai Fjords Glacier Lodge"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "official",
@@ -269,7 +269,10 @@
           "official",
           "adn",
           "fodors"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing (returns one in Dallas)"
+        }
       }
     },
     {

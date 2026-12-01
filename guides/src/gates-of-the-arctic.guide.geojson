@@ -265,7 +265,10 @@
         "sources": [
           "nps",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
