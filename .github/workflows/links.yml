@@ -1,0 +1,23 @@
+name: Links
+
+# Checks placemoir.app/links/ (the Instagram bio link page): links/links.json is valid (Mondays,
+# published guides, places that exist in them, releases on whats-new.html) and links/index.html
+# is up to date. See tools/links.py.
+
+on:
+  pull_request:
+    branches: [main]
+    paths: ["links/**", "tools/links.py", "tools/guides.py", "guides/src/**", "whats-new.html", "privacy.html", ".github/workflows/links.yml"]
+  push:
+    branches: [main]
+    paths: ["links/**", "tools/links.py", "tools/guides.py", "guides/src/**", "whats-new.html", "privacy.html"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/links.py check
