@@ -209,11 +209,12 @@
       "address": "31 Main St N, Rocky Harbour, NL",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.5922,
-      "longitude": -57.9184,
+      "latitude": 49.592165,
+      "longitude": -57.918366,
       "wantToGo": true,
       "notes": "Parks Canada's main centre, on Route 430 just outside Rocky Harbour, for passes, trail conditions and backcountry permits. Open year-round: 9 to 5 from mid-May to mid-October, weekdays 10 to 3 the rest of the year.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I729AD5693AF13688"
     },
     {
       "id": "guide:gros-morne/discovery-centre",

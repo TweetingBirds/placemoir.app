@@ -34,6 +34,13 @@
     "longitude": -57.962923,
     "name": "Green Point Geological Site"
   },
+  "gros-morne-visitor-centre": {
+    "address": "31 Main St N, Rocky Harbour NL, Canada",
+    "appleMapsID": "I729AD5693AF13688",
+    "latitude": 49.592165,
+    "longitude": -57.918366,
+    "name": "Visitor Centre - Gros Morne National Park"
+  },
   "java-jacks": {
     "address": "88 Main St N, Rocky Harbour NL A0K 4N0, Canada",
     "appleMapsID": "IDD1B5B01EE5DE046",
