@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
-  "placemoirGuide": "0.2",
+  "placemoirGuide": "0.3",
   "guide": {
     "id": "nhl-arenas",
     "status": "draft",
-    "kind": "theme",
+    "kind": "checklist",
     "name": "NHL arenas from the Bell Centre to Climate Pledge",
     "description": "All 32 NHL arenas for the 2026-27 season, from the Bell Centre in Montréal to Climate Pledge in Seattle, including the Saddledome's farewell season in Calgary.",
     "author": {

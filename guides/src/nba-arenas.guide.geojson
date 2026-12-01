@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
-  "placemoirGuide": "0.2",
+  "placemoirGuide": "0.3",
   "guide": {
     "id": "nba-arenas",
     "status": "draft",
-    "kind": "theme",
+    "kind": "checklist",
     "name": "NBA arenas from the Garden to Chase Center",
     "description": "All 30 NBA arenas for the 2026-27 season, from Madison Square Garden to the Clippers' Intuit Dome. Many are shared with an NHL team, and each note says so.",
     "author": {

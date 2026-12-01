@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
-  "placemoirGuide": "0.2",
+  "placemoirGuide": "0.3",
   "guide": {
     "id": "nfl-stadiums",
     "status": "draft",
-    "kind": "theme",
+    "kind": "checklist",
     "name": "NFL stadiums from Lambeau Field to SoFi",
     "description": "All 30 stadiums where the NFL's 32 teams play at home in 2026, from Lambeau Field and Arrowhead to the Bills' new Highmark Stadium.",
     "author": {

@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
-  "placemoirGuide": "0.2",
+  "placemoirGuide": "0.3",
   "guide": {
     "id": "us-national-parks",
     "status": "draft",
-    "kind": "theme",
+    "kind": "checklist",
     "name": "Every US national park, all 64",
     "description": "All 64 US national parks in one list, from Acadia to Zion and newest Chiricahua, to add to Want to go and tick off one by one. Each has a full guide of its own where we've made one.",
     "author": {
