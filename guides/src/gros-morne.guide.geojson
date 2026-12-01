@@ -1,0 +1,786 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "gros-morne",
+    "status": "draft",
+    "kind": "park",
+    "name": "Gros Morne from the Tablelands to Western Brook Pond",
+    "description": "Three or four days on Newfoundland's west coast: a walk across the Earth's mantle on the Tablelands, the boat up the cliff-walled fjord of Western Brook Pond, a long climb up Gros Morne Mountain, and cod and sunsets in Rocky Harbour, Norris Point and Woody Point.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Newfoundland and Labrador",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "vacay",
+        "name": "Vacay.ca",
+        "url": "https://vacay.ca"
+      },
+      {
+        "id": "nl-tourism",
+        "name": "Newfoundland and Labrador Tourism",
+        "url": "https://www.newfoundlandlabrador.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nl/grosmorne",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "food-day-canada",
+        "name": "Food Day Canada",
+        "url": "https://www.fooddaycanada.ca"
+      },
+      {
+        "id": "lonely-planet",
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com"
+      },
+      {
+        "id": "saltscapes",
+        "name": "Saltscapes",
+        "url": "https://www.saltscapes.com"
+      },
+      {
+        "id": "cangeo",
+        "name": "Canadian Geographic",
+        "url": "https://canadiangeographic.ca"
+      },
+      {
+        "id": "heritage-nl",
+        "name": "Heritage NL",
+        "url": "https://heritagenl.ca"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ocean-view-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.917,
+          49.5912
+        ]
+      },
+      "properties": {
+        "name": "Ocean View Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A Rocky Harbour landmark since 1971, on the harbour front, with the Oceans Room dining room on the second floor, the Anchor Pub and live music most summer nights. Ask for an ocean-view room. It closes for winter, so book early for July and August.",
+        "address": "38-42 Main St, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "natgeo"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fishermans-landing-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.91001,
+          49.58309
+        ]
+      },
+      "properties": {
+        "name": "Fisherman's Landing Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A quiet inn on West Link Road beside a stream, with an outdoor hot tub and fire pit, a walk from the waterfront restaurants. A good base for the north of the park: Western Brook Pond and Green Point are a short drive up Route 430.",
+        "address": "21-29 West Link Rd, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "neddies-harbour-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.86069,
+          49.52485
+        ]
+      },
+      "properties": {
+        "name": "Neddies Harbour Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A 15-room inn on the shore at Norris Point, looking across Bonne Bay toward the Tablelands. It opens from May into October. The Black Spruce, one of the best dining rooms around the park, is downstairs.",
+        "address": "7 Beach Rd, Norris Point, NL A0K 3V0",
+        "locality": "Norris Point",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "natgeo",
+          "vacay",
+          "nl-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sugar-hill-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.88441,
+          49.52655
+        ]
+      },
+      "properties": {
+        "name": "Sugar Hill Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A small country inn on the hill above Norris Point, open since 1992, with suites and its own restaurant, Chanterelles, and wine list. Breakfast comes with the room; book dinner when you reserve.",
+        "address": "115 Main St, Norris Point, NL A0K 3V0",
+        "locality": "Norris Point",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "berry-hill-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.929,
+          49.62
+        ]
+      },
+      "properties": {
+        "name": "Berry Hill Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's biggest campground, 5 km north of Rocky Harbour: 69 sites, some with power, plus oTENTiks and rustic cabins. Open late May to late September. The Berry Hill and Baker's Brook Falls trails start here. Reserve ahead.",
+        "address": "Route 430, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-point-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.957,
+          49.678
+        ]
+      },
+      "properties": {
+        "name": "Green Point Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A small campground on the open coast north of Rocky Harbour, 33 sites with a few serviced ones. It is the only one that stays open after Thanksgiving, unserviced and by self-registration. The Green Point cliffs are 500 m up the road.",
+        "address": "Route 430, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trout-river-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.112,
+          49.464
+        ]
+      },
+      "properties": {
+        "name": "Trout River Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "38 unserviced sites above Trout River Pond at the south end of the park, with tiny cabins and oTENTiks, showers and Wi-Fi but no dump station. Open late May to late September; the Tablelands and Green Gardens are a short drive.",
+        "address": "Route 431, Trout River, NL A0K 5P0",
+        "locality": "Trout River",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shallow-bay-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.783,
+          49.938
+        ]
+      },
+      "properties": {
+        "name": "Shallow Bay Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "62 sites behind a long sandy beach at the park's north end, near Cow Head. Open late May to late September. The Old Mail Road walk starts at the day-use area and comes back along the sand.",
+        "address": "Route 430, Cow Head, NL A0K 2A0",
+        "locality": "Cow Head",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "java-jacks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.92065,
+          49.59619
+        ]
+      },
+      "properties": {
+        "name": "Java Jack's Restaurant & Gallery",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A restaurant that doubles as an art gallery on Rocky Harbour's main street, with a casual café downstairs and a dining room upstairs. It serves breakfast, lunch and dinner, 8 am to 8 pm in season; reserve for the evening.",
+        "address": "88 Main St N, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "vacay",
+          "food-day-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "treasure-box",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.91827,
+          49.59408
+        ]
+      },
+      "properties": {
+        "name": "Treasure Box",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "Half gift shop, half small café, on Rocky Harbour's main street, known for its fish cakes. Soups, chowder and moose burgers are made from scratch, and the pancakes and muffins use local blueberries and partridgeberries. A good cheap breakfast or lunch.",
+        "address": "72 Main St N, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "natgeo",
+          "vacay",
+          "lonely-planet"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-spruce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.86069,
+          49.52478
+        ]
+      },
+      "properties": {
+        "name": "The Black Spruce",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dining room at Neddies Harbour Inn, cooking from scratch with local, mostly organic ingredients; the park's special-occasion dinner. Dinner from 5 pm in season. Walk-ins are taken, but reserve on Resy, or by phone or email before the season opens.",
+        "address": "7 Beach Rd, Norris Point, NL A0K 3V0",
+        "locality": "Norris Point",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Black Spruce Neddies Harbour Inn"
+        },
+        "sources": [
+          "fodors",
+          "vacay",
+          "nl-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-loft",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9133,
+          49.503
+        ]
+      },
+      "properties": {
+        "name": "The Old Loft Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A casual seafood restaurant in a 1936 merchant's loft on the Woody Point waterfront, inside the heritage district. Order the cod. It's the natural lunch stop on a Tablelands day.",
+        "address": "8 Water St, Woody Point, NL A0K 1P0",
+        "locality": "Woody Point",
+        "countryCode": "CA",
+        "sources": [
+          "natgeo",
+          "saltscapes",
+          "cangeo"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "seaside-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.12594,
+          49.48129
+        ]
+      },
+      "properties": {
+        "name": "Seaside Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family seafood restaurant on the Trout River waterfront since 1979, at the end of the scenic road from Woody Point. Sit upstairs at sunset. Open daily from noon, mid-May through September; no reservation needed.",
+        "address": "263 Main St, Trout River, NL A0K 5P0",
+        "locality": "Trout River",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "vacay",
+          "nl-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gros-morne-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.881,
+          49.5745
+        ]
+      },
+      "properties": {
+        "name": "Gros Morne National Park Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's main centre, on Route 430 just outside Rocky Harbour, for passes, trail conditions and backcountry permits. Open year-round: 9 to 5 from mid-May to mid-October, weekdays 10 to 3 the rest of the year.",
+        "address": "Route 430, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "match": {
+          "query": "Gros Morne National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "discovery-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.926,
+          49.493
+        ]
+      },
+      "properties": {
+        "name": "Discovery Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's centre on the hill above Woody Point, with the park's geology exhibit, a Mi'kmaw exhibition, a café and passes. Open mid-May to mid-October. The Lookout Trail starts from its parking lot.",
+        "address": "Route 431, Woody Point, NL A0K 1P0",
+        "locality": "Woody Point",
+        "countryCode": "CA",
+        "match": {
+          "query": "Discovery Centre Gros Morne"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lobster-cove-head-lighthouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.95667,
+          49.60278
+        ]
+      },
+      "properties": {
+        "name": "Lobster Cove Head Lighthouse",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A century-old lighthouse on the headland north of Rocky Harbour, with an exhibit on lightkeepers and coastal life, open daily mid-May to mid-October. The grounds stay open all year; come back for sunset and the tide pools below.",
+        "address": "Lobster Cove Head, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "western-brook-pond-boat-tour",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.853,
+          49.777
+        ]
+      },
+      "properties": {
+        "name": "Western Brook Pond Boat Tour",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Two hours by boat up a landlocked fjord between cliffs that waterfalls spill off. Run by Bontours from mid-May to mid-October, weather permitting; reserving is recommended. Allow 45 minutes to walk the 3 km from the lot to the dock.",
+        "address": "Western Brook Pond, Route 430, St. Pauls, NL A0K 4Y0",
+        "locality": "Western Brook Pond",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat dock reached only on foot; Apple lists the pond and the operator elsewhere"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-point-geological-site",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.959,
+          49.6835
+        ]
+      },
+      "properties": {
+        "name": "Green Point Geological Site",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Layered sea cliffs where geologists drew the world boundary between the Cambrian and Ordovician periods. A short path drops to the shore. Go at low tide, stay back from the cliff foot, and join a guided walk in summer.",
+        "address": "Route 430, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "match": {
+          "query": "Green Point Geological Site"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "broom-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.8705,
+          49.836
+        ]
+      },
+      "properties": {
+        "name": "Broom Point Fishing Premises",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A restored summer fishing station where three brothers and their families fished from 1941 to 1975. The grounds are always open, but the buildings only when staff are there, so check the program schedule. Steve's Trail starts at the lot.",
+        "address": "Broom Point, Route 430, St. Pauls, NL A0K 4Y0",
+        "locality": "Broom Point",
+        "countryCode": "CA",
+        "match": {
+          "query": "Broom Point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "woody-point-heritage-district",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.91297,
+          49.50311
+        ]
+      },
+      "properties": {
+        "name": "Woody Point Heritage District",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The old merchant waterfront of Woody Point, a registered heritage district of wooden houses and stores along Water Street, with a small lighthouse at the end. Walk the community trail down from the Discovery Centre.",
+        "address": "Water St, Woody Point, NL A0K 1P0",
+        "locality": "Woody Point",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A district of streets, not one place; pinned on Water Street"
+        },
+        "sources": [
+          "parks-canada",
+          "heritage-nl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route-431-trout-river",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.12529,
+          49.47393
+        ]
+      },
+      "properties": {
+        "name": "Route 431 to Trout River",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The road west from Woody Point to the fishing village of Trout River, with green hills on one side and the bare orange Tablelands on the other. Stop at the Tablelands and Green Gardens trailheads on the way out.",
+        "address": "Route 431, Trout River, NL A0K 5P0",
+        "locality": "Trout River",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A road, not a single place; pinned at Trout River village"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tablelands-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9585,
+          49.4695
+        ]
+      },
+      "properties": {
+        "name": "Tablelands Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 4-km return walk on an old roadbed across the Earth's mantle, ending in Winter House Brook Canyon; the Serpentine Loop is shorter. From July to early September, Parks Canada guides lead a two-hour walk from here every morning at 10.",
+        "address": "Route 431, Woody Point, NL A0K 1P0",
+        "locality": "Woody Point",
+        "countryCode": "CA",
+        "match": {
+          "query": "Tablelands Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "western-brook-pond-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.879,
+          49.788
+        ]
+      },
+      "properties": {
+        "name": "Western Brook Pond Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 6-km return walk over bog and low ridges to the shore of the fjord and the boat dock, 27 km north of Rocky Harbour. The view is worth it without the boat; add the 1.8-km scenic loop to Western Brook.",
+        "address": "Route 430, St. Pauls, NL A0K 4Y0",
+        "locality": "Western Brook Pond",
+        "countryCode": "CA",
+        "match": {
+          "query": "Western Brook Pond Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gros-morne-mountain-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.82,
+          49.559
+        ]
+      },
+      "properties": {
+        "name": "Gros Morne Mountain Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "17 km and 1,000 m up to the park's 806-m summit; allow 6 to 8.5 hours. The summit loop is closed May 1 to June 27 and not advised in winter. Go clockwise, up the scree gully, and skip it in cloud. The 9-km approach alone is a fine hike.",
+        "address": "Route 430, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "match": {
+          "query": "Gros Morne Mountain Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-gardens-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.084,
+          49.487
+        ]
+      },
+      "properties": {
+        "name": "Green Gardens Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the Tablelands barrens down through forest to sea stacks, a sea cave and clifftop meadows at Old Man Cove: 9 km return and 415 m. The climb back is the hard part. Stay back from undercut cliff edges; the trail past Steve's Cove is closed.",
+        "address": "Route 431, Trout River, NL A0K 5P0",
+        "locality": "Trout River",
+        "countryCode": "CA",
+        "match": {
+          "query": "Green Gardens Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lookout-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9262,
+          49.493
+        ]
+      },
+      "properties": {
+        "name": "Lookout Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 5.8-km loop that climbs 363 m from the Discovery Centre to a platform on Partridgeberry Hill, looking over Bonne Bay, the Tablelands and Gros Morne Mountain. Allow two to three hours.",
+        "address": "Discovery Centre, Route 431, Woody Point, NL A0K 1P0",
+        "locality": "Woody Point",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lookout Trail Woody Point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bakers-brook-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9275,
+          49.6205
+        ]
+      },
+      "properties": {
+        "name": "Baker's Brook Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 10-km return walk from Berry Hill Campground through fir forest and bog to a broad stairstep waterfall. Rated moderate, and mostly sheltered from the wind, so bring bug spray in summer.",
+        "address": "Berry Hill Campground, Route 430, Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "match": {
+          "query": "Baker's Brook Falls Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

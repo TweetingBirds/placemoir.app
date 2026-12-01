@@ -1,0 +1,744 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "prince-edward-island",
+    "status": "draft",
+    "kind": "park",
+    "name": "Prince Edward Island National Park from Cavendish to Greenwich",
+    "description": "Three days on PEI's north shore: red cliffs and beaches from Cavendish to Dalvay, the farmhouse that inspired Anne of Green Gables, a bike ride on the Gulf Shore Way past Covehead Lighthouse, the floating boardwalk to the Greenwich dunes, and a lobster supper in New Glasgow or North Rustico.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Prince Edward Island",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "fundy",
+      "cape-breton-highlands"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/pe/pei-ipe",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "tourism-pei",
+        "name": "Tourism PEI (provincial tourism)",
+        "url": "https://www.tourismpei.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "cbc-pei",
+        "name": "CBC News P.E.I.",
+        "url": "https://www.cbc.ca/news/canada/prince-edward-island"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "dalvay-by-the-sea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.07334,
+          46.41486
+        ]
+      },
+      "properties": {
+        "name": "Dalvay by the Sea",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "An 1895 summer mansion of island sandstone, now a national historic site run as a seasonal inn with rooms and three-bedroom cottages, between Dalvay Lake and the beach. Book its MacMillan Dining Room for dinner even if you stay elsewhere.",
+        "address": "16 Cottage Crescent, Dalvay, PE C0A 1P0",
+        "locality": "Dalvay",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "frommers",
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shaws-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.19161,
+          46.42406
+        ]
+      },
+      "properties": {
+        "name": "Shaw's Hotel & Cottages",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A country inn the Shaw family has run on its farm by Brackley Bay since 1860, with hotel rooms, cottages and chalets. Brackley Beach is about 600 m away down a quiet lane. Closed for the winter; bookings for 2027 open in January.",
+        "address": "99 Apple Tree Rd, Brackley Beach, PE",
+        "locality": "Brackley Beach",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "tourism-pei",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "barachois-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.28472,
+          46.42324
+        ]
+      },
+      "properties": {
+        "name": "Barachois Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Joseph Gallant's Second Empire house with a mansard roof and Victorian-style rooms, plus the newer, Victorian-inspired MacDonald House, in old Acadian Rustico. North Rustico and the park beaches are a short drive away; breakfast is cooked to order.",
+        "address": "2193 Church Rd, Rustico, PE",
+        "locality": "Rustico",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kindred-spirits",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.3847,
+          46.48731
+        ]
+      },
+      "properties": {
+        "name": "Kindred Spirits Inn & Cottages",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A family-run inn and cottages on Memory Lane, next door to Green Gables and about 1 km from Cavendish Beach. A good base if you want to walk to the house before the tour buses arrive. Seasonal, roughly late May to early October.",
+        "address": "46 Memory Ln, Cavendish, PE C0A 1N0",
+        "locality": "Cavendish",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cavendish-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.40916,
+          46.49799
+        ]
+      },
+      "properties": {
+        "name": "Cavendish Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's biggest campground, 200-plus sites with tents, RV hookups, oTENTiks and Bunkies, plus its own beach. Open June to late September; reserve through Parks Canada, and buy firewood at the campground, since bringing your own isn't allowed.",
+        "address": "357 Grahams Ln, Cavendish, PE C0A 1N0",
+        "locality": "Cavendish",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stanhope-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.11033,
+          46.42245
+        ]
+      },
+      "properties": {
+        "name": "Stanhope Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A quieter, mostly wooded campground of 100-plus sites near Covehead Harbour, about 1 km from Stanhope Beach, with equipped tent sites if you'd rather not pack gear. Open June to late September. The Gulf Shore Way bike path runs right past it.",
+        "address": "983 Gulf Shore Pkwy E, Stanhope, PE",
+        "locality": "Stanhope",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blue-mussel-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.25546,
+          46.40253
+        ]
+      },
+      "properties": {
+        "name": "Blue Mussel Café",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The seafood cafe moved in 2026 from North Rustico harbour to a new home down the road in South Rustico: chowder, PEI mussels, lobster rolls and a house-smoked fish board. No reservations, but you can join a same-day online waitlist. Seasonal, June to early October.",
+        "address": "5033 Rustico Rd, Rustico, PE",
+        "locality": "Rustico",
+        "countryCode": "CA",
+        "match": {
+          "query": "Blue Mussel Cafe"
+        },
+        "sources": [
+          "frommers",
+          "tourism-pei",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fishermans-wharf-lobster-suppers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.31304,
+          46.45806
+        ]
+      },
+      "properties": {
+        "name": "Fisherman's Wharf Lobster Suppers",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A big, lively lobster-supper hall in North Rustico, known for its 60-foot salad bar plus all-you-can-eat mussels and seafood chowder. Best for a noisy family night out. It takes no reservations and is closed until 2027; when it reopens, expect queues at peak dinner hours.",
+        "address": "7230 Rustico Rd, North Rustico, PE",
+        "locality": "North Rustico",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "new-glasgow-lobster-suppers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.3459,
+          46.4103
+        ]
+      },
+      "properties": {
+        "name": "New Glasgow Lobster Suppers",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The island's original lobster supper, started in 1958 as a Junior Farmers fundraiser: lobster from its own pound with unlimited chowder, mussels, rolls and pie. Seasonal, about June to early October. Only groups of eight or more can reserve, so expect to wait in line at dinner time.",
+        "address": "604 Route 258, New Glasgow, PE",
+        "locality": "New Glasgow",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "richards-fresh-seafood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.14564,
+          46.42825
+        ]
+      },
+      "properties": {
+        "name": "Richard's Fresh Seafood",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A fish shack that has served the Covehead wharf for over 40 years: fish and chips on the deck, or a lobster roll to take to the beach by the lighthouse. Seasonal, about June to late September; come mid-afternoon to dodge the weekend lines.",
+        "address": "9 Wharf Rd, Covehead, PE",
+        "locality": "Stanhope",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "tourism-pei",
+          "cbc-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-dunes-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.1975,
+          46.4125
+        ]
+      },
+      "properties": {
+        "name": "The Dunes Café",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The cafe inside the Dunes gallery and water gardens on the road to Brackley Beach, serving island seafood alongside Asian-leaning dishes. Browse the pottery and water gardens before you eat. The cafe opens about June to mid-October.",
+        "address": "3622 Brackley Point Rd, Brackley Beach, PE",
+        "locality": "Brackley Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Dunes Studio Gallery & Cafe"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-gables-heritage-place",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.38222,
+          46.48875
+        ]
+      },
+      "properties": {
+        "name": "Green Gables Heritage Place",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The farmstead that inspired L.M. Montgomery's Anne of Green Gables, with period rooms, a visitor centre and two short woodland trails. Open daily 9 to 5 from May through October, and by appointment in late April and November. Go early in July and August.",
+        "address": "8619 Cavendish Rd, Cavendish, PE C0A 1M0",
+        "locality": "Cavendish",
+        "countryCode": "CA",
+        "match": {
+          "query": "Green Gables Heritage Place"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cavendish-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.39452,
+          46.49806
+        ]
+      },
+      "properties": {
+        "name": "Cavendish Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The park's busiest beach: white sand under dunes and red cliffs, with surfguards, a canteen, showers, mobility mats and beach wheelchairs in summer. Dogs are banned on park beaches from April 1 to October 15, so plan beach time without yours.",
+        "address": "590 Grahams Ln, Cavendish, PE C0A 1N0",
+        "locality": "Cavendish",
+        "countryCode": "CA",
+        "match": {
+          "query": "Cavendish Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cape-turner",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.3154,
+          46.48342
+        ]
+      },
+      "properties": {
+        "name": "Cape Turner",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A day-use stop on the Gulf Shore Parkway between Cavendish and North Rustico, on top of the red sandstone cliffs with wide views over the Gulf. Stay back from the crumbling edge. Facilities run from late May to early September.",
+        "address": "Gulf Shore Pkwy W, Cavendish, PE",
+        "locality": "Cavendish",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Cliff-top day-use area with no clear Apple Maps listing; pinned at the cape"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-rustico-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.2987,
+          46.46682
+        ]
+      },
+      "properties": {
+        "name": "North Rustico Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "A quieter beach of white sand under dunes and red cliffs, on Beach Lane by the North Rustico harbour. Access is by stairs, with no surfguards or ramp; the washrooms are at the upper lot. Bring what you need and eat in the village after.",
+        "address": "289 Harbourview Dr, North Rustico, PE C0A 1X0",
+        "locality": "North Rustico",
+        "countryCode": "CA",
+        "match": {
+          "query": "North Rustico Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brackley-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.20928,
+          46.42913
+        ]
+      },
+      "properties": {
+        "name": "Brackley Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The closest big beach to Charlottetown, about 17 km up Route 15, with fine sand, a big lot, a canteen, surfguards in summer and beach wheelchairs. A 3.2-km car-free path leads on to quieter Robinsons Island when its trails are open.",
+        "address": "4020 Brackley Point Rd, North Rustico, PE",
+        "locality": "Brackley Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "Brackley Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "covehead-lighthouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.14316,
+          46.43007
+        ]
+      },
+      "properties": {
+        "name": "Covehead Harbour Lighthouse",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The little lighthouse at the mouth of Covehead Harbour, a classic stop on the Gulf Shore Way between Brackley and Stanhope. Parking is limited, so cycle in; Richard's seafood counter is on the wharf nearby.",
+        "address": "1530 Gulf Shore Pkwy E, Stanhope, PE",
+        "locality": "Stanhope",
+        "countryCode": "CA",
+        "match": {
+          "query": "Covehead Harbour Lighthouse"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stanhope-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.10232,
+          46.42016
+        ]
+      },
+      "properties": {
+        "name": "Stanhope Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "Parks Canada's most accessible beach, with ramps, mobility mats, accessible washrooms and a playground, plus surfguards in July and August. Check PEI Now for surf conditions and parking before you go.",
+        "address": "828 Gulf Shore Pkwy E, Stanhope, PE",
+        "locality": "Stanhope",
+        "countryCode": "CA",
+        "match": {
+          "query": "Stanhope Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "greenwich-interpretation-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.68117,
+          46.44526
+        ]
+      },
+      "properties": {
+        "name": "Greenwich Interpretation Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's centre on the Greenwich peninsula, 9.5 km along Greenwich Road from St. Peters, with a 12-minute film on the dunes and exhibits on 10,000 years of people here. Open daily 9 to 5, early June to early September. Wild Rose Road is closed for roadwork until spring 2027.",
+        "address": "29 Wild Rose Rd, Greenwich, PE",
+        "locality": "Greenwich",
+        "countryCode": "CA",
+        "match": {
+          "query": "Greenwich Interpretation Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "greenwich-dunes-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.69412,
+          46.44396
+        ]
+      },
+      "properties": {
+        "name": "Greenwich Dunes Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Across old homestead fields and woods, then a floating boardwalk over Bowley Pond to the island's biggest dunes and the beach, about 4.6 km. Bikes only go as far as the Tlaqatik junction. Road and lot work by the trailhead runs to about December 2026.",
+        "address": "61 Greenwich Rd, Greenwich, PE",
+        "locality": "Greenwich",
+        "countryCode": "CA",
+        "match": {
+          "query": "Greenwich Dunes Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tlaqatik-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.69418,
+          46.444
+        ]
+      },
+      "properties": {
+        "name": "Tlaqatik Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A quieter gravel path from the Greenwich trailhead along the edge of St. Peters Bay, with signs on the people who lived here: a 2.4-km loop or 4.6 km return. Pair it with the dunes trail for a half day.",
+        "address": "61 Greenwich Rd, Greenwich, PE",
+        "locality": "Greenwich",
+        "countryCode": "CA",
+        "match": {
+          "query": "Tlaqatik Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gulf-shore-way-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.30062,
+          46.46365
+        ]
+      },
+      "properties": {
+        "name": "Gulf Shore Way West",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved two-way path beside the Gulf Shore Parkway, 8.5 km from the Oceanview lookoff in Cavendish to North Rustico, along the cliffs past Cape Turner. Best by bike; helmets are the law in PEI. Not maintained from Thanksgiving to Victoria Day.",
+        "address": "216 Churchill Rd, North Rustico, PE",
+        "locality": "North Rustico",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A multi-use path, not a single place; pinned near its North Rustico end"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gulf-shore-way-east",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.06605,
+          46.40639
+        ]
+      },
+      "properties": {
+        "name": "Gulf Shore Way East",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The 12.2-km paved path from Dalvay to Brackley, past Stanhope Beach, Covehead Lighthouse and the dunes. Start at the Dalvay trailhead, which has washrooms and an EV charger, and finish with lunch at Covehead. Bike helmets are required.",
+        "address": "48 Gulf Shore Pkwy, Dalvay, PE",
+        "locality": "Dalvay",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A multi-use path, not a single place; pinned near the Dalvay trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cavendish-dunelands-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.39194,
+          46.49822
+        ]
+      },
+      "properties": {
+        "name": "Cavendish Dunelands Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2.4-km one-way path from the Cavendish Beach lot past dunes and freshwater ponds, with a floating boardwalk where cyclists must walk their bikes. Go early, before the beach crowds fill the lot.",
+        "address": "590 Grahams Ln, Cavendish, PE C0A 1N0",
+        "locality": "Cavendish",
+        "countryCode": "CA",
+        "match": {
+          "query": "Cavendish Dunelands Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "balsam-hollow-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.38116,
+          46.48802
+        ]
+      },
+      "properties": {
+        "name": "Balsam Hollow Trail (Lover's Lane)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 0.8-km loop from Green Gables along Lover's Lane, made famous by L.M. Montgomery, then through woods beside a brook. The 0.9-km Haunted Wood loop starts nearby. Both need Green Gables admission.",
+        "address": "8619 Cavendish Rd, Cavendish, PE C0A 1M0",
+        "locality": "Cavendish",
+        "countryCode": "CA",
+        "match": {
+          "query": "Balsam Hollow Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bubbling-springs-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.09552,
+          46.41769
+        ]
+      },
+      "properties": {
+        "name": "Bubbling Springs Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.5-km loop south of the parkway east of Stanhope, with lookouts over Long Pond that birders love. The 2.8-km Farmlands loop shares the lot, one of the few the park clears of snow in winter.",
+        "address": "735 Gulf Shore Pkwy E, Stanhope, PE",
+        "locality": "Stanhope",
+        "countryCode": "CA",
+        "match": {
+          "query": "Bubbling Springs Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

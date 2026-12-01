@@ -1,0 +1,828 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "cape-breton-highlands",
+    "status": "draft",
+    "kind": "park",
+    "name": "Cape Breton Highlands from Chéticamp to Ingonish",
+    "description": "Two or three days on the park's stretch of the Cabot Trail: Acadian Chéticamp and its hooked rugs, a booked sunset slot on the Skyline Trail, lobster rolls in Pleasant Bay, and the beaches, golf links and Middle Head walk at Ingonish.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Nova Scotia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "ns-tourism",
+        "name": "Tourism Nova Scotia",
+        "url": "https://novascotia.com"
+      },
+      {
+        "id": "cbisland",
+        "name": "Destination Cape Breton",
+        "url": "https://www.cbisland.com"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/ns/cbreton",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "lonely-planet",
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "the-keltic-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.37861,
+          46.65593
+        ]
+      },
+      "properties": {
+        "name": "The Keltic Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The old Keltic Lodge resort on Middle Head, now rooms in the Corson House, Courtyard Suites and Stanley Thompson House. The historic main lodge has been closed since 2024. Open mid-May to mid-October; the Middle Head Trail starts on site.",
+        "address": "302 Keltic In Rd, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Keltic Resort"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "castle-rock-country-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.37887,
+          46.62673
+        ]
+      },
+      "properties": {
+        "name": "Castle Rock Country Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A Georgian-style inn high on the hillside at Ingonish Ferry, looking back across the bay to Middle Head and the highlands. Ask for a room on the view side; the park's east gate is a few minutes' drive.",
+        "address": "39339 Cabot Trail, Ingonish Ferry, NS B0C 1L0",
+        "locality": "Ingonish",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "seascape-coastal-retreat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.37151,
+          46.69114
+        ]
+      },
+      "properties": {
+        "name": "Seascape Coastal Retreat",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Ten cottages above a quiet beach in Ingonish, each with its own deck and a view over the water toward Cape Smokey. A path drops to the sand, and there's a hot tub in the garden for after a day on the trails.",
+        "address": "36083 Cabot Trail, Ingonish, NS B0C 1K0",
+        "locality": "Ingonish",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-archie-and-isidore-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.01742,
+          46.62632
+        ]
+      },
+      "properties": {
+        "name": "The Archie & Isidore Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A small boutique hotel in the middle of Chéticamp, with eight suites that each look different and hang work by local artists. Check-in is self-serve and contactless, handy when you roll in late off the Cabot Trail.",
+        "address": "10 Fiset Rd, Chéticamp, NS B0E 1H0",
+        "locality": "Chéticamp",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Archie & Isidore Hotel"
+        },
+        "sources": [
+          "frommers",
+          "ns-tourism",
+          "cbisland"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "maison-fiset-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.01857,
+          46.62254
+        ]
+      },
+      "properties": {
+        "name": "Maison Fiset House",
+        "category": "inn",
+        "section": "stay",
+        "notes": "An eight-room inn on Chéticamp's main road, facing the harbour, with private patios and whirlpools in the two suites. Breakfast is served only from May through October; it also rents two units with kitchens.",
+        "address": "15050 Cabot Trail, Chéticamp, NS B0E 1H0",
+        "locality": "Chéticamp",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cheticamp-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.95351,
+          46.65202
+        ]
+      },
+      "properties": {
+        "name": "Chéticamp Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's west-side campground on the Chéticamp River, near the visitor centre: 97 sites plus oTENTiks, with showers. Sites are reservable, mid-May to late October, and the Salmon Pools and Acadian trails start here.",
+        "address": "16719 Cabot Trail, Chéticamp, NS B0E 1H0",
+        "locality": "Chéticamp",
+        "countryCode": "CA",
+        "match": {
+          "query": "Chéticamp Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "broad-cove-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.36558,
+          46.71009
+        ]
+      },
+      "properties": {
+        "name": "Broad Cove Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The biggest campground in the park, north of Ingonish, with 202 reservable sites, oTENTiks and showers. A sandy beach sits at the far end of the loops, and a 1.6-km connector reaches Warren Lake. Watch the undertow.",
+        "address": "35479 Cabot Trail, Ingonish, NS B0C 1K0",
+        "locality": "Ingonish",
+        "countryCode": "CA",
+        "match": {
+          "query": "Broad Cove Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ingonish-beach-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.40071,
+          46.65393
+        ]
+      },
+      "properties": {
+        "name": "Ingonish Beach Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A smaller campground near the Ingonish visitor centre: 60 reservable sites with showers, plus a few oTENTiks and a tiny cabin; the cabin is booked by phone with the park. Open mid-May to late October.",
+        "address": "37437 Cabot Trail, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "Ingonish Beach Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "labri",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.00324,
+          46.64201
+        ]
+      },
+      "properties": {
+        "name": "L'abri Restaurant & Bar",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Chéticamp's most polished kitchen, opened in 2019: seafood and Acadian-inspired plates, cocktails and Nova Scotia beer and wine, with a patio over the water. It's open all year but hours shift with the season, so check them and book dinner.",
+        "address": "15559 Cabot Trail, Chéticamp, NS B0E 1H0",
+        "locality": "Chéticamp",
+        "countryCode": "CA",
+        "match": {
+          "query": "L'abri Chéticamp"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cafe-les-suetes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.05881,
+          46.53202
+        ]
+      },
+      "properties": {
+        "name": "Café Les Suêtes",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A bright little café on the Cabot Trail about 10 km south of Chéticamp, with soups, salads, sandwiches, house baking and espresso. A good lunch stop on the way into the park from the south; it's closed Tuesdays, and Wednesdays too from November to May.",
+        "address": "12690 Cabot Trail, Grand Étang, NS B0E 1L0",
+        "locality": "Grand Étang",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rusty-anchor",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.82187,
+          46.82442
+        ]
+      },
+      "properties": {
+        "name": "Rusty Anchor Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A casual seafood restaurant with a big patio over Pleasant Bay, halfway around the Cabot Trail. Lobster rolls and fish and chips are what people come for; on a fine day, hold out for a patio table.",
+        "address": "23197 Cabot Trail, Pleasant Bay, NS B0E 2P0",
+        "locality": "Pleasant Bay",
+        "countryCode": "CA",
+        "sources": [
+          "lonely-planet",
+          "ns-tourism",
+          "cbisland"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salty-roses",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.36967,
+          46.69158
+        ]
+      },
+      "properties": {
+        "name": "Salty Rose's & The Periwinkle Café",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A quirky café and gift shop in Ingonish, filled with local art and crafts, for breakfast, sandwiches, baking and good coffee. Much of the produce is grown on Cape Breton. It also hosts music nights and has a few rooms.",
+        "address": "36056 Cabot Trail, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "frommers",
+          "cbisland"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coastal-restaurant-and-pub",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.38069,
+          46.6903
+        ]
+      },
+      "properties": {
+        "name": "Coastal Restaurant & Pub",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A lively Ingonish pub with burgers under silly names, crab dip and local beer on tap. The Ringer Burger, with an onion ring stacked on the patty, is the order. Casual enough to come straight from a beach day.",
+        "address": "36404 Cabot Trail, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish",
+        "countryCode": "CA",
+        "match": {
+          "query": "Coastal Restaurant & Pub"
+        },
+        "sources": [
+          "frommers",
+          "cbisland"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cheticamp-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.95078,
+          46.64641
+        ]
+      },
+      "properties": {
+        "name": "Chéticamp Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's western entrance, where you buy your pass, book evening programs and pick up trail advice. Open mid-May to late October, longest in summer. Le Nique nature bookstore is inside; the Acadian Trail starts across the road.",
+        "address": "16 Visitor Centre Rd, Chéticamp, NS B0E 1H0",
+        "locality": "Chéticamp",
+        "countryCode": "CA",
+        "match": {
+          "query": "Chéticamp Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ingonish-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.40337,
+          46.64468
+        ]
+      },
+      "properties": {
+        "name": "Ingonish Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The east-side visitor centre, open mid-May to late October, for passes, program tickets and the latest on trails and facilities. Climb the short, steep Freshwater Lake Look-off across the road for a view over the beach and Middle Head.",
+        "address": "37639 Cabot Trail, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "Ingonish Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cabot-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.953,
+          46.647
+        ]
+      },
+      "properties": {
+        "name": "Cabot Trail through the park",
+        "category": "landmark",
+        "section": "see",
+        "notes": "About 106 km of the Cabot Trail runs through the park, between Chéticamp and Ingonish, over French, MacKenzie and North mountains. It's open all year, but services run May to October. A park pass is needed; in winter, check 511 for road reports.",
+        "address": "Cabot Trail, Chéticamp, NS B0E 1H0",
+        "locality": "Cabot Trail",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A highway, not a single place; pinned at the Chéticamp entrance"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "les-trois-pignons",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.0015,
+          46.64282
+        ]
+      },
+      "properties": {
+        "name": "Les Trois Pignons",
+        "category": "museum",
+        "section": "see",
+        "notes": "Chéticamp's Acadian cultural centre: a museum of hooked rugs and home life, with a gallery of portraits and tapestries in wool by Élizabeth LeFort. Open daily mid-May to mid-October; it doubles as the village's visitor information centre.",
+        "address": "15584 Cabot Trail, Chéticamp, NS B0E 1H0",
+        "locality": "Chéticamp",
+        "countryCode": "CA",
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "whale-interpretive-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.79825,
+          46.82859
+        ]
+      },
+      "properties": {
+        "name": "Whale Interpretive Centre",
+        "category": "museum",
+        "section": "see",
+        "notes": "A small museum by the harbour in Pleasant Bay, with a life-size pilot whale replica, a lobster-fishing exhibit and hands-on displays for kids. Open from early June to early October. Pair it with a whale-watching tour from the harbour.",
+        "address": "104 Harbour Rd, Pleasant Bay, NS B0E 2P0",
+        "locality": "Pleasant Bay",
+        "countryCode": "CA",
+        "match": {
+          "query": "Whale Interpretive Centre Pleasant Bay"
+        },
+        "sources": [
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ingonish-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.39079,
+          46.65029
+        ]
+      },
+      "properties": {
+        "name": "Ingonish Beach and Freshwater Lake",
+        "category": "beach",
+        "section": "see",
+        "notes": "A cobble barrier between the Atlantic and warm, sheltered Freshwater Lake, so you can swim in salt or fresh water. Lifeguards are on duty in July and August, and a beach wheelchair can be booked free. Dogs stay out of the guarded area.",
+        "address": "Ingonish Beach Day Use Area, Cabot Trail, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "Ingonish Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-brook-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.3309,
+          46.7768
+        ]
+      },
+      "properties": {
+        "name": "Black Brook Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "One of the park's most popular beaches, north of Ingonish, where a brook and a small waterfall meet the sea. There's a kitchen shelter and change rooms but no lifeguards, and the undertow can be strong. At low tide you can scramble to the foot of Still Brook Falls.",
+        "address": "Black Brook Day Use Area, Cabot Trail, Ingonish, NS B0C 1K0",
+        "locality": "Cabot Trail",
+        "countryCode": "CA",
+        "match": {
+          "query": "Black Brook Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beulach-ban-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.62525,
+          46.81411
+        ]
+      },
+      "properties": {
+        "name": "Beulach Ban Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "A 21-metre falls a few steps from the parking area at the end of a side road off the Cabot Trail, below North Mountain. It's best in autumn colour. There's a small picnic area, and the Aspy Trail starts here.",
+        "address": "Beulach Ban Falls Rd, Cape North, NS B0C 1G0",
+        "locality": "Cabot Trail",
+        "countryCode": "CA",
+        "match": {
+          "query": "Beulach Ban Falls"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "highlands-links",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.38514,
+          46.65571
+        ]
+      },
+      "properties": {
+        "name": "Cape Breton Highlands Links",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Stanley Thompson's 1941 links course, 18 holes and par 72, threaded between the mountains and the sea inside the park. Book tee times with the course; you still need a park pass to play.",
+        "address": "247 Keltic In Rd, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "Cape Breton Highlands Links"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skyline-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.88038,
+          46.73769
+        ]
+      },
+      "properties": {
+        "name": "Skyline Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A level walk to a headland boardwalk high over the Gulf and the Cabot Trail, 6.5 km out and back or 8.2 km as a loop. In 2026 a timed parking reservation was required from June 26 to October 25; arrive within an hour of your slot.",
+        "address": "19685 Cabot Trail, Chéticamp, NS B0E 1H0",
+        "locality": "Cabot Trail",
+        "countryCode": "CA",
+        "match": {
+          "query": "Skyline Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acadian-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.9502,
+          46.64686
+        ]
+      },
+      "properties": {
+        "name": "Acadian Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steady 8.4-km loop climbing 365 m above the Chéticamp River, with benches on the way and views over the Acadian coast. Allow three to four hours; there are stream crossings and rough spots. It starts opposite the visitor centre.",
+        "address": "Chéticamp Visitor Centre, Cabot Trail, Chéticamp, NS B0E 1H0",
+        "locality": "Chéticamp",
+        "countryCode": "CA",
+        "match": {
+          "query": "Acadian Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fishing-cove-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.83723,
+          46.77154
+        ]
+      },
+      "properties": {
+        "name": "Fishing Cove Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Six km down from the top of MacKenzie Mountain to a grassy cove where Scottish settlers once fished. It's a 12-km round trip with the climb on the way back. Camping at the cove must be reserved, and there's no drinking water.",
+        "address": "MacKenzie Mountain, Cabot Trail, Pleasant Bay, NS B0E 2P0",
+        "locality": "Cabot Trail",
+        "countryCode": "CA",
+        "match": {
+          "query": "Fishing Cove Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bog-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.82749,
+          46.74204
+        ]
+      },
+      "properties": {
+        "name": "Bog Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.5-km boardwalk loop across a plateau bog on French Mountain, with signs on pitcher plants, orchids and the moose that feed here. Wheelchair and stroller friendly, and a quick stop between Skyline and Pleasant Bay.",
+        "address": "French Mountain, Cabot Trail, Chéticamp, NS B0E 1H0",
+        "locality": "Cabot Trail",
+        "countryCode": "CA",
+        "match": {
+          "query": "Bog Trail Cape Breton Highlands"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mary-ann-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.3652,
+          46.71314
+        ]
+      },
+      "properties": {
+        "name": "Mary Ann Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's newest trail follows the old pre-1950s Cabot Trail roadbed to Mary Ann Falls and its swimming hole, 13.9 km return. A staircase drops to the foot of the falls. Park on Warren Lake Road; the old road is closed to cars.",
+        "address": "Warren Lake Rd, Ingonish, NS B0C 1K0",
+        "locality": "Ingonish",
+        "countryCode": "CA",
+        "match": {
+          "query": "Mary Ann Falls Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "franey-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.42268,
+          46.66077
+        ]
+      },
+      "properties": {
+        "name": "Franey Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep climb from the end of Franey Road to bare rock 423 m above the Clyburn canyon, looking out over Ingonish and Cape Smokey. Take the 4.5-km lower loop or the 13-km full loop. The small lot fills fast; come early.",
+        "address": "51 Franey Rd, Ingonish Centre, NS B0C 1L0",
+        "locality": "Ingonish Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "Franey Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "middle-head-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.37214,
+          46.65539
+        ]
+      },
+      "properties": {
+        "name": "Middle Head Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rebuilt 5.3-km return walk along the narrow Middle Head peninsula past the Keltic Resort to cliffs over the Atlantic and Ingonish Island. Mostly level with a few rocky bits; watch for seals, seabirds and whales.",
+        "address": "383 Keltic In Rd, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish Beach",
+        "countryCode": "CA",
+        "match": {
+          "query": "Middle Head Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

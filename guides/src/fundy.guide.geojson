@@ -1,0 +1,679 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "fundy",
+    "status": "draft",
+    "kind": "park",
+    "name": "Fundy from Alma to Point Wolfe",
+    "description": "Two or three days where the Bay of Fundy's tides rise 12 metres and more: the ocean floor at Alma Beach and Herring Cove at low tide, waterfall walks to Dickson Falls and Third Vault Falls, the Point Wolfe covered bridge, and lobster by the wharf in Alma.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "New Brunswick",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "kouchibouguac",
+      "prince-edward-island",
+      "acadia"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nb/fundy",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "tnb",
+        "name": "Tourism New Brunswick",
+        "url": "https://tourismnewbrunswick.ca"
+      },
+      {
+        "id": "cbc",
+        "name": "CBC News New Brunswick",
+        "url": "https://www.cbc.ca/news/canada/new-brunswick"
+      },
+      {
+        "id": "ctv-atlantic",
+        "name": "CTV News Atlantic",
+        "url": "https://atlantic.ctvnews.ca"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "headquarters-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.95224,
+          45.59545
+        ]
+      },
+      "properties": {
+        "name": "Headquarters Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's year-round campground, on the hill above Alma with views of the bay, and the home of its 5 yurts and 10 oTENTiks. Walk down to the village for dinner. In winter, tent sites are first come, first served, but the heated yurts and oTENTiks can be booked.",
+        "address": "11 Headquarters Campground Rd, Alma, NB E4H 4S7",
+        "locality": "Headquarters Area",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chignecto-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.98378,
+          45.60421
+        ]
+      },
+      "properties": {
+        "name": "Chignecto Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The big campground in the highlands, 4 km up Route 114 from headquarters, open mid-May to mid-October. It has fire pits at the sites and 13 oTENTiks. Being back from the coast, it sees little of the bay's fog. Firewood is covered by a permit fee added to your booking.",
+        "address": "8822 Route 114, Alma, NB E4H 4V5",
+        "locality": "Fundy Highlands",
+        "countryCode": "CA",
+        "match": {
+          "query": "Chignecto Campground Fundy"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "point-wolfe-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.01888,
+          45.55088
+        ]
+      },
+      "properties": {
+        "name": "Point Wolfe Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The quiet summer campground (late June to early September) on the far side of the Point Wolfe covered bridge, near the coastal trails and the beach. Rigs over 7.3 m long or 4.4 m high won't fit through the bridge, which was shut for repairs from September 2026. Expect little or no cell signal.",
+        "address": "810 Point Wolfe Rd, Alma, NB E4H 4T7",
+        "locality": "Point Wolfe",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fundy-highlands-chalets",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.965,
+          45.5985
+        ]
+      },
+      "properties": {
+        "name": "Fundy Highlands Motel & Chalets",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Red-spruce chalets and motel studios inside the park off Route 114. Every unit has a kitchenette, and the chalets have private decks, many looking out over the bay. Open May to mid-October; most stays have a two- or three-night minimum.",
+        "address": "8714 Route 114, Alma, NB E4H 4V3",
+        "locality": "Fundy Highlands",
+        "countryCode": "CA",
+        "match": {
+          "query": "Fundy Highlands Motel and Chalets"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parkland-village-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9456,
+          45.6003
+        ]
+      },
+      "properties": {
+        "name": "Parkland Village Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "An inn on the water in Alma, next to the fishermen's wharf, with its own restaurant, Tides. The beach, the shops and the park's east gate are all a short walk away. Its own site wasn't reachable for us, so check its season before planning a spring or fall stay.",
+        "address": "8601 Main St, Alma, NB",
+        "locality": "Alma",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "tnb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vista-ridge-cottages",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.949,
+          45.6035
+        ]
+      },
+      "properties": {
+        "name": "Vista Ridge Cottages & Suites",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Cottages and suites at the edge of Alma, next to the park. Tourism New Brunswick lists it as open all year, which helps if you want a winter visit; it has no website we could find, so call to book and confirm.",
+        "address": "41 Foster Rd, Alma, NB",
+        "locality": "Alma",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "tnb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alma-lobster-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.944,
+          45.6
+        ]
+      },
+      "properties": {
+        "name": "Alma Lobster Shop",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A beachside seafood shop and takeout counter on Shore Lane in Alma. Get a lobster roll to eat by the bay, or buy fresh seafood to cook back at camp. It's seasonal and has no working website, so check it's open before you go.",
+        "address": "36 Shore Ln, Alma, NB",
+        "locality": "Alma",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "tnb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "holy-whale-brewery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.944,
+          45.6015
+        ]
+      },
+      "properties": {
+        "name": "Holy Whale Brewery",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A craft brewery in a converted church on Alma's main street, a short walk from the bay. Come for a pint after a day on the trails. It has no website we could find, so check its hours before you go.",
+        "address": "8576 Main St, Alma, NB E4H 1N4",
+        "locality": "Alma",
+        "countryCode": "CA",
+        "sources": [
+          "tnb",
+          "cbc"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kellys-bake-shop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.945,
+          45.6008
+        ]
+      },
+      "properties": {
+        "name": "Kelly's Bake Shop",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "The bakery on Alma's main street known for its sticky buns. Pick up a box on the way into the park for breakfast at the campsite. It has no website, so check it's open before you count on it, especially out of season.",
+        "address": "8587 Main St, Alma, NB",
+        "locality": "Alma",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "ctv-atlantic"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tides-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9456,
+          45.6003
+        ]
+      },
+      "properties": {
+        "name": "Tides Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The restaurant at the Parkland Village Inn, by the wharf in Alma, for a sit-down seafood dinner after a day in the park. Call ahead to check its hours, especially outside summer.",
+        "address": "8601 Main St, Alma, NB",
+        "locality": "Alma",
+        "countryCode": "CA",
+        "match": {
+          "query": "Tides Restaurant Parkland Village Inn"
+        },
+        "sources": [
+          "fodors",
+          "tnb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "headquarters-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.95083,
+          45.59558
+        ]
+      },
+      "properties": {
+        "name": "Fundy National Park Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The 1950 heritage building just up the hill from the east gate, where staff give trail advice and help book campsites. Open all year: late in summer, and shorter in winter (Friday and Saturday stay open later). The gift shop opens in the operating season.",
+        "address": "8642 Route 114, Alma, NB E4H 4V2",
+        "locality": "Headquarters Area",
+        "countryCode": "CA",
+        "match": {
+          "query": "Fundy National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alma-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.948,
+          45.5965
+        ]
+      },
+      "properties": {
+        "name": "Alma Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "Watch the world's highest tides from the beach by the east gate: at low tide the mud flats run far out, then the water rises 12 m or more. A 100 m boardwalk is wheelchair accessible. As of late November 2026 its lot and trailhead were closed for construction.",
+        "address": "Route 114, Alma, NB",
+        "locality": "Headquarters Area",
+        "countryCode": "CA",
+        "match": {
+          "query": "Alma Beach Fundy National Park"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saltwater-pool",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.95292,
+          45.59068
+        ]
+      },
+      "properties": {
+        "name": "Fundy Saltwater Pool",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A heated saltwater pool off Point Wolfe Road with lifeguards, open daily from late June to early September, 11 am to 5:45 pm. Buy passes at the pool house. The Coastal Trail's east section starts here.",
+        "address": "Point Wolfe Rd, Alma, NB",
+        "locality": "Headquarters Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q55206247"
+        },
+        "match": {
+          "query": "Fundy National Park Saltwater Pool"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "point-wolfe-covered-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.0131,
+          45.5507
+        ]
+      },
+      "properties": {
+        "name": "Point Wolfe Covered Bridge",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The covered bridge at Point Wolfe, the only one in a Canadian national park. It closed to cars and walkers on September 8, 2026 for repairs, with reopening planned for December, and Point Wolfe Road shuts from fall to May anyway, so plan a summer visit. Max vehicle length 7.3 m.",
+        "address": "Point Wolfe Rd, Alma, NB",
+        "locality": "Point Wolfe",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q3397087"
+        },
+        "match": {
+          "query": "Point Wolfe Covered Bridge"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bennett-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.07842,
+          45.62933
+        ]
+      },
+      "properties": {
+        "name": "Bennett Lake",
+        "category": "beach",
+        "section": "see",
+        "notes": "A forest lake in the highlands with an unsupervised swimming beach. In summer the boathouse rents canoes, kayaks and paddleboards, Wednesday to Sunday. The long Bennett Brook Trail starts from its lot.",
+        "address": "Route 114, Alma, NB",
+        "locality": "Fundy Highlands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22389889"
+        },
+        "match": {
+          "skip": "A lake, listed by Apple at its center; pinned at the lake"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wolfe-lake-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.13813,
+          45.66117
+        ]
+      },
+      "properties": {
+        "name": "Wolfe Lake Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's west gate, where the connector road to the Fundy Trail Parkway comes in. Staff help with trip planning, and there's a gift shop. Open mid-May to mid-October only.",
+        "address": "9577 Route 114, Alma, NB",
+        "locality": "Fundy Highlands",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wolfe Lake Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hopewell-rocks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.576,
+          45.8195
+        ]
+      },
+      "properties": {
+        "name": "Hopewell Rocks Provincial Park",
+        "category": "park",
+        "section": "see",
+        "notes": "More than twenty sea stacks along 2 km of shore, about 40 km east of the park. Stairs from the main deck lead down to the ocean floor at low tide. Check the tide table to time your walk, and be out before dark. Entry outside its operating days and hours is prohibited.",
+        "address": "131 Discovery Rd, Hopewell Cape, NB",
+        "locality": "Hopewell Cape",
+        "countryCode": "CA",
+        "match": {
+          "query": "Hopewell Rocks"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dickson-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9745,
+          45.584
+        ]
+      },
+      "properties": {
+        "name": "Dickson Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's most popular walk: a 1.5 km loop, about 30 minutes, from a lookout over the bay down into a fern-filled valley to its most photographed waterfall. It's rated moderate; come early on summer days. Point Wolfe Road closes from fall to May, so ask at the visitor centre about winter access.",
+        "address": "Point Wolfe Rd, Alma, NB",
+        "locality": "Headquarters Area",
+        "countryCode": "CA",
+        "match": {
+          "query": "Dickson Falls Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "third-vault-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.011,
+          45.629
+        ]
+      },
+      "properties": {
+        "name": "Third Vault Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 7.4 km return walk, 3 to 4 hours, through mixed forest to the park's biggest waterfall, a 16 m drop into a ravine. The way in is mostly downhill, so save energy for the climb back. When the Laverty Road gate is closed, add 1 km each way.",
+        "address": "Laverty Rd, Alma, NB",
+        "locality": "Fundy Highlands",
+        "countryCode": "CA",
+        "match": {
+          "query": "Third Vault Falls Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "herring-cove-beach-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9645,
+          45.5785
+        ]
+      },
+      "properties": {
+        "name": "Herring Cove Beach Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1 km return path from the Herring Cove lookout down to the beach. Go at low tide to walk out to the headland and a small sea cave, and watch your feet on the seaweed. Closed for the season from November 2026.",
+        "address": "Herring Cove Rd, Alma, NB",
+        "locality": "Headquarters Area",
+        "countryCode": "CA",
+        "match": {
+          "query": "Herring Cove Beach Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "matthews-head-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.963,
+          45.574
+        ]
+      },
+      "properties": {
+        "name": "Matthews Head Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4.5 km loop, 1.5 to 2 hours, from a lot on Herring Cove Road past what's left of an 1860s farm to a lookout high over the bay. It comes back on part of the Coastal Trail and has steep sections. Herring Cove Road closes from fall to May, limiting access then.",
+        "address": "Herring Cove Rd, Alma, NB",
+        "locality": "Headquarters Area",
+        "countryCode": "CA",
+        "match": {
+          "query": "Matthews Head Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coastal-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.95292,
+          45.59068
+        ]
+      },
+      "properties": {
+        "name": "Coastal Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Cliff-top views of the tides along the coast. The 3 km east section starts at the saltwater pool and drops through red-spruce fog forest to Herring Cove. The 7 km west section, from Point Wolfe, closes for the winter. Plan a shuttle or a long out-and-back.",
+        "address": "Point Wolfe Rd, Alma, NB",
+        "locality": "Headquarters Area",
+        "countryCode": "CA",
+        "match": {
+          "query": "Coastal Trail Fundy National Park"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shiphaven-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.0145,
+          45.5505
+        ]
+      },
+      "properties": {
+        "name": "Shiphaven Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1 km return stroll on boardwalks and stairs above the Point Wolfe estuary, with panels on the valley's logging past. Park in the lot just past the covered bridge and cross the road. It needs the bridge open and is closed out of season.",
+        "address": "Point Wolfe Rd, Alma, NB",
+        "locality": "Point Wolfe",
+        "countryCode": "CA",
+        "match": {
+          "query": "Shiphaven Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

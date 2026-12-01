@@ -1,0 +1,462 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "terra-nova",
+    "status": "draft",
+    "kind": "park",
+    "name": "Terra Nova from Newman Sound to the Eastport Peninsula",
+    "description": "Two or three days in Newfoundland's easternmost national park: the Coastal Trail along Newman Sound, a zodiac out to the puffins, the climbs to Malady Head and Ochre Hill, a swim at Sandy Pond, and fish and chips on the Eastport Peninsula.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Newfoundland and Labrador",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "gros-morne"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nl/terranova",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "tandl",
+        "name": "Travel + Leisure",
+        "url": "https://www.travelandleisure.com"
+      },
+      {
+        "id": "nl-tourism",
+        "name": "Newfoundland and Labrador Tourism",
+        "url": "https://www.newfoundlandlabrador.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "newman-sound-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.972,
+          48.544
+        ]
+      },
+      "properties": {
+        "name": "Newman Sound Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's main campground, in the middle of the park: about 265 sites, many with power and some fully serviced, plus 20 oTENTiks. Open May 21 to October 11, 2027. The store runs only late June to Labour Day. Bookings open February 11, 2027.",
+        "address": "Trans-Canada Hwy, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Newman Sound Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "malady-head-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.93,
+          48.643
+        ]
+      },
+      "properties": {
+        "name": "Malady Head Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The quieter, unserviced campground at the park's north end on Route 310, with 89 sites, each with its own fire pit, and 10 oTENTiks with woodstoves. Open June 24 to September 6, 2027. No Wi-Fi. The Malady Head Trail starts inside.",
+        "address": "Route 310, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Malady Head Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "happy-adventure-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.75352,
+          48.63496
+        ]
+      },
+      "properties": {
+        "name": "Happy Adventure Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Five rooms above Powell's Cove, the harbour of Happy Adventure on the Eastport Peninsula. Every room looks over the water and breakfast is included; Chucky's restaurant is downstairs and the owners run the park's boat tours. Ask for one of the four upstairs rooms, which have balconies.",
+        "address": "8 Harbourview Rd, Happy Adventure, NL A0G 1Z0",
+        "locality": "Happy Adventure",
+        "countryCode": "CA",
+        "sources": [
+          "tandl",
+          "nl-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "seaview-cottages",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.751,
+          48.6505
+        ]
+      },
+      "properties": {
+        "name": "Seaview Cottages",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A row of 23 one- and two-bedroom cottages facing the sea in Eastport, each with a full kitchen, a covered deck and a barbecue. A heated indoor pool, mini-golf and a take-out with soft-serve make it easy with kids. Bookings are by phone or email, so call ahead.",
+        "address": "325 Beach Rd, Eastport, NL A0G 1Z0",
+        "locality": "Eastport",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "nl-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chuckys-seafood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.75352,
+          48.63496
+        ]
+      },
+      "properties": {
+        "name": "Chucky's Seafood & Wild Game Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Happy Adventure Inn's dining room, looking over the harbour where much of its seafood comes ashore. Expect cod, snow crab, moose burgers and steaks, and the fish and chips from Chucky's old St. John's shop. Seats are few, so phone ahead to reserve.",
+        "address": "8 Harbourview Rd, Happy Adventure, NL A0G 1Z0",
+        "locality": "Happy Adventure",
+        "countryCode": "CA",
+        "match": {
+          "query": "Chucky's Seafood & Wild Game Restaurant"
+        },
+        "sources": [
+          "tandl",
+          "nl-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terra-nova-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.9475,
+          48.58
+        ]
+      },
+      "properties": {
+        "name": "Terra Nova Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's hub on Newman Sound at Salton's Brook, with a touch tank of sea creatures and a gift shop. In 2027: daily 9 to 5 from June 26 to September 6, and Thursday to Monday 10 to 4 from May 21 and until October 10. A red chair sits next door.",
+        "address": "Salton's Brook, Newman Sound, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Terra Nova National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "happy-adventure-tours",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.947,
+          48.5798
+        ]
+      },
+      "properties": {
+        "name": "Happy Adventure Tours",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Zodiac tours: a two-hour inshore trip from the park to Minchins Cove, or three hours out to the Little Denier puffin colony and a sea cave. Guided kayak tours, kayak rentals and Minchins Cove drop-offs leave from the Visitor Centre too. Book at their kiosk there.",
+        "address": "Salton's Brook, Newman Sound, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Operator kiosk at the Visitor Centre; Apple lists the company at its Happy Adventure base"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ochre-hill-lookout",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.9509,
+          48.5096
+        ]
+      },
+      "properties": {
+        "name": "Ochre Hill Lookout",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A hilltop that served as the park's fire-watch station, at the top of Ochre Hill Road off the Trans-Canada, with a panoramic view of the park. In this Dark Sky Preserve it is one of the best spots to come back to after dark.",
+        "address": "Ochre Hill Rd, Terra Nova National Park, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Hilltop at the end of a park road; Apple lists the hill at its summit with no named lot"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coastal-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.94882,
+          48.57929
+        ]
+      },
+      "properties": {
+        "name": "Coastal Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's most popular walk: 9.5 km return along inner Newman Sound between the Visitor Centre and Newman Sound Day Use Area, with a side path to Pissamere Falls. Park at Headquarters Wharf halfway to do just one half. Watch for eagles over the mud flats.",
+        "address": "Visitor Centre, Salton's Brook, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Coastal Trail Terra Nova"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "goowiddy-path",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.94686,
+          48.57955
+        ]
+      },
+      "properties": {
+        "name": "Goowiddy Path",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 8-km loop from just outside the Visitor Centre: along Newman Sound to the red chairs at Buckley's Cove, inland to Blue Hill Pond, then back by boardwalk. Moderate climbs, 2.5 to 3.5 hours, and wet in places, so wear boots.",
+        "address": "Visitor Centre, Salton's Brook, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Goowiddy Path"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "malady-head-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.92152,
+          48.64721
+        ]
+      },
+      "properties": {
+        "name": "Malady Head Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 3.4-km return climb through mossy spruce to cliffs over Southwest Arm and Alexander Bay. The start is hard to find: drive past the tent and oTENTik loops in Malady Head Campground to the lot on the left, then walk the old road up.",
+        "address": "Malady Head Campground, Route 310, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Malady Head Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "louil-hill-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.96087,
+          48.64532
+        ]
+      },
+      "properties": {
+        "name": "Louil Hill Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.7-km loop off Route 310, opposite the Traytown road, through forest to stairs up the park's only granite hilltop and a wide view of Alexander Bay. Allow an hour or so; bikes are allowed too.",
+        "address": "Route 310, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Louil Hill Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ochre-hill-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.96,
+          48.506
+        ]
+      },
+      "properties": {
+        "name": "Ochre Hill Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short loop around Ochre Hill Pond through bog and storm-flattened forest, with a harder branch to a lookout over Bread Cove and Clode Sound: 5 km in all, about 1.5 hours. The start is two-thirds of the way up Ochre Hill Road.",
+        "address": "Ochre Hill Rd, Terra Nova National Park, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Ochre Hill Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sandy-pond-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.01983,
+          48.49257
+        ]
+      },
+      "properties": {
+        "name": "Sandy Pond Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 3-km loop around Sandy Pond from the end of the boardwalk by the swimming beach. Bring a picnic and a canoe for the calm water, and stay late: Parks Canada rates this the darkest sky in the park.",
+        "address": "Sandy Pond Day Use Area, Trans-Canada Hwy, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sandy Pond Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "outport-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.97899,
+          48.53779
+        ]
+      },
+      "properties": {
+        "name": "Outport Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's long hike: 35 km return from Newman Sound Campground over Big Brook to the old settlement at Minchins Cove, with a 1.2-km side climb up Mount Stamford. Book backcountry sites ahead. In moose season, to January 31, 2027, wear blaze orange.",
+        "address": "Newman Sound Campground, Trans-Canada Hwy, Glovertown, NL A0G 2L0",
+        "locality": "Terra Nova National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Outport Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}
