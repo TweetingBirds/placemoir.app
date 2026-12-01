@@ -1,0 +1,1285 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "canada-national-parks",
+    "status": "draft",
+    "kind": "theme",
+    "name": "Every national park in Canada, all 48",
+    "description": "All 37 national parks and 11 national park reserves in Canada, from Gros Morne to Gwaii Haanas, to add to Want to go and tick off one by one. Some are a drive from a city; many in the North take a charter flight.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-12-01",
+    "region": "Canada",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "atlantic",
+        "name": "Atlantic Canada"
+      },
+      {
+        "id": "quebec",
+        "name": "Quebec"
+      },
+      {
+        "id": "ontario",
+        "name": "Ontario"
+      },
+      {
+        "id": "prairies",
+        "name": "Prairies"
+      },
+      {
+        "id": "rockies",
+        "name": "Rockies and Columbia Mountains"
+      },
+      {
+        "id": "pacific",
+        "name": "Pacific Coast"
+      },
+      {
+        "id": "north",
+        "name": "The North"
+      }
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mealy-mountains",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.3667,
+          53.4
+        ]
+      },
+      "properties": {
+        "name": "Akami-Uapishkᵘ-KakKasuak-Mealy Mountains National Park Reserve",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "Rounded, glacier-worn mountains, boreal forest and the long sandy Wunderstrand beaches on Labrador's coast. No roads or facilities; trips start from Happy Valley-Goose Bay or Cartwright by boat or air.",
+        "address": "Happy Valley-Goose Bay, NL",
+        "locality": "Happy Valley-Goose Bay",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cape-breton-highlands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.3994,
+          46.6535
+        ]
+      },
+      "properties": {
+        "name": "Cape Breton Highlands National Park",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "The Cabot Trail climbs over a highland plateau that drops straight into the sea. Walk the Skyline Trail at sunset for whales below, and see the hills at their best in early October colour.",
+        "address": "37437 Cabot Trail, Ingonish Beach, NS B0C 1L0",
+        "locality": "Ingonish",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Cape Breton Highlands National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fundy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.0384,
+          45.615
+        ]
+      },
+      "properties": {
+        "name": "Fundy National Park",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "Forest and waterfalls on the Bay of Fundy, home of the world's highest tides. Walk the sea floor at low tide near Alma, then watch the water rise up to 12 metres a few hours later.",
+        "address": "8642 NB-114, Alma, NB E4H 1B4",
+        "locality": "Alma",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Fundy National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gros-morne",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.7056,
+          49.623
+        ]
+      },
+      "properties": {
+        "name": "Gros Morne National Park",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "Fjords, flat-topped mountains and the Tablelands, a rare stretch of the Earth's mantle pushed up to the surface. Take the boat tour on Western Brook Pond, a landlocked fjord.",
+        "address": "Rocky Harbour, NL A0K 4N0",
+        "locality": "Rocky Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Gros Morne National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kejimkujik",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.3,
+          44.37
+        ]
+      },
+      "properties": {
+        "name": "Kejimkujik National Park and National Historic Site",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "Lakes and old Mi'kmaw canoe routes inland, with petroglyphs and a dark-sky preserve, plus a separate Seaside unit of white beaches and seals on the Atlantic coast.",
+        "address": "3005 Kejimkujik Main Parkway, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Kejimkujik National Park and National Historic Site"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kouchibouguac",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9574,
+          46.801
+        ]
+      },
+      "properties": {
+        "name": "Kouchibouguac National Park",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "Warm-water beaches, salt marshes and barrier dunes on New Brunswick's Acadian coast. Walk the boardwalk to Kellys Beach, and bike the flat trails through the forest.",
+        "address": "186 Route 117, Kouchibouguac, NB E4X 2P1",
+        "locality": "Kouchibouguac",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Kouchibouguac National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pituamkek",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.9392,
+          46.626
+        ]
+      },
+      "properties": {
+        "name": "Pituamkek National Park Reserve",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "A chain of sandy barrier islands and dunes off Prince Edward Island's northwest shore, set aside with the Mi'kmaq in 2024 and still being developed for visitors.",
+        "address": "56 E Bideford Rd, Lennox Island, PE",
+        "locality": "Tignish",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Pituamkek National Park Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prince-edward-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.0833,
+          46.4167
+        ]
+      },
+      "properties": {
+        "name": "Prince Edward Island National Park",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "Red cliffs, dunes and warm beaches along the island's north shore, plus Green Gables Heritage Place, the farm that inspired Anne of Green Gables, in Cavendish.",
+        "address": "Cavendish, PE C0A 1N0",
+        "locality": "Cavendish",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sable-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.801,
+          43.9528
+        ]
+      },
+      "properties": {
+        "name": "Sable Island National Park Reserve",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "A thin crescent of sand 175 km out in the Atlantic, home to about 500 wild horses and the world's largest grey seal colony. Reached only by small plane or ship, with Parks Canada permission.",
+        "address": "1869 Upper Water St, Halifax, NS B3J 1S9",
+        "locality": "Halifax",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Sable Island National Park Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terra-nova",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.8929,
+          48.5123
+        ]
+      },
+      "properties": {
+        "name": "Terra Nova National Park",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "Canada's easternmost national park, on the rocky inlets of Bonavista Bay. Paddle the sheltered sounds, look for icebergs in early summer, and camp at Newman Sound.",
+        "address": "Glovertown, NL A0G 2L0",
+        "locality": "Glovertown",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "skip": "Apple's search returns the park only on some runs"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "torngat-mountains",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.0066,
+          59.2266
+        ]
+      },
+      "properties": {
+        "name": "Torngat Mountains National Park",
+        "category": "national-park",
+        "section": "atlantic",
+        "notes": "The highest mountains east of the Rockies, on Labrador's northern tip, with polar bears and Inuit sites going back thousands of years. Most visits go through the Torngat Mountains Base Camp.",
+        "address": "Nain, NL",
+        "locality": "Nain",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Torngat Mountains National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "forillon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.35,
+          48.9
+        ]
+      },
+      "properties": {
+        "name": "Forillon National Park",
+        "category": "national-park",
+        "section": "quebec",
+        "notes": "Cliffs where the Gaspé Peninsula ends in the Gulf of St. Lawrence, with seals, whales and seabirds. Walk to Cap-Gaspé, the 'land's end', and look into the old Grande-Grave fishing village.",
+        "address": "1720 Boulevard Forillon, Gaspé, QC G4X 6L1",
+        "locality": "Gaspé",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-mauricie",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9698,
+          46.8104
+        ]
+      },
+      "properties": {
+        "name": "La Mauricie National Park",
+        "category": "national-park",
+        "section": "quebec",
+        "notes": "Rolling Laurentian forest and more than 150 lakes between Montreal and Quebec City. Drive the scenic parkway, paddle a canoe route, and hike to Les Cascades or Lac Wapizagonke lookouts.",
+        "address": "702 5e Rue de la Pointe, Shawinigan, QC G9T 3L1",
+        "locality": "Shawinigan",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Parc national de la Mauricie"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mingan-archipelago",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.6063,
+          50.2368
+        ]
+      },
+      "properties": {
+        "name": "Mingan Archipelago National Park Reserve",
+        "category": "national-park",
+        "section": "quebec",
+        "notes": "Limestone islands on Quebec's North Shore with the largest group of sea-worn rock monoliths in Canada, plus puffins in summer. Boats leave from Havre-Saint-Pierre and Longue-Pointe-de-Mingan.",
+        "address": "1010 Promenade des Anciens, Havre-Saint-Pierre, QC G0G 1P0",
+        "locality": "Havre-Saint-Pierre",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Mingan Archipelago National Park Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bruce-peninsula",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5248,
+          45.2255
+        ]
+      },
+      "properties": {
+        "name": "Bruce Peninsula National Park",
+        "category": "national-park",
+        "section": "ontario",
+        "notes": "Cliffs of the Niagara Escarpment over turquoise Georgian Bay at Tobermory. The Grotto sea cave is the big draw; parking at Cyprus Lake needs a reservation in summer.",
+        "address": "469 Cyprus Lake Rd, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Bruce Peninsula National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "georgian-bay-islands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8667,
+          44.8833
+        ]
+      },
+      "properties": {
+        "name": "Georgian Bay Islands National Park",
+        "category": "national-park",
+        "section": "ontario",
+        "notes": "Windswept granite islands and pines in the 30,000 Islands, the scenery the Group of Seven painted. Take the DayTripper boat from Honey Harbour to Beausoleil Island to camp or stay in a cabin.",
+        "address": "2611 Honey Harbour Rd, Port Severn, ON P0E 1K0",
+        "locality": "Honey Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "point-pelee",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5167,
+          41.9667
+        ]
+      },
+      "properties": {
+        "name": "Point Pelee National Park",
+        "category": "national-park",
+        "section": "ontario",
+        "notes": "The southern tip of mainland Canada, on a sandspit into Lake Erie. Famous for spring bird migration in May and monarch butterflies in September; walk to the very tip from the shuttle.",
+        "address": "1118 Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Leamington",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pukaskwa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.9515,
+          48.2868
+        ]
+      },
+      "properties": {
+        "name": "Pukaskwa National Park",
+        "category": "national-park",
+        "section": "ontario",
+        "notes": "Wild Lake Superior shoreline of rock, cobble beaches and boreal forest near Marathon. Walk to the White River suspension bridge or backpack the Coastal Hiking Trail.",
+        "address": "Hattie Cove, Heron Bay, ON P0M 1R0",
+        "locality": "Marathon",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Pukaskwa National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thousand-islands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8598,
+          44.4527
+        ]
+      },
+      "properties": {
+        "name": "Thousand Islands National Park",
+        "category": "national-park",
+        "section": "ontario",
+        "notes": "Granite islands scattered through the St. Lawrence River between Kingston and Brockville. Paddle between them from Mallorytown Landing, and camp on an island reachable only by boat.",
+        "address": "1121 Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
+        "locality": "Mallorytown",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Thousand Islands National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elk-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.8667,
+          53.6167
+        ]
+      },
+      "properties": {
+        "name": "Elk Island National Park",
+        "category": "national-park",
+        "section": "prairies",
+        "notes": "A fenced park of aspen parkland 40 minutes from Edmonton, where plains and wood bison roam close to the road. Come at dusk for bison and for its dark-sky preserve.",
+        "address": "54401 Range Rd 203, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Fort Saskatchewan",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grasslands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.4216,
+          49.1167
+        ]
+      },
+      "properties": {
+        "name": "Grasslands National Park",
+        "category": "national-park",
+        "section": "prairies",
+        "notes": "Some of the last untouched mixed-grass prairie in North America, with bison, prairie dog towns and dinosaur fossils. Drive the Ecotour road from Val Marie; skies here are among Canada's darkest.",
+        "address": "Val Marie, SK S0N 2T0",
+        "locality": "Val Marie",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Grasslands National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prince-albert",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.3457,
+          53.9809
+        ]
+      },
+      "properties": {
+        "name": "Prince Albert National Park",
+        "category": "national-park",
+        "section": "prairies",
+        "notes": "Boreal lakes and forest where the prairie ends, with free-roaming bison. Paddle or hike to Grey Owl's cabin on Ajawaan Lake; the resort town of Waskesiu has food and stays.",
+        "address": "969 Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Prince Albert National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riding-mountain",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.1266,
+          50.8406
+        ]
+      },
+      "properties": {
+        "name": "Riding Mountain National Park",
+        "category": "national-park",
+        "section": "prairies",
+        "notes": "A forested plateau rising out of the Manitoba prairie, with lakes, elk, moose and a bison herd at Lake Audy. Wasagaming on Clear Lake is the summer base.",
+        "address": "133 Wasagaming Dr, Wasagaming, MB R0J 2H0",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Riding Mountain National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wapusk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.23,
+          57.7979
+        ]
+      },
+      "properties": {
+        "name": "Wapusk National Park",
+        "category": "national-park",
+        "section": "prairies",
+        "notes": "Tundra on Hudson Bay south of Churchill, one of the world's largest polar bear denning areas. Visits are by licensed tour operators only, mostly in fall and late winter.",
+        "address": "1 Mantayo Seepee Meskanow, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Wapusk National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "banff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.9278,
+          51.4963
+        ]
+      },
+      "properties": {
+        "name": "Banff National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "Canada's first national park, in the Rockies an hour and a half from Calgary. Lake Louise and Moraine Lake (by shuttle), the Icefields Parkway north, and the hot springs in Banff town.",
+        "address": "224 Banff Ave, Banff, AB T1L 1K2",
+        "locality": "Banff",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Banff National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-canada",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.5243,
+          51.2686
+        ]
+      },
+      "properties": {
+        "name": "Glacier National Park of Canada",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "Steep peaks and more than 130 glaciers in the Selkirk Mountains, crossed by the Trans-Canada at Rogers Pass. Snowfall here is huge, so winter is for backcountry skiers; summer hikes reach the glaciers.",
+        "address": "Rogers Pass, BC V0E 2S0",
+        "locality": "Rogers Pass",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Glacier National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jasper",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0807,
+          52.8774
+        ]
+      },
+      "properties": {
+        "name": "Jasper National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "The largest Rockies park: the Columbia Icefield, Maligne Lake and Canyon, and wildlife along the roads. Parts of Jasper town and some trails are still recovering from the 2024 wildfire.",
+        "address": "500 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Jasper National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kootenay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.9351,
+          50.7281
+        ]
+      },
+      "properties": {
+        "name": "Kootenay National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "Highway 93 runs from the Continental Divide down to the Radium hot springs pools. Short walks lead into Marble Canyon and to the orange ochre beds at the Paint Pots.",
+        "address": "7556 Main St E, Radium Hot Springs, BC V0A 1M0",
+        "locality": "Radium Hot Springs",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Kootenay National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-revelstoke",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0667,
+          51.0833
+        ]
+      },
+      "properties": {
+        "name": "Mount Revelstoke National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "Drive the Meadows in the Sky Parkway up to subalpine wildflower meadows above Revelstoke, at their peak in late July and August. Below, boardwalks cross an inland rainforest of giant cedars.",
+        "address": "301B 3rd St W, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waterton-lakes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.9521,
+          49.1329
+        ]
+      },
+      "properties": {
+        "name": "Waterton Lakes National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "Where the Rockies meet the prairie in Alberta's southwest corner, joined to Glacier National Park in Montana. Look at the lakes from the Prince of Wales Hotel and hike Bear's Hump.",
+        "address": "404 Cameron Falls Dr, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Waterton Lakes National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yoho",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.4833,
+          51.4
+        ]
+      },
+      "properties": {
+        "name": "Yoho National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "Rock walls and waterfalls just west of Banff: Takakkaw Falls, Emerald Lake, and Lake O'Hara, reached by a lottery-booked bus. The Burgess Shale fossil beds are a guided hike.",
+        "address": "5764 Trans-Canada Hwy, Field, BC V0A 1G0",
+        "locality": "Field",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gulf-islands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.4057,
+          48.7494
+        ]
+      },
+      "properties": {
+        "name": "Gulf Islands National Park Reserve",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Pieces of the islands between Vancouver and Victoria: shoreline, meadows and sheltered water for kayaking, with orcas passing. Ferries and water taxis reach the park lands from Sidney and Swartz Bay.",
+        "address": "2220 Harbour Rd, Sidney, BC V8L 2P6",
+        "locality": "Sidney",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Gulf Islands National Park Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gwaii-haanas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.5155,
+          52.4198
+        ]
+      },
+      "properties": {
+        "name": "Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve and Haida Heritage Site",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Remote islands in Haida Gwaii, managed with the Haida Nation. See old village sites with weathered totem poles at SGang Gwaay by boat or kayak; every visitor attends an orientation first.",
+        "address": "60 2nd Beach Rd, Skidegate, BC V0T 1S1",
+        "locality": "Skidegate",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Gwaii Haanas National Park Reserve and Haida Heritage Site"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pacific-rim",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.7207,
+          49.0554
+        ]
+      },
+      "properties": {
+        "name": "Pacific Rim National Park Reserve",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Surf beaches and rainforest between Tofino and Ucluelet on Vancouver Island, plus the Broken Group Islands and the West Coast Trail. Storm watching in winter is a big draw.",
+        "address": "2040 Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
+        "locality": "Ucluelet",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Pacific Rim National Park Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aulavik",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.6463,
+          73.7548
+        ]
+      },
+      "properties": {
+        "name": "Aulavik National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Treeless polar desert on Banks Island in the Arctic, with the world's densest muskox herds and the Thomsen River, one of the most northerly navigable rivers. Charter flights only.",
+        "address": "Sachs Harbour, NT X0E 0Z0",
+        "locality": "Sachs Harbour",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Aulavik National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "auyuittuq",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.5295,
+          67.7806
+        ]
+      },
+      "properties": {
+        "name": "Auyuittuq National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Granite peaks and glaciers on Baffin Island, including the sheer faces of Mount Thor and Mount Asgard. Most visitors trek Akshayuk Pass, with boat or snowmobile drop-offs from Pangnirtung.",
+        "address": "Pangnirtung, NU X0A 0R0",
+        "locality": "Pangnirtung",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Auyuittuq National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ivvavik",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.8753,
+          69.0943
+        ]
+      },
+      "properties": {
+        "name": "Ivvavik National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Mountains and the Firth River in the northern Yukon, on the route of the Porcupine caribou herd. Reached by charter plane from Inuvik; rafting the Firth or staying at Imniarvik base camp.",
+        "address": "Inuvik, NT",
+        "locality": "Inuvik",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Ivvavik National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kluane",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.6936,
+          60.7106
+        ]
+      },
+      "properties": {
+        "name": "Kluane National Park and Reserve",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Canada's highest peak, Mount Logan, and the largest non-polar icefields, rising behind Haines Junction. Hike to Kathleen Lake or King's Throne, or take a flightseeing trip over the ice.",
+        "address": "280 Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Junction",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Kluane National Park and Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "naatsihchoh",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -128.4274,
+          62.683
+        ]
+      },
+      "properties": {
+        "name": "Nááts'ihch'oh National Park Reserve",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Headwaters of the South Nahanni River in the Mackenzie Mountains, beside Nahanni. No roads; experienced paddlers and hikers fly in by floatplane.",
+        "address": "Tulita, NT",
+        "locality": "Tulita",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Nááts'įhch'oh National Park Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nahanni",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.8993,
+          61.6094
+        ]
+      },
+      "properties": {
+        "name": "Nahanni National Park Reserve",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Virginia Falls, twice the height of Niagara, and the deep canyons of the South Nahanni River, a classic wilderness canoe trip. Day flights to the falls leave from Fort Simpson.",
+        "address": "10002 100 St, Fort Simpson, NT X0E 0N0",
+        "locality": "Fort Simpson",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Nahanni National Park Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "qausuittuq",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.0313,
+          76.1241
+        ]
+      },
+      "properties": {
+        "name": "Qausuittuq National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "High Arctic islands on Bathurst Island that protect the endangered Peary caribou. Its name means 'place where the sun does not rise'. Visits are rare and by charter from Resolute.",
+        "address": "Resolute, NU X0A 0V0",
+        "locality": "Resolute",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Qausuittuq National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "quttinirpaaq",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.4485,
+          82.0443
+        ]
+      },
+      "properties": {
+        "name": "Quttinirpaaq National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Canada's northernmost park on Ellesmere Island, about 800 km from the North Pole, with ice caps, glaciers and the Arctic Ocean shore. Among the hardest places in the world to reach.",
+        "address": "Iqaluit, NU",
+        "locality": "Iqaluit",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Quttinirpaaq National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sirmilik",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7607,
+          72.8679
+        ]
+      },
+      "properties": {
+        "name": "Sirmilik National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Glaciers, hoodoos and bird cliffs on northern Baffin Island. In spring, guided trips from Pond Inlet travel the sea-ice floe edge for narwhals, polar bears and seabirds.",
+        "address": "Pond Inlet, NU X0A 0S0",
+        "locality": "Pond Inlet",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Sirmilik National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thaidene-nene",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.7029,
+          62.684
+        ]
+      },
+      "properties": {
+        "name": "Thaidene Nëné National Park Reserve",
+        "category": "national-park",
+        "section": "north",
+        "notes": "The East Arm of Great Slave Lake, where boreal forest meets tundra, set aside with the Łutsël K'é Dene First Nation in 2019. Reached by boat or floatplane, with guides from Łutsël K'é.",
+        "address": "Łutsël K'é, NT",
+        "locality": "Łutsël K'é",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Thaidene Nene National Park Reserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tuktut-nogait",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.0054,
+          68.7501
+        ]
+      },
+      "properties": {
+        "name": "Tuktut Nogait National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Tundra, river canyons and the calving grounds of the Bluenose West caribou herd east of Paulatuk. One of the least visited parks in Canada; charter flight only.",
+        "address": "Paulatuk, NT X0E 1N0",
+        "locality": "Paulatuk",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Tuktut Nogait National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukkusiksalik",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0909,
+          65.9638
+        ]
+      },
+      "properties": {
+        "name": "Ukkusiksalik National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "A saltwater inland sea, Wager Bay, on the Arctic coast of Hudson Bay, with polar bears and more than 500 archaeological sites. Visits start from Naujaat or Rankin Inlet.",
+        "address": "Naujaat, NU X0C 0H0",
+        "locality": "Naujaat",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Ukkusiksalik National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vuntut",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.8639,
+          68.3946
+        ]
+      },
+      "properties": {
+        "name": "Vuntut National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Wetlands and hills in the far north Yukon, important for the Porcupine caribou and millions of waterbirds, managed with the Vuntut Gwitchin of Old Crow. No facilities; fly in to Old Crow.",
+        "address": "Old Crow, YT Y0B 1N0",
+        "locality": "Old Crow",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Vuntut National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wood-buffalo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.2597,
+          59.3554
+        ]
+      },
+      "properties": {
+        "name": "Wood Buffalo National Park",
+        "category": "national-park",
+        "section": "north",
+        "notes": "Canada's largest national park, bigger than Switzerland, home to free-roaming wood bison and the last wild nesting grounds of whooping cranes. Also the world's largest dark-sky preserve.",
+        "address": "149 McDougal Rd, Fort Smith, NT X0E 0P0",
+        "locality": "Fort Smith",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "query": "Wood Buffalo National Park"
+        }
+      }
+    }
+  ]
+}
