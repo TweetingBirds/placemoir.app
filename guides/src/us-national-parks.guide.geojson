@@ -1,0 +1,1583 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "us-national-parks",
+    "status": "draft",
+    "kind": "theme",
+    "name": "Every US national park, all 64",
+    "description": "All 64 US national parks in one list, from Acadia to Zion and newest Chiricahua, to add to Want to go and tick off one by one. Each has a full guide of its own where we've made one.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-30",
+    "region": "United States",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "alaska",
+        "name": "Alaska"
+      },
+      {
+        "id": "pacific",
+        "name": "California and the Pacific Northwest"
+      },
+      {
+        "id": "hawaii-pacific",
+        "name": "Hawaiʻi and American Samoa"
+      },
+      {
+        "id": "southwest",
+        "name": "Southwest"
+      },
+      {
+        "id": "rockies",
+        "name": "Rocky Mountains"
+      },
+      {
+        "id": "plains-midwest",
+        "name": "Great Plains and Midwest"
+      },
+      {
+        "id": "east",
+        "name": "East and South"
+      },
+      {
+        "id": "florida-caribbean",
+        "name": "Florida and the Caribbean"
+      }
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "denali",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.9082,
+          63.3028
+        ]
+      },
+      "properties": {
+        "name": "Denali National Park & Preserve",
+        "category": "national-park",
+        "section": "alaska",
+        "notes": "Six million acres around North America's tallest peak. One road runs 92 miles in, mostly by park bus, past grizzlies, caribou and Dall sheep, when the clouds lift off the mountain.",
+        "address": "Mile 237 Highway 3, Denali Park, AK 99755",
+        "locality": "Denali Park",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Denali National Park & Preserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gates-of-the-arctic",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.1934,
+          67.9746
+        ]
+      },
+      "properties": {
+        "name": "Gates of the Arctic National Park & Preserve",
+        "category": "national-park",
+        "section": "alaska",
+        "notes": "The least visited park, entirely north of the Arctic Circle, with no roads or trails. Most people fly in by bush plane from Bettles or Coldfoot and walk or float where they like.",
+        "address": "101 Dunkel St, Fairbanks, AK 99701",
+        "locality": "Fairbanks",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Gates of the Arctic National Park and Preserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -136.7122,
+          58.774
+        ]
+      },
+      "properties": {
+        "name": "Glacier Bay National Park & Preserve",
+        "category": "national-park",
+        "section": "alaska",
+        "notes": "Tidewater glaciers calving into a fjord that was solid ice 250 years ago. Most visitors see it from a cruise ship; a day boat from Bartlett Cove near Gustavus gets you closer.",
+        "address": "1 Park Road, Gustavus, AK 99826",
+        "locality": "Gustavus",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Glacier Bay National Park & Preserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "katmai",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.0583,
+          58.5779
+        ]
+      },
+      "properties": {
+        "name": "Katmai National Park & Preserve",
+        "category": "national-park",
+        "section": "alaska",
+        "notes": "Brown bears fishing for sockeye at Brooks Falls each July and September, and the ash-filled Valley of Ten Thousand Smokes. Reached by floatplane from King Salmon or Anchorage.",
+        "address": "1000 Silver St, King Salmon, AK 99613",
+        "locality": "King Salmon",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Katmai National Park and Preserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kenai-fjords",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.2013,
+          59.8322
+        ]
+      },
+      "properties": {
+        "name": "Kenai Fjords National Park",
+        "category": "national-park",
+        "section": "alaska",
+        "notes": "The easiest Alaska park to reach: drive to Exit Glacier from Seward, or take a day cruise into the fjords for tidewater glaciers, puffins, sea otters and whales.",
+        "address": "411 Washington St, Seward, AK 99664",
+        "locality": "Seward",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Kenai Fjords National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kobuk-valley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.1076,
+          67.3976
+        ]
+      },
+      "properties": {
+        "name": "Kobuk Valley National Park",
+        "category": "national-park",
+        "section": "alaska",
+        "notes": "Arctic sand dunes up to 100 feet tall above the Kobuk River, crossed each fall by the Western Arctic caribou herd. No roads; air taxis fly from Kotzebue.",
+        "address": "171 3rd Ave, Kotzebue, AK 99752",
+        "locality": "Kotzebue",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Kobuk Valley National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-clark",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.4077,
+          60.6553
+        ]
+      },
+      "properties": {
+        "name": "Lake Clark National Park & Preserve",
+        "category": "national-park",
+        "section": "alaska",
+        "notes": "Volcanoes, turquoise lakes and coastal brown bears an hour's flight from Anchorage. Bear viewing at Silver Salmon Creek or Chinitna Bay, or a lodge stay at Port Alsworth.",
+        "address": "1 Park Place, Port Alsworth, AK 99653",
+        "locality": "Port Alsworth",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Lake Clark National Park and Preserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wrangell-st-elias",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -142.7631,
+          61.4705
+        ]
+      },
+      "properties": {
+        "name": "Wrangell-St. Elias National Park & Preserve",
+        "category": "national-park",
+        "section": "alaska",
+        "notes": "The largest park in the country, bigger than Switzerland. Drive the gravel McCarthy Road to the old Kennecott copper mill and walk onto the Root Glacier.",
+        "address": "Mile 106.8 Richardson Hwy, Copper Center, AK 99573",
+        "locality": "Copper Center",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Wrangell-St. Elias National Park & Preserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "channel-islands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.8032,
+          33.9958
+        ]
+      },
+      "properties": {
+        "name": "Channel Islands National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Five wild islands off Southern California with no services at all. Island Packers boats from Ventura reach Santa Cruz Island in about an hour for sea caves, kayaking and island foxes.",
+        "address": "1901 Spinnaker Dr, Ventura, CA 93001",
+        "locality": "Ventura",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Channel Islands National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crater-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.1752,
+          42.9402
+        ]
+      },
+      "properties": {
+        "name": "Crater Lake National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "The deepest lake in the US, filling a collapsed volcano with water so blue it looks dyed. Drive Rim Drive in summer; snow closes most of it from fall to early July.",
+        "address": "1 Sager Building, Crater Lake, OR 97604",
+        "locality": "Crater Lake",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Crater Lake National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "death-valley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1344,
+          36.4875
+        ]
+      },
+      "properties": {
+        "name": "Death Valley National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "The hottest, driest and lowest park: salt flats at Badwater 282 feet below sea level, dunes, canyons and dark night skies. Best from November to March.",
+        "address": "Furnace Creek Visitor Center, CA-190, Death Valley, CA 92328",
+        "locality": "Death Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "joshua-tree",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.3156,
+          34.1339
+        ]
+      },
+      "properties": {
+        "name": "Joshua Tree National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Where the Mojave meets the Colorado Desert: forests of spiky Joshua trees, giant boulder piles for scrambling and climbing, and some of the best stargazing near Los Angeles.",
+        "address": "6554 Park Blvd, Joshua Tree, CA 92252",
+        "locality": "Twentynine Palms",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Joshua Tree Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kings-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.6059,
+          36.9188
+        ]
+      },
+      "properties": {
+        "name": "Kings Canyon National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Giant sequoias at Grant Grove and a glacier-carved canyon deeper than the Grand Canyon in places, down the road to Cedar Grove. Run together with Sequoia next door.",
+        "address": "83918 CA-180, Kings Canyon National Park, CA 93633",
+        "locality": "Grant Grove",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Kings Canyon National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lassen-volcanic",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.4076,
+          40.4935
+        ]
+      },
+      "properties": {
+        "name": "Lassen Volcanic National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "All four types of volcano in one park, plus boiling mud pots and steam vents at Bumpass Hell. The park highway usually opens fully only from June or July to October.",
+        "address": "38050 Highway 36 East, Mineral, CA 96063",
+        "locality": "Mineral",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-rainier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.7044,
+          46.8608
+        ]
+      },
+      "properties": {
+        "name": "Mount Rainier National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "A glacier-covered volcano two hours from Seattle. Paradise and Sunrise have wildflower meadows in late July and August, with trails that look straight up at the summit.",
+        "address": "55210 238th Ave E, Ashford, WA 98304",
+        "locality": "Ashford",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-cascades",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.2667,
+          48.6663
+        ]
+      },
+      "properties": {
+        "name": "North Cascades National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Jagged peaks and more than 300 glaciers. Most people see it from the North Cascades Highway and turquoise Diablo Lake; the Highway closes for winter.",
+        "address": "810 State Route 20, Sedro-Woolley, WA 98284",
+        "locality": "Sedro-Woolley",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "North Cascades Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "olympic",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.5495,
+          47.7652
+        ]
+      },
+      "properties": {
+        "name": "Olympic National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Three parks in one: Hurricane Ridge's mountains, the mossy Hoh Rain Forest, and wild Pacific beaches with sea stacks and tide pools. Plan a loop of a few days.",
+        "address": "3002 Mount Angeles Rd, Port Angeles, WA 98362",
+        "locality": "Port Angeles",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Olympic National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pinnacles",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1814,
+          36.4903
+        ]
+      },
+      "properties": {
+        "name": "Pinnacles National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Volcanic spires, talus caves you walk through with a flashlight, and California condors overhead. Two entrances with no road between them; spring is the time to go.",
+        "address": "5000 East Entrance Rd, Paicines, CA 95043",
+        "locality": "Paicines",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "redwood",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.0493,
+          41.4351
+        ]
+      },
+      "properties": {
+        "name": "Redwood National and State Parks",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "The tallest trees on Earth along the far north California coast, managed jointly with three state parks. Walk Lady Bird Johnson Grove and look for Roosevelt elk.",
+        "address": "1111 2nd St, Crescent City, CA 95531",
+        "locality": "Crescent City",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Redwood National and State Parks"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sequoia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.5658,
+          36.4864
+        ]
+      },
+      "properties": {
+        "name": "Sequoia National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Home of the General Sherman Tree, the largest living tree by volume, in the Giant Forest. Climb Moro Rock's stairs for a view across the Sierra Nevada.",
+        "address": "47050 Generals Hwy, Three Rivers, CA 93271",
+        "locality": "Three Rivers",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yosemite",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.5572,
+          37.8488
+        ]
+      },
+      "properties": {
+        "name": "Yosemite National Park",
+        "category": "national-park",
+        "section": "pacific",
+        "notes": "Granite walls, waterfalls and giant sequoias. El Capitan and Half Dome rise over Yosemite Valley; summer and some weekends need a reservation to drive in.",
+        "address": "9035 Village Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haleakala",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.1592,
+          20.7069
+        ]
+      },
+      "properties": {
+        "name": "Haleakalā National Park",
+        "category": "national-park",
+        "section": "hawaii-pacific",
+        "notes": "A 10,000-foot volcano on Maui famous for sunrise above the clouds (book a reservation), plus pools and bamboo forest on the Kīpahulu side by the Road to Hāna.",
+        "address": "Route 378, Kula, HI 96790",
+        "locality": "Kula",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hawaii-volcanoes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.4675,
+          19.4744
+        ]
+      },
+      "properties": {
+        "name": "Hawaiʻi Volcanoes National Park",
+        "category": "national-park",
+        "section": "hawaii-pacific",
+        "notes": "Two of the world's most active volcanoes on the Big Island. Walk the rim of Kīlauea's caldera, through a lava tube, and down Chain of Craters Road to the sea.",
+        "address": "1 Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Volcano",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Hawaiʻi Volcanoes National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "american-samoa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6969,
+          -14.2744
+        ]
+      },
+      "properties": {
+        "name": "National Park of American Samoa",
+        "category": "national-park",
+        "section": "hawaii-pacific",
+        "notes": "The only US national park south of the equator: rainforest, fruit bats and coral reefs on three islands. Ofu's beach and reef are among the best snorkeling anywhere.",
+        "address": "MHJ Building, 2nd Floor, Pago Pago, AS 96799",
+        "locality": "Pago Pago",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "National Park of American Samoa Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arches",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.563,
+          38.7262
+        ]
+      },
+      "properties": {
+        "name": "Arches National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "More than 2,000 natural stone arches outside Moab, including Delicate Arch at the end of a three-mile hike. Timed entry may be required for much of the year.",
+        "address": "Arches Entrance Rd, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Arches National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-bend",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.2061,
+          29.3275
+        ]
+      },
+      "properties": {
+        "name": "Big Bend National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Desert, mountains and canyon along a great bend of the Rio Grande, far from any city. The Chisos Mountains, Santa Elena Canyon and some of the darkest skies in the lower 48.",
+        "address": "1 Panther Junction, Big Bend National Park, TX 79834",
+        "locality": "Big Bend National Park",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Panther Junction Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bryce-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1827,
+          37.584
+        ]
+      },
+      "properties": {
+        "name": "Bryce Canyon National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Amphitheaters full of orange hoodoos, best seen at sunrise from the rim and up close on the Navajo Loop and Queen's Garden trails. High and cold in winter.",
+        "address": "Bryce Canyon Visitor Center, UT-63, Bryce Canyon City, UT 84764",
+        "locality": "Bryce Canyon City",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "canyonlands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.8802,
+          38.2456
+        ]
+      },
+      "properties": {
+        "name": "Canyonlands National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Canyons carved by the Colorado and Green rivers, split into districts with no roads between them. Island in the Sky near Moab has Mesa Arch and the big overlooks.",
+        "address": "Island in the Sky Visitor Center, UT-313, Moab, UT 84532",
+        "locality": "Moab",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capitol-reef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.1501,
+          38.0448
+        ]
+      },
+      "properties": {
+        "name": "Capitol Reef National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "A 100-mile wrinkle in the earth called the Waterpocket Fold, with slot canyons, petroglyphs, and Fruita's historic orchards where you can pick fruit in season.",
+        "address": "52 W Headquarters Dr, Torrey, UT 84775",
+        "locality": "Torrey",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Capitol Reef National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "carlsbad-caverns",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.553,
+          32.1409
+        ]
+      },
+      "properties": {
+        "name": "Carlsbad Caverns National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Walk down the natural entrance into the Big Room, one of the largest cave chambers in North America. From late spring to fall, bats fly out at dusk.",
+        "address": "727 Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chiricahua",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.3416,
+          32.0121
+        ]
+      },
+      "properties": {
+        "name": "Chiricahua National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "The newest national park, redesignated in October 2026: a 'wonderland of rocks' of balanced rock spires in Arizona's sky-island mountains. Hike the Echo Canyon and Heart of Rocks loops.",
+        "address": "13063 E Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "Willcox",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1093,
+          36.0591
+        ]
+      },
+      "properties": {
+        "name": "Grand Canyon National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "A mile deep and up to 18 miles wide. The South Rim is open all year with the classic viewpoints; the quieter North Rim is open mid-May to mid-October.",
+        "address": "8 S Entrance Rd, Grand Canyon, AZ 86046",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "South Rim Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-basin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.2197,
+          39.0054
+        ]
+      },
+      "properties": {
+        "name": "Great Basin National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Ancient bristlecone pines, the marble Lehman Caves and 13,000-foot Wheeler Peak, in one of the darkest night skies in the country on the Nevada-Utah line.",
+        "address": "Lehman Caves Visitor Center, NV-488, Baker, NV 89311",
+        "locality": "Baker",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Lehman Caves Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "guadalupe-mountains",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8295,
+          31.8975
+        ]
+      },
+      "properties": {
+        "name": "Guadalupe Mountains National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Texas's highest peak and the remains of a fossil reef. Hike to the top of Guadalupe Peak, or see McKittrick Canyon's maples in late October and early November.",
+        "address": "400 Pine Canyon, Salt Flat, TX 79847",
+        "locality": "Salt Flat",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Pine Springs Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mesa-verde",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.4624,
+          37.2391
+        ]
+      },
+      "properties": {
+        "name": "Mesa Verde National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Ancestral Puebloan cliff dwellings built into the canyon walls 700 to 800 years ago. Ranger-led tours of Cliff Palace and Balcony House run in the warmer months.",
+        "address": "34840 US-160, Mancos, CO 81328",
+        "locality": "Mancos",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "petrified-forest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.7816,
+          35.0656
+        ]
+      },
+      "properties": {
+        "name": "Petrified Forest National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Logs turned to rainbow-colored stone, the Painted Desert's badlands, and a stretch of old Route 66, all along one 28-mile drive off I-40.",
+        "address": "1 Park Rd, Petrified Forest, AZ 86028",
+        "locality": "Petrified Forest",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Petrified Forest National Park Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saguaro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.6131,
+          32.1779
+        ]
+      },
+      "properties": {
+        "name": "Saguaro National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Forests of giant saguaro cactus in two districts on either side of Tucson. Drive the Cactus Forest Loop in the east or Bajada Loop in the west, best at sunset.",
+        "address": "3693 S Old Spanish Trail, Tucson, AZ 85730",
+        "locality": "Tucson",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Saguaro National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "white-sands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.3333,
+          32.7791
+        ]
+      },
+      "properties": {
+        "name": "White Sands National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "The world's largest gypsum dune field, bright white and cool underfoot. Drive Dunes Drive, then sled down a dune; the road can close during missile range tests.",
+        "address": "19955 US-70, Alamogordo, NM 88310",
+        "locality": "Alamogordo",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zion",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.0265,
+          37.2984
+        ]
+      },
+      "properties": {
+        "name": "Zion National Park",
+        "category": "national-park",
+        "section": "southwest",
+        "notes": "Red-rock walls above the Virgin River. Ride the canyon shuttle, wade the Narrows, and hike Angels Landing with a permit.",
+        "address": "1 Zion Park Blvd, Springdale, UT 84767",
+        "locality": "Springdale",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-canyon-of-the-gunnison",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.7243,
+          38.5778
+        ]
+      },
+      "properties": {
+        "name": "Black Canyon of the Gunnison National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "A canyon so steep and narrow that parts of it get only minutes of sun a day. The South Rim Road's overlooks look 2,000 feet straight down to the river.",
+        "address": "9800 CO-347, Montrose, CO 81401",
+        "locality": "Montrose",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.7604,
+          48.6176
+        ]
+      },
+      "properties": {
+        "name": "Glacier National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "Going-to-the-Sun Road crosses the Continental Divide past glacier-carved peaks and lakes. The road is fully open only from about July to October; reservations may apply.",
+        "address": "64 Grinnell Dr, West Glacier, MT 59936",
+        "locality": "West Glacier",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Glacier National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-teton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.6495,
+          43.8111
+        ]
+      },
+      "properties": {
+        "name": "Grand Teton National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "The Teton Range rising straight out of Jackson Hole, with lakes at its feet and moose, elk and bison in the valley. Next door to Yellowstone.",
+        "address": "103 Headquarters Loop, Moose, WY 83012",
+        "locality": "Moose",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Grand Teton National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-sand-dunes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5923,
+          37.7729
+        ]
+      },
+      "properties": {
+        "name": "Great Sand Dunes National Park & Preserve",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "The tallest dunes in North America against the Sangre de Cristo Mountains. In late spring, Medano Creek flows at their base like a beach.",
+        "address": "11999 CO-150, Mosca, CO 81146",
+        "locality": "Mosca",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Great Sand Dunes National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rocky-mountain",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.6973,
+          40.3557
+        ]
+      },
+      "properties": {
+        "name": "Rocky Mountain National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "Trail Ridge Road climbs above 12,000 feet over alpine tundra between Estes Park and Grand Lake, with elk in the meadows. Timed entry applies in summer.",
+        "address": "1000 US-36, Estes Park, CO 80517",
+        "locality": "Estes Park",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yellowstone",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.5865,
+          44.5672
+        ]
+      },
+      "properties": {
+        "name": "Yellowstone National Park",
+        "category": "national-park",
+        "section": "rockies",
+        "notes": "The first national park: Old Faithful and half the world's geysers, Grand Prismatic Spring, the Grand Canyon of the Yellowstone, and bison in Lamar and Hayden valleys.",
+        "address": "2 Officers Row, Yellowstone National Park, WY 82190",
+        "locality": "Mammoth Hot Springs",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Yellowstone National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "badlands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.94164,
+          43.74909
+        ]
+      },
+      "properties": {
+        "name": "Badlands National Park",
+        "category": "national-park",
+        "section": "plains-midwest",
+        "notes": "Striped buttes and spires eroded out of the South Dakota prairie, with fossil beds, bison and prairie dogs. Drive the Badlands Loop Road at sunrise or sunset.",
+        "address": "20695 SD-240, Interior, SD 57750",
+        "locality": "Interior",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Ben Reifel Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cuyahoga-valley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5712,
+          41.2609
+        ]
+      },
+      "properties": {
+        "name": "Cuyahoga Valley National Park",
+        "category": "national-park",
+        "section": "plains-midwest",
+        "notes": "Forest, waterfalls and canal history between Cleveland and Akron. Bike the Towpath Trail and ride the scenic railroad back; Brandywine Falls is a short walk.",
+        "address": "6947 Riverview Rd, Peninsula, OH 44264",
+        "locality": "Peninsula",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gateway-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1893,
+          38.6258
+        ]
+      },
+      "properties": {
+        "name": "Gateway Arch National Park",
+        "category": "national-park",
+        "section": "plains-midwest",
+        "notes": "The 630-foot stainless steel arch on the St. Louis riverfront. Ride the tram to the top, and see the museum and the Old Courthouse where the Dred Scott case began.",
+        "address": "11 N 4th St, St. Louis, MO 63102",
+        "locality": "St. Louis",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indiana-dunes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.0965,
+          41.6377
+        ]
+      },
+      "properties": {
+        "name": "Indiana Dunes National Park",
+        "category": "national-park",
+        "section": "plains-midwest",
+        "notes": "Beaches and dunes on Lake Michigan an hour from Chicago, plus wetlands and prairie. Climb the Three Dune Challenge at West Beach.",
+        "address": "1215 IN-49, Porter, IN 46304",
+        "locality": "Porter",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "isle-royale",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.8278,
+          48.0115
+        ]
+      },
+      "properties": {
+        "name": "Isle Royale National Park",
+        "category": "national-park",
+        "section": "plains-midwest",
+        "notes": "A roadless island in Lake Superior known for its wolves and moose, reached by ferry or seaplane. Open mid-April to October; most visitors backpack or paddle.",
+        "address": "800 E Lakeshore Dr, Houghton, MI 49931",
+        "locality": "Houghton",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "theodore-roosevelt",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.4592,
+          46.9536
+        ]
+      },
+      "properties": {
+        "name": "Theodore Roosevelt National Park",
+        "category": "national-park",
+        "section": "plains-midwest",
+        "notes": "North Dakota badlands where Roosevelt ranched in the 1880s, with bison, wild horses and prairie dog towns. The South Unit is by Medora; the North Unit is quieter.",
+        "address": "315 2nd Ave, Medora, ND 58645",
+        "locality": "Medora",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Theodore Roosevelt National Park South Unit"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "voyageurs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.8383,
+          48.4837
+        ]
+      },
+      "properties": {
+        "name": "Voyageurs National Park",
+        "category": "national-park",
+        "section": "plains-midwest",
+        "notes": "Lakes and islands on the Canadian border, explored mostly by boat in summer and by ski or snowshoe in winter. Rent a houseboat or take a boat tour from a visitor center.",
+        "address": "1797 Town Rd 488, International Falls, MN 56649",
+        "locality": "International Falls",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wind-cave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.4783,
+          43.5565
+        ]
+      },
+      "properties": {
+        "name": "Wind Cave National Park",
+        "category": "national-park",
+        "section": "plains-midwest",
+        "notes": "One of the world's longest caves, full of rare boxwork formations, under a prairie with bison and elk. Cave tours are ranger-led; book ahead in summer.",
+        "address": "26611 US Highway 385, Hot Springs, SD 57747",
+        "locality": "Hot Springs",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Wind Cave Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acadia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.2515,
+          44.3459
+        ]
+      },
+      "properties": {
+        "name": "Acadia National Park",
+        "category": "national-park",
+        "section": "east",
+        "notes": "Granite mountains meeting the Atlantic on Maine's Mount Desert Island. Drive the Park Loop Road, watch sunrise from Cadillac Mountain (reservation in season), and bike the carriage roads.",
+        "address": "20 McFarland Hill Dr, Bar Harbor, ME 04609",
+        "locality": "Bar Harbor",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Acadia National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "congaree",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7487,
+          33.7919
+        ]
+      },
+      "properties": {
+        "name": "Congaree National Park",
+        "category": "national-park",
+        "section": "east",
+        "notes": "The largest old-growth bottomland hardwood forest left in the Southeast, near Columbia. Walk the Boardwalk Loop or paddle Cedar Creek; fireflies glow in sync in late spring.",
+        "address": "100 National Park Rd, Hopkins, SC 29061",
+        "locality": "Hopkins",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-smoky-mountains",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.5082,
+          35.6012
+        ]
+      },
+      "properties": {
+        "name": "Great Smoky Mountains National Park",
+        "category": "national-park",
+        "section": "east",
+        "notes": "The most visited national park, on the Tennessee-North Carolina line: misty ridges, Cades Cove's historic farms, and waterfalls. No entrance fee, but parking tags are required.",
+        "address": "107 Park Headquarters Rd, Gatlinburg, TN 37738",
+        "locality": "Gatlinburg",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hot-springs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.0633,
+          34.5241
+        ]
+      },
+      "properties": {
+        "name": "Hot Springs National Park",
+        "category": "national-park",
+        "section": "east",
+        "notes": "Bathhouse Row's historic spas along Central Avenue in downtown Hot Springs, Arkansas. Take a thermal bath at the Buckstaff or Quapaw, then hike the mountain trails behind them.",
+        "address": "369 Central Ave, Hot Springs, AR 71901",
+        "locality": "Hot Springs",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mammoth-cave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1309,
+          37.1976
+        ]
+      },
+      "properties": {
+        "name": "Mammoth Cave National Park",
+        "category": "national-park",
+        "section": "east",
+        "notes": "The longest known cave system in the world, with more than 400 miles mapped under Kentucky. Ranger-led tours range from an easy hour to a crawling half day.",
+        "address": "1 Visitor Center Pkwy, Mammoth Cave, KY 42259",
+        "locality": "Mammoth Cave",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "new-river-gorge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0365,
+          37.8846
+        ]
+      },
+      "properties": {
+        "name": "New River Gorge National Park & Preserve",
+        "category": "national-park",
+        "section": "east",
+        "notes": "A deep river gorge in West Virginia known for whitewater rafting, rock climbing on the Endless Wall, and the New River Gorge Bridge, one of the longest single-span arch bridges.",
+        "address": "104 Main St, Glen Jean, WV 25846",
+        "locality": "Glen Jean",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "New River Gorge National Park and Preserve"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shenandoah",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.4691,
+          38.4924
+        ]
+      },
+      "properties": {
+        "name": "Shenandoah National Park",
+        "category": "national-park",
+        "section": "east",
+        "notes": "Skyline Drive runs 105 miles along the Blue Ridge, about 75 miles from Washington, DC, with overlooks, waterfalls and a stretch of the Appalachian Trail. Best in October color.",
+        "address": "3655 US-211 East, Luray, VA 22835",
+        "locality": "Luray",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "biscayne",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1899,
+          25.4672
+        ]
+      },
+      "properties": {
+        "name": "Biscayne National Park",
+        "category": "national-park",
+        "section": "florida-caribbean",
+        "notes": "A park that is 95 percent water, just south of Miami: coral reefs, mangroves and keys. Take a boat tour, snorkel, or paddle from Convoy Point.",
+        "address": "9700 SW 328th St, Homestead, FL 33033",
+        "locality": "Homestead",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Biscayne National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dry-tortugas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.8807,
+          24.6485
+        ]
+      },
+      "properties": {
+        "name": "Dry Tortugas National Park",
+        "category": "national-park",
+        "section": "florida-caribbean",
+        "notes": "A 19th-century brick fort on a tiny island 70 miles west of Key West, with clear water for snorkeling. Reached only by ferry or seaplane from Key West.",
+        "address": "40001 SR-9336, Homestead, FL 33034",
+        "locality": "Key West",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Dry Tortugas National Park"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "everglades",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5832,
+          25.3953
+        ]
+      },
+      "properties": {
+        "name": "Everglades National Park",
+        "category": "national-park",
+        "section": "florida-caribbean",
+        "notes": "A slow-moving river of sawgrass full of alligators and wading birds. Walk the Anhinga Trail, ride the Shark Valley tram, or paddle mangrove tunnels; best in the dry winter.",
+        "address": "40001 State Road 9336, Homestead, FL 33034",
+        "locality": "Homestead",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Ernest F. Coe Visitor Center"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "virgin-islands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7419,
+          18.3428
+        ]
+      },
+      "properties": {
+        "name": "Virgin Islands National Park",
+        "category": "national-park",
+        "section": "florida-caribbean",
+        "notes": "About two thirds of the island of St. John: white beaches like Trunk Bay with its underwater snorkel trail, coral reefs, and old sugar plantation ruins. Ferry from St. Thomas.",
+        "address": "1300 Cruz Bay Creek, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
