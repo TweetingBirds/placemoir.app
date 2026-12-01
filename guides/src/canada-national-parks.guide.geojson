@@ -86,8 +86,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -60.6667,
-          46.7167
+          -60.3994,
+          46.6535
         ]
       },
       "properties": {
@@ -95,12 +95,15 @@
         "category": "national-park",
         "section": "atlantic",
         "notes": "The Cabot Trail climbs over a highland plateau that drops straight into the sea. Walk the Skyline Trail at sunset for whales below, and see the hills at their best in early October colour.",
-        "address": "16648 Cabot Trail, Ingonish Beach, NS B0C 1L0",
+        "address": "37437 Cabot Trail, Ingonish Beach, NS B0C 1L0",
         "locality": "Ingonish",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Cape Breton Highlands National Park"
+        }
       }
     },
     {
@@ -109,8 +112,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.95,
-          45.6
+          -65.0384,
+          45.615
         ]
       },
       "properties": {
@@ -123,7 +126,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Fundy National Park"
+        }
       }
     },
     {
@@ -132,8 +138,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -57.7333,
-          49.6833
+          -57.7056,
+          49.623
         ]
       },
       "properties": {
@@ -146,7 +152,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Gros Morne National Park"
+        }
       }
     },
     {
@@ -155,8 +164,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.2167,
-          44.4
+          -65.3,
+          44.37
         ]
       },
       "properties": {
@@ -164,12 +173,15 @@
         "category": "national-park",
         "section": "atlantic",
         "notes": "Lakes and old Mi'kmaw canoe routes inland, with petroglyphs and a dark-sky preserve, plus a separate Seaside unit of white beaches and seals on the Atlantic coast.",
-        "address": "3005 Kejimkujik Main Pkwy, Maitland Bridge, NS B0T 1B0",
+        "address": "3005 Kejimkujik Main Parkway, Maitland Bridge, NS B0T 1B0",
         "locality": "Maitland Bridge",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Kejimkujik National Park and National Historic Site"
+        }
       }
     },
     {
@@ -178,8 +190,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.9667,
-          46.85
+          -64.9574,
+          46.801
         ]
       },
       "properties": {
@@ -187,12 +199,15 @@
         "category": "national-park",
         "section": "atlantic",
         "notes": "Warm-water beaches, salt marshes and barrier dunes on New Brunswick's Acadian coast. Walk the boardwalk to Kellys Beach, and bike the flat trails through the forest.",
-        "address": "186 NB-117, Kouchibouguac, NB E4X 2P1",
+        "address": "186 Route 117, Kouchibouguac, NB E4X 2P1",
         "locality": "Kouchibouguac",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Kouchibouguac National Park"
+        }
       }
     },
     {
@@ -201,8 +216,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.785,
-          46.6108
+          -63.9392,
+          46.626
         ]
       },
       "properties": {
@@ -210,12 +225,15 @@
         "category": "national-park",
         "section": "atlantic",
         "notes": "A chain of sandy barrier islands and dunes off Prince Edward Island's northwest shore, set aside with the Mi'kmaq in 2024 and still being developed for visitors.",
-        "address": "Tignish, PE",
+        "address": "56 E Bideford Rd, Lennox Island, PE",
         "locality": "Tignish",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Pituamkek National Park Reserve"
+        }
       }
     },
     {
@@ -247,8 +265,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -59.9167,
-          43.95
+          -59.801,
+          43.9528
         ]
       },
       "properties": {
@@ -256,12 +274,15 @@
         "category": "national-park",
         "section": "atlantic",
         "notes": "A thin crescent of sand 175 km out in the Atlantic, home to about 500 wild horses and the world's largest grey seal colony. Reached only by small plane or ship, with Parks Canada permission.",
-        "address": "Halifax, NS",
+        "address": "1869 Upper Water St, Halifax, NS B3J 1S9",
         "locality": "Halifax",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Sable Island National Park Reserve"
+        }
       }
     },
     {
@@ -270,8 +291,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -53.9333,
-          48.5333
+          -53.8929,
+          48.5123
         ]
       },
       "properties": {
@@ -284,7 +305,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Terra Nova National Park"
+        }
       }
     },
     {
@@ -293,8 +317,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.8667,
-          59.4333
+          -64.0066,
+          59.2266
         ]
       },
       "properties": {
@@ -307,7 +331,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Torngat Mountains National Park"
+        }
       }
     },
     {
@@ -339,8 +366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.9667,
-          46.8
+          -72.9698,
+          46.8104
         ]
       },
       "properties": {
@@ -353,7 +380,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Parc national de la Mauricie"
+        }
       }
     },
     {
@@ -362,8 +392,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.1667,
-          50.2167
+          -63.6063,
+          50.2368
         ]
       },
       "properties": {
@@ -371,12 +401,15 @@
         "category": "national-park",
         "section": "quebec",
         "notes": "Limestone islands on Quebec's North Shore with the largest group of sea-worn rock monoliths in Canada, plus puffins in summer. Boats leave from Havre-Saint-Pierre and Longue-Pointe-de-Mingan.",
-        "address": "1340 Rue de la Digue, Havre-Saint-Pierre, QC G0G 1P0",
+        "address": "1010 Promenade des Anciens, Havre-Saint-Pierre, QC G0G 1P0",
         "locality": "Havre-Saint-Pierre",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Mingan Archipelago National Park Reserve"
+        }
       }
     },
     {
@@ -385,8 +418,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.6167,
-          45.2333
+          -81.5248,
+          45.2255
         ]
       },
       "properties": {
@@ -394,12 +427,15 @@
         "category": "national-park",
         "section": "ontario",
         "notes": "Cliffs of the Niagara Escarpment over turquoise Georgian Bay at Tobermory. The Grotto sea cave is the big draw; parking at Cyprus Lake needs a reservation in summer.",
-        "address": "120 Chi sin tib dek Rd, Tobermory, ON N0H 2R0",
+        "address": "469 Cyprus Lake Rd, Tobermory, ON N0H 2R0",
         "locality": "Tobermory",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Bruce Peninsula National Park"
+        }
       }
     },
     {
@@ -454,8 +490,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.8833,
-          48.25
+          -85.9515,
+          48.2868
         ]
       },
       "properties": {
@@ -468,7 +504,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Pukaskwa National Park"
+        }
       }
     },
     {
@@ -477,8 +516,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.95,
-          44.35
+          -75.8598,
+          44.4527
         ]
       },
       "properties": {
@@ -491,7 +530,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Thousand Islands National Park"
+        }
       }
     },
     {
@@ -523,8 +565,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.7167,
-          49.2
+          -107.4216,
+          49.1167
         ]
       },
       "properties": {
@@ -537,7 +579,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Grasslands National Park"
+        }
       }
     },
     {
@@ -546,8 +591,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.3667,
-          53.9667
+          -106.3457,
+          53.9809
         ]
       },
       "properties": {
@@ -560,7 +605,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Prince Albert National Park"
+        }
       }
     },
     {
@@ -569,8 +617,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.0333,
-          50.8667
+          -100.1266,
+          50.8406
         ]
       },
       "properties": {
@@ -583,7 +631,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Riding Mountain National Park"
+        }
       }
     },
     {
@@ -592,8 +643,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -93.3667,
-          57.7667
+          -93.23,
+          57.7979
         ]
       },
       "properties": {
@@ -601,12 +652,15 @@
         "category": "national-park",
         "section": "prairies",
         "notes": "Tundra on Hudson Bay south of Churchill, one of the world's largest polar bear denning areas. Visits are by licensed tour operators only, mostly in fall and late winter.",
-        "address": "Churchill, MB R0B 0E0",
+        "address": "1 Mantayo Seepee Meskanow, Churchill, MB R0B 0E0",
         "locality": "Churchill",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Wapusk National Park"
+        }
       }
     },
     {
@@ -615,8 +669,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.0,
-          51.5
+          -115.9278,
+          51.4963
         ]
       },
       "properties": {
@@ -629,7 +683,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Banff National Park"
+        }
       }
     },
     {
@@ -638,8 +695,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.5167,
-          51.3
+          -117.5243,
+          51.2686
         ]
       },
       "properties": {
@@ -652,7 +709,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Glacier National Park"
+        }
       }
     },
     {
@@ -661,8 +721,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.9,
-          52.8
+          -118.0807,
+          52.8774
         ]
       },
       "properties": {
@@ -675,7 +735,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Jasper National Park"
+        }
       }
     },
     {
@@ -684,8 +747,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.05,
-          50.8833
+          -115.9351,
+          50.7281
         ]
       },
       "properties": {
@@ -698,7 +761,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Kootenay National Park"
+        }
       }
     },
     {
@@ -730,8 +796,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.9167,
-          49.05
+          -113.9521,
+          49.1329
         ]
       },
       "properties": {
@@ -744,7 +810,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Waterton Lakes National Park"
+        }
       }
     },
     {
@@ -776,8 +845,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.45,
-          48.85
+          -123.4057,
+          48.7494
         ]
       },
       "properties": {
@@ -785,12 +854,15 @@
         "category": "national-park",
         "section": "pacific",
         "notes": "Pieces of the islands between Vancouver and Victoria: shoreline, meadows and sheltered water for kayaking, with orcas passing. Ferries and water taxis reach the park lands from Sidney and Swartz Bay.",
-        "address": "Sidney, BC",
+        "address": "2220 Harbour Rd, Sidney, BC V8L 2P6",
         "locality": "Sidney",
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Gulf Islands National Park Reserve"
+        }
       }
     },
     {
@@ -799,8 +871,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -131.4667,
-          52.3833
+          -131.5155,
+          52.4198
         ]
       },
       "properties": {
@@ -813,7 +885,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Gwaii Haanas National Park Reserve and Haida Heritage Site"
+        }
       }
     },
     {
@@ -822,8 +897,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.7667,
-          48.6333
+          -125.7207,
+          49.0554
         ]
       },
       "properties": {
@@ -836,7 +911,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Pacific Rim National Park Reserve"
+        }
       }
     },
     {
@@ -845,8 +923,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.9167,
-          73.7
+          -119.6463,
+          73.7548
         ]
       },
       "properties": {
@@ -859,7 +937,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Aulavik National Park"
+        }
       }
     },
     {
@@ -868,8 +949,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -65.0167,
-          67.8833
+          -67.5295,
+          67.7806
         ]
       },
       "properties": {
@@ -882,7 +963,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Auyuittuq National Park"
+        }
       }
     },
     {
@@ -891,8 +975,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -139.5167,
-          69.5167
+          -139.8753,
+          69.0943
         ]
       },
       "properties": {
@@ -905,7 +989,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Ivvavik National Park"
+        }
       }
     },
     {
@@ -914,8 +1001,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -138.3333,
-          60.6167
+          -139.6936,
+          60.7106
         ]
       },
       "properties": {
@@ -928,7 +1015,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Kluane National Park and Reserve"
+        }
       }
     },
     {
@@ -937,8 +1027,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -127.9667,
-          62.3667
+          -128.4274,
+          62.683
         ]
       },
       "properties": {
@@ -951,7 +1041,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Nááts'įhch'oh National Park Reserve"
+        }
       }
     },
     {
@@ -960,8 +1053,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -125.5833,
-          61.55
+          -125.8993,
+          61.6094
         ]
       },
       "properties": {
@@ -974,7 +1067,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Nahanni National Park Reserve"
+        }
       }
     },
     {
@@ -983,8 +1079,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.0,
-          76.0
+          -101.0313,
+          76.1241
         ]
       },
       "properties": {
@@ -997,7 +1093,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Qausuittuq National Park"
+        }
       }
     },
     {
@@ -1006,8 +1105,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.2167,
-          82.2167
+          -71.4485,
+          82.0443
         ]
       },
       "properties": {
@@ -1020,7 +1119,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Quttinirpaaq National Park"
+        }
       }
     },
     {
@@ -1029,8 +1131,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -81.1333,
-          72.9833
+          -79.7607,
+          72.8679
         ]
       },
       "properties": {
@@ -1043,7 +1145,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Sirmilik National Park"
+        }
       }
     },
     {
@@ -1052,8 +1157,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.0,
-          62.5
+          -108.7029,
+          62.684
         ]
       },
       "properties": {
@@ -1066,7 +1171,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Thaidene Nene National Park Reserve"
+        }
       }
     },
     {
@@ -1075,8 +1183,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.75,
-          68.8167
+          -122.0054,
+          68.7501
         ]
       },
       "properties": {
@@ -1089,7 +1197,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Tuktut Nogait National Park"
+        }
       }
     },
     {
@@ -1098,8 +1209,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -87.3,
-          65.35
+          -90.0909,
+          65.9638
         ]
       },
       "properties": {
@@ -1112,7 +1223,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Ukkusiksalik National Park"
+        }
       }
     },
     {
@@ -1121,8 +1235,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -139.85,
-          68.3667
+          -139.8639,
+          68.3946
         ]
       },
       "properties": {
@@ -1135,7 +1249,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Vuntut National Park"
+        }
       }
     },
     {
@@ -1144,8 +1261,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.9833,
-          59.3833
+          -113.2597,
+          59.3554
         ]
       },
       "properties": {
@@ -1158,7 +1275,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "query": "Wood Buffalo National Park"
+        }
       }
     }
   ]
