@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
-  "placemoirGuide": "0.2",
+  "placemoirGuide": "0.3",
   "guide": {
     "id": "mlb-ballparks",
     "status": "draft",
-    "kind": "theme",
+    "kind": "checklist",
     "name": "MLB ballparks from Fenway to Dodger Stadium",
     "description": "All 30 major league ballparks as of 2026, from Fenway and Wrigley to the Athletics' temporary home in West Sacramento.",
     "author": {
