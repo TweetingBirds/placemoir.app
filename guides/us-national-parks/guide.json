@@ -186,11 +186,12 @@
       "address": "6554 Park Blvd, Joshua Tree, CA 92252",
       "locality": "Twentynine Palms",
       "country": "United States",
-      "latitude": 34.1339,
-      "longitude": -116.3156,
+      "latitude": 34.133922,
+      "longitude": -116.315601,
       "wantToGo": true,
       "notes": "Where the Mojave meets the Colorado Desert: forests of spiky Joshua trees, giant boulder piles for scrambling and climbing, and some of the best stargazing near Los Angeles.",
-      "section": "California and the Pacific Northwest"
+      "section": "California and the Pacific Northwest",
+      "appleMapsID": "I1B86C1DEFA479F97"
     },
     {
       "id": "guide:us-national-parks/kings-canyon",
@@ -242,10 +243,11 @@
       "locality": "Sedro-Woolley",
       "country": "United States",
       "latitude": 48.6663,
-      "longitude": -121.2667,
+      "longitude": -121.266745,
       "wantToGo": true,
       "notes": "Jagged peaks and more than 300 glaciers. Most people see it from the North Cascades Highway and turquoise Diablo Lake; the Highway closes for winter.",
-      "section": "California and the Pacific Northwest"
+      "section": "California and the Pacific Northwest",
+      "appleMapsID": "IE1714E5873FBF780"
     },
     {
       "id": "guide:us-national-parks/olympic",
@@ -380,11 +382,12 @@
       "address": "1 Panther Junction, Big Bend National Park, TX 79834",
       "locality": "Big Bend National Park",
       "country": "United States",
-      "latitude": 29.3275,
-      "longitude": -103.2061,
+      "latitude": 29.327931,
+      "longitude": -103.205977,
       "wantToGo": true,
       "notes": "Desert, mountains and canyon along a great bend of the Rio Grande, far from any city. The Chisos Mountains, Santa Elena Canyon and some of the darkest skies in the lower 48.",
-      "section": "Southwest"
+      "section": "Southwest",
+      "appleMapsID": "I3A687529B5F3EB73"
     },
     {
       "id": "guide:us-national-parks/bryce-canyon",
@@ -463,11 +466,12 @@
       "address": "8 S Entrance Rd, Grand Canyon, AZ 86046",
       "locality": "Grand Canyon Village",
       "country": "United States",
-      "latitude": 36.0591,
-      "longitude": -112.1093,
+      "latitude": 36.059145,
+      "longitude": -112.109335,
       "wantToGo": true,
       "notes": "A mile deep and up to 18 miles wide. The South Rim is open all year with the classic viewpoints; the quieter North Rim is open mid-May to mid-October.",
-      "section": "Southwest"
+      "section": "Southwest",
+      "appleMapsID": "IE340E97859E24D39"
     },
     {
       "id": "guide:us-national-parks/great-basin",
@@ -476,11 +480,12 @@
       "address": "Lehman Caves Visitor Center, NV-488, Baker, NV 89311",
       "locality": "Baker",
       "country": "United States",
-      "latitude": 39.0054,
-      "longitude": -114.2197,
+      "latitude": 39.005691,
+      "longitude": -114.219904,
       "wantToGo": true,
       "notes": "Ancient bristlecone pines, the marble Lehman Caves and 13,000-foot Wheeler Peak, in one of the darkest night skies in the country on the Nevada-Utah line.",
-      "section": "Southwest"
+      "section": "Southwest",
+      "appleMapsID": "I9A454C00E749EE6B"
     },
     {
       "id": "guide:us-national-parks/guadalupe-mountains",
@@ -489,11 +494,12 @@
       "address": "400 Pine Canyon, Salt Flat, TX 79847",
       "locality": "Salt Flat",
       "country": "United States",
-      "latitude": 31.8975,
-      "longitude": -104.8295,
+      "latitude": 31.893622,
+      "longitude": -104.82206,
       "wantToGo": true,
       "notes": "Texas's highest peak and the remains of a fossil reef. Hike to the top of Guadalupe Peak, or see McKittrick Canyon's maples in late October and early November.",
-      "section": "Southwest"
+      "section": "Southwest",
+      "appleMapsID": "I49E6F66FC025BE04"
     },
     {
       "id": "guide:us-national-parks/mesa-verde",
@@ -516,11 +522,12 @@
       "address": "1 Park Rd, Petrified Forest, AZ 86028",
       "locality": "Petrified Forest",
       "country": "United States",
-      "latitude": 35.0656,
-      "longitude": -109.7816,
+      "latitude": 35.065561,
+      "longitude": -109.781566,
       "wantToGo": true,
       "notes": "Logs turned to rainbow-colored stone, the Painted Desert's badlands, and a stretch of old Route 66, all along one 28-mile drive off I-40.",
-      "section": "Southwest"
+      "section": "Southwest",
+      "appleMapsID": "I846CAFAEFD74CE4D"
     },
     {
       "id": "guide:us-national-parks/saguaro",
@@ -655,12 +662,12 @@
       "address": "20695 SD-240, Interior, SD 57750",
       "locality": "Interior",
       "country": "United States",
-      "latitude": 43.712664,
-      "longitude": -102.548227,
+      "latitude": 43.749093,
+      "longitude": -101.941644,
       "wantToGo": true,
       "notes": "Striped buttes and spires eroded out of the South Dakota prairie, with fossil beds, bison and prairie dogs. Drive the Badlands Loop Road at sunrise or sunset.",
       "section": "Great Plains and Midwest",
-      "appleMapsID": "I3774BE97B1792108"
+      "appleMapsID": "IF7A9FA852EF7958A"
     },
     {
       "id": "guide:us-national-parks/cuyahoga-valley",
@@ -893,11 +900,12 @@
       "address": "40001 State Road 9336, Homestead, FL 33034",
       "locality": "Homestead",
       "country": "United States",
-      "latitude": 25.3953,
-      "longitude": -80.5832,
+      "latitude": 25.395312,
+      "longitude": -80.583106,
       "wantToGo": true,
       "notes": "A slow-moving river of sawgrass full of alligators and wading birds. Walk the Anhinga Trail, ride the Shark Valley tram, or paddle mangrove tunnels; best in the dry winter.",
-      "section": "Florida and the Caribbean"
+      "section": "Florida and the Caribbean",
+      "appleMapsID": "I81D4CE57674026E7"
     },
     {
       "id": "guide:us-national-parks/virgin-islands",

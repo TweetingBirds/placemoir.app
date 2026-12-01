@@ -21,11 +21,18 @@
     "name": "Arches National Park"
   },
   "badlands": {
-    "address": "18062–18116 SD-44, Scenic, SD 57780, United States",
-    "appleMapsID": "I3774BE97B1792108",
-    "latitude": 43.712664,
-    "longitude": -102.548227,
-    "name": "Badlands National Park"
+    "address": "20695 SD-240, Interior, SD 57750, United States",
+    "appleMapsID": "IF7A9FA852EF7958A",
+    "latitude": 43.749093,
+    "longitude": -101.941644,
+    "name": "Ben Reifel Visitor Center"
+  },
+  "big-bend": {
+    "address": "1 Panther Junction Sewage Plant Road, Alpine, TX 79834, United States",
+    "appleMapsID": "I3A687529B5F3EB73",
+    "latitude": 29.327931,
+    "longitude": -103.205977,
+    "name": "Panther Junction Visitor Center"
   },
   "biscayne": {
     "address": "Homestead, FL 33033, United States",
@@ -125,6 +132,13 @@
     "longitude": -82.88069,
     "name": "Dry Tortugas National Park"
   },
+  "everglades": {
+    "address": "40001 State Hwy 9336, Homestead, FL 33196, United States",
+    "appleMapsID": "I81D4CE57674026E7",
+    "latitude": 25.395312,
+    "longitude": -80.583106,
+    "name": "Ernest F. Coe Visitor Center"
+  },
   "gates-of-the-arctic": {
     "address": "Fairbanks, AK 99701, United States",
     "appleMapsID": "IADA5CC98348CC45D",
@@ -153,12 +167,26 @@
     "longitude": -136.712241,
     "name": "Glacier Bay National Park & Preserve"
   },
+  "grand-canyon": {
+    "address": "8 S Entrance Rd, Grand Canyon, AZ 86046, United States",
+    "appleMapsID": "IE340E97859E24D39",
+    "latitude": 36.059145,
+    "longitude": -112.109335,
+    "name": "South Rim Visitor Center"
+  },
   "grand-teton": {
     "address": "WY 83001, United States",
     "appleMapsID": "IEF9C6984CBE0F94F",
     "latitude": 43.811082,
     "longitude": -110.649503,
     "name": "Grand Teton National Park"
+  },
+  "great-basin": {
+    "address": "100 Great Basin National Park, Baker, NV 89311, United States",
+    "appleMapsID": "I9A454C00E749EE6B",
+    "latitude": 39.005691,
+    "longitude": -114.219904,
+    "name": "Lehman Caves Visitor Center"
   },
   "great-sand-dunes": {
     "address": "Mosca, CO 81146, United States",
@@ -173,6 +201,13 @@
     "latitude": 35.597838,
     "longitude": -83.499082,
     "name": "Great Smoky Mountains National Park"
+  },
+  "guadalupe-mountains": {
+    "address": "400 Pine Canyon, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I49E6F66FC025BE04",
+    "latitude": 31.893622,
+    "longitude": -104.82206,
+    "name": "Pine Springs Visitor Center"
   },
   "haleakala": {
     "address": "HI 96768, United States",
@@ -208,6 +243,13 @@
     "latitude": 48.017487,
     "longitude": -88.827209,
     "name": "Isle Royale National Park"
+  },
+  "joshua-tree": {
+    "address": "6554 Park Blvd, Joshua Tree, CA 92252, United States",
+    "appleMapsID": "I1B86C1DEFA479F97",
+    "latitude": 34.133922,
+    "longitude": -116.315601,
+    "name": "Joshua Tree Visitor Center"
   },
   "katmai": {
     "address": "AK 99613, United States",
@@ -279,12 +321,26 @@
     "longitude": -81.03653,
     "name": "New River Gorge National Park and Preserve"
   },
+  "north-cascades": {
+    "address": "Sterling Miller Overlook Trail, Acme, WA 98220, United States",
+    "appleMapsID": "IE1714E5873FBF780",
+    "latitude": 48.6663,
+    "longitude": -121.266745,
+    "name": "North Cascades Visitor Center"
+  },
   "olympic": {
     "address": "Port Angeles, WA 98362, United States",
     "appleMapsID": "I255829541DFF5A0",
     "latitude": 47.765176,
     "longitude": -123.549499,
     "name": "Olympic National Park"
+  },
+  "petrified-forest": {
+    "address": "Petrified Forest National Park, 1 Park Rd, Saint Johns, AZ 86028, United States",
+    "appleMapsID": "I846CAFAEFD74CE4D",
+    "latitude": 35.065561,
+    "longitude": -109.781566,
+    "name": "Petrified Forest National Park Visitor Center"
   },
   "pinnacles": {
     "address": "CA 95043, United States",
