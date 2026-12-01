@@ -632,12 +632,11 @@
       "address": "Calle Obispo Soto Vizoso s/n, 34120 Carrión de los Condes, Palencia",
       "locality": "Carrión de los Condes",
       "country": "Spain",
-      "latitude": 42.340274,
-      "longitude": -4.611089,
+      "latitude": 42.3394,
+      "longitude": -4.6114,
       "wantToGo": true,
       "notes": "A hotel in a Benedictine monastery across the river from Carrión, with a Renaissance cloister open to visitors. A quiet, comfortable splurge on the meseta.",
-      "section": "Stage 16 · Frómista to Carrión de los Condes · 19 km",
-      "appleMapsID": "I8BFA200887E1D6AE"
+      "section": "Stage 16 · Frómista to Carrión de los Condes · 19 km"
     },
     {
       "id": "guide:camino-frances/albergue-parroquial-santa-maria-carrion",
@@ -949,12 +948,11 @@
       "address": "Calle El Palacio 19, 24413 Molinaseca, León",
       "locality": "Molinaseca",
       "country": "Spain",
-      "latitude": 42.537698,
-      "longitude": -6.519131,
+      "latitude": 42.5378,
+      "longitude": -6.519,
       "wantToGo": true,
       "notes": "A small family hostal at the end of the bridge, with a terrace restaurant over the river. Private rooms for a night off from bunks.",
-      "section": "Stage 24 · Rabanal del Camino to Molinaseca · 25 km",
-      "appleMapsID": "ID21615977894729C"
+      "section": "Stage 24 · Rabanal del Camino to Molinaseca · 25 km"
     },
     {
       "id": "guide:camino-frances/castillo-de-ponferrada",
@@ -1209,12 +1207,11 @@
       "address": "Monte do Gozo, 15892 Santiago de Compostela, A Coruña",
       "locality": "Santiago de Compostela",
       "country": "Spain",
-      "latitude": 42.88927,
-      "longitude": -8.493268,
+      "latitude": 42.888,
+      "longitude": -8.4935,
       "wantToGo": true,
       "notes": "The hill where pilgrims got their first view of the cathedral spires, marked by a monument for the 1989 papal visit and statues of two pilgrims pointing west. About 5 km to go.",
-      "section": "Stage 33 · O Pedrouzo to Santiago de Compostela · 20 km",
-      "appleMapsID": "I79E7E8A11E3FBB04"
+      "section": "Stage 33 · O Pedrouzo to Santiago de Compostela · 20 km"
     },
     {
       "id": "guide:camino-frances/catedral-de-santiago",
