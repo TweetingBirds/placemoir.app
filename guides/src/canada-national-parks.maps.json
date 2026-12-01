@@ -1,0 +1,331 @@
+{
+  "aulavik": {
+    "address": "Sachs Harbour, NT X0E 0Z0, Canada",
+    "appleMapsID": "I2973D97695386CE",
+    "latitude": 73.754833,
+    "longitude": -119.64632,
+    "name": "Aulavik National Park"
+  },
+  "auyuittuq": {
+    "address": "Qikiqtarjuaq NU X0A 0R0, Canada",
+    "appleMapsID": "I37D4FB58E855837D",
+    "latitude": 67.78056,
+    "longitude": -67.52947,
+    "name": "Auyuittuq National Park"
+  },
+  "banff": {
+    "address": "Improvement District No. 9 Banff AB, Canada",
+    "appleMapsID": "I710FAD747FAD7021",
+    "latitude": 51.496294,
+    "longitude": -115.92775,
+    "name": "Banff National Park"
+  },
+  "bruce-peninsula": {
+    "address": "469 Cyprus Lake Rd, Tobermory ON N0H 2R0, Canada",
+    "appleMapsID": "IDD2488087CFFC86F",
+    "latitude": 45.225541,
+    "longitude": -81.524777,
+    "name": "Bruce Peninsula National Park"
+  },
+  "cape-breton-highlands": {
+    "address": "37437 Cabot Trail, Ingonish Beach NS B0C 1L0, Canada",
+    "appleMapsID": "IFBC844FFCD46BBD6",
+    "latitude": 46.653487,
+    "longitude": -60.399356,
+    "name": "Cape Breton Highlands National Park"
+  },
+  "elk-island": {
+    "address": "54401 Range Road 203, Fort Saskatchewan AB T8L 0V3, Canada",
+    "appleMapsID": "I944ACC4E8266831B",
+    "latitude": 53.608065,
+    "longitude": -112.858558,
+    "name": "Elk Island National Park"
+  },
+  "forillon": {
+    "address": "Gaspé QC G4X 6M1, Canada",
+    "appleMapsID": "I896B852D7E328BD9",
+    "latitude": 48.894292,
+    "longitude": -64.357224,
+    "name": "Forillon National Park"
+  },
+  "fundy": {
+    "address": "NB E4H 1B4, Canada",
+    "appleMapsID": "I9731CF5DA8FD3E4C",
+    "latitude": 45.615003,
+    "longitude": -65.038438,
+    "name": "Fundy National Park"
+  },
+  "georgian-bay-islands": {
+    "address": "2611 Honey Harbour Rd, Honey Harbour ON P0E 1E0, Canada",
+    "appleMapsID": "ICC014D5C5A769EBD",
+    "latitude": 44.86457,
+    "longitude": -79.87226,
+    "name": "Georgian Bay Islands National Park"
+  },
+  "glacier-canada": {
+    "address": "Columbia Shuswap BC, Canada",
+    "appleMapsID": "ID8DB8882E642ED45",
+    "latitude": 51.268569,
+    "longitude": -117.524316,
+    "name": "Glacier National Park"
+  },
+  "grasslands": {
+    "address": "SK-4, Val Marie SK S0N 2P0, Canada",
+    "appleMapsID": "ICA7E7946637EE0D0",
+    "latitude": 49.116704,
+    "longitude": -107.42155,
+    "name": "Grasslands National Park"
+  },
+  "gros-morne": {
+    "address": "Rocky Harbour NL A0K 4N0, Canada",
+    "appleMapsID": "I9137666A935A83F3",
+    "latitude": 49.623034,
+    "longitude": -57.705608,
+    "name": "Gros Morne National Park"
+  },
+  "gulf-islands": {
+    "address": "2220 Harbour Rd, Sidney BC V8L 2P6, Canada",
+    "appleMapsID": "IAAE327E09B4BCF70",
+    "latitude": 48.74941,
+    "longitude": -123.405736,
+    "name": "Gulf Islands National Park Reserve"
+  },
+  "gwaii-haanas": {
+    "address": "Queen Charlotte BC V0T 1S0, Canada",
+    "appleMapsID": "I29B7D259F5B17596",
+    "latitude": 52.419766,
+    "longitude": -131.515509,
+    "name": "Gwaii Haanas National Park Reserve and Haida Heritage Site"
+  },
+  "ivvavik": {
+    "address": "Old Crow YT, Canada",
+    "appleMapsID": "I329A21FA62DA5E66",
+    "latitude": 69.094259,
+    "longitude": -139.875291,
+    "name": "Ivvavik National Park"
+  },
+  "jasper": {
+    "address": "500 Connaught Dr, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "IC06867365B281B0F",
+    "latitude": 52.87737,
+    "longitude": -118.080738,
+    "name": "Jasper National Park"
+  },
+  "kejimkujik": {
+    "address": "3005 Kejimkujik Main Parkway, Maitland Bridge NS B0T 1B0, Canada",
+    "appleMapsID": "I67C2863F1E9F6D87",
+    "latitude": 44.370005,
+    "longitude": -65.299988,
+    "name": "Kejimkujik National Park and National Historic Site"
+  },
+  "kluane": {
+    "address": "Haines Junction YT Y0B 1L0, Canada",
+    "appleMapsID": "I3F8D064949D28EB2",
+    "latitude": 60.710649,
+    "longitude": -139.693618,
+    "name": "Kluane National Park and Reserve"
+  },
+  "kootenay": {
+    "address": "7556 Main St E, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "I7588860126E9ED20",
+    "latitude": 50.728109,
+    "longitude": -115.935148,
+    "name": "Kootenay National Park"
+  },
+  "kouchibouguac": {
+    "address": "186, Route 117, Kouchibouguac NB, E4X 2P1, Canada",
+    "appleMapsID": "IBA6FB1FA0202598A",
+    "latitude": 46.801,
+    "longitude": -64.957352,
+    "name": "Kouchibouguac National Park"
+  },
+  "la-mauricie": {
+    "address": "Chem. de Saint-Jean-des-Piles, Shawinigan QC G0X 2V0, Canada",
+    "appleMapsID": "I8D7031C84A800CC1",
+    "latitude": 46.810399,
+    "longitude": -72.969818,
+    "name": "Parc national de la Mauricie"
+  },
+  "mealy-mountains": {
+    "address": "Division #10 NL A0P 1E0, Canada",
+    "appleMapsID": "IBAC5856721A6649C",
+    "latitude": 53.399601,
+    "longitude": -59.366818,
+    "name": "Akami-Uapishkᵁ-KakKasuak-Mealy Mountains National Park Reserve"
+  },
+  "mingan-archipelago": {
+    "address": "1010 Promenade des Anciens, Havre-Saint-Pierre QC G0G 1P0, Canada",
+    "appleMapsID": "I7243240A6529EB0F",
+    "latitude": 50.236827,
+    "longitude": -63.60628,
+    "name": "Mingan Archipelago National Park Reserve"
+  },
+  "mount-revelstoke": {
+    "address": "Mount Revelstoke National Park, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I6EF4605C4891ED7",
+    "latitude": 51.089373,
+    "longitude": -118.041498,
+    "name": "Mount Revelstoke National Park"
+  },
+  "naatsihchoh": {
+    "address": "Region 2, Unorganized NT, Canada",
+    "appleMapsID": "IA3B07914D44705AE",
+    "latitude": 62.682968,
+    "longitude": -128.427429,
+    "name": "Nááts'įhch'oh National Park Reserve"
+  },
+  "nahanni": {
+    "address": "Fort Simpson, NT X0E 0N0, Canada",
+    "appleMapsID": "I59186F309AC48667",
+    "latitude": 61.609405,
+    "longitude": -125.899273,
+    "name": "Nahanni National Park Reserve"
+  },
+  "pacific-rim": {
+    "address": "2040 Pacific Rim Hwy, Ucluelet BC V0R 3A0, Canada",
+    "appleMapsID": "IC557BBBBD843671C",
+    "latitude": 49.05542,
+    "longitude": -125.720673,
+    "name": "Pacific Rim National Park Reserve"
+  },
+  "pituamkek": {
+    "address": "56 E Bideford Rd, Lennox Island PE, Canada",
+    "appleMapsID": "I6DAD05D412C3E8F2",
+    "latitude": 46.626036,
+    "longitude": -63.939177,
+    "name": "Pituamkek National Park Reserve"
+  },
+  "point-pelee": {
+    "address": "1118 Point Pelee Dr, Leamington ON N8H 3V4, Canada",
+    "appleMapsID": "I8070D87BAF1DCD08",
+    "latitude": 41.961947,
+    "longitude": -82.517581,
+    "name": "Point Pelee National Park"
+  },
+  "prince-albert": {
+    "address": "SK S0J 2Y0, Canada",
+    "appleMapsID": "IBCE76B9B40BA99B4",
+    "latitude": 53.980916,
+    "longitude": -106.345698,
+    "name": "Prince Albert National Park"
+  },
+  "prince-edward-island": {
+    "address": "Hunter River PE, Canada",
+    "appleMapsID": "IA5EEAAE372B0A43B",
+    "latitude": 46.415764,
+    "longitude": -63.074076,
+    "name": "Prince Edward Island National Park"
+  },
+  "pukaskwa": {
+    "address": "Highway 627, Heron Bay, ON P0T 1R0, Canada",
+    "appleMapsID": "I7E5D4C17461D173E",
+    "latitude": 48.286848,
+    "longitude": -85.951538,
+    "name": "Pukaskwa National Park"
+  },
+  "qausuittuq": {
+    "address": "Resolute NU, Canada",
+    "appleMapsID": "IA83816967A8067AD",
+    "latitude": 76.124068,
+    "longitude": -101.031252,
+    "name": "Qausuittuq National Park"
+  },
+  "quttinirpaaq": {
+    "address": "Eureka NU, Canada",
+    "appleMapsID": "IA69F1464E64D9701",
+    "latitude": 82.04432,
+    "longitude": -71.44852,
+    "name": "Quttinirpaaq National Park"
+  },
+  "riding-mountain": {
+    "address": "MB R0J 1N0, Canada",
+    "appleMapsID": "I750EF3C642069AAB",
+    "latitude": 50.840636,
+    "longitude": -100.126648,
+    "name": "Riding Mountain National Park"
+  },
+  "sable-island": {
+    "address": "1869 Upper Water St, Halifax NS B3J 1S9, Canada",
+    "appleMapsID": "I61A885B84895BE4E",
+    "latitude": 43.95282,
+    "longitude": -59.801,
+    "name": "Sable Island National Park Reserve"
+  },
+  "sirmilik": {
+    "address": "Sirmilik National Park, Pond Inlet NU X0A 0S0, Canada",
+    "appleMapsID": "I53345189FC090336",
+    "latitude": 72.86793,
+    "longitude": -79.760742,
+    "name": "Sirmilik National Park"
+  },
+  "thaidene-nene": {
+    "address": "Region No. 5, Unorganized NT, Canada",
+    "appleMapsID": "I6A0465EFE7BAEA24",
+    "latitude": 62.684005,
+    "longitude": -108.702883,
+    "name": "Thaidene Nene National Park Reserve"
+  },
+  "thousand-islands": {
+    "address": "1121 Thousand Islands Pkwy, Mallorytown ON K0E 1R0, Canada",
+    "appleMapsID": "IF409D679B2C0352D",
+    "latitude": 44.452711,
+    "longitude": -75.859807,
+    "name": "Thousand Islands National Park"
+  },
+  "torngat-mountains": {
+    "address": "Nain, NL A0P 1L0, Canada",
+    "appleMapsID": "I41AAF7368D354179",
+    "latitude": 59.226588,
+    "longitude": -64.006587,
+    "name": "Torngat Mountains National Park"
+  },
+  "tuktut-nogait": {
+    "address": "Paulatuk NT, X0E 1N0, Canada",
+    "appleMapsID": "IC3EB3EB2A3AC1AF7",
+    "latitude": 68.750077,
+    "longitude": -122.005415,
+    "name": "Tuktut Nogait National Park"
+  },
+  "ukkusiksalik": {
+    "address": "Naujaat NU, Canada",
+    "appleMapsID": "IA1AA8D0E3056A481",
+    "latitude": 65.96381,
+    "longitude": -90.09088,
+    "name": "Ukkusiksalik National Park"
+  },
+  "vuntut": {
+    "address": "Old Crow , YT Y0B 1N0, Canada",
+    "appleMapsID": "IA37965F4F3BA6836",
+    "latitude": 68.394566,
+    "longitude": -139.863939,
+    "name": "Vuntut National Park"
+  },
+  "wapusk": {
+    "address": "1 Mantayo Seepee Meskanow, Churchill MB R0B 0E0, Canada",
+    "appleMapsID": "I8BF2A6F97057E75B",
+    "latitude": 57.797887,
+    "longitude": -93.230023,
+    "name": "Wapusk National Park"
+  },
+  "waterton-lakes": {
+    "address": "AB T0K 2M0, Canada",
+    "appleMapsID": "I38A357DCB16088A0",
+    "latitude": 49.13293,
+    "longitude": -113.95207,
+    "name": "Waterton Lakes National Park"
+  },
+  "wood-buffalo": {
+    "address": "Improvement District No. 24 Wood Buffalo AB, Canada",
+    "appleMapsID": "I8E3D8034F4A09B41",
+    "latitude": 59.355395,
+    "longitude": -113.259718,
+    "name": "Wood Buffalo National Park"
+  },
+  "yoho": {
+    "address": "Field BC V0A 1G0, Canada",
+    "appleMapsID": "I8454ABAA090652C8",
+    "latitude": 51.39832,
+    "longitude": -116.497814,
+    "name": "Yoho National Park"
+  }
+}
