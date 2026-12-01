@@ -1,0 +1,680 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "virgin-islands",
+    "status": "draft",
+    "kind": "park",
+    "name": "Virgin Islands from Cruz Bay to Ram Head",
+    "description": "A few days on St. John: the ferry over from Red Hook, the snorkel trail at Trunk Bay, turtles in the seagrass at Maho Bay, the Annaberg sugar ruins, a steep walk down Reef Bay to the petroglyphs, and dinner in Cruz Bay.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "U.S. Virgin Islands",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "biscayne",
+      "dry-tortugas"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "visitusvi",
+        "name": "U.S. Virgin Islands Department of Tourism",
+        "url": "https://www.visitusvi.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/viis/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "cinnamon-bay-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.75523,
+          18.35322
+        ]
+      },
+      "properties": {
+        "name": "Cinnamon Bay Beach & Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The only camping in the park: bare sites, platform tents, eco-tents and cottages behind the island's longest beach. The Rain Tree Cafe serves breakfast and dinner. Book on the campground's own website or by phone.",
+        "address": "North Shore Rd, St. John, VI 00830",
+        "locality": "North Shore",
+        "ids": {
+          "wikidata": "Q63677112"
+        },
+        "match": {
+          "query": "Cinnamon Bay Campground"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gallows-point-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7972,
+          18.3302
+        ]
+      },
+      "properties": {
+        "name": "Gallows Point Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Suites with kitchens and balconies on a small landscaped peninsula, about a five-minute stroll from the middle of Cruz Bay. Handy without a car; Ocean 362 is on the grounds for dinner.",
+        "address": "Gallows Point, Cruz Bay, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "sources": [
+          "frommers",
+          "visitusvi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "westin-st-john",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.78639,
+          18.32314
+        ]
+      },
+      "properties": {
+        "name": "The Westin St. John Resort Villas",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A big villa resort on its own beach, a short drive south of town. Ferries land in Cruz Bay, so arrange a taxi or rental car for the last stretch.",
+        "address": "300B Chocolate Hole, St. John, VI 00830",
+        "locality": "Great Cruz Bay",
+        "ids": {
+          "wikidata": "Q111399666"
+        },
+        "sources": [
+          "frommers",
+          "visitusvi",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estate-lindholm",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7925,
+          18.3345
+        ]
+      },
+      "properties": {
+        "name": "Estate Lindholm",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A small inn on the hill above Cruz Bay, built among the restored ruins of an estate first settled in the 1720s, right next to the national park. Check dates with the booking page on its site before you write to ask.",
+        "address": "6B Estate Caneel Bay, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "morgans-mango",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7946,
+          18.3327
+        ]
+      },
+      "properties": {
+        "name": "Morgan's Mango",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A Cruz Bay restaurant serving Caribbean seafood since 1992, with tropical frozen drinks and a long wine list. Tuesday and Saturday are lobster nights; reserve ahead for those.",
+        "address": "Cruz Bay, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "sources": [
+          "frommers",
+          "timeout",
+          "visitusvi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-tapa-plage",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7958,
+          18.3305
+        ]
+      },
+      "properties": {
+        "name": "La Tapa Plage",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The long-running La Tapa left its Main Street house in 2022 and now cooks on the beach at Wharfside Village. Dinner only, every night from 5 to 9:30; book a table for sunset.",
+        "address": "Wharfside Village, Strand Gade, Cruz Bay, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "match": {
+          "query": "La Tapa"
+        },
+        "sources": [
+          "frommers",
+          "timeout",
+          "visitusvi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "st-john-brewers-tap-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.793,
+          18.334
+        ]
+      },
+      "properties": {
+        "name": "St. John Brewers Tap Room",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "The island brewery's taproom, upstairs in Mongoose Junction, pouring its own beers and sodas with food. You can order food online for pickup before a beach day.",
+        "address": "Mongoose Junction, Cruz Bay, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "match": {
+          "query": "The Tap Room St John Brewers"
+        },
+        "sources": [
+          "afar",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skinny-legs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7135,
+          18.3463
+        ]
+      },
+      "properties": {
+        "name": "Skinny Legs Bar and Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A casual bar and grill in Coral Bay, on the quieter east side of the island, open daily 11 am to 8 pm. Plan it as lunch on a day at Salt Pond Bay or Ram Head.",
+        "address": "9901 Estate Emmaus, St. John, VI 00830",
+        "locality": "Coral Bay",
+        "sources": [
+          "timeout",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cruz-bay-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.79363,
+          18.33275
+        ]
+      },
+      "properties": {
+        "name": "Cruz Bay Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "About two blocks from the passenger ferry dock, where boats arrive from Red Hook on St. Thomas. Pick up trail maps and ranger program times. Open Mon to Thu 8:15 to 4 and Fri 8:15 to 1:30. Passes are sold by card only. On the road, drive on the left.",
+        "address": "1300 Cruz Bay Creek, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "ids": {
+          "wikidata": "Q64423801"
+        },
+        "match": {
+          "query": "Virgin Islands National Park Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trunk-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.76996,
+          18.35338
+        ]
+      },
+      "properties": {
+        "name": "Trunk Bay",
+        "category": "beach",
+        "section": "see",
+        "notes": "The park's famous beach, with a 225-yard underwater snorkel trail along the reef. A $5 fee applies from age 16, and since Oct 2026 it's card or phone only. Facilities 8 to 4; no lifeguards.",
+        "address": "North Shore Rd, St. John, VI 00830",
+        "locality": "North Shore",
+        "ids": {
+          "wikidata": "Q4573739"
+        },
+        "match": {
+          "query": "Trunk Bay Beach"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cinnamon-bay-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.75236,
+          18.35634
+        ]
+      },
+      "properties": {
+        "name": "Cinnamon Bay Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The park's longest beach, with a watersports center renting snorkel gear, kayaks and paddleboards. Across the road, an easy half-mile nature loop and boardwalk wind through sugar plantation ruins.",
+        "address": "North Shore Rd, St. John, VI 00830",
+        "locality": "North Shore",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "maho-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.74518,
+          18.35726
+        ]
+      },
+      "properties": {
+        "name": "Maho Bay",
+        "category": "beach",
+        "section": "see",
+        "notes": "Calm water over wide seagrass beds where sea turtles graze, so it's the easiest place to see one. Restrooms are at the west end. Park in the big lot at the east end, never on plants.",
+        "address": "North Shore Rd, St. John, VI 00830",
+        "locality": "North Shore",
+        "match": {
+          "query": "Maho Bay Beach"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "francis-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.74347,
+          18.36495
+        ]
+      },
+      "properties": {
+        "name": "Francis Bay",
+        "category": "beach",
+        "section": "see",
+        "notes": "A quieter beach past Maho, good for long swims and turtles, with snorkeling along the rocks at the north end. A boardwalk behind the sand leads to bird platforms on the salt pond.",
+        "address": "Francis Bay Rd, St. John, VI 00830",
+        "locality": "North Shore",
+        "match": {
+          "query": "Francis Bay Beach"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hawksnest-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.77872,
+          18.34705
+        ]
+      },
+      "properties": {
+        "name": "Hawksnest Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "A short, tree-shaded family beach close to Cruz Bay with three small elkhorn coral reefs to snorkel, plus picnic tables, grills and beach ramps. The lot is small and is often full by mid-morning.",
+        "address": "North Shore Rd, St. John, VI 00830",
+        "locality": "North Shore",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "honeymoon-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.79144,
+          18.34003
+        ]
+      },
+      "properties": {
+        "name": "Honeymoon Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "White sand shaded by palms and sea grapes, reached on foot from the park sign on North Shore Road or along the Lind Point Trail from town. Snorkel the corals off the rocky point between it and Caneel Bay.",
+        "address": "Lind Point Trail, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "annaberg-sugar-plantation",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.72889,
+          18.36444
+        ]
+      },
+      "properties": {
+        "name": "Annaberg Sugar Plantation",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Ruins of the island's biggest sugar estate, where more than 600 enslaved Africans worked: windmill, factory and quarters. Its shore is on the Network to Freedom. Docents are there weekdays 10 to 2, Nov to Apr.",
+        "address": "Leinster Bay Rd, St. John, VI 00830",
+        "locality": "North Shore",
+        "ids": {
+          "wikidata": "Q4767740"
+        },
+        "match": {
+          "query": "Annaberg Plantation"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salt-pond-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.70795,
+          18.31222
+        ]
+      },
+      "properties": {
+        "name": "Salt Pond Bay",
+        "category": "beach",
+        "section": "see",
+        "notes": "A curved, gently sloping beach on the southeast shore, reached by a quarter-mile rocky path. Good swimming and snorkeling; parking is tight, so the VITRAN bus is an option. Ram Head and Drunk Bay trails start here.",
+        "address": "Route 107, St. John, VI 00830",
+        "locality": "Salt Pond Bay",
+        "match": {
+          "query": "Salt Pond Bay Beach"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "reef-bay-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.74265,
+          18.34811
+        ]
+      },
+      "properties": {
+        "name": "Reef Bay Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "About three miles down through forest and plantation ruins to a steam-era sugar factory by the sea, with a side trail at mile 1.6 to Taino petroglyphs. Starts near mile marker 5 on Centerline Rd. Steep and rocky; save energy for the climb back.",
+        "address": "Centerline Rd, St. John, VI 00830",
+        "locality": "Centerline Road",
+        "match": {
+          "query": "Reef Bay Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ram-head-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.705,
+          18.30861
+        ]
+      },
+      "properties": {
+        "name": "Ram Head Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep, strenuous 0.9 mile each way from Salt Pond Bay out to the headland of Ram Head over the Caribbean. Go early in the day and carry more water than you think you need.",
+        "address": "Salt Pond Bay, Route 107, St. John, VI 00830",
+        "locality": "Salt Pond Bay",
+        "match": {
+          "query": "Ram Head Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lind-point-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7935,
+          18.3335
+        ]
+      },
+      "properties": {
+        "name": "Lind Point Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A mile-long trail from behind the visitor center to Salomon and Honeymoon beaches, so you can walk straight off the ferry to snorkel. There's also a trail lot at the top of North Shore Road.",
+        "address": "Cruz Bay Visitor Center, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "match": {
+          "query": "Lind Point Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "caneel-hill-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7905,
+          18.3338
+        ]
+      },
+      "properties": {
+        "name": "Caneel Hill Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A hard one-mile climb from the hill above Cruz Bay to an observation deck over the north shore bays, with the option to go on to Margaret Hill. It's slick after rain, so wear shoes with good tread.",
+        "address": "North Shore Rd, St. John, VI 00830",
+        "locality": "Cruz Bay",
+        "match": {
+          "query": "Caneel Hill Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "francis-bay-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7425,
+          18.3655
+        ]
+      },
+      "properties": {
+        "name": "Francis Bay Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy loop past the Francis Bay sugar factory and Mary's Point estate house, around a salt pond full of birds. The boardwalk to the two viewing platforms is wheelchair accessible; park at the beach end to skip the steep start.",
+        "address": "Francis Bay Rd, St. John, VI 00830",
+        "locality": "North Shore",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lesperance-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.75917,
+          18.34028
+        ]
+      },
+      "properties": {
+        "name": "L'Esperance Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An old Danish road 2.6 miles down to the south shore, past early plantation ruins and the island's only baobab tree. It's mostly unshaded, so bring a hat; strong hikers go down here and climb back up Reef Bay.",
+        "address": "Centerline Rd, St. John, VI 00830",
+        "locality": "Centerline Road",
+        "match": {
+          "query": "L'Esperance Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "johnny-horn-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.721,
+          18.3645
+        ]
+      },
+      "properties": {
+        "name": "Johnny Horn Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A strenuous 1.8 miles from the east end of Waterlemon Bay on Leinster Bay, up over ridges with views of Coral Bay. Do just the first hill if it's hot, then snorkel the bay, where turtles are common.",
+        "address": "Leinster Bay, St. John, VI 00830",
+        "locality": "North Shore",
+        "match": {
+          "query": "Johnny Horn Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

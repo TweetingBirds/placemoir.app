@@ -1,0 +1,443 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "chiricahua",
+    "status": "draft",
+    "kind": "park",
+    "name": "Chiricahua from Bonita Canyon to the Heart of Rocks",
+    "description": "Two days among the rhyolite pinnacles of southeast Arizona's Wonderland of Rocks, redesignated in 2026 as the 64th national park: the drive up Bonita Canyon to Massai Point, the grottoes of Echo Canyon, balanced rocks on the Heart of Rocks loop, and wine tasting and tacos in Willcox.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Arizona",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "saguaro"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/chir/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "visit-tucson",
+        "name": "Visit Tucson",
+        "url": "https://www.visittucson.org"
+      },
+      {
+        "id": "az-daily-star",
+        "name": "Arizona Daily Star",
+        "url": "https://tucson.com"
+      },
+      {
+        "id": "explore-cochise",
+        "name": "Explore Cochise (Cochise County Tourism Council)",
+        "url": "https://www.explorecochise.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "bonita-canyon-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.35506,
+          32.01155
+        ]
+      },
+      "properties": {
+        "name": "Bonita Canyon Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's one place to sleep: 23 shaded sites, all reserved on Recreation.gov, with flush toilets and water but no hookups or showers. Book up to three months ahead for January to April, and note the 29 ft limit set by a dip in the campground road.",
+        "address": "Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "Bonita Canyon",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-unica-willcox",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.8322,
+          32.25309
+        ]
+      },
+      "properties": {
+        "name": "La Unica Tortilleria",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A Mexican restaurant and tortilla maker on Haskell Avenue in Willcox, an easy stop for a plate of tacos on the way to or from the park. Call ahead to confirm hours before driving in late.",
+        "address": "142 N Haskell Ave, Willcox, AZ 85643",
+        "locality": "Willcox",
+        "match": {
+          "query": "La Unica Restaurant & Tortilleria"
+        },
+        "sources": [
+          "fodors",
+          "visit-tucson",
+          "az-daily-star"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "apple-annies-country-store",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.84135,
+          32.2729
+        ]
+      },
+      "properties": {
+        "name": "Apple Annie's Country Store",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "The year-round farm store of a Willcox orchard family, right off I-10, with fresh-baked pies, apple bread, fudge and weekday lunch sandwiches. Open daily 9 to 5 except major holidays; pick up a pie for the campground.",
+        "address": "1510 N Circle I Rd, Willcox, AZ 85643",
+        "locality": "Willcox",
+        "sources": [
+          "explore-cochise",
+          "az-daily-star",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "keeling-schaefer-tasting-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.83097,
+          32.25266
+        ]
+      },
+      "properties": {
+        "name": "Keeling Schaefer Vineyards Tasting Room",
+        "category": "winery",
+        "section": "eat",
+        "notes": "Estate wines from vines on the western slope of the Chiricahuas, poured in historic downtown Willcox. Open every day 11 to 5, so it suits a late afternoon after a morning on the trails.",
+        "address": "154 N Railroad Ave, Willcox, AZ 85643",
+        "locality": "Willcox",
+        "sources": [
+          "explore-cochise",
+          "az-daily-star",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aridus-willcox-tasting-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.83029,
+          32.25219
+        ]
+      },
+      "properties": {
+        "name": "Aridus Wine Company Tasting Room",
+        "category": "winery",
+        "section": "eat",
+        "notes": "A Willcox winery whose downtown tasting room is a short walk from Keeling Schaefer. Open noon to 6 Tuesday to Sunday and closed Mondays, so plan the wine stop around that.",
+        "address": "145 N Railview Ave, Willcox, AZ 85643",
+        "locality": "Willcox",
+        "sources": [
+          "explore-cochise",
+          "az-daily-star",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chiricahua-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.35642,
+          32.00543
+        ]
+      },
+      "properties": {
+        "name": "Chiricahua Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A stone building with Civilian Conservation Corps rock work, two miles past the entrance: maps, a museum, a park film and a cashless store. Open 8:30 to 4:30 on Arizona time, which skips daylight saving. Entry to the park is free.",
+        "address": "13063 E Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "Bonita Canyon",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bonita-canyon-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.335,
+          32.0104
+        ]
+      },
+      "properties": {
+        "name": "Bonita Canyon Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Eight paved miles from the entrance up through oak, cypress and pine to Massai Point. Past the campground it's 24 ft max with no trailers; unhook at Faraway Ranch. Stop at the rock pullouts on the way down, when they're on your side.",
+        "address": "Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "Bonita Canyon",
+        "match": {
+          "skip": "A road, not a single place; pinned midway up the drive"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "faraway-ranch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.37306,
+          32.01056
+        ]
+      },
+      "properties": {
+        "name": "Faraway Ranch Historic District",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The Erickson family's homestead, later the guest ranch whose owners built the first trails into the rocks. Stroll the grounds and read the signs along the way. Its parking lot is one of the park's best spots for stargazing.",
+        "address": "Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "Bonita Canyon",
+        "ids": {
+          "wikidata": "Q5434848"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "massai-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.31198,
+          32.0076
+        ]
+      },
+      "properties": {
+        "name": "Massai Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The top of the scenic drive at 6,870 feet, with a 360-degree view over the pinnacles, an exhibit building and a half-mile nature trail. The small lot is often full from 9 to 3; come early or late.",
+        "address": "Massai Point, Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "High Country",
+        "match": {
+          "query": "Massai Point Overlook"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "echo-canyon-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.31584,
+          32.01202
+        ]
+      },
+      "properties": {
+        "name": "Echo Canyon Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's signature moderate hike, about 3.4 miles through the grottoes and past towering pinnacles. Go right (counterclockwise) as rangers suggest. The 19-space lot fills early, especially from February to April.",
+        "address": "Echo Canyon Trailhead, Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "High Country",
+        "match": {
+          "query": "Echo Canyon Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "heart-of-rocks-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.32261,
+          31.99536
+        ]
+      },
+      "properties": {
+        "name": "Heart of Rocks Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A strenuous 7.3-mile round trip to Big Balanced Rock, Pinnacle Balanced Rock and the park's oddest formations, with lots of rock steps. Starting at Echo Canyon gives the most views; hike the loop itself clockwise.",
+        "address": "Echo Canyon Trailhead, Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "High Country",
+        "match": {
+          "skip": "The loop is deep in the trail network; no road access, pinned at the loop"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sugarloaf-mountain-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.32122,
+          32.01644
+        ]
+      },
+      "properties": {
+        "name": "Sugarloaf Mountain Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An uphill 1.8-mile round trip to a CCC-built fire lookout on one of the park's highest summits, 7,310 feet, with views across the canyons. Rocky footing; no pets. The lot is often full from 9 to 3.",
+        "address": "Sugarloaf Trailhead, Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "High Country",
+        "match": {
+          "query": "Sugarloaf Mountain Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "natural-bridge-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.34894,
+          32.02252
+        ]
+      },
+      "properties": {
+        "name": "Natural Bridge Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The quietest trail in the park: 4.8 miles round trip and nearly 1,000 feet of climbing through oak and juniper to a view of a small stone bridge. The trailhead has only three parking spaces, but it's a good escape in busy March.",
+        "address": "Natural Bridge Trailhead, Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "Bonita Canyon",
+        "match": {
+          "query": "Natural Bridge Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "silver-spur-meadow-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.35915,
+          32.00922
+        ]
+      },
+      "properties": {
+        "name": "Silver Spur Meadow Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.2-mile walk from the visitor center past Faraway Ranch and the 1880s Stafford Cabin to an old guest-ranch meadow. One of the few park trails open to dogs; washes can run high in snowmelt and monsoon season.",
+        "address": "Chiricahua Visitor Center, 13063 E Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "Bonita Canyon",
+        "match": {
+          "query": "Silver Spur Meadow Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bonita-creek-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.38428,
+          32.00987
+        ]
+      },
+      "properties": {
+        "name": "Bonita Creek Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat, wheelchair-accessible 0.2-mile loop around the Bonita Creek picnic area, often the park's best birding stop. Look for whitetail deer in the grass, and bring lunch: there are picnic tables and a toilet.",
+        "address": "Bonita Creek Picnic Area, Bonita Canyon Rd, Willcox, AZ 85643",
+        "locality": "Bonita Canyon",
+        "match": {
+          "query": "Bonita Creek Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
