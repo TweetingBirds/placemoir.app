@@ -1056,7 +1056,10 @@
         "position": 43,
         "notes": "A hotel in a Benedictine monastery across the river from Carrión, with a Renaissance cloister open to visitors. A quiet, comfortable splurge on the meseta.",
         "address": "Calle Obispo Soto Vizoso s/n, 34120 Carrión de los Condes, Palencia",
-        "locality": "Carrión de los Condes"
+        "locality": "Carrión de los Condes",
+        "match": {
+          "skip": "Apple's search returns it only on some runs"
+        }
       }
     },
     {
@@ -1548,7 +1551,7 @@
         "address": "Calle El Palacio 19, 24413 Molinaseca, León",
         "locality": "Molinaseca",
         "match": {
-          "query": "Hostal Restaurante El Palacio"
+          "skip": "Apple's search returns it only on some runs"
         }
       }
     },
