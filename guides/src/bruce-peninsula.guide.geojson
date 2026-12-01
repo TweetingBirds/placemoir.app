@@ -1,0 +1,558 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "bruce-peninsula",
+    "status": "draft",
+    "kind": "park",
+    "name": "Bruce Peninsula from the Grotto to Flowerpot Island",
+    "description": "Two or three days at the tip of the Bruce Peninsula: a reserved parking slot and the walk out to the Grotto and Indian Head Cove, cobble beaches below the cliffs at Halfway Log Dump, the fen boardwalk at Singing Sands, a boat to the flowerpot sea stacks of Fathom Five, and fish and chips on the harbour in Tobermory.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Ontario",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "northern-ontario-travel",
+        "name": "Northern Ontario Travel (Destination Northern Ontario)",
+        "url": "https://northernontario.travel"
+      },
+      {
+        "id": "explore-bruce",
+        "name": "Explore the Bruce (Bruce County tourism)",
+        "url": "https://explorethebruce.com"
+      },
+      {
+        "id": "rto7",
+        "name": "Bruce Grey Simcoe (Regional Tourism Organization 7)",
+        "url": "https://brucegreysimcoe.com"
+      },
+      {
+        "id": "blogto",
+        "name": "blogTO",
+        "url": "https://www.blogto.com"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/on/bruce",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tobermory-princess-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6606,
+          45.2556
+        ]
+      },
+      "properties": {
+        "name": "Tobermory Princess Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A family-run hotel on Bay Street, open year round, with views over Little Tub Harbour and Georgian Bay and its own dining room, Pharos. The hotel still posts a building notice: the Matheson rooms face the work and can be noisy by day, so ask for another room if you want quiet.",
+        "address": "34 Bay St S, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "sources": [
+          "northern-ontario-travel",
+          "explore-bruce",
+          "rto7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blue-bay-motel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6607,
+          45.2554
+        ]
+      },
+      "properties": {
+        "name": "Blue Bay Motel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A motel in the middle of town, a few steps from the harbour, the tour boats and the ferry dock. Parking is free, with EV chargers, and registered guests get the use of a private beach.",
+        "address": "32 Bay St S, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "sources": [
+          "northern-ontario-travel",
+          "explore-bruce",
+          "rto7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "innisfree-bb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6601,
+          45.2562
+        ]
+      },
+      "properties": {
+        "name": "Innisfree B&B",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A bed and breakfast overlooking the town harbour and the Chi-Cheemaun ferry, with breakfast in a glass sun porch looking over the bay. Some rooms have their own bathroom and some share. The ferry terminal is a 5-minute walk, and the Bruce Trail and Visitor Centre are close by.",
+        "address": "46 Bay St, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "sources": [
+          "northern-ontario-travel",
+          "explore-bruce",
+          "rto7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-tub-harbour-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.673,
+          45.2562
+        ]
+      },
+      "properties": {
+        "name": "Big Tub Harbour Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A motel and marina on the shore of Big Tub Harbour, a short walk from the Big Tub Lighthouse. Rent a kayak, canoe or paddleboard here and paddle out over the shipwrecks in the harbour.",
+        "address": "236 Big Tub Rd, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "sources": [
+          "blogto",
+          "northern-ontario-travel",
+          "explore-bruce",
+          "rto7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cyprus-lake-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.52477,
+          45.22594
+        ]
+      },
+      "properties": {
+        "name": "Cyprus Lake Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's campground and yurts, a walk from the Grotto. Reserve ahead from May to October. In winter (Dec 15 to Apr 30) only Tamarack is open, with walk-in sites from the P2 lot and wood-stove yurts; bring extra food and water in case of storms.",
+        "address": "Cyprus Lake Rd, Tobermory, ON N0H 2R0",
+        "locality": "Cyprus Lake",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crowsnest-pub",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.66524,
+          45.25473
+        ]
+      },
+      "properties": {
+        "name": "Crowsnest Pub",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The pub at the mouth of Little Tub Harbour, with the biggest patio in town, and dogs welcome on it. Order the whitefish, battered for fish and chips. In season it opens daily at 11 am; the wheelchair entrance is at the back.",
+        "address": "5 Bay St, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "sources": [
+          "northern-ontario-travel",
+          "explore-bruce",
+          "rto7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pharos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6606,
+          45.2556
+        ]
+      },
+      "properties": {
+        "name": "Pharos",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dining room at the Tobermory Princess Hotel, named for the Greek word for lighthouse. It serves breakfast, lunch and dinner every day, plus take-out pizza. Call ahead to reserve a dinner table.",
+        "address": "34 Bay St S, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "match": {
+          "query": "Pharos Restaurant"
+        },
+        "sources": [
+          "explore-bruce",
+          "rto7"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.65563,
+          45.25741
+        ]
+      },
+      "properties": {
+        "name": "Parks Canada Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The hub for the national park and Fathom Five, a 5 to 8 minute walk from the harbour, with exhibits, a film and short trails. Open daily 9 to 5 in winter, closed over the holidays. The lookout tower is closed until further notice. Parking is first-come.",
+        "address": "120 Chi sin tib dek Rd, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "match": {
+          "query": "Bruce Peninsula National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-grotto",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5238,
+          45.2457
+        ]
+      },
+      "properties": {
+        "name": "The Grotto",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A sea cave in the dolomite cliffs above Georgian Bay, about 1 km from the Cyprus Lake lots. From May 1 to October 31 you need a parking reservation for a four-hour slot. In winter the trails aren't maintained; register at the campground office first.",
+        "address": "Cyprus Lake Rd, Tobermory, ON N0H 2R0",
+        "locality": "Cyprus Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Grotto"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indian-head-cove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.521,
+          45.2469
+        ]
+      },
+      "properties": {
+        "name": "Indian Head Cove",
+        "category": "beach",
+        "section": "see",
+        "notes": "A rocky cove just east of the Grotto, popular with swimmers and scuba divers. On the way, Halfway Rock Point looks north to Flowerpot and Bear's Rump islands. Composting toilets stay open here in winter.",
+        "address": "Cyprus Lake Rd, Tobermory, ON N0H 2R0",
+        "locality": "Cyprus Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Indian Head Cove"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "singing-sands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5767,
+          45.1904
+        ]
+      },
+      "properties": {
+        "name": "Singing Sands",
+        "category": "beach",
+        "section": "see",
+        "notes": "The park's Lake Huron side: dunes, a fen with orchids and insect-eating plants, washrooms and picnic tables. Open May 20 to October 31, sunrise to 10 pm; the lot isn't maintained mid-November to mid-April. The lot is first-come and fills early on summer mornings.",
+        "address": "Dorcas Bay Rd, Tobermory, ON N0H 2R0",
+        "locality": "Dorcas Bay",
+        "countryCode": "CA",
+        "match": {
+          "query": "Singing Sands"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "flowerpot-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.61889,
+          45.29833
+        ]
+      },
+      "properties": {
+        "name": "Flowerpot Island",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Sea stacks, caves and a lightstation on an island in Fathom Five, 6.5 km out. Two private boat operators run mid-May to mid-October; park entry is in the fare. The Flowerpot Trail is 1.3 km. There is no tap water, so bring your own.",
+        "address": "Flowerpot Island, Tobermory, ON N0H 2R0",
+        "locality": "Fathom Five",
+        "countryCode": "CA",
+        "match": {
+          "query": "Flowerpot Island"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "georgian-bay-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.53,
+          45.2355
+        ]
+      },
+      "properties": {
+        "name": "Georgian Bay Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The quickest way from the Cyprus Lake Head of Trails to the cliffs, Indian Head Cove and the Grotto. Come back on the Marr Lake Trail for a 3-km loop of about three hours, but expect a rough scramble over shoreline boulders. Wear proper shoes.",
+        "address": "Cyprus Lake Rd, Tobermory, ON N0H 2R0",
+        "locality": "Cyprus Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Georgian Bay Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cyprus-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.533,
+          45.234
+        ]
+      },
+      "properties": {
+        "name": "Cyprus Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 5-km loop around Cyprus Lake, about two and a half hours, past stumps charred by fires in the early 1900s. A gentler choice than the shoreline; campers can use it to walk to the Head of Trails.",
+        "address": "Cyprus Lake Rd, Tobermory, ON N0H 2R0",
+        "locality": "Cyprus Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Cyprus Lake Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "halfway-log-dump",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.472,
+          45.2295
+        ]
+      },
+      "properties": {
+        "name": "Halfway Log Dump Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1-km walk to a white cobble beach under sheer cliffs on the Bruce Trail. Reserve a six-hour parking slot from June 19 to September 7; other months it's first-come. Emmett Lake Road, 8 km of loose gravel, is closed mid-November to mid-April. The Grotto is about 3 hours each way.",
+        "address": "Emmett Lake Rd, Northern Bruce Peninsula, ON",
+        "locality": "Halfway Log Dump",
+        "countryCode": "CA",
+        "match": {
+          "query": "Halfway Log Dump"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wild-garden-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.577,
+          45.19
+        ]
+      },
+      "properties": {
+        "name": "Wild Garden Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From Singing Sands through woods and dunes along Dorcas Bay to an alvar, bare bedrock where mosses, lichens and rare flowers grow. 3 km, about an hour and a half. Start with the 200-m fen boardwalk next to the lot.",
+        "address": "Dorcas Bay Rd, Tobermory, ON N0H 2R0",
+        "locality": "Dorcas Bay",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wild Garden Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "little-dunks-bay-lookout",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.64675,
+          45.25808
+        ]
+      },
+      "properties": {
+        "name": "Little Dunks Bay Lookout",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat, wheelchair-accessible stretch of the Bruce Trail from the Visitor Centre through cedar forest to a platform over a clear cove of Georgian Bay: 0.8 km each way, 10 to 15 minutes.",
+        "address": "120 Chi sin tib dek Rd, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "match": {
+          "query": "Little Dunks Bay Lookout"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "burnt-point-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.655,
+          45.2578
+        ]
+      },
+      "properties": {
+        "name": "Burnt Point Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rougher side loop off the Little Dunks trail through cedar forest to Georgian Bay views, 4.8 km round trip from the Visitor Centre, about two hours. It's rocky, so wear sturdy footwear, and expect fallen trees after storms.",
+        "address": "120 Chi sin tib dek Rd, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "match": {
+          "query": "Burnt Point Loop Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bruce-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.66,
+          45.256
+        ]
+      },
+      "properties": {
+        "name": "Bruce Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Canada's oldest and longest footpath, 782 km; in Tobermory a 0.25-km stretch links the harbour to the Visitor Centre. Through the park it runs along the clifftops on some of its hardest ground, for experienced hikers only. Use snowshoes or microspikes in winter.",
+        "address": "Bay St, Tobermory, ON N0H 2R0",
+        "locality": "Tobermory",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A 782-km footpath, not a single place; pinned near Little Tub Harbour in Tobermory"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

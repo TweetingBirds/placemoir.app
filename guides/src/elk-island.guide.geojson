@@ -1,0 +1,530 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "elk-island",
+    "status": "draft",
+    "kind": "park",
+    "name": "Elk Island from Astotin Lake to the Wood Bison Trail",
+    "description": "A day or two in the fenced aspen parkland 40 minutes east of Edmonton: plains bison along the parkway, a paddle among the islands of Astotin Lake, a night under the Beaver Hills dark sky from an oTENTik, a long loop for wood bison, and dinner back in Sherwood Park.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alberta",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "jasper",
+      "banff"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/ab/elkisland",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "travel-alberta",
+        "name": "Travel Alberta",
+        "url": "https://www.travelalberta.com"
+      },
+      {
+        "id": "strathcona-tourism",
+        "name": "Strathcona County Tourism",
+        "url": "https://www.strathcona.ca/tourism/"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "edify",
+        "name": "Edify (formerly Avenue Edmonton)",
+        "url": "https://edifyedmonton.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "astotin-lake-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.82589,
+          53.67622
+        ]
+      },
+      "properties": {
+        "name": "Astotin Lake Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's one drive-in campground, 75 unserviced sites by the lake, including 15 walk-in tent sites and five oTENTiks with beds and a heater but no water. Open mid-May to Thanksgiving; reserve ahead and check in at the kiosk. It is closed for the winter now.",
+        "address": "Astotin Lake Recreation Area, Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Astotin Lake",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oster-lake-backcountry-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.9273,
+          53.6245
+        ]
+      },
+      "properties": {
+        "name": "Oster Lake Backcountry Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Five tent sites on the west shore of Oster Lake, 4 km on foot via the Shirley Lake Trail from the Tawayik lot. Book ahead, check in at the visitor centre and carry all your water. Open mid-May to Thanksgiving; bison often pass. The Tawayik area and Shirley Lake Trail are closed for winter now.",
+        "address": "Shirley Lake Trail, Elk Island National Park, AB T8L 0V3",
+        "locality": "Tawayik Lake",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Hike-in backcountry sites with no Apple Maps listing; pinned from the park map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elk-island-retreat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.92563,
+          53.6853
+        ]
+      },
+      "properties": {
+        "name": "Elk Island Retreat",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A family-run glamping ground 3 km from the park, with geodomes, yurts, cabins and full-service RV sites, plus a mirrored sauna. It runs spring to fall; 2027 dates are already open for booking.",
+        "address": "54371 Range Rd 205, Fort Saskatchewan, AB T8L 3Z3",
+        "locality": "Fort Saskatchewan",
+        "countryCode": "CA",
+        "sources": [
+          "travel-alberta",
+          "strathcona-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kobachi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.29911,
+          53.52662
+        ]
+      },
+      "properties": {
+        "name": "Kobachi Japan Cuisine",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A Japanese kitchen on Festival Lane serving sushi, sashimi, donburi and bento made with Ocean Wise seafood. Order takeout for the 30-minute drive back from the park if you're tired.",
+        "address": "200 Festival Ln #125, Sherwood Park, AB T8A 4Y8",
+        "locality": "Sherwood Park",
+        "countryCode": "CA",
+        "sources": [
+          "edify",
+          "strathcona-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-patrona",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.321,
+          53.53683
+        ]
+      },
+      "properties": {
+        "name": "La Patrona",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A Mexican restaurant run by a chef raised in Mexico City who started out with an Edmonton food truck. The room is cozy, so the restaurant suggests booking for lunch as well as dinner.",
+        "address": "2 Athabascan Ave, Sherwood Park, AB",
+        "locality": "Sherwood Park",
+        "countryCode": "CA",
+        "sources": [
+          "edify",
+          "strathcona-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cafe-celeste",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.26612,
+          53.5424
+        ]
+      },
+      "properties": {
+        "name": "Cafe Celeste",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-run Italian restaurant on Baseline Road, the closest of these Sherwood Park picks to the park. Come for a plate of pasta after a day on the trails.",
+        "address": "590 Baseline Rd #280, Sherwood Park, AB T8H 1Y4",
+        "locality": "Sherwood Park",
+        "countryCode": "CA",
+        "sources": [
+          "edify",
+          "strathcona-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "woodshed-burgers-sherwood-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.32938,
+          53.51355
+        ]
+      },
+      "properties": {
+        "name": "Woodshed Burgers",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Smashed burgers made with Holstein beef from a single farm, ground every day and served on fresh-baked buns, with fries cut in house. Kids are welcome and there is a children's menu.",
+        "address": "975 Ordze Rd, Sherwood Park, AB",
+        "locality": "Sherwood Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Woodshed Burgers Sherwood Park"
+        },
+        "sources": [
+          "edify",
+          "strathcona-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wahkotowin-visitor-information-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.83832,
+          53.57879
+        ]
+      },
+      "properties": {
+        "name": "Wahkotowin Visitor Information Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's centre just inside the south gate off Highway 16, open all year (currently 9:30 to 4:30 daily). Pick up firewood and maps, rent snowshoes, and ask which trails are open; several close in winter or high water.",
+        "address": "Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "South Gate",
+        "countryCode": "CA",
+        "match": {
+          "query": "Elk Island National Park Visitor Information Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bison-loop-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.837,
+          53.5958
+        ]
+      },
+      "properties": {
+        "name": "Bison Loop Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A short loop off the Elk Island Parkway a few minutes north of the south gate, where plains bison often graze by the road. Within 100 m of a bison you must stay inside your vehicle. Closed now for snow and ice; herds also gather along the Elk Island Parkway.",
+        "address": "Bison Loop Rd, Elk Island National Park, AB T8L 0V3",
+        "locality": "South Gate",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A loop road, not a single place; pinned at its centre from the park map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "astotin-lake-recreation-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.82961,
+          53.67254
+        ]
+      },
+      "properties": {
+        "name": "Astotin Lake Recreation Area",
+        "category": "park",
+        "section": "see",
+        "notes": "The heart of the park: a beach, picnic shelters, the Astotin Theatre and a launch for canoes and sailboats among the islands. No motorboats. Canoes and kayaks rent here in summer; there's a skating rink in winter when ice allows. The theatre is closed until late May 2027. Not a great swimming lake.",
+        "address": "Astotin Lake Recreation Area, Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Astotin Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Astotin Lake Recreation Area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beaver-hills-dark-sky-preserve",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.8298,
+          53.67781
+        ]
+      },
+      "properties": {
+        "name": "Beaver Hills Dark Sky Preserve",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The park is part of the Beaver Hills Dark Sky Preserve and stays open all night, so you can stay for meteor showers or the northern lights. The Astotin Lake shore is the easy spot; it gets windy there after dark, so bring a warm layer.",
+        "address": "Astotin Lake Recreation Area, Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Astotin Lake",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A preserve spanning the Beaver Hills; pinned at the north Astotin Lake lot"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukrainian-cultural-heritage-village",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.79559,
+          53.56845
+        ]
+      },
+      "properties": {
+        "name": "Ukrainian Cultural Heritage Village",
+        "category": "museum",
+        "section": "see",
+        "notes": "An open-air museum 3 km east of the park on Highway 16, where costumed interpreters tell the stories of early Ukrainian settlers in east central Alberta. Closed for the season now, through May 21, 2027.",
+        "address": "195041 Hwy 16, Lamont County, AB",
+        "locality": "Lamont County",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wood-bison-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.84662,
+          53.56988
+        ]
+      },
+      "properties": {
+        "name": "Wood Bison Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The only trail in the park where you can expect to see wood bison, the bigger and rarer subspecies: a difficult 15.6-km loop through aspen, four to five hours. The lot is across the highway from the south gate turnoff.",
+        "address": "Wood Bison Trailhead, Hwy 16, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "South Gate",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wood Bison Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hayburger-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.85746,
+          53.63344
+        ]
+      },
+      "properties": {
+        "name": "Hayburger Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy, nearly flat 11.6-km loop through spruce bog, aspen and open meadow, and a good walk for spotting plains bison. Allow three to four hours, and keep to the trail: some of the large meadows hide patches of quicksand.",
+        "address": "Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Elk Island Parkway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Hayburger Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "amisk-wuche-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.82273,
+          53.67868
+        ]
+      },
+      "properties": {
+        "name": "Amisk Wuche Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.7-km trail named with the Cree words for the Beaver Hills, crossing small kettle lakes and beaver ponds on floating boardwalks and following low ridges. About an hour; a good one for children.",
+        "address": "Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Astotin Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Amisk Wuche Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeview-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.8298,
+          53.67781
+        ]
+      },
+      "properties": {
+        "name": "Lakeview Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 3.7-km loop from Sandy Beach or the north Astotin lot, with views over the lake and its islands and beaver ponds along the way. Parts near Picnic Shelter 4 are closed because the shelter is damaged.",
+        "address": "Astotin Lake Recreation Area, Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Astotin Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lakeview Trail Elk Island"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shoreline-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.82961,
+          53.67254
+        ]
+      },
+      "properties": {
+        "name": "Shoreline Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved path along the old road around Astotin Lake, 6 km return, to the Beaver Bay picnic spot on a small peninsula. Watch the bays for pelicans and grebes. Start at the golf course lot, since the Administration Road access is closed; some hills are steep.",
+        "address": "Astotin Lake Recreation Area, Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Astotin Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Shoreline Trail Elk Island"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "living-waters-boardwalk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.83168,
+          53.67492
+        ]
+      },
+      "properties": {
+        "name": "Living Waters Boardwalk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 400-m boardwalk loop out onto Astotin Lake from behind the Astotin Theatre, with views of the islands and waterfowl. Fifteen to 30 minutes; good with small children. It is closed now because the water is high; check trail conditions first.",
+        "address": "Astotin Lake Recreation Area, Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "locality": "Astotin Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Living Waters Boardwalk"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "thousand-islands",
+    "status": "draft",
+    "kind": "park",
+    "name": "Thousand Islands from Mallorytown Landing to Landons Bay",
+    "description": "Canada's small river park among the granite islands of the St. Lawrence, between Gananoque and Brockville: an oTENTik on the water at Mallorytown Landing or a boat-in island campsite, a kayak out of Gananoque, the clifftop lookout at Landons Bay, the Jones Creek trails and a cruise past Boldt Castle.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Ontario",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "georgian-bay-islands"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/on/1000",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "globe",
+        "name": "The Globe and Mail",
+        "url": "https://www.theglobeandmail.com"
+      },
+      {
+        "id": "rto9",
+        "name": "South Eastern Ontario (Regional Tourism Organization 9)",
+        "url": "https://www.southeasternontario.ca"
+      },
+      {
+        "id": "tourism-1000-islands",
+        "name": "1000 Islands Gananoque Tourism",
+        "url": "https://www.1000islandstourism.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "myfm",
+        "name": "99.9 myFM / Gananoque Now (local news)",
+        "url": "https://www.gananoquenow.ca"
+      },
+      {
+        "id": "tik",
+        "name": "1000 Islands Kayaking (official site)",
+        "url": "https://www.1000islandskayaking.com"
+      },
+      {
+        "id": "city-cruises",
+        "name": "City Cruises Gananoque (official site)",
+        "url": "https://www.cityexperiences.com/gananoque/city-cruises/"
+      },
+      {
+        "id": "rockport-cruises",
+        "name": "Rockport Cruises (official site)",
+        "url": "https://www.rockportcruises.com"
+      },
+      {
+        "id": "seaway-cruises",
+        "name": "1000 Islands & Seaway Cruises (official site)",
+        "url": "https://www.1000islandscruises.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mallorytown-landing-otentiks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86,
+          44.4525
+        ]
+      },
+      "properties": {
+        "name": "Mallorytown Landing oTENTiks",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Five drive-up oTENTiks on the riverbank at the park's mainland base, each sleeping six, with solar lights, a deck, a charcoal barbecue and washrooms and water close by. Bring bedding and charcoal. Two of the five take pets. Book through the Parks Canada reservation service.",
+        "address": "1121 Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
+        "locality": "Mallorytown",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Park oTENTiks inside the Mallorytown Landing day-use area with no separate Apple Maps listing; pinned at the visitor centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mcdonald-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.17083,
+          44.31401
+        ]
+      },
+      "properties": {
+        "name": "McDonald Island oTENTiks and campsites",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Three oTENTiks and tent sites on an island in the Admiralty group; the nearest launch is the Gananoque Municipal Marina. There is no drinking water on the island, so carry all you need. Mooring or beaching permits are extra and paid on arrival. Island facilities run mid-May to mid-October.",
+        "address": "McDonald Island, Admiralty Islands, Gananoque, ON K7G 2V3",
+        "locality": "Gananoque",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat-in island campground; pinned at the island centre from Wikidata"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gordon-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.10211,
+          44.33083
+        ]
+      },
+      "properties": {
+        "name": "Gordon Island oTENTiks and campsites",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Two oTENTiks and tent sites in the Navy Islands, with a set of Parks Canada red chairs. The nearest launch is Misty Isles Lodge, which charges for parking. Campers' docking is shallow and can't be reserved. Buy firewood on the island; bringing your own is banned to stop the emerald ash borer.",
+        "address": "Gordon Island, Navy Islands, Lansdowne, ON K0E 1L0",
+        "locality": "Lansdowne",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat-in island campground; pinned at the Parks Canada red-chair coordinates"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "central-grenadier-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.87248,
+          44.40765
+        ]
+      },
+      "properties": {
+        "name": "Central Grenadier Island campsites",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Boat-in tent sites on Grenadier Island, whose nearest launch is Mallorytown Landing. Trails from the Central, North and East sites lead to historic buildings and the township road that runs along the island. Mooring or beaching permits aren't included with the site; buy them on arrival.",
+        "address": "Grenadier Island, Mallorytown, ON K0E 1R0",
+        "locality": "Mallorytown",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat-in island campsites; pinned at the island centre from Wikidata"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gananoque-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.15798,
+          44.32573
+        ]
+      },
+      "properties": {
+        "name": "The Gananoque Inn & Spa",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A riverside inn since 1896 on the site of the old Gananoque Carriage Works, with Muskie Jake's Tap & Grill and a lobby fireplace in the cooler months. Arriving by boat? Guests tie up free at the 500-foot dock (no overnight stays aboard). The City Cruises dock is a short walk.",
+        "address": "550 Stone St S, Gananoque, ON K7G 2A8",
+        "locality": "Gananoque",
+        "countryCode": "CA",
+        "sources": [
+          "globe",
+          "rto9",
+          "tourism-1000-islands",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riva",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.16369,
+          44.32625
+        ]
+      },
+      "properties": {
+        "name": "Riva",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Gananoque's dressy dinner, in the renovated former Golden Apple: an Italian-inspired menu from chef-owner Stev George with oysters, pasta and his signature pizza, a dining room with a grand fireplace and two garden patios. Reserve online before a Playhouse show.",
+        "address": "45 King St W, Gananoque, ON K7G 2G1",
+        "locality": "Gananoque",
+        "countryCode": "CA",
+        "sources": [
+          "globe",
+          "rto9",
+          "tourism-1000-islands",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stonewater-pub",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.15842,
+          44.32601
+        ]
+      },
+      "properties": {
+        "name": "Stonewater Pub",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A riverside pub open since 1999, entered from Water Street, mixing pub classics with plates like Korean cauliflower and fish tacos, plus live music. It doesn't take reservations except for big groups, so come early on summer evenings.",
+        "address": "490 Stone St S, Gananoque, ON K7G 2A8",
+        "locality": "Gananoque",
+        "countryCode": "CA",
+        "match": {
+          "query": "Stonewater Pub Gananoque"
+        },
+        "sources": [
+          "globe",
+          "rto9",
+          "tourism-1000-islands",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1000-islands-brewing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.68455,
+          44.58903
+        ]
+      },
+      "properties": {
+        "name": "1000 Islands Brewing",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A brewpub and beer store in an 1895 building in downtown Brockville, once a sports shop, pouring its own lager, amber and seasonal beers, plus cocktails made with its own vodka, alongside pizza and bowls. Order a flight, and ask about a brewery tour.",
+        "address": "65 King St W, Brockville, ON K6V 3P8",
+        "locality": "Brockville",
+        "countryCode": "CA",
+        "match": {
+          "query": "1000 Islands Brewery"
+        },
+        "sources": [
+          "rto9",
+          "myfm"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mallorytown-landing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86032,
+          44.4523
+        ]
+      },
+      "properties": {
+        "name": "Mallorytown Landing Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's mainland hub, with live animals and exhibits, a 1904 pavilion, a playground, a boat launch and a lookout with a carving of the Mohawk Thanksgiving Address. Buy nautical charts here. The centre is staffed mid-May to early September, the grounds open to Thanksgiving; parking is charged.",
+        "address": "1121 Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
+        "locality": "Mallorytown",
+        "countryCode": "CA",
+        "match": {
+          "query": "Thousand Islands National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thousand-islands-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.92,
+          44.4
+        ]
+      },
+      "properties": {
+        "name": "Thousand Islands Parkway",
+        "category": "attraction",
+        "section": "see",
+        "notes": "The riverside road that links every mainland part of the park, from Landons Bay through Rockport to Mallorytown Landing and Jones Creek, reached from Highway 401 exits 647 to 685. Parks Canada suggests cycling it, or parking at the visitor centre and riding on; bikes aren't allowed on park trails.",
+        "address": "Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
+        "locality": "Mallorytown",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A 40 km parkway with no single spot; pinned near Rockport"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1000-islands-kayaking",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.16549,
+          44.32364
+        ]
+      },
+      "properties": {
+        "name": "1000 Islands Kayaking",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The Gananoque outfitter Parks Canada points paddlers to: kayak rentals, guided half and full days (half days suit beginners), and a water taxi for campers to the Admiralty, Lake Fleet and Navy islands. Open May to mid-October. Rentals include park beaching passes; book the taxi 48 hours ahead.",
+        "address": "110 Kate St, Gananoque, ON K7G 1E6",
+        "locality": "Gananoque",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "tik",
+          "rto9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "city-cruises-gananoque",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.16139,
+          44.32446
+        ]
+      },
+      "properties": {
+        "name": "City Cruises Gananoque",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Sightseeing boats from Gananoque's waterfront, with one- and three-hour loops through the islands and a Boldt Castle stopover. Bring a passport for the castle stop, which is in the United States. A second dock at Ivy Lea runs a two-castle cruise.",
+        "address": "280 Main St, Gananoque, ON K7G 2M2",
+        "locality": "Gananoque",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "city-cruises",
+          "rto9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rockport-cruises",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.93361,
+          44.37917
+        ]
+      },
+      "properties": {
+        "name": "Rockport Cruises",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Sightseeing boats from the small village of Rockport on the parkway, and every route takes in Boldt Castle; the non-stop one-hour Heart of the Islands loop is the quick option. Sailings run May 1 to October 31; closed for 2026, back in spring 2027.",
+        "address": "20 Front St, Rockport, ON K0E 1V0",
+        "locality": "Rockport",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "rockport-cruises",
+          "rto9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1000-islands-seaway-cruises",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.68052,
+          44.58714
+        ]
+      },
+      "properties": {
+        "name": "1000 Islands & Seaway Cruises",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Cruises from Brockville's Blockhouse Island: a 1.5-hour loop through the islands, a 2.5-hour trip to Singer Castle and dinner cruises. Covered decks mean they sail rain or shine. Reserve ahead; free parking by the ticket office is limited, with a city lot at the causeway entrance.",
+        "address": "30 Blockhouse Island Pkwy, Brockville, ON K6V 5Y6",
+        "locality": "Brockville",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "seaway-cruises",
+          "rto9"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jones-creek-trails",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.82157,
+          44.48972
+        ]
+      },
+      "properties": {
+        "name": "Jones Creek Trails",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's biggest trail network, about 12 km of loops, easy to hard, through pine and rock to lookouts and a wetland boardwalk, and a set of red chairs. The Eel and Turtle loops make an easy hour. Trails stay open in winter but aren't maintained; check for ticks after.",
+        "address": "1270 Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
+        "locality": "Mallorytown",
+        "countryCode": "CA",
+        "match": {
+          "query": "Jones Creek Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "landons-bay-lookout-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.07505,
+          44.35395
+        ]
+      },
+      "properties": {
+        "name": "Landons Bay Lookout Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-hour loop up to a view over Landon Bay and the river that Parks Canada says has long been called the best natural view in the Thousand Islands. Expect several sets of stairs. Pay for parking at the green self-registration box at the trailhead.",
+        "address": "302 Thousand Islands Pkwy, Lansdowne, ON K0E 1L0",
+        "locality": "Lansdowne",
+        "countryCode": "CA",
+        "match": {
+          "query": "Landon Bay Lookout Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "donevan-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.07505,
+          44.35395
+        ]
+      },
+      "properties": {
+        "name": "Halstead Creek and Donevan Trails",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A two-hour forest loop at Landons Bay, part of a 7 km network of six trails through fields, woods and wetland. Download the Parks Canada app first: there's no Wi-Fi, and its ratsnake audio tour plays as you walk.",
+        "address": "302 Thousand Islands Pkwy, Lansdowne, ON K0E 1L0",
+        "locality": "Lansdowne",
+        "countryCode": "CA",
+        "match": {
+          "query": "Donevan Trail Landon Bay"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "smoky-fire-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86,
+          44.453
+        ]
+      },
+      "properties": {
+        "name": "Smoky Fire Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 850 m loop from Mallorytown Landing through a red pine plantation on old farmland, with a few ups and downs. A short leg-stretch between paddles. The neighbouring Six Nations Trail is closed after storm damage, so stick to this one.",
+        "address": "1121 Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
+        "locality": "Mallorytown",
+        "countryCode": "CA",
+        "match": {
+          "query": "Smoky Fire Trail Mallorytown Landing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

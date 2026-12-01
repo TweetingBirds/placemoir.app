@@ -1,0 +1,507 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "grasslands",
+    "status": "draft",
+    "kind": "park",
+    "name": "Grasslands from the Frenchman Valley to the Killdeer Badlands",
+    "description": "Two days on Canada's mixed-grass prairie: a night in a restored convent in Val Marie, prairie dogs and bison along the Ecotour Scenic Drive, the climb up 70 Mile Butte, and the Badlands Parkway and Valley of 1000 Devils in the East Block.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Saskatchewan",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/sk/grasslands",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "tourism-sask",
+        "name": "Tourism Saskatchewan",
+        "url": "https://www.tourismsaskatchewan.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "frenchman-valley-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.51042,
+          49.15037
+        ]
+      },
+      "properties": {
+        "name": "Frenchman Valley Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The West Block campground by the Frenchman River: 20 powered sites and four oTENTiks, all reservable, with the Coulee Centre shelter for shade. Check in at the Val Marie Visitor Centre before 5 pm. Open May 1 to mid-October; water runs mid-May to September 30.",
+        "address": "Ecotour Rd, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Frenchman Valley Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rock-creek-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.53,
+          49.071
+        ]
+      },
+      "properties": {
+        "name": "Rock Creek Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The East Block base: 24 powered sites, eight oTENTiks, a kitchen shelter and an RV dump, with the badlands trails starting next to camp. Reception is open 10 am to 6 pm, May 1 to mid-October. It's a two-hour drive from Val Marie, so book the right block.",
+        "address": "Rock Creek Campground, Grasslands National Park, SK S0H 4R0",
+        "locality": "East Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Rock Creek Campground Grasslands National Park"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-convent-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.7319,
+          49.24206
+        ]
+      },
+      "properties": {
+        "name": "The Convent Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A 1939 brick convent school on the south side of Val Marie, now a nine-room inn with long balconies, a big sitting room and the old chapel; breakfast is included. It's minutes from the West Block, so you can be on the Ecotour road at sunrise.",
+        "address": "Hwy 4, Val Marie, SK S0N 2T0",
+        "locality": "Val Marie",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Convent Inn Val Marie"
+        },
+        "sources": [
+          "afar",
+          "tourism-sask",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grasslands-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.7325,
+          49.24572
+        ]
+      },
+      "properties": {
+        "name": "Grasslands National Park Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's office in Val Marie, with exhibits on the prairie, trail and road reports, camping check-in and the Ecotour brochure. Open daily 9 to 5 from May 1 to mid-October; closed in winter, when fees are paid by phone or at self-serve kiosks. Four EV chargers out front.",
+        "address": "Hwy 4 & Centre St, Val Marie, SK S0N 2T0",
+        "locality": "Val Marie",
+        "countryCode": "CA",
+        "match": {
+          "query": "Grasslands National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prairie-wind-silver-sage",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.73199,
+          49.24495
+        ]
+      },
+      "properties": {
+        "name": "Prairie Wind & Silver Sage",
+        "category": "museum",
+        "section": "see",
+        "notes": "The Friends of Grasslands run this eco-museum, gift shop and bookstore in Val Marie's old brick schoolhouse, across the street from the Parks Canada centre. Seasonal, with an espresso bar, local art and park merchandise; it's closed for the winter, so call ahead early or late in the year.",
+        "address": "100 Centre St, Val Marie, SK S0N 2T0",
+        "locality": "Val Marie",
+        "countryCode": "CA",
+        "match": {
+          "query": "Prairie Wind & Silver Sage"
+        },
+        "sources": [
+          "parks-canada",
+          "tourism-sask",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecotour-scenic-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.55586,
+          49.26203
+        ]
+      },
+      "properties": {
+        "name": "Ecotour Scenic Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A 20-km gravel road through the Frenchman River Valley with seven pull-offs, prairie dog colonies and a good chance of bison: keep at least 100 m away and your vehicle on the road or pull-offs. Allow two hours, about 80 km return from Val Marie. Fuel up first; the road can be impassable when wet.",
+        "address": "Ecotour Rd, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A gravel road, not a single place; pinned at its turnoff from Highway 18"
+        },
+        "sources": [
+          "parks-canada",
+          "tourism-sask"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "belza-day-use-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.52056,
+          49.15057
+        ]
+      },
+      "properties": {
+        "name": "Belza Day Use Area",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A picnic stop deep in the Frenchman Valley on the Ecotour road, with tables, vault toilets and a spotting scope for scanning the coulees. The Broken Hills Trail starts at the entrance road. Drinking water is at the campground, not here, so bring your own.",
+        "address": "Ecotour Rd, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Belza Day Use Area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "badlands-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.5284,
+          49.07034
+        ]
+      },
+      "properties": {
+        "name": "Badlands Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "An 11-km paved, single-lane road along the rim of the Rock Creek badlands, with six viewpoints and pull-offs for passing. Open to vehicles May 1 to October 31 and daytime only; leave trailers in the designated lot first. In winter it's walk-in only and not plowed.",
+        "address": "Badlands Pkwy, Grasslands National Park, SK S0H 4R0",
+        "locality": "East Block",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A road, not a single place; pinned near Rock Creek Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wood-mountain-rodeo-ranch-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.379,
+          49.3208
+        ]
+      },
+      "properties": {
+        "name": "Wood Mountain Rodeo and Ranch Museum",
+        "category": "museum",
+        "section": "see",
+        "notes": "A seasonal museum of ranching and rodeo history in Wood Mountain Regional Park, on the way to the East Block. Parks Canada lists it as a partner for regional information; the East Block turnoff is 22 km south of the park on Highway 18.",
+        "address": "Wood Mountain Regional Park, Hwy 18, Wood Mountain, SK S0H 4L0",
+        "locality": "Wood Mountain",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wood Mountain Rodeo Ranch Museum"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "70-mile-butte-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.66458,
+          49.20067
+        ]
+      },
+      "properties": {
+        "name": "70 Mile Butte Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's signature climb: a 2-km loop of short, steep switchbacks to a butte top over the Frenchman River Valley. It branches off the Eagle Butte Trail, about 10 km from Val Marie. Give it a day to dry after rain, when it turns to mud.",
+        "address": "70 Mile Butte access road, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "70 Mile Butte Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eagle-butte-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.66477,
+          49.20414
+        ]
+      },
+      "properties": {
+        "name": "Eagle Butte Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy, surfaced 2-km loop around Eagle Butte from the gate at the 70 Mile Butte lot, with panels on plants, geology and history. Come from May to early July for the wildflowers, then carry on up 70 Mile Butte if you have the legs.",
+        "address": "70 Mile Butte access road, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Eagle Butte Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "two-trees-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.68796,
+          49.18064
+        ]
+      },
+      "properties": {
+        "name": "Two Trees Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4-km loop from the Two Trees Day Use Area, reached by Highway 4 and a gravel road south of Val Marie, with a spotting scope at the far end looking toward the Three Sisters buttes. The 3-km Riverwalk Trail starts from the same lot.",
+        "address": "Two Trees Day Use Area, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Two Trees Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "top-dogtown-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.56335,
+          49.20328
+        ]
+      },
+      "properties": {
+        "name": "Top Dogtown Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A level, hard-surfaced 750-m loop through a black-tailed prairie dog colony, about 20 minutes. Bring binoculars; a viewing scope looks over Laounen Coulee. Pets are banned from all prairie dog towns, so leave dogs in the car with someone.",
+        "address": "Ecotour pull-off 2, Ecotour Rd, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Top Dogtown Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "larson-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.49656,
+          49.1544
+        ]
+      },
+      "properties": {
+        "name": "Larson Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A mowed 1.5-km loop from the Larson homestead past old hay fields by the Frenchman River. The Larsons ranched here from the 1920s until 1984, when theirs became the park's first land purchase. A good leg-stretch near the campground.",
+        "address": "Ecotour pull-off 6, Ecotour Rd, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Larson Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "broken-hills-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.52056,
+          49.15057
+        ]
+      },
+      "properties": {
+        "name": "Broken Hills Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 11-km loop over rough hills to a 360-degree view of the prairie and an overlook of the Frenchman Valley, returning along the river. Plan four to five hours and at least 4 litres of water each; the river water is too salty to drink.",
+        "address": "Belza Day Use Area, Ecotour Rd, Val Marie, SK S0N 2T0",
+        "locality": "West Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Broken Hills Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "valley-of-1000-devils-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.53083,
+          49.0708
+        ]
+      },
+      "properties": {
+        "name": "Valley of 1000 Devils Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 10-km return hike from Rock Creek across Hellfire Creek into clay badlands, where the heat builds with no wind. Start early or in the evening. Parks Canada flags construction in the area, so check the trail conditions page first.",
+        "address": "Rock Creek Campground, Grasslands National Park, SK S0H 4R0",
+        "locality": "East Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Valley of 1000 Devils Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creek-to-peak-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.52939,
+          49.06944
+        ]
+      },
+      "properties": {
+        "name": "Creek to Peak Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short mowed path up the hill south of the Rock Creek kitchen shelter, 1.5 km return, to a view down the valley and over the badlands. Go at sunrise, when the low light is best, before the heat sets in.",
+        "address": "Rock Creek Campground, Grasslands National Park, SK S0H 4R0",
+        "locality": "East Block",
+        "countryCode": "CA",
+        "match": {
+          "query": "Creek to Peak Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

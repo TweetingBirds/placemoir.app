@@ -1,0 +1,619 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "riding-mountain",
+    "status": "draft",
+    "kind": "park",
+    "name": "Riding Mountain from Clear Lake to the Bald Hill Lookout",
+    "description": "Two or three days on the Manitoba Escarpment: cinnamon buns and a swim in Wasagaming on Clear Lake, a slow drive among the plains bison at Lake Audy, a walk through boreal forest to Kinosao Lake, and a climb to the escarpment lookouts above the historic East Gate.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Manitoba",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "travel-manitoba",
+        "name": "Travel Manitoba",
+        "url": "https://www.travelmanitoba.com"
+      },
+      {
+        "id": "clear-lake-country",
+        "name": "Clear Lake Country (regional tourism)",
+        "url": "https://discoverclearlake.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/mb/riding",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "elkhorn-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.96007,
+          50.65139
+        ]
+      },
+      "properties": {
+        "name": "Elkhorn Resort, Spa & Conference Centre",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A resort on the park's edge, about five minutes by car from Wasagaming, with hotel rooms, chalets and the Klar So Nordic Spa: steam and dry saunas, two hot tubs and a cold plunge. A good winter base when most of the townsite is shut; chalets need 14 days' notice.",
+        "address": "3 Mooswa Dr E, Onanole, MB R0J 1N0",
+        "locality": "Onanole",
+        "countryCode": "CA",
+        "match": {
+          "query": "Elkhorn Resort Spa & Conference Centre"
+        },
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakehouse-wasagaming",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.97152,
+          50.65691
+        ]
+      },
+      "properties": {
+        "name": "Lakehouse Boutique Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Fifteen rooms with heated tile floors in the middle of the townsite, steps from the shops and the main beach, with a hot tub under the stars. The Lakehouse Lounge and its fire-pit patio are on site, so dinner and a drink need no drive.",
+        "address": "128 Wasagaming Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lakehouse Wasagaming"
+        },
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "manigaming-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.96885,
+          50.65757
+        ]
+      },
+      "properties": {
+        "name": "Manigaming Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Studios, motel rooms and two-bedroom full-kitchen units around a heated outdoor pool, plus chalets with decks, about 88 steps from the main beach. Good for families who want a pool after the lake. Open May to October; book well ahead for summer.",
+        "address": "137 Ta-Wa-Pit Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mooswa-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.96801,
+          50.65368
+        ]
+      },
+      "properties": {
+        "name": "Mooswa Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A family resort in the townsite with cabins, poolside chalets and suites around a heated in-ground pool; every unit has a full kitchen, so you can cook rather than queue for a table. Outside summer the office answers by email.",
+        "address": "28 Mooswa Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wasagaming-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.96182,
+          50.65666
+        ]
+      },
+      "properties": {
+        "name": "Wasagaming Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's big campground, over 400 reservable sites and oTENTiks within walking distance of the townsite and beach, open mid-May to mid-October. A few heated oTENTiks and sites stay open in winter with no water; the winter entrance is on Ta-Wa-Pit Drive.",
+        "address": "Ta-Wa-Pit Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wasagaming Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-audy-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.2357,
+          50.75458
+        ]
+      },
+      "properties": {
+        "name": "Lake Audy Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Twenty-eight unserviced lakeside sites a few minutes from the bison enclosure, 41 km west of Wasagaming. First come, first served, with self-registration; open mid-May to mid-October. Canoes need an invasive species inspection at Boat Cove first.",
+        "address": "Lake Audy Rd, Riding Mountain National Park, MB",
+        "locality": "Lake Audy",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lake Audy Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "whitehouse-bakery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.9714,
+          50.65605
+        ]
+      },
+      "properties": {
+        "name": "Whitehouse Bakery & Restaurant",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "The townsite's breakfast and lunch spot, best known for its cinnamon buns, sold by the tray at the walk-up pastry and coffee counter. Open daily 8 to 4 from early May to late September, last restaurant seating at 3; closed now until spring.",
+        "address": "104 Buffalo Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "Whitehouse Bakery Wasagaming"
+        },
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tr-mckoys",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.97265,
+          50.6559
+        ]
+      },
+      "properties": {
+        "name": "T.R. McKoy's",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An Italian dinner place on the main street, making pizza and pasta in house since 1990. Closed until May 2027; phone reservations for the season open May 1 and are worth making for weekends. The patio is first come, first served.",
+        "address": "117 Wasagaming Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "T.R. McKoy's"
+        },
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "1929-dining-lounge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.97153,
+          50.65758
+        ]
+      },
+      "properties": {
+        "name": "1929 Dining & Lounge",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Dinner and late drinks in the 1929 Wigwam building, a provincial heritage site on the main street, with open-air and screened patios looking toward the lake. Bison and Manitoba pickerel are on the menu. Call ahead outside summer.",
+        "address": "132 Wasagaming Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "camp-cantina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.97268,
+          50.65608
+        ]
+      },
+      "properties": {
+        "name": "Camp Cantina",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A deli and small grocery at the front of the historic Danceland hall that turns into a wine bar with small plates in the evening. Pick up sandwiches here before a hike or a picnic at the beach. Seasonal; check its hours.",
+        "address": "119 Wasagaming Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "velvet-dip-lakeside",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.97268,
+          50.65608
+        ]
+      },
+      "properties": {
+        "name": "Velvet Dip Lakeside",
+        "category": "dessert",
+        "section": "eat",
+        "notes": "The Clear Lake outpost of a long-running Brandon ice cream shop, in the historic Danceland building a short walk from the beach: soft serve, homemade novelties and 24 flavours of hard scoops. Closed for the season; back on the May long weekend.",
+        "address": "119 Wasagaming Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "Velvet Dip Lakeside"
+        },
+        "sources": [
+          "travel-manitoba",
+          "clear-lake-country",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riding-mountain-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.97218,
+          50.65776
+        ]
+      },
+      "properties": {
+        "name": "Riding Mountain National Park Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's desk in a historic log building on the main street, with passes, fishing licences, maps and interactive exhibits in English, French and Anishinabemowin. Off-season it opens Friday to Monday only, 9 to 4:30 with a break from 1 to 2; daily in summer.",
+        "address": "133 Wasagaming Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "Riding Mountain National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wasagaming-main-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.9705,
+          50.6588
+        ]
+      },
+      "properties": {
+        "name": "Wasagaming Main Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The sandy beach and pier at the foot of the townsite on Clear Lake, where the Lakeshore walk starts. Boats, paddleboards and even wetsuits need a Parks Canada invasive species inspection before they go in the water.",
+        "address": "Wasagaming Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wasagaming Main Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-audy-bison-enclosure",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.22333,
+          50.7738
+        ]
+      },
+      "properties": {
+        "name": "Lake Audy Bison Enclosure",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "About 40 plains bison, descended from Elk Island animals, on a 500-hectare fenced prairie by Lake Audy, seen from your car. Don't get out or approach them. Lake Audy Road to the enclosure is open, but the exhibit and tour roads inside are closed for the season.",
+        "address": "Lake Audy Rd, Riding Mountain National Park, MB",
+        "locality": "Lake Audy",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lake Audy Bison Enclosure"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "east-gate-registration-complex",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.5556,
+          50.6828
+        ]
+      },
+      "properties": {
+        "name": "Riding Mountain Park East Gate Registration Complex",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The last park entrance in Canada left from the early 1930s: log and stone gatehouses joined by a truss bridge, at the foot of the escarpment on Highway 19. A short stop on the drive to the east-side trailheads.",
+        "address": "Hwy 19, Riding Mountain National Park, MB",
+        "locality": "Highway 19",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q7332956"
+        },
+        "match": {
+          "query": "Riding Mountain Park East Gate Registration Complex"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ominnik-marsh",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.9825,
+          50.6528
+        ]
+      },
+      "properties": {
+        "name": "Ominnik Marsh Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short loop on a floating boardwalk through the bulrushes at the west end of the townsite, good for beavers and birds and for small children. It links to the South Lake loop for a longer walk.",
+        "address": "Ominnik Marsh, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "Ominnik Marsh Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeshore-walk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.96848,
+          50.65863
+        ]
+      },
+      "properties": {
+        "name": "Lakeshore Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy gravel path 3.6 km along Clear Lake from the main beach to Deep Bay, with public docks for a swim, then a paved stretch on to the Wishing Well. Short sections may close while crews clear deadfall to cut wildfire risk.",
+        "address": "Main Beach, Wasagaming Dr, Wasagaming, MB",
+        "locality": "Wasagaming",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lakeshore Trail Wasagaming"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brule-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.89376,
+          50.67951
+        ]
+      },
+      "properties": {
+        "name": "Brûlé Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy figure-eight in boreal forest a short drive east of Wasagaming: 2.2 km for the short loop, 4.1 km for the long one out to Kinosao Lake. A snowshoe trail in winter. It shares a lot with the Grey Owl and Kinosao trails.",
+        "address": "Hwy 19, Riding Mountain National Park, MB",
+        "locality": "Highway 19",
+        "countryCode": "CA",
+        "match": {
+          "query": "Brule Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grey-owl-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.89423,
+          50.67929
+        ]
+      },
+      "properties": {
+        "name": "Grey Owl Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A long day out, 14.8 km return, to Beaver Lodge Lake and the cabin where Archie Belaney, known as Grey Owl, lived for six months. Bikes are allowed. In winter it's a ski trail with a warming hut at the end. Check trail conditions for fallen trees.",
+        "address": "Hwy 19, Riding Mountain National Park, MB",
+        "locality": "Highway 19",
+        "countryCode": "CA",
+        "match": {
+          "query": "Grey Owl Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gorge-creek-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.6211,
+          50.67357
+        ]
+      },
+      "properties": {
+        "name": "Gorge Creek Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A difficult trail of about 6 km each way on the face of the escarpment, past ferny creeks and narrow goat paths. Not a loop: most people park at the Birches lot at the bottom, climb up and walk back down. No bikes; expect erosion and poison ivy.",
+        "address": "Hwy 19, Riding Mountain National Park, MB",
+        "locality": "Highway 19",
+        "countryCode": "CA",
+        "match": {
+          "query": "Gorge Creek Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bald-hill-lookout",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.59156,
+          50.69956
+        ]
+      },
+      "properties": {
+        "name": "Bald Hill Lookout",
+        "category": "viewpoint",
+        "section": "hike",
+        "notes": "One of the best views in the park, from the top of the east escarpment. It's a hard climb from the trailheads near the East Gate; start there and the climb comes first, so the walk back is downhill. Parks Canada red chairs sit just below the lookout.",
+        "address": "East Escarpment trails, Hwy 19, Riding Mountain National Park, MB",
+        "locality": "Highway 19",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A lookout reached only on foot; pinned at the viewpoint from the Parks Canada trail map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}
