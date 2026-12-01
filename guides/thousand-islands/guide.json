@@ -80,11 +80,12 @@
       "address": "550 Stone St S, Gananoque, ON K7G 2A8",
       "locality": "Gananoque",
       "country": "Canada",
-      "latitude": 44.32573,
-      "longitude": -76.15798,
+      "latitude": 44.325661,
+      "longitude": -76.158075,
       "wantToGo": true,
       "notes": "A riverside inn since 1896 on the site of the old Gananoque Carriage Works, with Muskie Jake's Tap & Grill and a lobby fireplace in the cooler months. Arriving by boat? Guests tie up free at the 500-foot dock (no overnight stays aboard). The City Cruises dock is a short walk.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I504C6EF3F2AFF5CD"
     },
     {
       "id": "guide:thousand-islands/riva",
@@ -93,11 +94,12 @@
       "address": "45 King St W, Gananoque, ON K7G 2G1",
       "locality": "Gananoque",
       "country": "Canada",
-      "latitude": 44.32625,
-      "longitude": -76.16369,
+      "latitude": 44.326136,
+      "longitude": -76.164921,
       "wantToGo": true,
       "notes": "Gananoque's dressy dinner, in the renovated former Golden Apple: an Italian-inspired menu from chef-owner Stev George with oysters, pasta and his signature pizza, a dining room with a grand fireplace and two garden patios. Reserve online before a Playhouse show.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IE5438055D1FD0FF4"
     },
     {
       "id": "guide:thousand-islands/stonewater-pub",
@@ -106,11 +108,12 @@
       "address": "490 Stone St S, Gananoque, ON K7G 2A8",
       "locality": "Gananoque",
       "country": "Canada",
-      "latitude": 44.32601,
-      "longitude": -76.15842,
+      "latitude": 44.325935,
+      "longitude": -76.158433,
       "wantToGo": true,
       "notes": "A riverside pub open since 1999, entered from Water Street, mixing pub classics with plates like Korean cauliflower and fish tacos, plus live music. It doesn't take reservations except for big groups, so come early on summer evenings.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IC8596D039F82BF0C"
     },
     {
       "id": "guide:thousand-islands/1000-islands-brewing",
@@ -119,11 +122,12 @@
       "address": "65 King St W, Brockville, ON K6V 3P8",
       "locality": "Brockville",
       "country": "Canada",
-      "latitude": 44.58903,
-      "longitude": -75.68455,
+      "latitude": 44.589188,
+      "longitude": -75.68467,
       "wantToGo": true,
       "notes": "A brewpub and beer store in an 1895 building in downtown Brockville, once a sports shop, pouring its own lager, amber and seasonal beers, plus cocktails made with its own vodka, alongside pizza and bowls. Order a flight, and ask about a brewery tour.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I6EDB8D8EEF75A2D9"
     },
     {
       "id": "guide:thousand-islands/mallorytown-landing",
@@ -132,11 +136,12 @@
       "address": "1121 Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
       "locality": "Mallorytown",
       "country": "Canada",
-      "latitude": 44.4523,
-      "longitude": -75.86032,
+      "latitude": 44.452098,
+      "longitude": -75.860311,
       "wantToGo": true,
       "notes": "The park's mainland hub, with live animals and exhibits, a 1904 pavilion, a playground, a boat launch and a lookout with a carving of the Mohawk Thanksgiving Address. Buy nautical charts here. The centre is staffed mid-May to early September, the grounds open to Thanksgiving; parking is charged.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA9A46F72882AD9CE"
     },
     {
       "id": "guide:thousand-islands/thousand-islands-parkway",
@@ -158,11 +163,12 @@
       "address": "110 Kate St, Gananoque, ON K7G 1E6",
       "locality": "Gananoque",
       "country": "Canada",
-      "latitude": 44.32364,
-      "longitude": -76.16549,
+      "latitude": 44.323593,
+      "longitude": -76.163359,
       "wantToGo": true,
       "notes": "The Gananoque outfitter Parks Canada points paddlers to: kayak rentals, guided half and full days (half days suit beginners), and a water taxi for campers to the Admiralty, Lake Fleet and Navy islands. Open May to mid-October. Rentals include park beaching passes; book the taxi 48 hours ahead.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I242D3C69103A660"
     },
     {
       "id": "guide:thousand-islands/city-cruises-gananoque",
@@ -171,11 +177,12 @@
       "address": "280 Main St, Gananoque, ON K7G 2M2",
       "locality": "Gananoque",
       "country": "Canada",
-      "latitude": 44.32446,
-      "longitude": -76.16139,
+      "latitude": 44.324474,
+      "longitude": -76.161446,
       "wantToGo": true,
       "notes": "Sightseeing boats from Gananoque's waterfront, with one- and three-hour loops through the islands and a Boldt Castle stopover. Bring a passport for the castle stop, which is in the United States. A second dock at Ivy Lea runs a two-castle cruise.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I3D47DD67855FD0E7"
     },
     {
       "id": "guide:thousand-islands/rockport-cruises",
@@ -184,11 +191,12 @@
       "address": "20 Front St, Rockport, ON K0E 1V0",
       "locality": "Rockport",
       "country": "Canada",
-      "latitude": 44.37917,
-      "longitude": -75.93361,
+      "latitude": 44.378574,
+      "longitude": -75.932892,
       "wantToGo": true,
       "notes": "Sightseeing boats from the small village of Rockport on the parkway, and every route takes in Boldt Castle; the non-stop one-hour Heart of the Islands loop is the quick option. Sailings run May 1 to October 31; closed for 2026, back in spring 2027.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I174DFB54385225F7"
     },
     {
       "id": "guide:thousand-islands/1000-islands-seaway-cruises",
@@ -197,11 +205,12 @@
       "address": "30 Block House Island Pky, Brockville, ON K6V 4S9",
       "locality": "Brockville",
       "country": "Canada",
-      "latitude": 44.5876,
-      "longitude": -75.6812,
+      "latitude": 44.587609,
+      "longitude": -75.681154,
       "wantToGo": true,
       "notes": "Cruises from Brockville's Blockhouse Island: a 1.5-hour loop through the islands, a 2.5-hour trip to Singer Castle and dinner cruises. Covered decks mean they sail rain or shine. Reserve ahead; free parking by the ticket office is limited, with a city lot at the causeway entrance.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I7478B41D6C7B963A"
     },
     {
       "id": "guide:thousand-islands/jones-creek-trails",
@@ -210,8 +219,8 @@
       "address": "1270 Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
       "locality": "Mallorytown",
       "country": "Canada",
-      "latitude": 44.48972,
-      "longitude": -75.82157,
+      "latitude": 44.499527,
+      "longitude": -75.827142,
       "wantToGo": true,
       "notes": "The park's biggest trail network, about 12 km of loops, easy to hard, through pine and rock to lookouts and a wetland boardwalk, and a set of red chairs. The Eel and Turtle loops make an easy hour. Trails stay open in winter but aren't maintained; check for ticks after.",
       "section": "Hike"
@@ -223,11 +232,12 @@
       "address": "302 Thousand Islands Pkwy, Lansdowne, ON K0E 1L0",
       "locality": "Lansdowne",
       "country": "Canada",
-      "latitude": 44.35395,
-      "longitude": -76.07505,
+      "latitude": 44.354115,
+      "longitude": -76.07557,
       "wantToGo": true,
       "notes": "A one-hour loop up to a view over Landon Bay and the river that Parks Canada says has long been called the best natural view in the Thousand Islands. Expect several sets of stairs. Pay for parking at the green self-registration box at the trailhead.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I31241285EDBD211D"
     },
     {
       "id": "guide:thousand-islands/donevan-trail",
@@ -249,8 +259,8 @@
       "address": "1121 Thousand Islands Pkwy, Mallorytown, ON K0E 1R0",
       "locality": "Mallorytown",
       "country": "Canada",
-      "latitude": 44.453,
-      "longitude": -75.86,
+      "latitude": 44.454831,
+      "longitude": -75.859145,
       "wantToGo": true,
       "notes": "An 850 m loop from Mallorytown Landing through a red pine plantation on old farmland, with a few ups and downs. A short leg-stretch between paddles. The neighbouring Six Nations Trail is closed after storm damage, so stick to this one.",
       "section": "Hike"

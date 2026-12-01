@@ -27,11 +27,12 @@
       "address": "1 Elk Ridge Road, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.8956,
-      "longitude": -105.9891,
+      "latitude": 53.895577,
+      "longitude": -105.989093,
       "wantToGo": true,
       "notes": "A four-season resort just outside the park's east gate, about 8 km before Waskesiu on Highway 264. Lodge rooms, cabins, cottages and townhouses, 27 holes of golf in the forest and a saltwater pool. Handy when the townsite is quiet in winter.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE18DF46D498EE26F"
     },
     {
       "id": "guide:prince-albert/hawood-inn",
@@ -40,11 +41,12 @@
       "address": "851 Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.922,
-      "longitude": -106.084,
+      "latitude": 53.922669,
+      "longitude": -106.086408,
       "wantToGo": true,
       "notes": "A year-round hotel in the middle of Waskesiu, across Lakeview Drive from the main beach, with lakefront rooms, fireplaces, a rooftop patio and its own restaurant and lounge. You can walk to the beach, shops and the Visitor Centre from here.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I581F4E2840F50755"
     },
     {
       "id": "guide:prince-albert/beaver-glen-campground",
@@ -53,11 +55,12 @@
       "address": "Beaver Glen Campground, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.929,
-      "longitude": -106.079,
+      "latitude": 53.936775,
+      "longitude": -106.065714,
       "wantToGo": true,
       "notes": "Two hundred powered, reservable sites at the north edge of the townsite, with hot showers, shared camp kitchens and the shops and beach of Waskesiu a short walk away. Ten oTENTiks in the R-loop have beds and a heater; book them early. Open mid-May to mid-October.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC9DBBC4333BABB84"
     },
     {
       "id": "guide:prince-albert/narrows-campground",
@@ -92,11 +95,12 @@
       "address": "Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.9235,
-      "longitude": -106.0835,
+      "latitude": 53.924079,
+      "longitude": -106.083534,
       "wantToGo": true,
       "notes": "The sandy town beach in the heart of Waskesiu, with the Bears on the Beach playground and, in peak season, washrooms and showers. It's unsupervised, with no lifeguards. The lake is usually warm enough to swim from the end of June to early September.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC896A04AEF0D956"
     },
     {
       "id": "guide:prince-albert/pa-nature-centre",
@@ -118,11 +122,12 @@
       "address": "928 Waskesiu Dr, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.921,
-      "longitude": -106.087,
+      "latitude": 53.922079,
+      "longitude": -106.083452,
       "wantToGo": true,
       "notes": "Park and townsite history since 1928, in the old warden's headquarters: a canvas shack tent, a fire-tower cupola and a railcar portage outside. The Friends of the Park bookstore shares the building and has a room recreating the inside of Grey Owl's cabin.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I75F35E3F2DA4FE4E"
     },
     {
       "id": "guide:prince-albert/waskesiu-lobstick-golf-course",
@@ -131,11 +136,12 @@
       "address": "Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.917,
-      "longitude": -106.088,
+      "latitude": 53.920181,
+      "longitude": -106.098474,
       "wantToGo": true,
       "notes": "A 1935 Stanley Thompson course on the edge of town, with a log Tudor-style clubhouse from the same years that now houses Stanley's restaurant. Non-golfers can walk the Red Deer Trail's Red Loop past it and out to Prospect Point.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA192E321E333679F"
     },
     {
       "id": "guide:prince-albert/height-of-land-tower",
@@ -144,11 +150,12 @@
       "address": "Hwy 263, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Highway 263",
       "country": "Canada",
-      "latitude": 53.86676,
-      "longitude": -106.09694,
+      "latitude": 53.866751,
+      "longitude": -106.096956,
       "wantToGo": true,
       "notes": "A 15-metre tower 8.5 km south of the Visitor Centre on Highway 263, on the divide between the Churchill and Saskatchewan river basins. It's a 60-metre walk from the car to views of King Island and Shady Lake; come back after dark for stars.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC0E6D7B713C8303"
     },
     {
       "id": "guide:prince-albert/narrows-road",
@@ -183,11 +190,12 @@
       "address": "Hwy 264, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.90951,
-      "longitude": -106.02114,
+      "latitude": 53.909388,
+      "longitude": -106.02092,
       "wantToGo": true,
       "notes": "A 2-km loop over knob-and-kettle hills to a boardwalk into a black spruce and tamarack fen, where pitcher plants catch insects. Easy, under an hour, and 4.5 km from the Visitor Centre on Highway 264. Tamaracks turn gold in autumn.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I9DA8CE50468A7D85"
     },
     {
       "id": "guide:prince-albert/grey-owl-trail",
@@ -235,11 +243,12 @@
       "address": "Hwy 263, Prince Albert National Park, SK S0J 2Y0",
       "locality": "Highway 263",
       "country": "Canada",
-      "latitude": 53.71345,
-      "longitude": -106.05556,
+      "latitude": 53.713606,
+      "longitude": -106.055274,
       "wantToGo": true,
       "notes": "An 8.5-km roller-coaster loop over aspen hilltops, starting with a 10-m lookout tower over the Spruce River valley and Anglin Lake. Steep and rooty; allow three to four hours. It's 29 km south of the Visitor Centre, and best when the aspens turn in autumn.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I569C126ADB37A947"
     },
     {
       "id": "guide:prince-albert/treebeard-trail",
@@ -248,11 +257,12 @@
       "address": "Narrows Rd, Waskesiu Lake, SK S0J 2Y0",
       "locality": "The Narrows",
       "country": "Canada",
-      "latitude": 53.97263,
-      "longitude": -106.2902,
+      "latitude": 53.972625,
+      "longitude": -106.290193,
       "wantToGo": true,
       "notes": "A short, steep 1.2-km loop at km 17.6 of the Narrows Road, climbing from balsam fir into white spruce that hasn't burned since 1823, hung with old man's beard lichen. Under an hour, but wear good shoes for the steep sections.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IFF68342B694047A7"
     },
     {
       "id": "guide:prince-albert/waskesiu-river-trail",
@@ -261,11 +271,12 @@
       "address": "Kingsmere Rd, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.96409,
-      "longitude": -106.07224,
+      "latitude": 53.964064,
+      "longitude": -106.072311,
       "wantToGo": true,
       "notes": "A 2.5-km loop 6 km up the Kingsmere Road: half a kilometre of boardwalk along the river through black spruce, a bridge, then the valley slopes. Turn back at the bridge for a shorter walk, and watch for bald eagles.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I103032E4F2E9060"
     },
     {
       "id": "guide:prince-albert/mud-creek-trail",
@@ -274,11 +285,12 @@
       "address": "South Bay Day Use Area, Narrows Rd, Waskesiu Lake, SK S0J 2Y0",
       "locality": "The Narrows",
       "country": "Canada",
-      "latitude": 53.89969,
-      "longitude": -106.15694,
+      "latitude": 53.899623,
+      "longitude": -106.157198,
       "wantToGo": true,
       "notes": "An easy 2-km loop from the South Bay day-use area, 4.5 km along the Narrows Road, following the shore and then Mud Creek upstream. Spawning fish draw black bears in spring, so make noise and keep dogs leashed.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IA47C5B4C94690C5E"
     },
     {
       "id": "guide:prince-albert/red-deer-trail",
@@ -287,11 +299,12 @@
       "address": "Waskesiu Dr & Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
       "locality": "Waskesiu Lake",
       "country": "Canada",
-      "latitude": 53.92284,
-      "longitude": -106.08169,
+      "latitude": 53.922848,
+      "longitude": -106.081699,
       "wantToGo": true,
       "notes": "Three loops, 19 km in all, from the Rock at Waskesiu Drive and Lakeview Drive: the Red past Prospect Point and the golf course, the Yellow through the fuel break, the Blue around Beaver Glen. No car needed if you stay in town.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I259369566CD74C39"
     }
   ]
 }

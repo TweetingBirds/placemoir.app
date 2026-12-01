@@ -28,11 +28,12 @@
       "address": "3 Mooswa Dr E, Onanole, MB R0J 1N0",
       "locality": "Onanole",
       "country": "Canada",
-      "latitude": 50.65139,
-      "longitude": -99.96007,
+      "latitude": 50.651031,
+      "longitude": -99.959801,
       "wantToGo": true,
       "notes": "A resort on the park's edge, about five minutes by car from Wasagaming, with hotel rooms, chalets and the Klar So Nordic Spa: steam and dry saunas, two hot tubs and a cold plunge. A good winter base when most of the townsite is shut; chalets need 14 days' notice.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF489A23A916CF3AB"
     },
     {
       "id": "guide:riding-mountain/lakehouse-wasagaming",
@@ -41,8 +42,8 @@
       "address": "128 Wasagaming Dr, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.65691,
-      "longitude": -99.97152,
+      "latitude": 50.658547,
+      "longitude": -99.968511,
       "wantToGo": true,
       "notes": "Fifteen rooms with heated tile floors in the middle of the townsite, steps from the shops and the main beach, with a hot tub under the stars. The Lakehouse Lounge and its fire-pit patio are on site, so dinner and a drink need no drive.",
       "section": "Stay"
@@ -54,11 +55,12 @@
       "address": "137 Ta-Wa-Pit Dr, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.65757,
-      "longitude": -99.96885,
+      "latitude": 50.657505,
+      "longitude": -99.969223,
       "wantToGo": true,
       "notes": "Studios, motel rooms and two-bedroom full-kitchen units around a heated outdoor pool, plus chalets with decks, about 88 steps from the main beach. Good for families who want a pool after the lake. Open May to October; book well ahead for summer.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I9C7F10C943BF6264"
     },
     {
       "id": "guide:riding-mountain/mooswa-resort",
@@ -67,11 +69,12 @@
       "address": "28 Mooswa Dr, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.65368,
-      "longitude": -99.96801,
+      "latitude": 50.653705,
+      "longitude": -99.96814,
       "wantToGo": true,
       "notes": "A family resort in the townsite with cabins, poolside chalets and suites around a heated in-ground pool; every unit has a full kitchen, so you can cook rather than queue for a table. Outside summer the office answers by email.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I7A1E5E2BACEA012E"
     },
     {
       "id": "guide:riding-mountain/wasagaming-campground",
@@ -80,11 +83,12 @@
       "address": "Ta-Wa-Pit Dr, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.65666,
-      "longitude": -99.96182,
+      "latitude": 50.655673,
+      "longitude": -99.96168,
       "wantToGo": true,
       "notes": "The park's big campground, over 400 reservable sites and oTENTiks within walking distance of the townsite and beach, open mid-May to mid-October. A few heated oTENTiks and sites stay open in winter with no water; the winter entrance is on Ta-Wa-Pit Drive.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3DFBFF2A4CC8B62C"
     },
     {
       "id": "guide:riding-mountain/lake-audy-campground",
@@ -93,11 +97,12 @@
       "address": "Lake Audy Rd, Riding Mountain National Park, MB",
       "locality": "Lake Audy",
       "country": "Canada",
-      "latitude": 50.75458,
-      "longitude": -100.2357,
+      "latitude": 50.753667,
+      "longitude": -100.233702,
       "wantToGo": true,
       "notes": "Twenty-eight unserviced lakeside sites a few minutes from the bison enclosure, 41 km west of Wasagaming. First come, first served, with self-registration; open mid-May to mid-October. Canoes need an invasive species inspection at Boat Cove first.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3C597C3BABD5597"
     },
     {
       "id": "guide:riding-mountain/whitehouse-bakery",
@@ -106,11 +111,12 @@
       "address": "104 Buffalo Dr, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.65605,
-      "longitude": -99.9714,
+      "latitude": 50.655786,
+      "longitude": -99.971358,
       "wantToGo": true,
       "notes": "The townsite's breakfast and lunch spot, best known for its cinnamon buns, sold by the tray at the walk-up pastry and coffee counter. Open daily 8 to 4 from early May to late September, last restaurant seating at 3; closed now until spring.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IBCABA8EE87A1858F"
     },
     {
       "id": "guide:riding-mountain/tr-mckoys",
@@ -132,11 +138,12 @@
       "address": "132 Wasagaming Dr, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.65758,
-      "longitude": -99.97153,
+      "latitude": 50.657256,
+      "longitude": -99.971337,
       "wantToGo": true,
       "notes": "Dinner and late drinks in the 1929 Wigwam building, a provincial heritage site on the main street, with open-air and screened patios looking toward the lake. Bison and Manitoba pickerel are on the menu. Call ahead outside summer.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IA25477316C7F34EC"
     },
     {
       "id": "guide:riding-mountain/camp-cantina",
@@ -145,11 +152,12 @@
       "address": "119 Wasagaming Dr, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.65608,
-      "longitude": -99.97268,
+      "latitude": 50.656174,
+      "longitude": -99.97285,
       "wantToGo": true,
       "notes": "A deli and small grocery at the front of the historic Danceland hall that turns into a wine bar with small plates in the evening. Pick up sandwiches here before a hike or a picnic at the beach. Seasonal; check its hours.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4B72A3F067F524F7"
     },
     {
       "id": "guide:riding-mountain/velvet-dip-lakeside",
@@ -158,11 +166,12 @@
       "address": "119 Wasagaming Dr, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.65608,
-      "longitude": -99.97268,
+      "latitude": 50.656528,
+      "longitude": -99.972587,
       "wantToGo": true,
       "notes": "The Clear Lake outpost of a long-running Brandon ice cream shop, in the historic Danceland building a short walk from the beach: soft serve, homemade novelties and 24 flavours of hard scoops. Closed for the season; back on the May long weekend.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I86E51D9B91FEB28F"
     },
     {
       "id": "guide:riding-mountain/riding-mountain-visitor-centre",
@@ -197,11 +206,12 @@
       "address": "Lake Audy Rd, Riding Mountain National Park, MB",
       "locality": "Lake Audy",
       "country": "Canada",
-      "latitude": 50.7738,
-      "longitude": -100.22333,
+      "latitude": 50.773386,
+      "longitude": -100.222977,
       "wantToGo": true,
       "notes": "About 40 plains bison, descended from Elk Island animals, on a 500-hectare fenced prairie by Lake Audy, seen from your car. Don't get out or approach them. Lake Audy Road to the enclosure is open, but the exhibit and tour roads inside are closed for the season.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I5EE492AE67DE4AFB"
     },
     {
       "id": "guide:riding-mountain/east-gate-registration-complex",
@@ -210,11 +220,12 @@
       "address": "Hwy 19, Riding Mountain National Park, MB",
       "locality": "Highway 19",
       "country": "Canada",
-      "latitude": 50.6828,
-      "longitude": -99.5556,
+      "latitude": 50.683269,
+      "longitude": -99.555277,
       "wantToGo": true,
       "notes": "The last park entrance in Canada left from the early 1930s: log and stone gatehouses joined by a truss bridge, at the foot of the escarpment on Highway 19. A short stop on the drive to the east-side trailheads.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IFCEE08C46D12A034"
     },
     {
       "id": "guide:riding-mountain/ominnik-marsh",
@@ -223,11 +234,12 @@
       "address": "Ominnik Marsh, Wasagaming, MB",
       "locality": "Wasagaming",
       "country": "Canada",
-      "latitude": 50.6528,
-      "longitude": -99.9825,
+      "latitude": 50.654113,
+      "longitude": -99.97506,
       "wantToGo": true,
       "notes": "A short loop on a floating boardwalk through the bulrushes at the west end of the townsite, good for beavers and birds and for small children. It links to the South Lake loop for a longer walk.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I9B7165C2B01214CB"
     },
     {
       "id": "guide:riding-mountain/lakeshore-walk",

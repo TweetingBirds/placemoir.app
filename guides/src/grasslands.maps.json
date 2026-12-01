@@ -1,0 +1,64 @@
+{
+  "70-mile-butte-trail": {
+    "address": "Val Marie SK S0N 2T0, Canada",
+    "appleMapsID": "IDD02F03BE9F19E93",
+    "latitude": 49.204119,
+    "longitude": -107.665324,
+    "name": "70 Mile Butte Trail"
+  },
+  "belza-day-use-area": {
+    "address": "Val Marie No. 17 SK, Canada",
+    "appleMapsID": "I241CDDF89C8EAEDD",
+    "latitude": 49.151701,
+    "longitude": -107.51644,
+    "name": "Belza Day Use Area"
+  },
+  "broken-hills-trail": {
+    "address": "Grasslands National Park, Val Marie SK, Canada",
+    "appleMapsID": "I70E072ACA376ABD8",
+    "latitude": 49.150612,
+    "longitude": -107.520275,
+    "name": "Broken Hills trail"
+  },
+  "eagle-butte-trail": {
+    "address": "Township Rd 32, Val Marie SK, Canada",
+    "appleMapsID": "IE023274F333B7C83",
+    "latitude": 49.20414,
+    "longitude": -107.664897,
+    "name": "Eagle Butte trail"
+  },
+  "frenchman-valley-campground": {
+    "address": "Val Marie, SK S0N 2T0, Canada",
+    "appleMapsID": "IDDA22024BED6406C",
+    "latitude": 49.151805,
+    "longitude": -107.509203,
+    "name": "Frenchman Valley Campground"
+  },
+  "grasslands-visitor-centre": {
+    "address": "109 Centre St, Val Marie SK S0N 2T0, Canada",
+    "appleMapsID": "I3D1FDA71A085013C",
+    "latitude": 49.245289,
+    "longitude": -107.731101,
+    "name": "Grasslands National Park Visitor Centre"
+  },
+  "the-convent-inn": {
+    "address": "First Ave W, Val Marie SK S0N 2T0, Canada",
+    "appleMapsID": "IE2EA8A1E7AD0D816",
+    "latitude": 49.242088,
+    "longitude": -107.732068,
+    "name": "The Convent Country Inn"
+  },
+  "top-dogtown-trail": {
+    "address": "Grasslands National Park, Val Marie SK, Canada",
+    "latitude": 49.203282,
+    "longitude": -107.563355,
+    "name": "Top Dogtown Trail"
+  },
+  "wood-mountain-rodeo-ranch-museum": {
+    "address": "Old Post No. 43 SK, Canada",
+    "appleMapsID": "IADE520D84D5AED9F",
+    "latitude": 49.317202,
+    "longitude": -106.383598,
+    "name": "Wood Mountain Rodeo Ranch Museum"
+  }
+}

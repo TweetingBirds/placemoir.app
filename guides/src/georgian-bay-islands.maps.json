@@ -1,0 +1,44 @@
+{
+  "cedar-spring-campground": {
+    "address": "Georgian Bay Islands National Park, Georgian Bay ON, Canada",
+    "appleMapsID": "IFAC8249F1F63BE3B",
+    "latitude": 44.853975,
+    "longitude": -79.865702,
+    "name": "Cedar Spring Campground"
+  },
+  "cedar-spring-visitor-centre": {
+    "address": "Beausoleil Island, Ontario, Canada",
+    "appleMapsID": "ICEE26B5E7EA91497",
+    "latitude": 44.852789,
+    "longitude": -79.865155,
+    "name": "Cedar Spring Visitor Centre"
+  },
+  "daytripper-shuttle": {
+    "address": "1 Delawana Rd, Port Severn ON, Canada",
+    "appleMapsID": "I831AC445F5D52A4",
+    "latitude": 44.869701,
+    "longitude": -79.822751,
+    "name": "Port of Honey Harbour"
+  },
+  "dinos-fresh-food-deli": {
+    "address": "319 King St, Midland ON L4R 3M5, Canada",
+    "appleMapsID": "I6C4B04651D3E5354",
+    "latitude": 44.748792,
+    "longitude": -79.884263,
+    "name": "Dino's Fresh Food Deli"
+  },
+  "rawley-resort": {
+    "address": "2900 Kellys Rd, Port Severn ON L0K 1S0, Canada",
+    "appleMapsID": "I8B24FADC41183963",
+    "latitude": 44.80557,
+    "longitude": -79.717812,
+    "name": "Rawley Resort"
+  },
+  "the-arch-steakhouse": {
+    "address": "771 Yonge St, Midland ON L4R 2E1, Canada",
+    "appleMapsID": "I20CF8B71177656AE",
+    "latitude": 44.742085,
+    "longitude": -79.893885,
+    "name": "The Arch Steakhouse"
+  }
+}

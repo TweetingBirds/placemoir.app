@@ -28,11 +28,12 @@
       "address": "Cedar Spring, Beausoleil Island, Honey Harbour, ON P0E 1E0",
       "locality": "Beausoleil Island",
       "country": "Canada",
-      "latitude": 44.8515,
-      "longitude": -79.8636,
+      "latitude": 44.853975,
+      "longitude": -79.865702,
       "wantToGo": true,
       "notes": "45 unserviced tent sites at the park's hub on south Beausoleil, with showers, flush toilets, water taps and a fire pit with grill at each site. You arrange your own boat; book one of the park's licensed water taxis from Honey Harbour when you reserve the site.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IFAC8249F1F63BE3B"
     },
     {
       "id": "guide:georgian-bay-islands/cedar-spring-cabins",
@@ -93,11 +94,12 @@
       "address": "2900 Kellys Rd, Port Severn, ON L0K 1S0",
       "locality": "Port Severn",
       "country": "Canada",
-      "latitude": 44.80567,
-      "longitude": -79.71727,
+      "latitude": 44.80557,
+      "longitude": -79.717812,
       "wantToGo": true,
       "notes": "A 1920s fishing lodge on the Trent-Severn Waterway, now a boutique waterfront resort of suites with a spa, a seasonal pool, gardens and Lighthouse45 for dinner. Guests can borrow bikes for free. Book a spa treatment for the day after a night on the island.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8B24FADC41183963"
     },
     {
       "id": "guide:georgian-bay-islands/dinos-fresh-food-deli",
@@ -106,11 +108,12 @@
       "address": "319 King St, Midland, ON L4R 3M5",
       "locality": "Midland",
       "country": "Canada",
-      "latitude": 44.74869,
-      "longitude": -79.88438,
+      "latitude": 44.748792,
+      "longitude": -79.884263,
       "wantToGo": true,
       "notes": "A family deli on Midland's main street for more than 30 years, known for a towering corned beef on rye with a side of pasta salad. Order at the takeout window or online and pack the sandwich for the boat; it travels well.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I6C4B04651D3E5354"
     },
     {
       "id": "guide:georgian-bay-islands/the-arch-steakhouse",
@@ -119,11 +122,12 @@
       "address": "771 Yonge St, Midland, ON L4R 2E1",
       "locality": "Midland",
       "country": "Canada",
-      "latitude": 44.74214,
-      "longitude": -79.89412,
+      "latitude": 44.742085,
+      "longitude": -79.893885,
       "wantToGo": true,
       "notes": "An old-school, family-run steakhouse in Midland since the 1970s, serving steaks, seafood and souvlaki in a cosy dining room. Ask for the flaming saganaki done at the table. A good dinner after a day on the island; takeout is offered too.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I20CF8B71177656AE"
     },
     {
       "id": "guide:georgian-bay-islands/daytripper-shuttle",
@@ -132,11 +136,12 @@
       "address": "1 Delawana Rd, Honey Harbour, ON P0E 1E0",
       "locality": "Honey Harbour",
       "country": "Canada",
-      "latitude": 44.86942,
-      "longitude": -79.822,
+      "latitude": 44.869701,
+      "longitude": -79.822751,
       "wantToGo": true,
       "notes": "Parks Canada's official day shuttle leaves the Port of Honey Harbour for Cedar Spring (20 min) or Chimney Bay at the north end. Book ahead; park admission is charged with the ticket, and pets and bikes can't come aboard. It runs Friday to Sunday in spring and fall, Friday to Tuesday in summer.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I831AC445F5D52A4"
     },
     {
       "id": "guide:georgian-bay-islands/cedar-spring-visitor-centre",
@@ -145,11 +150,12 @@
       "address": "Cedar Spring, Beausoleil Island, Honey Harbour, ON P0E 1E0",
       "locality": "Beausoleil Island",
       "country": "Canada",
-      "latitude": 44.8515,
-      "longitude": -79.8636,
+      "latitude": 44.852789,
+      "longitude": -79.865155,
       "wantToGo": true,
       "notes": "The park's main staffed desk, by the Cedar Spring beach and docks: trail advice, adult bike rentals, ice, firewood and phone charging. Open mid-May to mid-October, Friday to Tuesday outside high summer. Closed now and reopening in May 2027.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ICEE26B5E7EA91497"
     },
     {
       "id": "guide:georgian-bay-islands/chimney-bay",

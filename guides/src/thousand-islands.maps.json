@@ -1,0 +1,84 @@
+{
+  "1000-islands-brewing": {
+    "address": "65 King St W, Brockville ON K6V 3P8, Canada",
+    "appleMapsID": "I6EDB8D8EEF75A2D9",
+    "latitude": 44.589188,
+    "longitude": -75.68467,
+    "name": "1000 Islands Brewery"
+  },
+  "1000-islands-kayaking": {
+    "address": "110 Kate Street, Gananoque ON K7G 2M5, Canada",
+    "appleMapsID": "I242D3C69103A660",
+    "latitude": 44.323593,
+    "longitude": -76.163359,
+    "name": "1000 Island Kayaking"
+  },
+  "1000-islands-seaway-cruises": {
+    "address": "30 Block House Island Pky, Brockville ON K6V 4S9, Canada",
+    "appleMapsID": "I7478B41D6C7B963A",
+    "latitude": 44.587609,
+    "longitude": -75.681154,
+    "name": "1000 Islands & Seaway Cruises"
+  },
+  "city-cruises-gananoque": {
+    "address": "280 Main St, Gananoque ON K7G 2M2, Canada",
+    "appleMapsID": "I3D47DD67855FD0E7",
+    "latitude": 44.324474,
+    "longitude": -76.161446,
+    "name": "City Cruises Gananoque"
+  },
+  "gananoque-inn": {
+    "address": "550 Stone Street South, Gananoque ON K7G 2A8, Canada",
+    "appleMapsID": "I504C6EF3F2AFF5CD",
+    "latitude": 44.325661,
+    "longitude": -76.158075,
+    "name": "The Gananoque Inn & Spa"
+  },
+  "jones-creek-trails": {
+    "address": "Jones Creek, Front of Yonge ON, Canada",
+    "latitude": 44.499527,
+    "longitude": -75.827142,
+    "name": "Jones Creek"
+  },
+  "landons-bay-lookout-trail": {
+    "address": "302 Thousand Islands Parkway Leeds and, Lansdowne ON K0E 1L0, Canada",
+    "appleMapsID": "I31241285EDBD211D",
+    "latitude": 44.354115,
+    "longitude": -76.07557,
+    "name": "Landon Bay"
+  },
+  "mallorytown-landing": {
+    "address": "1121 Thousand Islands Pky, Mallorytown ON K0E 1R0, Canada",
+    "appleMapsID": "IA9A46F72882AD9CE",
+    "latitude": 44.452098,
+    "longitude": -75.860311,
+    "name": "Thousand Islands National Park Visitor Centre"
+  },
+  "riva": {
+    "address": "45 King St W, Gananoque ON K7G 2G1, Canada",
+    "appleMapsID": "IE5438055D1FD0FF4",
+    "latitude": 44.326136,
+    "longitude": -76.164921,
+    "name": "Riva Restaurant"
+  },
+  "rockport-cruises": {
+    "address": "20 Front St, Rockport ON K0E 1V0, Canada",
+    "appleMapsID": "I174DFB54385225F7",
+    "latitude": 44.378574,
+    "longitude": -75.932892,
+    "name": "Rockport Boat Line"
+  },
+  "smoky-fire-trail": {
+    "address": "Mallorytown Landing, Front of Yonge ON, Canada",
+    "latitude": 44.454831,
+    "longitude": -75.859145,
+    "name": "Mallorytown Landing"
+  },
+  "stonewater-pub": {
+    "address": "490 Stone Street S, Gananoque ON K7G 2A4, Canada",
+    "appleMapsID": "IC8596D039F82BF0C",
+    "latitude": 44.325935,
+    "longitude": -76.158433,
+    "name": "Stonewater Pub"
+  }
+}

@@ -28,11 +28,12 @@
       "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
       "locality": "Point Pelee",
       "country": "Canada",
-      "latitude": 41.936,
-      "longitude": -82.519,
+      "latitude": 41.936716,
+      "longitude": -82.514491,
       "wantToGo": true,
       "notes": "The park's only overnight option: 24 heated oTENTiks under the forest near West Beach, open all year and sleeping six. Sites are walk-in with carts and no water at the tent; weekends need two nights. Book through Parks Canada; 2027-28 dates open February 3, 2027.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I9ACCC7EC51228281"
     },
     {
       "id": "guide:point-pelee/seacliffe-inn",
@@ -41,11 +42,12 @@
       "address": "388 Erie St S, Leamington, ON N8H 3E5",
       "locality": "Leamington",
       "country": "Canada",
-      "latitude": 42.02957,
-      "longitude": -82.60146,
+      "latitude": 42.029505,
+      "longitude": -82.601119,
       "wantToGo": true,
       "notes": "A heritage inn on the Lake Erie shore in Leamington, a short walk from Seacliff Park and the Pelee Island ferry dock. Thirteen at the Inn, downstairs, serves dinner Wednesday to Saturday from 5 pm. The park gate is about a quarter-hour drive.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ICBE8104C0AAA375D"
     },
     {
       "id": "guide:point-pelee/distinctive-inns-of-kingsville",
@@ -67,11 +69,12 @@
       "address": "31 Division St S, Kingsville, ON",
       "locality": "Kingsville",
       "country": "Canada",
-      "latitude": 42.03674,
-      "longitude": -82.73972,
+      "latitude": 42.036735,
+      "longitude": -82.739412,
       "wantToGo": true,
       "notes": "A farm-to-table gastropub in a century house a block south of downtown Kingsville, from the family behind the former Jack's; Lake Erie perch is a signature. Inn 31 upstairs has three rooms and a private Nordic spa. Ask for the heated patio, where tables come with blankets.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IC73A968E41925F45"
     },
     {
       "id": "guide:point-pelee/the-main-grill-ale-house",
@@ -80,11 +83,12 @@
       "address": "24 Main St W, Kingsville, ON",
       "locality": "Kingsville",
       "country": "Canada",
-      "latitude": 42.03802,
-      "longitude": -82.7407,
+      "latitude": 42.03811,
+      "longitude": -82.740681,
       "wantToGo": true,
       "notes": "A husband-and-wife pub on Kingsville's main street since 2010, with burgers, pasta and Canadian craft beer and wine. Open Tuesday to Saturday from noon and closed Sunday and Monday, so plan a weekend trip around that.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "ID5B1B4C18D25E6A8"
     },
     {
       "id": "guide:point-pelee/mettawas-station",
@@ -93,11 +97,12 @@
       "address": "169 Lansdowne Ave, Kingsville, ON N9Y 1S4",
       "locality": "Kingsville",
       "country": "Canada",
-      "latitude": 42.03252,
-      "longitude": -82.73603,
+      "latitude": 42.032442,
+      "longitude": -82.736041,
       "wantToGo": true,
       "notes": "An Italian and Mediterranean grill in Kingsville's old railway station, right on the Chrysler Canada Greenway, so it works as a lunch stop on a bike ride. Call 519-733-2459 or book online for dinner.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IE09BD1A58EE4F654"
     },
     {
       "id": "guide:point-pelee/grove-brewing-company",
@@ -106,11 +111,12 @@
       "address": "1-86 Wigle Ave, Kingsville, ON N9Y 2J8",
       "locality": "Kingsville",
       "country": "Canada",
-      "latitude": 42.035,
-      "longitude": -82.728,
+      "latitude": 42.034967,
+      "longitude": -82.728016,
       "wantToGo": true,
       "notes": "A big brewery and taproom on Wigle Avenue pouring its own award-winning beers and Pelee-themed hard seltzers, with a farm-to-table menu that includes Lake Erie perch tacos. Breakfast on Saturdays and Sundays makes it a good start before the drive to the park.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IBBE9EB31B08B0BD3"
     },
     {
       "id": "guide:point-pelee/freddys",
@@ -119,11 +125,12 @@
       "address": "655 Point Pelee Dr, Leamington, ON",
       "locality": "Leamington",
       "country": "Canada",
-      "latitude": 41.99926,
-      "longitude": -82.5605,
+      "latitude": 42.007046,
+      "longitude": -82.568535,
       "wantToGo": true,
       "notes": "A sit-down meal close to the park, about 2 km before the gate, serving Lake Erie perch and pickerel next to Lebanese mezza and burgers. Handy after a dawn birding walk; call 519-325-1257 to reserve in May.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I333CE59811D5CA6E"
     },
     {
       "id": "guide:point-pelee/visitor-centre",
@@ -132,11 +139,12 @@
       "address": "1118 Point Pelee Dr, Leamington, ON N8H 3V4",
       "locality": "Point Pelee",
       "country": "Canada",
-      "latitude": 41.9324,
-      "longitude": -82.507,
+      "latitude": 41.931611,
+      "longitude": -82.513045,
       "wantToGo": true,
       "notes": "Exhibits, a theatre and the stop for the free Tip shuttle. Closed Nov 2, 2026 to Mar 31, 2027, but washrooms and a water station stay open off the south entrance. Morning Festival of Birds hikes leave from here in May; register ahead.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I7CDDB37145EFFFF8"
     },
     {
       "id": "guide:point-pelee/the-tip",
@@ -184,11 +192,12 @@
       "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
       "locality": "Point Pelee",
       "country": "Canada",
-      "latitude": 41.9684,
-      "longitude": -82.53544,
+      "latitude": 41.969574,
+      "longitude": -82.53582,
       "wantToGo": true,
       "notes": "One of the two main swimming beaches, on the west shore, with washrooms, change rooms and picnic tables. There are no lifeguards, so stay out in big waves and check the health unit's weekly E. coli count first. Closed November 1 to March 31.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I386E69DAFEFBD871"
     },
     {
       "id": "guide:point-pelee/pelee-island-ferry-leamington",
@@ -210,11 +219,12 @@
       "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
       "locality": "Point Pelee",
       "country": "Canada",
-      "latitude": 41.926,
-      "longitude": -82.5053,
+      "latitude": 41.931473,
+      "longitude": -82.513477,
       "wantToGo": true,
       "notes": "A 2.75-km loop, about an hour, through the park's oldest forest, starting near the Visitor Centre. In late May, take the Redbud Footpath off its middle for the trees in flower. Pick up the self-guiding booklet at the Visitor Centre when it's open.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IBD3271DA7E8A960F"
     },
     {
       "id": "guide:point-pelee/tilden-woods-trail",
@@ -223,11 +233,12 @@
       "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
       "locality": "Point Pelee",
       "country": "Canada",
-      "latitude": 41.9345,
-      "longitude": -82.5111,
+      "latitude": 41.936381,
+      "longitude": -82.512667,
       "wantToGo": true,
       "notes": "A 1-km loop, about 45 minutes, through swamp forest and savannah on gravel and boardwalk. Spring Beauty and May Apples bloom beside it in spring, and the boardwalks keep feet dry when it floods. Fine for strollers and wheelchairs.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I4DC2F08AD34773"
     },
     {
       "id": "guide:point-pelee/chinquapin-oak-trail",

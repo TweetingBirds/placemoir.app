@@ -27,11 +27,12 @@
       "address": "Ecotour Rd, Val Marie, SK S0N 2T0",
       "locality": "West Block",
       "country": "Canada",
-      "latitude": 49.15037,
-      "longitude": -107.51042,
+      "latitude": 49.151805,
+      "longitude": -107.509203,
       "wantToGo": true,
       "notes": "The West Block campground by the Frenchman River: 20 powered sites and four oTENTiks, all reservable, with the Coulee Centre shelter for shade. Check in at the Val Marie Visitor Centre before 5 pm. Open May 1 to mid-October; water runs mid-May to September 30.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IDDA22024BED6406C"
     },
     {
       "id": "guide:grasslands/rock-creek-campground",
@@ -53,11 +54,12 @@
       "address": "Hwy 4, Val Marie, SK S0N 2T0",
       "locality": "Val Marie",
       "country": "Canada",
-      "latitude": 49.2421,
-      "longitude": -107.7321,
+      "latitude": 49.242088,
+      "longitude": -107.732068,
       "wantToGo": true,
       "notes": "A 1939 brick convent school on the south side of Val Marie, now a nine-room inn with long balconies, a big sitting room and the old chapel; breakfast is included. It's minutes from the West Block, so you can be on the Ecotour road at sunrise.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE2EA8A1E7AD0D816"
     },
     {
       "id": "guide:grasslands/grasslands-visitor-centre",
@@ -66,11 +68,12 @@
       "address": "Hwy 4 & Centre St, Val Marie, SK S0N 2T0",
       "locality": "Val Marie",
       "country": "Canada",
-      "latitude": 49.24572,
-      "longitude": -107.7325,
+      "latitude": 49.245289,
+      "longitude": -107.731101,
       "wantToGo": true,
       "notes": "Parks Canada's office in Val Marie, with exhibits on the prairie, trail and road reports, camping check-in and the Ecotour brochure. Open daily 9 to 5 from May 1 to mid-October; closed in winter, when fees are paid by phone or at self-serve kiosks. Four EV chargers out front.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I3D1FDA71A085013C"
     },
     {
       "id": "guide:grasslands/prairie-wind-silver-sage",
@@ -105,11 +108,12 @@
       "address": "Ecotour Rd, Val Marie, SK S0N 2T0",
       "locality": "West Block",
       "country": "Canada",
-      "latitude": 49.15057,
-      "longitude": -107.52056,
+      "latitude": 49.151701,
+      "longitude": -107.51644,
       "wantToGo": true,
       "notes": "A picnic stop deep in the Frenchman Valley on the Ecotour road, with tables, vault toilets and a spotting scope for scanning the coulees. The Broken Hills Trail starts at the entrance road. Drinking water is at the campground, not here, so bring your own.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I241CDDF89C8EAEDD"
     },
     {
       "id": "guide:grasslands/badlands-parkway",
@@ -131,11 +135,12 @@
       "address": "Wood Mountain Regional Park, Hwy 18, Wood Mountain, SK S0H 4L0",
       "locality": "Wood Mountain",
       "country": "Canada",
-      "latitude": 49.3208,
-      "longitude": -106.379,
+      "latitude": 49.317202,
+      "longitude": -106.383598,
       "wantToGo": true,
       "notes": "A seasonal museum of ranching and rodeo history in Wood Mountain Regional Park, on the way to the East Block. Parks Canada lists it as a partner for regional information; the East Block turnoff is 22 km south of the park on Highway 18.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IADE520D84D5AED9F"
     },
     {
       "id": "guide:grasslands/70-mile-butte-trail",
@@ -144,11 +149,12 @@
       "address": "70 Mile Butte access road, Val Marie, SK S0N 2T0",
       "locality": "West Block",
       "country": "Canada",
-      "latitude": 49.20067,
-      "longitude": -107.66458,
+      "latitude": 49.204119,
+      "longitude": -107.665324,
       "wantToGo": true,
       "notes": "The park's signature climb: a 2-km loop of short, steep switchbacks to a butte top over the Frenchman River Valley. It branches off the Eagle Butte Trail, about 10 km from Val Marie. Give it a day to dry after rain, when it turns to mud.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IDD02F03BE9F19E93"
     },
     {
       "id": "guide:grasslands/eagle-butte-trail",
@@ -158,10 +164,11 @@
       "locality": "West Block",
       "country": "Canada",
       "latitude": 49.20414,
-      "longitude": -107.66477,
+      "longitude": -107.664897,
       "wantToGo": true,
       "notes": "An easy, surfaced 2-km loop around Eagle Butte from the gate at the 70 Mile Butte lot, with panels on plants, geology and history. Come from May to early July for the wildflowers, then carry on up 70 Mile Butte if you have the legs.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE023274F333B7C83"
     },
     {
       "id": "guide:grasslands/two-trees-trail",
@@ -183,8 +190,8 @@
       "address": "Ecotour pull-off 2, Ecotour Rd, Val Marie, SK S0N 2T0",
       "locality": "West Block",
       "country": "Canada",
-      "latitude": 49.20328,
-      "longitude": -107.56335,
+      "latitude": 49.203282,
+      "longitude": -107.563355,
       "wantToGo": true,
       "notes": "A level, hard-surfaced 750-m loop through a black-tailed prairie dog colony, about 20 minutes. Bring binoculars; a viewing scope looks over Laounen Coulee. Pets are banned from all prairie dog towns, so leave dogs in the car with someone.",
       "section": "Hike"
@@ -209,11 +216,12 @@
       "address": "Belza Day Use Area, Ecotour Rd, Val Marie, SK S0N 2T0",
       "locality": "West Block",
       "country": "Canada",
-      "latitude": 49.15057,
-      "longitude": -107.52056,
+      "latitude": 49.150612,
+      "longitude": -107.520275,
       "wantToGo": true,
       "notes": "An 11-km loop over rough hills to a 360-degree view of the prairie and an overlook of the Frenchman Valley, returning along the river. Plan four to five hours and at least 4 litres of water each; the river water is too salty to drink.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I70E072ACA376ABD8"
     },
     {
       "id": "guide:grasslands/valley-of-1000-devils-trail",

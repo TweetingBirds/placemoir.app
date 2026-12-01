@@ -1,0 +1,100 @@
+{
+  "big-tub-harbour-resort": {
+    "address": "236 Big Tub Rd, Tobermory ON N0H 2R0, Canada",
+    "appleMapsID": "I682B7335B3E64631",
+    "latitude": 45.257243,
+    "longitude": -81.676204,
+    "name": "Big Tub Harbour Resort"
+  },
+  "blue-bay-motel": {
+    "address": "32 Bay Street, Tobermory ON N0H 2R0, Canada",
+    "appleMapsID": "IB1265FF9AC67EC45",
+    "latitude": 45.25483,
+    "longitude": -81.662648,
+    "name": "Blue Bay Motel"
+  },
+  "crowsnest-pub": {
+    "address": "5 Bay St S, Tobermory ON N0H 2R0, Canada",
+    "appleMapsID": "IAD5A01E3471EB00A",
+    "latitude": 45.25475,
+    "longitude": -81.665412,
+    "name": "The Crowsnest Pub"
+  },
+  "cyprus-lake-campground": {
+    "address": "469 Cyprus Lake Rd, Tobermory ON N0H 2R0, Canada",
+    "appleMapsID": "I26A49F6BC4666BE0",
+    "latitude": 45.225526,
+    "longitude": -81.524767,
+    "name": "Cyprus Lake Campground"
+  },
+  "cyprus-lake-trail": {
+    "address": "Bruce Tr, Tobermory ON, Canada",
+    "appleMapsID": "IFECBBEF6A9F3046C",
+    "latitude": 45.235583,
+    "longitude": -81.524413,
+    "name": "Cyprus Lake Trail"
+  },
+  "flowerpot-island": {
+    "address": "Northern Bruce Peninsula ON, Canada",
+    "appleMapsID": "I7A830767B8B6B19F",
+    "latitude": 45.298815,
+    "longitude": -81.626878,
+    "name": "Flowerpot Island"
+  },
+  "georgian-bay-trail": {
+    "address": "Bruce Tr, Tobermory ON, Canada",
+    "appleMapsID": "IDBE9C4B3AFFDA93E",
+    "latitude": 45.235908,
+    "longitude": -81.524734,
+    "name": "Georgian Bay Trail"
+  },
+  "halfway-log-dump": {
+    "address": "198 Halfway Dump Rd, Northern Bruce Peninsula ON, Canada",
+    "appleMapsID": "I417EFF81EB2186E0",
+    "latitude": 45.22734,
+    "longitude": -81.48058,
+    "name": "Halfway Log Dump"
+  },
+  "indian-head-cove": {
+    "address": "Bruce Tr, Tobermory ON, Canada",
+    "appleMapsID": "I6DB3248D0354A797",
+    "latitude": 45.245046,
+    "longitude": -81.523009,
+    "name": "Indian Head Cove"
+  },
+  "little-dunks-bay-lookout": {
+    "address": "Little Dunks Bay, Northern Bruce Peninsula ON, Canada",
+    "appleMapsID": "I539152819690D5E7",
+    "latitude": 45.258012,
+    "longitude": -81.646577,
+    "name": "Little Dunks Bay Lookout"
+  },
+  "singing-sands": {
+    "address": "Dorcas Bay Road, Tobermory ON N0H 2R0, Canada",
+    "appleMapsID": "IA70EF2B8A09C01BC",
+    "latitude": 45.19095,
+    "longitude": -81.577453,
+    "name": "Singing Sands Beach"
+  },
+  "the-grotto": {
+    "address": "Bruce Trail, Tobermory ON, Canada",
+    "appleMapsID": "IEFD3351BF1EDE853",
+    "latitude": 45.245181,
+    "longitude": -81.524037,
+    "name": "Bruce Peninsula National Park - The Grotto"
+  },
+  "tobermory-princess-hotel": {
+    "address": "34 Bay St S, Tobermory ON N0H 2R0, Canada",
+    "appleMapsID": "I614E2BAECE6EF6FA",
+    "latitude": 45.255266,
+    "longitude": -81.662113,
+    "name": "Tobermory Princess Hotel"
+  },
+  "visitor-centre": {
+    "address": "120 Chi Sintubdik Rd, Tobermory ON N0H 2R0, Canada",
+    "appleMapsID": "I229222822472ED80",
+    "latitude": 45.257135,
+    "longitude": -81.657243,
+    "name": "Bruce Peninsula National Park Visitors Centre"
+  }
+}
