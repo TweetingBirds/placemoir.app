@@ -40,11 +40,12 @@
       "address": "Old Crow, YT Y0B 1N0",
       "locality": "Old Crow",
       "country": "Canada",
-      "latitude": 67.56997,
-      "longitude": -139.82823,
+      "latitude": 67.569972,
+      "longitude": -139.827821,
       "wantToGo": true,
       "notes": "The park's visitor centre in old downtown Old Crow, built with the Vuntut Gwitchin Government, with elders' recorded stories, bone and stone tools and Ice Age exhibits. Open weekdays 9 to noon and 1 to 4:30; call 867-966-3261 to book a tour. Overnight park visitors register and de-register here.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IEC5B77671957B193"
     },
     {
       "id": "guide:vuntut/old-crow-village",
@@ -53,8 +54,8 @@
       "address": "Old Crow, YT Y0B 1N0",
       "locality": "Old Crow",
       "country": "Canada",
-      "latitude": 67.56861,
-      "longitude": -139.83528,
+      "latitude": 67.568409,
+      "longitude": -139.835501,
       "wantToGo": true,
       "notes": "The Vuntut Gwitchin village of about 300 where the Crow meets the Porcupine River, the Yukon's northernmost community, with log cabins and antler-hung smokehouses. Caribou Days fills the May long weekend with games and fiddle jigging. Stock up at the Northern Store: the park has no services.",
       "section": "See"
@@ -66,11 +67,12 @@
       "address": "Old Crow, YT Y0B 1N0",
       "locality": "Old Crow",
       "country": "Canada",
-      "latitude": 67.57,
-      "longitude": -139.84,
+      "latitude": 67.570072,
+      "longitude": -139.839909,
       "wantToGo": true,
       "notes": "No road reaches Old Crow, so everyone arrives here: Air North flies in from Whitehorse, Dawson City and Inuvik. Any landing inside the park needs a Parks Canada permit applied for three months ahead, flown by an operator holding a park business licence.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I511F91A78D56E71D"
     },
     {
       "id": "guide:vuntut/van-tat-old-crow-flats",

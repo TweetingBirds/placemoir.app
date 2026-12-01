@@ -41,11 +41,12 @@
       "address": "4825 49th Ave, Yellowknife, NT X1A 2R3",
       "locality": "Yellowknife",
       "country": "Canada",
-      "latitude": 62.45758,
-      "longitude": -114.37267,
+      "latitude": 62.457573,
+      "longitude": -114.372922,
       "wantToGo": true,
       "notes": "The largest full-service hotel in the North, downtown and about 10 minutes from the airport, with a free airport shuttle, a restaurant and a lounge. A practical base the night before a floatplane; Frontier Lodge's hosts collect guests from their Yellowknife hotel on the morning they fly.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I56947924B61FCA91"
     },
     {
       "id": "guide:thaidene-nene/bullocks-bistro",
@@ -54,11 +55,12 @@
       "address": "3534 Weaver Dr, Yellowknife, NT",
       "locality": "Yellowknife",
       "country": "Canada",
-      "latitude": 62.46478,
-      "longitude": -114.35007,
+      "latitude": 62.464715,
+      "longitude": -114.350021,
       "wantToGo": true,
       "notes": "Yellowknife's best-known restaurant, in the old Weaver & Devore general store, a 1930s log building in Old Town, serving fish from Great Slave Lake. It opens for lunch and dinner most days and for dinner only on Sundays; check its site before you go, as hours can change.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IC5BA9F0D867E11C8"
     },
     {
       "id": "guide:thaidene-nene/woodyard-brewhouse",
@@ -67,11 +69,12 @@
       "address": "3905 Franklin Ave, Yellowknife, NT X1A 2S6",
       "locality": "Yellowknife",
       "country": "Canada",
-      "latitude": 62.4617,
-      "longitude": -114.3536,
+      "latitude": 62.46174,
+      "longitude": -114.353562,
       "wantToGo": true,
       "notes": "The brewpub beside NWT Brewing Co.'s brewery at the Old Town end of Franklin Avenue, serving food and the house beers. When it's full, call 867-873-2337 to join the text waitlist. Minors are allowed only in set early hours.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4713AA0ABE896F22"
     },
     {
       "id": "guide:thaidene-nene/traders-grill",
@@ -119,11 +122,12 @@
       "address": "3502 Wiley Rd, Yellowknife, NT",
       "locality": "Yellowknife",
       "country": "Canada",
-      "latitude": 62.46725,
-      "longitude": -114.34745,
+      "latitude": 62.467293,
+      "longitude": -114.348855,
       "wantToGo": true,
       "notes": "A licensed float and ski plane operator on Wiley Road at Back Bay in Old Town, flying two Beavers of up to six passengers. Its East Arm day tours can stop at Pike's Portage or Fort Reliance. Weather delays are normal, so keep a spare day.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ICAE415DBD3952B6B"
     },
     {
       "id": "guide:thaidene-nene/air-tindi-floatbase",

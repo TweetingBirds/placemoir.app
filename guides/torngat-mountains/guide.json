@@ -41,11 +41,12 @@
       "address": "13 Sandbanks Rd, Nain, NL A0P 1L0",
       "locality": "Nain",
       "country": "Canada",
-      "latitude": 56.5428,
-      "longitude": -61.6961,
+      "latitude": 56.542801,
+      "longitude": -61.696118,
       "wantToGo": true,
       "notes": "The hotel in Nain, the province's northernmost community: 26 renovated rooms, a licensed dining room, a lounge and rides to and from the airstrip. The park office is in town, so it suits a night before or after your briefing. Book by phone, 709-922-2910.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ID7AA442F267BEC3C"
     },
     {
       "id": "guide:torngat-mountains/atsanik-dining-room",

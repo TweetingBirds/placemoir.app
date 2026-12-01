@@ -28,8 +28,8 @@
       "address": "1709 Lower Water St, Halifax, NS",
       "locality": "Halifax",
       "country": "Canada",
-      "latitude": 44.64804,
-      "longitude": -63.57164,
+      "latitude": 44.6456,
+      "longitude": -63.576193,
       "wantToGo": true,
       "notes": "A 109-room harbourfront hotel in the Queen's Marque district, with the Drift restaurant, a wellness centre and custom-made furnishings. The night after a Sable trip, when flights often land after dark, it is an easy place to sleep near the water. Ask for a harbour-view room.",
       "section": "Stay"
@@ -41,11 +41,12 @@
       "address": "5184 Morris St, Halifax, NS",
       "locality": "Halifax",
       "country": "Canada",
-      "latitude": 44.64186,
-      "longitude": -63.5709,
+      "latitude": 44.641708,
+      "longitude": -63.570784,
       "wantToGo": true,
       "notes": "A boutique hotel in three joined heritage townhouses a short walk from the waterfront, with 29 rooms that differ in size and layout; some have wood-burning fireplaces or balconies over the garden courtyard. A quieter, smaller base than the big harbour hotels.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I9532C106E3C7037F"
     },
     {
       "id": "guide:sable-island/bicycle-thief",
@@ -54,11 +55,12 @@
       "address": "1475 Lower Water St, Halifax, NS B3J 3Z2",
       "locality": "Halifax",
       "country": "Canada",
-      "latitude": 44.64463,
-      "longitude": -63.57004,
+      "latitude": 44.643621,
+      "longitude": -63.568482,
       "wantToGo": true,
       "notes": "An Italian-leaning restaurant and wine bar at Bishop's Landing on the waterfront, open daily from 11:30 am to 11 pm, with handmade pasta and plenty of local seafood. Book ahead for a celebration dinner once you are safely back from the island.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4B5B91FBBAB6F0D9"
     },
     {
       "id": "guide:sable-island/bar-kismet",
@@ -67,11 +69,12 @@
       "address": "2733 Agricola St, Halifax, NS",
       "locality": "Halifax",
       "country": "Canada",
-      "latitude": 44.65742,
-      "longitude": -63.59633,
+      "latitude": 44.657466,
+      "longitude": -63.596141,
       "wantToGo": true,
       "notes": "A small, family-run North End seafood restaurant and cocktail bar whose food, wine and cocktail menus change weekly. It opens Tuesday to Sunday from 5 pm and takes walk-ins. Plan it for a free evening rather than the night of a weather-dependent flight.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I372BD7B8AE7E4BFE"
     },
     {
       "id": "guide:sable-island/sable-aviation-gateway-hangar",
@@ -80,11 +83,12 @@
       "address": "645 Pratt and Whitney Dr, Goffs, NS B2T 0H4",
       "locality": "Halifax Stanfield",
       "country": "Canada",
-      "latitude": 44.87297,
-      "longitude": -63.53344,
+      "latitude": 44.871988,
+      "longitude": -63.532816,
       "wantToGo": true,
       "notes": "Where the fixed-wing day trips leave, beside Halifax Stanfield airport; the boarding lounge is at the far left of the building, with free short-term parking. Parks Canada sets the dates, on Saturdays with Sunday as backup, June to October. Seats sell fast, so email the day bookings open.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IF98907D3614B5DFF"
     },
     {
       "id": "guide:sable-island/museum-of-natural-history",
@@ -93,11 +97,12 @@
       "address": "1747 Summer St, Halifax, NS",
       "locality": "Halifax",
       "country": "Canada",
-      "latitude": 44.64555,
-      "longitude": -63.58498,
+      "latitude": 44.6456,
+      "longitude": -63.584913,
       "wantToGo": true,
       "notes": "The Nova Scotia museum's Marine Gallery holds a permanent Sable Island exhibit on the island's horses, seals, birds and plants. Open daily 9:30 am to 4:30 pm. A good stop before you fly, or the backup plan when fog cancels the flight.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I697E9AFA8836B017"
     },
     {
       "id": "guide:sable-island/canso-islands-nhs",
@@ -106,11 +111,12 @@
       "address": "1465 Union St, Canso, NS B0H 1H0",
       "locality": "Canso",
       "country": "Canada",
-      "latitude": 45.33579,
-      "longitude": -60.99111,
+      "latitude": 45.336068,
+      "longitude": -60.990493,
       "wantToGo": true,
       "notes": "Canso is the closest mainland landfall to Sable, 161 km away, but a 4-hour drive from Halifax, so this is a detour, not a gateway. A visitor centre, open daily in summer, tells the story of an 18th-century fishing outpost, and a boat may run to Grassy Island. Call 902-366-3136 first.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID86FF6ADD8D95F99"
     },
     {
       "id": "guide:sable-island/main-station",

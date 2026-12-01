@@ -1,0 +1,44 @@
+{
+  "auyuittuq-lodge": {
+    "address": "Pangnirtung NU, Canada",
+    "appleMapsID": "I8C4740A9328090CD",
+    "latitude": 66.14768,
+    "longitude": -65.713419,
+    "name": "Auyuittuq Lodge"
+  },
+  "frobisher-inn": {
+    "address": "Astro Hill Complex, Iqaluit NU X0A 0H0, Canada",
+    "appleMapsID": "I4103C94545F1466A",
+    "latitude": 63.747345,
+    "longitude": -68.510491,
+    "name": "Frobisher Inn"
+  },
+  "granite-room": {
+    "address": "1056 Mivvik St Bldg 1056, Iqaluit NU, Canada",
+    "appleMapsID": "ICD7C9276B43B8455",
+    "latitude": 63.7485,
+    "longitude": -68.528494,
+    "name": "The Granite Room"
+  },
+  "inukpak-outfitting": {
+    "address": "3310 Niaqunngusiariaq, Iqaluit NU X0A 0H0, Canada",
+    "appleMapsID": "I5D5DFA0B5C7383B5",
+    "latitude": 63.7285,
+    "longitude": -68.44236,
+    "name": "Inukpak Outfitting"
+  },
+  "storehouse-bar-grill": {
+    "address": "Astro Hill Complex, Iqaluit NU X0A 0H0, Canada",
+    "appleMapsID": "I1EFCDEDCD39B94D6",
+    "latitude": 63.747898,
+    "longitude": -68.510658,
+    "name": "The Storehouse Bar & Grill"
+  },
+  "uqqurmiut-centre": {
+    "address": "Pangnirtung NU, Canada",
+    "appleMapsID": "I70F1AFCD0C863446",
+    "latitude": 66.145303,
+    "longitude": -65.688372,
+    "name": "Uqqurmiut Centre For Arts & Crafts"
+  }
+}

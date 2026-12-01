@@ -1,0 +1,30 @@
+{
+  "ahmic-air": {
+    "address": "3502 Wiley Rd, Yellowknife NT X1A 2L6, Canada",
+    "appleMapsID": "ICAE415DBD3952B6B",
+    "latitude": 62.467293,
+    "longitude": -114.348855,
+    "name": "Ahmic Air"
+  },
+  "bullocks-bistro": {
+    "address": "3534 Weaver Dr, Yellowknife NT X1A 2J6, Canada",
+    "appleMapsID": "IC5BA9F0D867E11C8",
+    "latitude": 62.464715,
+    "longitude": -114.350021,
+    "name": "Bullocks Bistro"
+  },
+  "explorer-hotel": {
+    "address": "4825 49th Ave, Yellowknife NT X1A 2R3, Canada",
+    "appleMapsID": "I56947924B61FCA91",
+    "latitude": 62.457573,
+    "longitude": -114.372922,
+    "name": "The Explorer Hotel"
+  },
+  "woodyard-brewhouse": {
+    "address": "3905 Franklin Ave, Yellowknife NT X1A 2S6, Canada",
+    "appleMapsID": "I4713AA0ABE896F22",
+    "latitude": 62.46174,
+    "longitude": -114.353562,
+    "name": "NWT Brewing Company"
+  }
+}

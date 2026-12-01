@@ -28,11 +28,12 @@
       "address": "Pangnirtung, NU X0A 0R0",
       "locality": "Pangnirtung",
       "country": "Canada",
-      "latitude": 66.1463,
-      "longitude": -65.706,
+      "latitude": 66.14768,
+      "longitude": -65.713419,
       "wantToGo": true,
       "notes": "The Pangnirtung Co-op's Inns North hotel and restaurant, the main place to sleep before and after the pass. Breakfast is included; other meals cost extra. Pangnirtung is a dry community and the lounge is alcohol-free, so leave bottles at home. Book early.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8C4740A9328090CD"
     },
     {
       "id": "guide:auyuittuq/pisuktinu-tunngavik-campground",
@@ -54,11 +55,12 @@
       "address": "505D Astro Hill Terrace, Iqaluit, NU X0A 2H0",
       "locality": "Iqaluit",
       "country": "Canada",
-      "latitude": 63.748,
-      "longitude": -68.5113,
+      "latitude": 63.747345,
+      "longitude": -68.510491,
       "wantToGo": true,
       "notes": "A 95-room hotel in Iqaluit's Astro Hill complex, where flights to Pangnirtung and Qikiqtarjuaq connect, with indoor passages to the Astro Theatre cinema, a grocery and three eateries. Book direct for the free airport shuttle and ask for a Frobisher Bay view.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I4103C94545F1466A"
     },
     {
       "id": "guide:auyuittuq/granite-room",
@@ -67,11 +69,12 @@
       "address": "1056 Mivvik St, Iqaluit, NU X0A 0H0",
       "locality": "Iqaluit",
       "country": "Canada",
-      "latitude": 63.7478,
-      "longitude": -68.518,
+      "latitude": 63.7485,
+      "longitude": -68.528494,
       "wantToGo": true,
       "notes": "The dining room of the Discovery hotel in downtown Iqaluit, with French-inspired cooking, northern flavours and daily table d'hôte specials. Dinner runs nightly from 6 to 9, with brunch on Sundays. Reserve on 867-979-4433, a good last meal before flying north.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "ICD7C9276B43B8455"
     },
     {
       "id": "guide:auyuittuq/storehouse-bar-grill",
@@ -80,11 +83,12 @@
       "address": "505D Astro Hill Terrace, Iqaluit, NU X0A 2H0",
       "locality": "Iqaluit",
       "country": "Canada",
-      "latitude": 63.748,
-      "longitude": -68.5113,
+      "latitude": 63.747898,
+      "longitude": -68.510658,
       "wantToGo": true,
       "notes": "The Frobisher Inn's casual bar and grill: pub food, beer on tap, pool, sports on screen and live bands or a DJ some nights. It opens at 4 pm and is closed Sundays; an easy dinner if you're sleeping upstairs between flights.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I1EFCDEDCD39B94D6"
     },
     {
       "id": "guide:auyuittuq/auyuittuq-visitor-centre",
@@ -119,11 +123,12 @@
       "address": "Pangnirtung, NU X0A 0R0",
       "locality": "Pangnirtung",
       "country": "Canada",
-      "latitude": 66.14694,
-      "longitude": -65.70861,
+      "latitude": 66.145303,
+      "longitude": -65.688372,
       "wantToGo": true,
       "notes": "Pangnirtung's arts centre, home to the tapestry studio and print shop, where you can often watch weavers and printmakers at work and take home a print. Its website no longer loads, so call 867-473-8669 before walking over.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I70F1AFCD0C863446"
     },
     {
       "id": "guide:auyuittuq/inukpak-outfitting",
@@ -132,11 +137,12 @@
       "address": "3310 Niaqunngusiariaq, Iqaluit, NU X0A 2H0",
       "locality": "Iqaluit",
       "country": "Canada",
-      "latitude": 63.72858,
-      "longitude": -68.44241,
+      "latitude": 63.7285,
+      "longitude": -68.44236,
       "wantToGo": true,
       "notes": "An Iqaluit tour company on Parks Canada's list, running guided Akshayuk Pass hikes and ski trips that take care of flights, boats and park fees. No 2026 dates were ever posted, so email well ahead to ask what's running.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I5D5DFA0B5C7383B5"
     },
     {
       "id": "guide:auyuittuq/arctic-circle-auyuittuq",

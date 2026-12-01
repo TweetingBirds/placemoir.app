@@ -27,11 +27,12 @@
       "address": "Pond Inlet, NU X0A 0S0",
       "locality": "Pond Inlet",
       "country": "Canada",
-      "latitude": 72.6992,
-      "longitude": -77.9595,
+      "latitude": 72.699226,
+      "longitude": -77.953251,
       "wantToGo": true,
       "notes": "The Tununiq Sauniq Co-op's Inns North hotel, with 26 rooms and an alcohol-free guest lounge. Meals in the dining room cost extra. Book by phone on 867-899-6500, and reserve before you buy flights.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I655F206CBC6D248C"
     },
     {
       "id": "guide:sirmilik/sirmilik-pond-inlet-office",
