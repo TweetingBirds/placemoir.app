@@ -1,13 +1,20 @@
 {
-  "about": "Source for placemoir.app/links/, the Instagram bio link. One entry per social week: week (Monday date), city, guide (slug), place (the Place of the week's id in that guide), and release (version) in a release week. A week goes live at 12:00 AM US Eastern on its Monday and stays until the next one goes live; add from (US Eastern, \"2026-12-07T06:00\") to schedule a different moment, or releaseFrom for the What's new card alone. The Monday social review adds each new week. Run `python3 tools/links.py build` after editing.",
+  "about": "Source for placemoir.app/links/, the Instagram bio link (tools/links.py builds links/index.html). One entry per social week: week (its Monday, YYYY-MM-DD), city, guide (slug), place (the Place of the week's id in that guide) and optional links, extra cards for that week's posts that say \"link in bio\". Each link has title, text, href (a root-relative site path, no query string), an optional label (the eyebrow) and an optional from (US Eastern, \"2026-12-03T09:00\", the post's time). Don't list the guide, Place of the week, App Store, Suggest a place or all Field Guides, which are always on the page. A week goes live at 12:00 AM US Eastern on its Monday (or its own from) and stays until the next week goes live. Same format and timing as quipsapp.com/links/. The Monday social review adds each new week. Run `python3 tools/links.py build` after editing.",
   "weeks": [
     {
       "week": "2026-11-30",
       "city": "New York",
       "guide": "new-york",
       "place": "staten-island-ferry",
-      "release": "1.1",
-      "releaseFrom": "2026-12-03T09:00"
+      "links": [
+        {
+          "label": "What’s new",
+          "title": "Placemoir 1.1 is out",
+          "text": "Field Guides, places worth a trip in 14 US cities and the Smokies, and a Map tab that stays readable as your journal grows.",
+          "href": "/whats-new.html#v1-1",
+          "from": "2026-12-03T09:00"
+        }
+      ]
     },
     {
       "week": "2026-12-07",
