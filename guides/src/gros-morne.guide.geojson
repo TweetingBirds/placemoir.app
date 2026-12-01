@@ -426,8 +426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -57.881,
-          49.5745
+          -57.9184,
+          49.5922
         ]
       },
       "properties": {
@@ -435,11 +435,11 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "Parks Canada's main centre, on Route 430 just outside Rocky Harbour, for passes, trail conditions and backcountry permits. Open year-round: 9 to 5 from mid-May to mid-October, weekdays 10 to 3 the rest of the year.",
-        "address": "Route 430, Rocky Harbour, NL A0K 4N0",
+        "address": "31 Main St N, Rocky Harbour, NL",
         "locality": "Rocky Harbour",
         "countryCode": "CA",
         "match": {
-          "skip": "Apple's visitor centre listing is 3.3 km from our pin"
+          "query": "Visitor Centre - Gros Morne National Park"
         },
         "sources": [
           "parks-canada"
