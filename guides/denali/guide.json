@@ -165,11 +165,12 @@
       "address": "224 George Parks Hwy, Healy, AK 99743",
       "locality": "Carlo Creek",
       "country": "United States",
-      "latitude": 63.5662,
-      "longitude": -148.8153,
+      "latitude": 63.566237,
+      "longitude": -148.815284,
       "wantToGo": true,
       "notes": "Breakfast through dinner by Carlo Creek, about 15 minutes south of the park, with Alaska beer and cocktails; cabins on the same property. A handy stop on the way in from Cantwell. Closed in winter; it reopens May 14, 2027.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IB83A833611880DA8"
     },
     {
       "id": "guide:denali/denali-visitor-center",
