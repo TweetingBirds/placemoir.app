@@ -83,11 +83,12 @@
       "address": "237 Trans Canada Highway 16, Skidegate, BC V0T 1S1",
       "locality": "HlG̱aagilda Skidegate",
       "country": "Canada",
-      "latitude": 53.2759,
-      "longitude": -131.9735,
+      "latitude": 53.275923,
+      "longitude": -131.973479,
       "wantToGo": true,
       "notes": "Chef Keenawaii Roberta Olson cooks multi-course Haida meals from island-grown and wild-harvested food in Skidegate, for two to 25 guests a sitting, all year. It runs on advance reservations only, so book before you fly or sail over.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDBD5190620E1FF3E"
     },
     {
       "id": "guide:gwaii-haanas/jags-coffee-and-guest-rooms",

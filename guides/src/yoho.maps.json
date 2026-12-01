@@ -61,6 +61,13 @@
     "longitude": -116.538544,
     "name": "Emerald Lake Lodge"
   },
+  "natural-bridge": {
+    "address": "Ch Emerald Lake Road, Field BC, Canada",
+    "appleMapsID": "I3DB01587A821E75",
+    "latitude": 51.381889,
+    "longitude": -116.530266,
+    "name": "Natural Bridge"
+  },
   "spiral-tunnels-viewpoint": {
     "address": "Trans Canada Highway, Field BC V0A 1G0, Canada",
     "appleMapsID": "IA7033D7568DFC5DC",
