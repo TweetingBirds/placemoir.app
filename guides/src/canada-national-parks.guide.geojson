@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
-  "placemoirGuide": "0.2",
+  "placemoirGuide": "0.3",
   "guide": {
     "id": "canada-national-parks",
     "status": "draft",
-    "kind": "theme",
+    "kind": "checklist",
     "name": "Every national park in Canada, all 48",
     "description": "All 37 national parks and 11 national park reserves in Canada, from Gros Morne to Gwaii Haanas, to add to Want to go and tick off one by one. Some are a drive from a city; many in the North take a charter flight.",
     "author": {
