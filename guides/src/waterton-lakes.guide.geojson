@@ -744,7 +744,7 @@
         "locality": "Akamina Parkway",
         "countryCode": "CA",
         "match": {
-          "query": "Carthew-Alderson Trailhead"
+          "skip": "Apple's search returns it only on some runs"
         },
         "sources": [
           "parks-canada"
