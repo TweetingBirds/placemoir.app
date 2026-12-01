@@ -100,8 +100,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -61.69622,
-          56.54282
+          -61.6961,
+          56.5428
         ]
       },
       "properties": {
@@ -109,7 +109,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "The hotel in Nain, the province's northernmost community: 26 renovated rooms, a licensed dining room, a lounge and rides to and from the airstrip. The park office is in town, so it suits a night before or after your briefing. Book by phone, 709-922-2910.",
-        "address": "13 Sand Banks Rd, Nain, NL A0P 1L0",
+        "address": "13 Sandbanks Rd, Nain, NL A0P 1L0",
         "locality": "Nain",
         "countryCode": "CA",
         "match": {
@@ -141,7 +141,7 @@
         "locality": "Nain",
         "countryCode": "CA",
         "match": {
-          "query": "Atsanik Hotel"
+          "skip": "Apple lists only the hotel, not its dining room"
         },
         "sources": [
           "nl-tourism",

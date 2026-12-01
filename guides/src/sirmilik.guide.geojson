@@ -142,7 +142,7 @@
         "locality": "Pond Inlet",
         "countryCode": "CA",
         "match": {
-          "query": "Nattinnak Centre"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",

@@ -118,7 +118,7 @@
           "wikidata": "Q29269087"
         },
         "match": {
-          "query": "Pisuktinu Tunngavik Territorial Park"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",
@@ -228,7 +228,7 @@
         "locality": "Pangnirtung",
         "countryCode": "CA",
         "match": {
-          "query": "Auyuittuq National Park Visitor Centre"
+          "skip": "Apple returns no results"
         },
         "sources": [
           "parks-canada"

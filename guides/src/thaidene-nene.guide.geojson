@@ -92,7 +92,7 @@
         "locality": "Łutsël K'é",
         "countryCode": "CA",
         "match": {
-          "query": "Frontier Fishing Lodge"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",
@@ -157,8 +157,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -114.356,
-          62.4602
+          -114.3536,
+          62.4617
         ]
       },
       "properties": {
@@ -166,11 +166,11 @@
         "category": "brewery",
         "section": "eat",
         "notes": "The brewpub beside NWT Brewing Co.'s brewery at the Old Town end of Franklin Avenue, serving food and the house beers. When it's full, call 867-873-2337 to join the text waitlist. Minors are allowed only in set early hours.",
-        "address": "3905 Franklin Ave, Yellowknife, NT",
+        "address": "3905 Franklin Ave, Yellowknife, NT X1A 2S6",
         "locality": "Yellowknife",
         "countryCode": "CA",
         "match": {
-          "query": "The Woodyard Brewhouse & Eatery"
+          "query": "NWT Brewing Company"
         },
         "sources": [
           "up-here",
@@ -198,7 +198,7 @@
         "locality": "Yellowknife",
         "countryCode": "CA",
         "match": {
-          "query": "Trader's Grill Explorer Hotel"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "up-here",
@@ -225,7 +225,7 @@
         "locality": "Yellowknife",
         "countryCode": "CA",
         "match": {
-          "query": "Parks Canada Thaidene Nene"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -301,7 +301,7 @@
         "locality": "Yellowknife",
         "countryCode": "CA",
         "match": {
-          "query": "Air Tindi"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",
