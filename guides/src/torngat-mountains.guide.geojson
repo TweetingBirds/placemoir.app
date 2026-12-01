@@ -1,0 +1,417 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "torngat-mountains",
+    "status": "draft",
+    "kind": "park",
+    "name": "Torngat Mountains from Saglek Bay to Nachvak Fjord",
+    "description": "A summer trip to Tongait KakKasuangita SilakKijapvinga: the charter from Goose Bay to the base camp on Saglek Bay, registration and the polar bear briefing, then boat days with Inuit bear guards to Sallikuluk and Silluak under fjord walls 900 m high.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Newfoundland and Labrador",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nl/torngats",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "nl-tourism",
+        "name": "Newfoundland and Labrador Tourism",
+        "url": "https://www.newfoundlandlabrador.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "nunatsiavut",
+        "name": "Nunatsiavut Government (Places to Stay)",
+        "url": "https://nunatsiavut.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "torngat-base-camp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.78364,
+          58.47502
+        ]
+      },
+      "properties": {
+        "name": "Torngat Mountains Base Camp and Research Station",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A summer tent camp on Kangidluasuk (St. John's Harbour), just outside the park, run since 2026 by Arctic Kingdom. Packages cover the charter from Goose Bay, meals, shelters inside an electric bear fence and guided trips by boat or helicopter. Book 2027 through thetorngats.com.",
+        "address": "Kangidluasuk (St. John's Harbour), Saglek Bay, NL",
+        "locality": "Saglek Bay",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in seasonal camp with no street address; pinned at St. John's Harbour from Canadian Geographical Names"
+        },
+        "sources": [
+          "parks-canada",
+          "nl-tourism",
+          "official",
+          "natgeo"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atsanik-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.69622,
+          56.54282
+        ]
+      },
+      "properties": {
+        "name": "Atsanik Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The hotel in Nain, the province's northernmost community: 26 renovated rooms, a licensed dining room, a lounge and rides to and from the airstrip. The park office is in town, so it suits a night before or after your briefing. Book by phone, 709-922-2910.",
+        "address": "13 Sand Banks Rd, Nain, NL A0P 1L0",
+        "locality": "Nain",
+        "countryCode": "CA",
+        "match": {
+          "query": "Atsanik Hotel"
+        },
+        "sources": [
+          "nl-tourism",
+          "nunatsiavut",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "atsanik-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.69622,
+          56.54282
+        ]
+      },
+      "properties": {
+        "name": "Atsanik Hotel Dining Room and Lounge",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Atsanik's restaurant was refurbished along with the hotel and holds a full liquor licence. You can sit down or order to go, and the hotel lounge opens every evening. The current menu is posted on the hotel's website, so check it before you arrive.",
+        "address": "13 Sand Banks Rd, Nain, NL A0P 1L0",
+        "locality": "Nain",
+        "countryCode": "CA",
+        "match": {
+          "query": "Atsanik Hotel"
+        },
+        "sources": [
+          "nl-tourism",
+          "nunatsiavut",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nain-park-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.71894,
+          56.53632
+        ]
+      },
+      "properties": {
+        "name": "Torngat Mountains National Park Office (Nain)",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Every visitor must register with Parks Canada before entering the park and deregister after, with a safety briefing and polar bear video. The office's home, Illusuak Cultural Centre, stays shut for repairs until about February 2027, so call 709-922-1290 (weekdays 8 to 4:30) first.",
+        "address": "16 Ikajutauvik Rd, Nain, NL A0P 1L0",
+        "locality": "Nain",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Office location during the Illusuak repairs is unconfirmed; pinned at the Nain village point from Canadian Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kangiqsualujjuaq-park-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.9563,
+          58.69532
+        ]
+      },
+      "properties": {
+        "name": "Torngat Mountains National Park Office (Kangiqsualujjuaq)",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's satellite office in Nunavik, about 100 km west of the park, for visitors coming through Kuujjuaq. Register here if you arrive from Quebec; routes that cross into Parc national Kuururjuaq need its registration too. Call 819-337-5491 before you go.",
+        "address": "Building 567, Kangiqsualujjuaq, QC J0M 1N0",
+        "locality": "Kangiqsualujjuaq",
+        "countryCode": "CA",
+        "match": {
+          "skip": "No street address in Apple Maps; pinned at the Kangiqsualujjuaq village point from Canadian Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saglek-fjord",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.23418,
+          58.47931
+        ]
+      },
+      "properties": {
+        "name": "Saglek Fjord",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park's southern fjord, where cliffs more than 900 m high rise straight out of the sea, and the one most visitors see from base camp. Boat days to Silluak and PitukKik run up it. Weather turns fast here, so leave spare days for fog and wind.",
+        "address": "Saglek Fjord, Torngat Mountains National Park, NL",
+        "locality": "Torngat Mountains National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fjord, not a single spot; pinned from the Canadian Geographical Names point for Saglek Fiord"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nachvak-fjord",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.7479,
+          59.03588
+        ]
+      },
+      "properties": {
+        "name": "Nachvak Fjord",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The great fjord of the park's north, where cliffs over 900 m rise from the water and an old Hudson's Bay Company post once traded. It is far from base camp: come by helicopter or a chartered boat with Inuit guides from Nain, and register with Parks Canada first.",
+        "address": "Nachvak Fjord, Torngat Mountains National Park, NL",
+        "locality": "Torngat Mountains National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fjord, not a single spot; pinned from the Canadian Geographical Names point for Nachvak Fiord"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-caubvick",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.71583,
+          58.88361
+        ]
+      },
+      "properties": {
+        "name": "Mount Caubvick (Mont D'Iberville)",
+        "category": "landmark",
+        "section": "see",
+        "notes": "At 1,652 m on the Quebec border, the highest summit in Canada east of the Rockies. The park's small cirque glaciers, one near its flank, are the last in eastern continental North America. Most visitors see it from the valleys; going higher is a self-reliant expedition planned with Parks Canada.",
+        "address": "Mount Caubvick, Torngat Mountains National Park, NL",
+        "locality": "Torngat Mountains National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A remote summit; Apple lists peaks at the top, kilometres from any approach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sallikuluk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.9628,
+          58.52717
+        ]
+      },
+      "properties": {
+        "name": "Sallikuluk (Rose Island)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "An island in Saglek Bay at the park's southern edge with more than 600 traditional Inuit graves, tent rings and sod house remains. Only a small southern area is open, on a full-day guided boat trip from base camp with Inuit and park staff. Touch nothing; it is all protected.",
+        "address": "Sallikuluk (Rose Island), Saglek Bay, NL",
+        "locality": "Saglek Bay",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A protected island with no address; pinned from the Canadian Geographical Names point for Rose Island"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ramah-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.21737,
+          58.87845
+        ]
+      },
+      "properties": {
+        "name": "Ramah Bay and Kitjigattalik (Ramah Chert Quarries)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "About 50 km into the park: the quarries of glassy Ramah chert, a national historic site, and the remains of a Moravian mission run from 1871 to 1908. Base camp runs it only if you ask when booking, by a long, often rough boat ride or a helicopter booked ahead.",
+        "address": "Ramah Bay, Torngat Mountains National Park, NL",
+        "locality": "Torngat Mountains National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A remote bay with no address; pinned from the Canadian Geographical Names point for Ramah Bay"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "silluak-north-arm",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.45323,
+          58.52871
+        ]
+      },
+      "properties": {
+        "name": "Silluak (North Arm) Walk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's gentlest outing: a full-day boat trip up Saglek Fjord, then an easy walk past stone food caches and hunting blinds to waterfalls and an indigo lake with a sandy beach. Access is restricted, so go with base camp and Parks Canada staff. Bring a towel for a cold swim.",
+        "address": "Silluak (North Arm), Saglek Fjord, NL",
+        "locality": "Torngat Mountains National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked walk from a boat landing; pinned from the Canadian Geographical Names point for North Arm"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nakvak-brook-trek",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.29415,
+          58.49822
+        ]
+      },
+      "properties": {
+        "name": "Nakvak Brook Trek",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A traditional Inuit route of about 68 km and 5 to 6 days from PitukKik in Saglek Fjord to the Quebec border. You can't ford the river for two or three days, so pick your bank. Register with both parks, carry map, compass and GPS, and hire an Inuit bear guard.",
+        "address": "PitukKik (Nakvak Brook), Saglek Fjord, NL",
+        "locality": "Torngat Mountains National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked route; pinned at the Parks Canada departure point at the mouth of Nakvak Brook (PitukKik)"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bears-gut-branagin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.08693,
+          58.67125
+        ]
+      },
+      "properties": {
+        "name": "Bears Gut to Branagin Island Valley",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A moderate 3-to-5-day route of about 40 km over the open Bears Gut Plateau, on 1.9-billion-year-old rock still showing ancient ripple marks. Get dropped by speedboat from base camp and picked up at Branagin Island Valley. The name is earned: polar bears are often met here.",
+        "address": "Bears Gut, Torngat Mountains National Park, NL",
+        "locality": "Torngat Mountains National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked route; pinned at the Parks Canada departure point at the head of Bears Gut"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

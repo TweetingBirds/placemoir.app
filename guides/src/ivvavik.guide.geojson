@@ -1,0 +1,267 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "ivvavik",
+    "status": "draft",
+    "kind": "park",
+    "name": "Ivvavik from Sheep Creek to the Beaufort Sea",
+    "description": "A fly-in trip to the Yukon's North Slope: the mandatory orientation at the Parks Canada office in Inuvik, a Twin Otter over the Mackenzie Delta to Imnairvik (Sheep Creek Base Camp), ridge walks to the tors above the Firth River, and, for rafters, the canyons down to the Beaufort Sea and Herschel Island-Qikiqtaruk.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Yukon",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "vuntut"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/yt/ivvavik",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "yukon-parks",
+        "name": "Yukon Parks (Government of Yukon)",
+        "url": "https://yukon.ca/en/herschel-island-qikiqtaruk-territorial-park"
+      },
+      {
+        "id": "travel-yukon",
+        "name": "Travel Yukon (Government of Yukon tourism)",
+        "url": "https://www.travelyukon.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "imnairvik-sheep-creek-base-camp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -140.15636,
+          69.16142
+        ]
+      },
+      "properties": {
+        "name": "Imnairvik (Sheep Creek Base Camp)",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Parks Canada's fly-in camp where Sheep Creek meets the Firth: prospector tents with beds, showers and a shared kitchen inside an electric bear fence, and an Inuvialuit cultural host. The 2026 week cost about $6,000 a head with the flight; bring all your food. Email the Inuvik office for 2027 dates.",
+        "address": "Imnairvik (Sheep Creek), Ivvavik National Park, YT",
+        "locality": "Ivvavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in base camp with no road or address; pinned at the Parks Canada red chair coordinates for the camp"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "firth-river",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -140.14778,
+          69.15972
+        ]
+      },
+      "properties": {
+        "name": "Firth River",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park's great trip: 132 km of Class IV rapids and canyons from Margaret Lake to Nunaluk Spit on the Beaufort Sea, over one or two weeks. Go with a licensed outfitter unless you are an experienced rafter with a Parks Canada permit; by park order every party must run at least two boats.",
+        "address": "Firth River, Ivvavik National Park, YT",
+        "locality": "Ivvavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A river, not a single place; pinned where Sheep Creek joins it at the base camp"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nunaluk-spit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.66551,
+          69.57505
+        ]
+      },
+      "properties": {
+        "name": "Nunaluk Spit",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The gravel spit on the Beaufort Sea where Firth River trips end and the plane comes back for you. Pickups wait on Arctic weather, so carry at least two extra days of supplies. On the way down, Engigstciak rises from the coastal plain, a lookout hunters have used for over 9,000 years.",
+        "address": "Nunaluk Spit, Ivvavik National Park, YT",
+        "locality": "Ivvavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in landing on the Arctic coast; pinned from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "komakuk-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -140.15278,
+          69.60222
+        ]
+      },
+      "properties": {
+        "name": "Komakuk Beach",
+        "category": "landmark",
+        "section": "see",
+        "notes": "One of the park's five air access points, on the coast near the Alaska border, and a start for hikes across the coastal plain. Its landing strip is not maintained, so ask your charter about it, and bring the free aircraft landing permit you get when you register in Inuvik.",
+        "address": "Komakuk Beach, Ivvavik National Park, YT",
+        "locality": "Ivvavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in beach with no address; pinned from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "herschel-island-qikiqtaruk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -138.91667,
+          69.57194
+        ]
+      },
+      "properties": {
+        "name": "Herschel Island-Qikiqtaruk Territorial Park",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A Yukon territorial park off the coast past the Firth's mouth, where American whalers once based their ships and Inuvialuit have hunted and fished for thousands of years. Reach it by small plane from Inuvik or by boat, mid-June to mid-September; rangers issue camping permits. Allow for fog and ice.",
+        "address": "Pauline Cove, Herschel Island, YT",
+        "locality": "Herschel Island-Qikiqtaruk",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in island park; pinned at Pauline Cove from the Canadian Geographical Names point, where visitors land"
+        },
+        "sources": [
+          "yukon-parks",
+          "travel-yukon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sheep-creek-route",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -140.15636,
+          69.16142
+        ]
+      },
+      "properties": {
+        "name": "Sheep Creek Route",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 5.5-km round trip from base camp up the Sheep Creek valley on an old mining trail, with almost no climbing; plan on four to six hours. Hikers leave the bear fence at their own risk, so go as a group.",
+        "address": "Imnairvik (Sheep Creek), Ivvavik National Park, YT",
+        "locality": "Ivvavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked route from a fly-in camp; pinned at the base camp where it starts"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inspiration-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -140.15636,
+          69.16142
+        ]
+      },
+      "properties": {
+        "name": "Inspiration Point Route",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.8-km round trip from base camp with 368 m of climbing, about five hours, to a lookout over the camp and the Firth River valley. Like every walk here it follows an unmarked route and no one guides it, so study the topographic map first.",
+        "address": "Imnairvik (Sheep Creek), Ivvavik National Park, YT",
+        "locality": "Ivvavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked route from a fly-in camp; pinned at the base camp where it starts"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "halfway-to-heaven",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -140.15636,
+          69.16142
+        ]
+      },
+      "properties": {
+        "name": "Halfway to Heaven Route",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The hardest of the base camp hikes: 11.4 km and 594 m up to three big tors, six to twelve hours. Look back through the 'window' in the leftmost tor. The hiking season runs mid-June to mid-August; late-season hikers should be ready for snow and fog.",
+        "address": "Imnairvik (Sheep Creek), Ivvavik National Park, YT",
+        "locality": "Ivvavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked route from a fly-in camp; pinned at the base camp where it starts"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

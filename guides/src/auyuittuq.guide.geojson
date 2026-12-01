@@ -1,0 +1,456 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "auyuittuq",
+    "status": "draft",
+    "kind": "park",
+    "name": "Auyuittuq from Pangnirtung to the Akshayuk Pass",
+    "description": "A trip into 'the land that never melts' on Baffin Island: fly to Iqaluit and on to Pangnirtung, sit through the mandatory Parks Canada orientation, then ride a licensed outfitter's boat or snowmobile up the fiord to the Akshayuk Pass, past the Arctic Circle to Thor Peak, Summit Lake and Mount Asgard.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Nunavut",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nu/auyuittuq",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "destination-nunavut",
+        "name": "Destination Nunavut",
+        "url": "https://destinationnunavut.ca"
+      },
+      {
+        "id": "uphere",
+        "name": "Up Here",
+        "url": "https://uphere.ca"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "globe-and-mail",
+        "name": "The Globe and Mail",
+        "url": "https://www.theglobeandmail.com"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "auyuittuq-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.706,
+          66.1463
+        ]
+      },
+      "properties": {
+        "name": "Auyuittuq Lodge",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The Pangnirtung Co-op's Inns North hotel and restaurant, the main place to sleep before and after the pass. Breakfast is included; other meals cost extra. Pangnirtung is a dry community and the lounge is alcohol-free, so leave bottles at home. Book early.",
+        "address": "Pangnirtung, NU X0A 0R0",
+        "locality": "Pangnirtung",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "destination-nunavut",
+          "uphere",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pisuktinu-tunngavik-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.69056,
+          66.15229
+        ]
+      },
+      "properties": {
+        "name": "Pisuktinu Tunngavik Territorial Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A territorial campground at the edge of Pangnirtung, with minimal services. It's where many hikers pitch a tent the night before the boat ride in and after they come out.",
+        "address": "Pisuktinu Tunngavik Territorial Park, Pangnirtung, NU X0A 0R0",
+        "locality": "Pangnirtung",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q29269087"
+        },
+        "match": {
+          "query": "Pisuktinu Tunngavik Territorial Park"
+        },
+        "sources": [
+          "parks-canada",
+          "uphere",
+          "globe-and-mail"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frobisher-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.5113,
+          63.748
+        ]
+      },
+      "properties": {
+        "name": "Frobisher Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 95-room hotel in Iqaluit's Astro Hill complex, where flights to Pangnirtung and Qikiqtarjuaq connect, with indoor passages to the Astro Theatre cinema, a grocery and three eateries. Book direct for the free airport shuttle and ask for a Frobisher Bay view.",
+        "address": "505D Astro Hill Terrace, Iqaluit, NU X0A 2H0",
+        "locality": "Iqaluit",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q111886957"
+        },
+        "sources": [
+          "frommers",
+          "destination-nunavut",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "granite-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.518,
+          63.7478
+        ]
+      },
+      "properties": {
+        "name": "The Granite Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dining room of the Discovery hotel in downtown Iqaluit, with French-inspired cooking, northern flavours and daily table d'hôte specials. Dinner runs nightly from 6 to 9, with brunch on Sundays. Reserve on 867-979-4433, a good last meal before flying north.",
+        "address": "1056 Mivvik St, Iqaluit, NU X0A 0H0",
+        "locality": "Iqaluit",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Granite Room"
+        },
+        "sources": [
+          "destination-nunavut",
+          "uphere",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "storehouse-bar-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.5113,
+          63.748
+        ]
+      },
+      "properties": {
+        "name": "Storehouse Bar & Grill",
+        "category": "bar",
+        "section": "eat",
+        "notes": "The Frobisher Inn's casual bar and grill: pub food, beer on tap, pool, sports on screen and live bands or a DJ some nights. It opens at 4 pm and is closed Sundays; an easy dinner if you're sleeping upstairs between flights.",
+        "address": "505D Astro Hill Terrace, Iqaluit, NU X0A 2H0",
+        "locality": "Iqaluit",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "destination-nunavut",
+          "uphere",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "auyuittuq-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.7035,
+          66.1468
+        ]
+      },
+      "properties": {
+        "name": "Auyuittuq National Park Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Exhibits and the Parks Canada office, where every trip starts with the mandatory registration and orientation, about two hours. Book it two weeks ahead (867-473-2500). Open weekdays 8:30 to 5 with a noon break, daily in July and August. Angmarlik Centre is next door.",
+        "address": "Pangnirtung, NU X0A 0R0",
+        "locality": "Pangnirtung",
+        "countryCode": "CA",
+        "match": {
+          "query": "Auyuittuq National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "qikiqtarjuaq-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.027,
+          67.5575
+        ]
+      },
+      "properties": {
+        "name": "Parks Canada Office, Qikiqtarjuaq",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's northern office, for trips that start or end at North Pangnirtung Fiord. It's closed from late September to early March and keeps variable hours the rest of the year, so call 867-927-8834 to set an orientation time.",
+        "address": "Qikiqtarjuaq, NU X0A 0B0",
+        "locality": "Qikiqtarjuaq",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Small government office with no street address; pinned in the hamlet centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uqqurmiut-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.70861,
+          66.14694
+        ]
+      },
+      "properties": {
+        "name": "Uqqurmiut Centre for Arts & Crafts",
+        "category": "gallery",
+        "section": "see",
+        "notes": "Pangnirtung's arts centre, home to the tapestry studio and print shop, where you can often watch weavers and printmakers at work and take home a print. Its website no longer loads, so call 867-473-8669 before walking over.",
+        "address": "Pangnirtung, NU X0A 0R0",
+        "locality": "Pangnirtung",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q48792085"
+        },
+        "sources": [
+          "parks-canada",
+          "globe-and-mail",
+          "uphere"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inukpak-outfitting",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.44241,
+          63.72858
+        ]
+      },
+      "properties": {
+        "name": "Inukpak Outfitting",
+        "category": "attraction",
+        "section": "see",
+        "notes": "An Iqaluit tour company on Parks Canada's list, running guided Akshayuk Pass hikes and ski trips that take care of flights, boats and park fees. No 2026 dates were ever posted, so email well ahead to ask what's running.",
+        "address": "3310 Niaqunngusiariaq, Iqaluit, NU X0A 2H0",
+        "locality": "Iqaluit",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arctic-circle-auyuittuq",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.39,
+          66.563
+        ]
+      },
+      "properties": {
+        "name": "Arctic Circle",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The line crosses the southern end of the pass. In April, Parks Canada runs guided snowmobile day trips from Pangnirtung that stop below Crater Lake and walk across it; reserve by 10 am the Friday before.",
+        "address": "Akshayuk Pass, Auyuittuq National Park, NU",
+        "locality": "Akshayuk Pass",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked line in a roadless pass; pinned on the valley floor at about 66.56 N"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thor-peak",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.3167,
+          66.5333
+        ]
+      },
+      "properties": {
+        "name": "Thor Peak",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "One of the big landmarks on the southern half of the pass; on the April Arctic Circle day trips you may glimpse it if the weather allows. The stretch from Thor to Glacier Lake is the roughest going, with moraines and many river crossings.",
+        "address": "Akshayuk Pass, Auyuittuq National Park, NU",
+        "locality": "Akshayuk Pass",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q1853477"
+        },
+        "match": {
+          "skip": "A summit in a roadless park; pinned at the peak from Wikidata"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-asgard",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.27444,
+          66.67222
+        ]
+      },
+      "properties": {
+        "name": "Mount Asgard",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "One of the peaks, with Thor and Odin, that marks the way through the pass, rising west of Summit Lake. Climbing here is for the very experienced only: rescue teams come from outside Nunavut. Contact the park office well ahead to get approval for caches and base camps.",
+        "address": "Akshayuk Pass, Auyuittuq National Park, NU",
+        "locality": "Akshayuk Pass",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q1854144"
+        },
+        "match": {
+          "skip": "A summit in a roadless park; pinned at the peak from Wikidata"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "akshayuk-pass-overlord",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.445,
+          66.372
+        ]
+      },
+      "properties": {
+        "name": "Akshayuk Pass from Overlord",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The 97-km pass through the mountains, with no marked trail and nine emergency shelters a day apart. Most people go in from Overlord, reached by outfitter boat from Pangnirtung, and hike to Summit Lake and back in 5 or 6 days. July and August are the main months.",
+        "address": "Overlord, Pangnirtung Fiord, Auyuittuq National Park, NU",
+        "locality": "Akshayuk Pass",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat landing at the head of Pangnirtung Fiord with no listing; pinned near Overlord Peak"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "summit-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.16819,
+          66.64163
+        ]
+      },
+      "properties": {
+        "name": "Summit Lake",
+        "category": "landmark",
+        "section": "hike",
+        "notes": "The usual turnaround for hikers coming in from Overlord, with Mount Asgard to the west. Carry a satellite messenger and leave spare days: weather and river levels change the plan.",
+        "address": "Akshayuk Pass, Auyuittuq National Park, NU",
+        "locality": "Akshayuk Pass",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22435816"
+        },
+        "match": {
+          "skip": "A lake in a roadless pass; pinned at its centre from Wikidata"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}
