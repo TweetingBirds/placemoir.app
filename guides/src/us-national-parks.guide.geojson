@@ -808,7 +808,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.109,
+          -112.1093,
           36.0591
         ]
       },
@@ -817,13 +817,13 @@
         "category": "national-park",
         "section": "southwest",
         "notes": "A mile deep and up to 18 miles wide. The South Rim is open all year with the classic viewpoints; the quieter North Rim is open mid-May to mid-October.",
-        "address": "20 South Entrance Rd, Grand Canyon, AZ 86023",
+        "address": "8 S Entrance Rd, Grand Canyon, AZ 86046",
         "locality": "Grand Canyon Village",
         "sources": [
           "nps"
         ],
         "match": {
-          "query": "Grand Canyon Visitor Center"
+          "query": "South Rim Visitor Center"
         }
       }
     },
