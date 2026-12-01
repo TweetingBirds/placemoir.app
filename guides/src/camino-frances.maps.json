@@ -61,12 +61,6 @@
     "longitude": -4.346549,
     "name": "Albergue En El Camino"
   },
-  "albergue-isaac-santiago": {
-    "address": "Calle de San Lázaro, 2, 31210 Los Arcos, Navarra, Spain",
-    "latitude": 42.568975,
-    "longitude": -2.194158,
-    "name": "Albergue Isaac Santiago"
-  },
   "albergue-jacques-de-molay": {
     "address": "Travesía de la Iglesia, 18, 34349 Terradillos de los Templarios, Palencia, Spain",
     "appleMapsID": "I93F25169DA527729",

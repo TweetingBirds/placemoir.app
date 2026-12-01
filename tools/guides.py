@@ -99,7 +99,8 @@ CATEGORIES = {"restaurant": "Restaurant", "cafe": "Café", "bar": "Bar", "hotel"
 # What a guide covers. "city" is the default when a source leaves "kind" out; the guides
 # list groups by kind, in this order, once more than one kind is published.
 KINDS = {"city": "Cities", "park": "National parks", "state-parks": "State parks", "route": "Trips",
-         "food": "Food", "theme": "Themed lists", "season": "Seasons", "weekend": "Weekends and day trips"}
+         "food": "Food", "theme": "Themed lists", "checklist": "Checklists", "season": "Seasons",
+         "weekend": "Weekends and day trips"}
 MOVED_METRES = 300
 SEARCH_RADIUS_METRES = 2000
 STREET_RADIUS_METRES = 5000
@@ -108,12 +109,12 @@ NOTES_MAX = 300
 
 # MARK: Sources
 
-# Field Guide format 0.2: each source is guides/src/<slug>.guide.geojson, a GeoJSON
-# FeatureCollection with a `guide` object, one Point feature per place and optional route
-# lines. The spec lives in the private repo natebird/placemoir-guide-spec; this file checks the
-# same rules with the standard library and turns each source into the shape the rest of the
-# script builds from.
-FORMAT_VERSION = "0.2"
+# Field Guide format 0.2 or 0.3 (0.3 adds the checklist kind): each source is
+# guides/src/<slug>.guide.geojson, a GeoJSON FeatureCollection with a `guide` object, one Point
+# feature per place and optional route lines. The spec lives in the private repo
+# natebird/placemoir-guide-spec; this file checks the same rules with the standard library and
+# turns each source into the shape the rest of the script builds from.
+FORMAT_VERSIONS = {"0.2", "0.3"}
 STATUSES = ("draft", "published", "retired")
 # Guide categories, and the Placemoir category each one imports as (category-map.json in the spec).
 SPEC_CATEGORIES = {
@@ -193,8 +194,8 @@ def validate(doc, stem):
     problems = []
     if not isinstance(doc, dict) or doc.get("type") != "FeatureCollection":
         return ["type: must be \"FeatureCollection\""]
-    if doc.get("placemoirGuide") != FORMAT_VERSION:
-        problems.append(f"placemoirGuide: must be \"{FORMAT_VERSION}\"")
+    if doc.get("placemoirGuide") not in FORMAT_VERSIONS:
+        problems.append('placemoirGuide: must be "0.2" or "0.3"')
     for key in unknown(doc, {"type", "placemoirGuide", "guide", "features", "bbox"}):
         problems.append(f"{key}: unknown field (extensions start with x-)")
     guide, features = doc.get("guide"), doc.get("features")
@@ -1038,8 +1039,15 @@ def simplify(name, city):
 
 
 def similarity(a, b, city=()):
-    """How alike two names are, 0 to 1, ignoring "the" and the guide's city."""
+    """How alike two names are, 0 to 1, ignoring "the" and the guide's city.
+
+    A place named only with the guide's own words (the Gateway Arch in the gateway-arch guide)
+    would have nothing left once those words go, so then both names keep them.
+    """
+    a_raw, b_raw = a, b
     a, b = simplify(a, city), simplify(b, city)
+    if not a or not b:
+        a, b = simplify(a_raw, ()), simplify(b_raw, ())
     if a and b and (a in b or b in a):
         return 1.0
     return difflib.SequenceMatcher(None, a, b).ratio()
