@@ -307,7 +307,7 @@
           "parks-canada"
         ],
         "match": {
-          "query": "Terra Nova National Park"
+          "skip": "Apple's search returns the park only on some runs"
         }
       }
     },
