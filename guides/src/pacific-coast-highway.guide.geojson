@@ -1063,7 +1063,10 @@
         "position": 50,
         "notes": "Three miles of beach and tide pools plus a historic district of 1930s beach cottages, some of which rent overnight. Cottage booking opens months ahead; check the official site.",
         "address": "8471 N Coast Hwy, Laguna Beach, CA 92651",
-        "locality": "Newport Coast"
+        "locality": "Newport Coast",
+        "match": {
+          "query": "Crystal Cove State Park Laguna Beach"
+        }
       }
     },
     {
