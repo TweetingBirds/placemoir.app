@@ -1,0 +1,514 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "wood-buffalo",
+    "status": "draft",
+    "kind": "park",
+    "name": "Wood Buffalo from Fort Smith to Pine Lake",
+    "description": "A few days in Canada's largest national park: wood bison on the road from Fort Smith, a barefoot walk on the Salt Plains, spring garter snakes at Salt River, a swim and a night under the world's largest dark sky at Pine Lake, and pelicans on the Slave River rapids back in town.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Northwest Territories",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "nahanni",
+      "elk-island"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nt/woodbuffalo",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "nwt-parks",
+        "name": "NWT Parks",
+        "url": "https://www.nwtparks.ca"
+      },
+      {
+        "id": "fort-smith-tourism",
+        "name": "Town of Fort Smith Tourism",
+        "url": "https://www.fortsmith.ca/stay"
+      },
+      {
+        "id": "spectacular-nwt",
+        "name": "Spectacular NWT (Northwest Territories Tourism)",
+        "url": "https://spectacularnwt.com"
+      },
+      {
+        "id": "snowseekers",
+        "name": "SnowSeekers",
+        "url": "https://snowseekers.ca"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "cabin-radio",
+        "name": "Cabin Radio",
+        "url": "https://cabinradio.ca"
+      },
+      {
+        "id": "tawbas",
+        "name": "Thebacha & Wood Buffalo Astronomical Society",
+        "url": "https://www.tawbas.ca"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pine-lake-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.22888,
+          59.53566
+        ]
+      },
+      "properties": {
+        "name": "Pine Lake Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only drive-in campground: 18 sites without power beside a sinkhole lake, 60 km south of Fort Smith. Open from the Victoria Day weekend to September 30. Ten sites can be reserved; the rest are first come, first served, paid at the kiosk. The water isn't drinkable, so bring your own.",
+        "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
+        "locality": "Pine Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Pine Lake Campground Wood Buffalo"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "queen-elizabeth-territorial-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.91163,
+          60.02377
+        ]
+      },
+      "properties": {
+        "name": "Queen Elizabeth Territorial Park",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A territorial campground on the edge of Fort Smith, with powered and group sites, showers, washrooms and walking trails into town. A comfortable base if you'd rather not drive 60 km to Pine Lake each night. Closed for winter now; book at nwtparks.ca.",
+        "address": "Teepee Trail, Fort Smith, NT X0E 0P0",
+        "locality": "Fort Smith",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q30016714"
+        },
+        "sources": [
+          "nwt-parks",
+          "fort-smith-tourism",
+          "spectacular-nwt"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pelican-rapids-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8938,
+          60.0044
+        ]
+      },
+      "properties": {
+        "name": "Pelican Rapids Inn & Suites",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Fort Smith's full-service hotel, a few steps along McDougal Road from the visitor centre: 42 rooms, a lounge, a gift store and the Pelican Boardroom Restaurant, open daily for all three meals. Handy after a long day on the gravel. Call 867-872-2789 to book.",
+        "address": "152 McDougal Rd, Fort Smith, NT X0E 0P0",
+        "locality": "Fort Smith",
+        "countryCode": "CA",
+        "match": {
+          "query": "Pelican Rapids Inn"
+        },
+        "sources": [
+          "spectacular-nwt",
+          "snowseekers",
+          "fort-smith-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "berros-pizzeria",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8965,
+          60.0056
+        ]
+      },
+      "properties": {
+        "name": "Berro's Pizzeria",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The town's pick for the best pizza in the territory; in 2025 it marked the prime minister's homecoming with a pie named the Carney-vore. Eat in, or call 867-872-3332 and take a pizza down to the picnic tables at Salt River.",
+        "address": "195 McDougal Rd, Fort Smith, NT X0E 0P0",
+        "locality": "Fort Smith",
+        "countryCode": "CA",
+        "match": {
+          "query": "Berro's Pizzeria"
+        },
+        "sources": [
+          "fort-smith-tourism",
+          "cabin-radio"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nsixty-trading-company",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8885,
+          60.005
+        ]
+      },
+      "properties": {
+        "name": "Nsixty Trading Company",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A self-styled 21st-century general store on King Street selling coffee and tea, specialty foods, games and electronics. Grab a coffee here in the morning and stock the cooler before heading into the park.",
+        "address": "75 King St, Fort Smith, NT X0E 0P0",
+        "locality": "Fort Smith",
+        "countryCode": "CA",
+        "sources": [
+          "fort-smith-tourism",
+          "spectacular-nwt",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fort-smith-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.893,
+          60.0042
+        ]
+      },
+      "properties": {
+        "name": "Wood Buffalo National Park Visitor Centre (Fort Smith)",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park and town share this centre: exhibits, trip planning, backcountry permits, Wi-Fi and canoe and paddleboard rentals. It's closed until an expected May 1, 2027 opening, but maps sit in the lobby. Call 867-872-7960.",
+        "address": "149 McDougal Rd, Fort Smith, NT X0E 0P0",
+        "locality": "Fort Smith",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wood Buffalo National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fort-chipewyan-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.15833,
+          58.71444
+        ]
+      },
+      "properties": {
+        "name": "Wood Buffalo National Park Visitor Centre (Fort Chipewyan)",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park office in Fort Chipewyan, on Lake Athabasca by the Peace-Athabasca Delta. No all-weather road comes here: fly in, or drive the winter road from Fort Smith when it's open. Weekdays 8 to noon and 1 to 4:30; call 780-697-3662.",
+        "address": "124B Mackenzie Ave, Fort Chipewyan, AB T0P 1B0",
+        "locality": "Fort Chipewyan",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Exact building not in an official source; pinned at the Wikidata point for Fort Chipewyan"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "highway-5-bison",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.4912,
+          60.0053
+        ]
+      },
+      "properties": {
+        "name": "Highway 5 and Pine Lake Road (bison)",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Wood bison graze along both roads, so slow down, stay in the car to watch, and on foot keep at least 100 m away. There's no cell signal for hundreds of km; free Wi-Fi (password highway5) is at the grader shed pull-off about 100 km west of Fort Smith.",
+        "address": "NWT-5, Wood Buffalo National Park, NT",
+        "locality": "Highway 5",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Two highways, not a single place; pinned on Highway 5 at the Salt Plains Access Road turnoff"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salt-plains-lookout",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.4049,
+          59.9667
+        ]
+      },
+      "properties": {
+        "name": "Salt Plains Lookout",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A viewpoint and picnic area at the top of an escarpment over white salt flats, where saline springs build salt mounds. Bring binoculars for cranes, pelicans and swans, and watch for bison and bears. The 11 km gravel access road off Highway 5 doesn't suit trailers.",
+        "address": "Salt Plains Access Rd, Wood Buffalo National Park, AB",
+        "locality": "Salt Plains",
+        "countryCode": "CA",
+        "match": {
+          "query": "Salt Plains Day Use Area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salt-river-day-use-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.975,
+          59.814
+        ]
+      },
+      "properties": {
+        "name": "Salt River Day Use Area",
+        "category": "park",
+        "section": "see",
+        "notes": "A riverside picnic area 24 km south of Fort Smith, with picnic tables, a community fire pit and the Dëldël Kué shelter with its wood stove. In late April or early May, red-sided garter snakes emerge from the dens by the Karstland Trail, which is open only as far as the snake pits.",
+        "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
+        "locality": "Salt River",
+        "countryCode": "CA",
+        "match": {
+          "query": "Salt River Day Use Area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pine-lake-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.2385,
+          59.5315
+        ]
+      },
+      "properties": {
+        "name": "Pine Lake Day Use Area and Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "A sandy beach on a clear, blue-green sinkhole lake, with change rooms, a cook shelter and a playground. Ice is gone by late June, and the water is warm enough from July to early September. There are no lifeguards, and the lake bottom drops off fast.",
+        "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
+        "locality": "Pine Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Pine Lake Day Use Area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pine-lake-dark-sky-circle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.239,
+          59.5325
+        ]
+      },
+      "properties": {
+        "name": "Dark Sky Circle at Pine Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Reclining benches for stargazing in the world's largest dark sky preserve. Nights are too bright from May to July; come from late August. The Fort Smith astronomy society's Dark Sky Festival was September 3–6 in 2026; watch tawbas.ca for 2027 dates.",
+        "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
+        "locality": "Pine Lake",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Viewing benches inside the Pine Lake day-use area, with no separate map listing"
+        },
+        "sources": [
+          "parks-canada",
+          "tawbas"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "slave-river-rapids",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.86883,
+          60.01699
+        ]
+      },
+      "properties": {
+        "name": "Slave River Rapids (Rapids of the Drowned)",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Big whitewater on the edge of Fort Smith, where American white pelicans nest on the river islands in one of their most northerly colonies. Come in the evening light with binoculars, and keep well back from the water.",
+        "address": "Slave River, Fort Smith, NT X0E 0P0",
+        "locality": "Fort Smith",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22659466"
+        },
+        "match": {
+          "query": "Rapids of the Drowned"
+        },
+        "sources": [
+          "nwt-parks",
+          "fort-smith-tourism",
+          "spectacular-nwt"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salt-plains-access-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.4052,
+          59.9669
+        ]
+      },
+      "properties": {
+        "name": "Salt Plains Access Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 350 m path down the escarpment from the lookout to the salt flats; 700 m return. Find the spring near the trees and walk barefoot among the salt mounds. It's open, and dogs on leash are allowed.",
+        "address": "Salt Plains Access Rd, Wood Buffalo National Park, AB",
+        "locality": "Salt Plains",
+        "countryCode": "CA",
+        "match": {
+          "query": "Salt Plains Access Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salt-river-meadows-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.974,
+          59.8135
+        ]
+      },
+      "properties": {
+        "name": "Salt River Meadows Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.2-km loop through wildflower meadows and beside a salty stream, from across Pine Lake Road from the day-use parking lot. It's open, but there are stream crossings, so wear shoes that can get wet.",
+        "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
+        "locality": "Salt River",
+        "countryCode": "CA",
+        "match": {
+          "query": "Salt River Meadows Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeside-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.2365,
+          59.531
+        ]
+      },
+      "properties": {
+        "name": "Lakeside Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A shoreline walk through spruce and aspen from the Pine Lake day-use area toward Kettle Point, 3.1 km one way. Only the stretch to the Lane Lake turnoff is open; the rest, and the Lane Lake Trail, are closed after the 2023 fires.",
+        "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
+        "locality": "Pine Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lakeside Trail Pine Lake"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

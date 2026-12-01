@@ -1,0 +1,508 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "mingan-archipelago",
+    "status": "draft",
+    "kind": "park",
+    "name": "Mingan Archipelago from Île Quarry to Île aux Perroquets",
+    "description": "Two or three days on Québec's North Shore, island-hopping by licensed boat: the limestone monoliths of Île Quarry and Île Niapiskau, puffins off the lighthouse on Île aux Perroquets, the barrens of Île Nue de Mingan, a night in an oTENTik, and lobster back in Havre-Saint-Pierre.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Québec",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/qc/mingan",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "tourisme-cote-nord",
+        "name": "Tourisme Côte-Nord",
+        "url": "https://www.tourismecote-nord.com"
+      },
+      {
+        "id": "bonjour-quebec",
+        "name": "Bonjour Québec (Tourisme Québec)",
+        "url": "https://www.bonjourquebec.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "auberge-ile-aux-perroquets",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.20667,
+          50.22047
+        ]
+      },
+      "properties": {
+        "name": "Auberge de l'Île aux Perroquets",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Sleep in the keeper's or assistant keeper's house at the lighthouse station off Longue-Pointe-de-Mingan, with puffins and razorbills nesting all around. The 2026 season ran June 15 to September 1; book through the Corporation de l'Île aux Perroquets well ahead.",
+        "address": "Île aux Perroquets, Longue-Pointe-de-Mingan, QC",
+        "locality": "Western Islands",
+        "countryCode": "CA",
+        "match": {
+          "query": "Auberge de l'île aux Perroquets"
+        },
+        "sources": [
+          "parks-canada",
+          "tourisme-cote-nord",
+          "bonjour-quebec"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "otentik-baie-de-quarry-est",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.79503,
+          50.21932
+        ]
+      },
+      "properties": {
+        "name": "oTENTik, Baie de Quarry Est",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Six furnished oTENTik tents on Île Quarry, each sleeping up to six, with a propane barbecue outside; cooking indoors is not allowed. Get your permit in Havre-Saint-Pierre at least an hour before your boat, and pack drinking water and food for two extra days.",
+        "address": "Baie de Quarry Est, Île Quarry, Havre-Saint-Pierre, QC",
+        "locality": "Central Islands",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Park accommodation units on an island, not a separate Apple Maps place"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hotel-motel-du-havre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.6061,
+          50.24467
+        ]
+      },
+      "properties": {
+        "name": "Hôtel-Motel du Havre",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 70-unit hotel and motel in Havre-Saint-Pierre, open all year, with free parking and a restaurant on site. It is a short drive to the marina where the boats to Île Quarry and Île Niapiskau leave, so it suits an early departure.",
+        "address": "970 Boulevard de l'Escale, Havre-Saint-Pierre, QC G0G 1P0",
+        "locality": "Havre-Saint-Pierre",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "tourisme-cote-nord",
+          "bonjour-quebec"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chez-julie",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.60663,
+          50.2372
+        ]
+      },
+      "properties": {
+        "name": "Restaurant Chez Julie",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A seafood house in Havre-Saint-Pierre since 1977, with lobster, crab, scallops and Nordic shrimp on the menu. Dinner only, from 4 to 9 p.m. daily. Its separate shop of North Shore products is down by the water on Promenade des Anciens, next to the park's reception centre.",
+        "address": "1023 Rue de la Dulcinée, Havre-Saint-Pierre, QC G0G 1P0",
+        "locality": "Havre-Saint-Pierre",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "tourisme-cote-nord",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restaurant-la-promenade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.59783,
+          50.23936
+        ]
+      },
+      "properties": {
+        "name": "Restaurant La Promenade",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A casual seafood restaurant right on the shore of Havre-Saint-Pierre, looking out toward the islands, open all year, with a patio. Breakfast from 7 a.m. Thursday to Sunday only; Monday to Wednesday it opens at 11, so plan early-boat breakfasts around that.",
+        "address": "1197 Promenade des Anciens, Havre-Saint-Pierre, QC G0G 1P0",
+        "locality": "Havre-Saint-Pierre",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "tourisme-cote-nord",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "havre-saint-pierre-reception-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.60617,
+          50.23672
+        ]
+      },
+      "properties": {
+        "name": "Havre-Saint-Pierre Reception and Interpretation Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main centre, in the Portail Pélagie-Cormier at the marina, with an exhibit on island life, fossils and the poet Roland Jomphe. Campers must get their permit here or at Longue-Pointe. Open daily from early June to early October; Services Maritimes Boréale boats leave from the same marina.",
+        "address": "1010 Promenade des Anciens, Havre-Saint-Pierre, QC G0G 1P0",
+        "locality": "Havre-Saint-Pierre",
+        "countryCode": "CA",
+        "match": {
+          "query": "Portail Pélagie-Cormier"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "longue-pointe-reception-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.15754,
+          50.26091
+        ]
+      },
+      "properties": {
+        "name": "Longue-Pointe-de-Mingan Reception and Interpretation Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The western centre, open daily from mid-June to early September, with the exhibit Des îles à la mer on the western islands, their seabirds and their Indigenous and Basque past. Check in here before a boat from the village to Île aux Perroquets or Île Nue.",
+        "address": "625 Rue du Centre, Longue-Pointe-de-Mingan, QC G0G 1V0",
+        "locality": "Longue-Pointe-de-Mingan",
+        "countryCode": "CA",
+        "match": {
+          "query": "Réserve de parc national de l’Archipel-de-Mingan Longue-Pointe-de-Mingan"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anse-des-erosions",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.79806,
+          50.21083
+        ]
+      },
+      "properties": {
+        "name": "Anse des Érosions, Île Quarry",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A cove on the south side of Île Quarry lined with tall flowerpot-shaped monoliths, reached on boardwalks through forest, bog and barrens. Boats from Havre-Saint-Pierre land on Île Quarry, where a Parks Canada guide leads the walk. Climbing the monoliths is forbidden; the soft limestone crumbles.",
+        "address": "Île Quarry, Havre-Saint-Pierre, QC",
+        "locality": "Central Islands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22430425"
+        },
+        "match": {
+          "skip": "A cove on an island with no Apple Maps listing of its own"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anse-des-bonnes-femmes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.73111,
+          50.2075
+        ]
+      },
+      "properties": {
+        "name": "Anse des Bonnes Femmes, Île Niapiskau",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The monolith beach of Île Niapiskau, home of the stone figure called the Bonne Femme, with fossils about 465 million years old in the rock. Guided stops run daily in season from Havre-Saint-Pierre. Keep to the shoreline: the barrens behind it are closed to protect rare plants.",
+        "address": "Île Niapiskau, Havre-Saint-Pierre, QC",
+        "locality": "Central Islands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22430260"
+        },
+        "match": {
+          "skip": "A cove on an island with no Apple Maps listing of its own"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ile-aux-perroquets",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.20667,
+          50.22047
+        ]
+      },
+      "properties": {
+        "name": "Île aux Perroquets Lighthouse Station",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A red-and-white light station in service since 1888 on a small island named for its puffins, which nest here with razorbills. Boats from Longue-Pointe-de-Mingan land with a guide, and the foghorn shed holds an exhibit on keepers' lives. Hiker numbers are capped, so book early.",
+        "address": "Île aux Perroquets, Longue-Pointe-de-Mingan, QC",
+        "locality": "Western Islands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q109324551"
+        },
+        "match": {
+          "query": "Phare de l'île aux Perroquets"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ile-du-fantome",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.68139,
+          50.22889
+        ]
+      },
+      "properties": {
+        "name": "Île du Fantôme",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Named for the schooner Phantom, wrecked here in 1862: rounded monoliths, ledges cut like a chessboard and arctic-alpine plants along the short Sentier des Campanules. Guided stops run from late June to early September; pair it with Île Niapiskau on one boat trip.",
+        "address": "Île du Fantôme, Havre-Saint-Pierre, QC",
+        "locality": "Central Islands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22385363"
+        },
+        "match": {
+          "skip": "An island; Apple Maps lists it at its centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sentier-de-la-lumiere",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.5577,
+          50.204
+        ]
+      },
+      "properties": {
+        "name": "Sentier de la Lumière, Petite île au Marteau",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1-km trail to the light station first lit in 1915, with interpretive panels around the keepers' buildings and arctic-alpine plants in the barrens. Services Maritimes Boréale stops here on its eastern trips from Havre-Saint-Pierre. Watch for puffins and murres on the crossing.",
+        "address": "Petite île au Marteau, Havre-Saint-Pierre, QC",
+        "locality": "Eastern Islands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q32755657"
+        },
+        "match": {
+          "query": "Phare de la Petite île au Marteau"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grosse-ile-au-marteau",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.54785,
+          50.22022
+        ]
+      },
+      "properties": {
+        "name": "Grosse île au Marteau Shoreline Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4.1-km shoreline loop below tall cliffs, about an hour and a half. Open only from July 1, and part of the shore stays closed for nesting birds; if eagles nest, you walk out and back instead. Hiker numbers are limited, so book your boat early.",
+        "address": "Grosse île au Marteau, Havre-Saint-Pierre, QC",
+        "locality": "Eastern Islands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22650652"
+        },
+        "match": {
+          "skip": "An island shoreline route with no single trailhead in Apple Maps"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cypripedes-ile-quarry",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.79503,
+          50.21932
+        ]
+      },
+      "properties": {
+        "name": "Les Cypripèdes Loop, Île Quarry",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The long way round Île Quarry: 10.8 km, about five hours, mixing boardwalk and shoreline, starting by the Baie de Quarry campsites. Le Petit Percé (3.8 km) is the shorter loop. Walk the shore at low tide and stay clear of the cliff bases, where rock falls.",
+        "address": "Baie de Quarry, Île Quarry, Havre-Saint-Pierre, QC",
+        "locality": "Central Islands",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Island trail network with no Apple Maps trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sentier-a-samuel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.76111,
+          50.22278
+        ]
+      },
+      "properties": {
+        "name": "Sentier à Samuel, Île Niapiskau",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4.1-km linear trail from the Anse du Noroît campsites to the monoliths at Anse des Bonnes Femmes, about an hour and a half each way. The short Sentier du poète Jomphe loops to a sea lookout. The forest is badly defoliated by insects; watch for falling trees.",
+        "address": "Anse du Noroît, Île Niapiskau, Havre-Saint-Pierre, QC",
+        "locality": "Central Islands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22431489"
+        },
+        "match": {
+          "skip": "Island trail with no Apple Maps trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ile-nue-de-mingan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.12556,
+          50.21056
+        ]
+      },
+      "properties": {
+        "name": "Île Nue de Mingan Shoreline Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 7.8-km loop round a bare island of barrens and monoliths, including La Montagnaise, the archipelago's tallest, about three and a half hours. Boats leave from Longue-Pointe-de-Mingan and hiker numbers are capped. The island's centre is closed: stay on the trail and shore.",
+        "address": "Île Nue de Mingan, Longue-Pointe-de-Mingan, QC",
+        "locality": "Western Islands",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22403758"
+        },
+        "match": {
+          "skip": "An island shoreline route; Apple Maps lists the island at its centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

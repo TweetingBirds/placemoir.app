@@ -1,0 +1,448 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "wapusk",
+    "status": "draft",
+    "kind": "park",
+    "name": "Wapusk from Churchill to Cape Churchill",
+    "description": "A trip to the polar bear denning grounds on Hudson Bay: arrive in Churchill by train or Calm Air, start at the Parks Canada Visitor Centre in the old station, then go into roadless Wapusk only with a licensed operator, by helicopter over Cape Churchill in bear season or to Wat'chee Lodge for mothers and cubs in late winter.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Manitoba",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "destination-canada",
+        "name": "Destination Canada",
+        "url": "https://travel.destinationcanada.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "travel-manitoba",
+        "name": "Travel Manitoba",
+        "url": "https://www.travelmanitoba.com"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/mb/wapusk",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lazy-bear-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.17,
+          58.771
+        ]
+      },
+      "properties": {
+        "name": "Lazy Bear Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A hand-built 1999 lodge of reclaimed timber, with private baths, free wifi and a Scandinavian stone fireplace. Its sister outfit runs polar bear, beluga and aurora trips, so most fall guests come on a package; 2027 dates are already open.",
+        "address": "313 Kelsey Blvd, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "sources": [
+          "natgeo",
+          "destination-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tundra-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.174,
+          58.7705
+        ]
+      },
+      "properties": {
+        "name": "Tundra Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A family-run hotel on a quiet side street in the middle of town, with free breakfast and free airport pickup. Rooms cost most from October 8 to November 18, the height of bear season. The Tundra Pub is across the road.",
+        "address": "34 Franklin St, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "sources": [
+          "natgeo",
+          "travel-manitoba",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "seaport-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.1725,
+          58.7695
+        ]
+      },
+      "properties": {
+        "name": "Seaport Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 21-room hotel on the main street with its own restaurant and coffee shop, open all year. A free shuttle meets guests at the airport and the train station, and pets are allowed. A good fallback when the bear-season packages have filled the lodges.",
+        "address": "215 Kelsey Blvd, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "sources": [
+          "natgeo",
+          "destination-canada",
+          "travel-manitoba",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lazy-bear-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.17,
+          58.771
+        ]
+      },
+      "properties": {
+        "name": "Lazy Bear Café",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dining room of Lazy Bear Lodge, cooking northern game and fish such as elk and Arctic char, with produce from the lodge's own farm, Manitoba's northernmost. There's an espresso bar too. Book a table through the lodge's front desk.",
+        "address": "313 Kelsey Blvd, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lazy Bear Cafe"
+        },
+        "sources": [
+          "natgeo",
+          "destination-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tundra-pub",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.174,
+          58.7707
+        ]
+      },
+      "properties": {
+        "name": "Tundra Pub",
+        "category": "bar",
+        "section": "eat",
+        "notes": "The Tundra Inn's pub, across the street from the hotel, known for its Borealis Burger and for weekly open mic and live music nights. It shuts for the winter and is closed now until summer 2027. Call 204-675-8831 to reserve or order takeout.",
+        "address": "23 Franklin St, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "sources": [
+          "natgeo",
+          "destination-canada",
+          "travel-manitoba",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parks-canada-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.17431,
+          58.76778
+        ]
+      },
+      "properties": {
+        "name": "Parks Canada Visitor Centre (Churchill Train Station)",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's visitor centre in Churchill's historic train station, where VIA Rail trains arrive. Exhibits include a life-size polar bear maternity den. It's closed now but can open on request: email or call Parks Canada in Churchill (204-675-8863) before you go.",
+        "address": "1 Mantayo Seepee Meskanow, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q3096230"
+        },
+        "match": {
+          "query": "Churchill Train Station"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "churchill-airport",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.06639,
+          58.73917
+        ]
+      },
+      "properties": {
+        "name": "Churchill Airport",
+        "category": "airport",
+        "section": "see",
+        "notes": "No road reaches Churchill, so you come by train or fly in: Calm Air runs scheduled direct flights from Winnipeg and Thompson. Planes and helicopters are also the only way into Wapusk itself, which has no roads at all. Book fall flights early.",
+        "address": "Churchill Airport, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q2875820"
+        },
+        "match": {
+          "query": "Churchill Airport"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wapusk-national-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.3714,
+          57.7739
+        ]
+      },
+      "properties": {
+        "name": "Wapusk National Park",
+        "category": "national-park",
+        "section": "see",
+        "notes": "11,475 km² of tundra and boreal edge protecting one of the world's largest polar bear denning areas. There's no entry fee, but every activity in the park needs a licensed tour operator. Only satellite devices work out there; Parks Canada advises against paddling the coast.",
+        "address": "Wapusk National Park, MB",
+        "locality": "Wapusk National Park",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q1638019"
+        },
+        "match": {
+          "skip": "A roadless park with no address; pinned at the Wikidata point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cape-churchill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.21815,
+          58.76324
+        ]
+      },
+      "properties": {
+        "name": "Cape Churchill",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The point on Hudson Bay inside Wapusk where polar bears gather each fall to wait for sea ice. You can only get here with a licensed operator, usually by air. From home, watch the Polar Bears International webcam on explore.org in October and November.",
+        "address": "Cape Churchill, Wapusk National Park, MB",
+        "locality": "Wapusk National Park",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22419213"
+        },
+        "match": {
+          "skip": "A remote cape reached only by licensed operator; pinned from Canadian Geographical Names via Wikidata"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "watchee-expeditions",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.14417,
+          58.19833
+        ]
+      },
+      "properties": {
+        "name": "Wat'chee Expeditions (Wat'chee Lodge)",
+        "category": "lodge",
+        "section": "see",
+        "notes": "A licensed Wapusk operator whose lodge sits just outside the park. In February and March it takes guests into the denning area to see mothers and cubs leaving their dens. Book directly with Wat'chee in Churchill, 204-675-2114.",
+        "address": "Wat'chee Lodge, Chesnaye, MB",
+        "locality": "Wapusk National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Remote fly-in lodge with no street address; pinned at the old Chesnaye station site on the park edge"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hudson-bay-helicopters",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.06639,
+          58.73917
+        ]
+      },
+      "properties": {
+        "name": "Hudson Bay Helicopters",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Prairie Helicopters' Churchill base, one of the helicopter operators Parks Canada lists for aerial tours over Wapusk. Call 204-675-2576 for current trips and prices, and leave a spare day in case weather grounds the flight.",
+        "address": "Churchill Airport, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Hangar address not published; pinned at Churchill Airport"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "churchill-northern-studies-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.81909,
+          58.73751
+        ]
+      },
+      "properties": {
+        "name": "Churchill Northern Studies Centre",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A non-profit research station east of town, with business hours of 8 to 4. Walk the building on your own with a $5 day pass, or book guided tours of the green building or the old rocket range a day ahead. Its six-day Lords of the Arctic program runs in October and November.",
+        "address": "1 Launch Rd, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q30264710"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cape-merry-battery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.19984,
+          58.78871
+        ]
+      },
+      "properties": {
+        "name": "Cape Merry Battery",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A point at the mouth of the Churchill River with old Hudson's Bay Company cannon and a wide view of river, bay and Prince of Wales Fort. You can drive here from town. Parks Canada runs guided tours in polar bear season (closed for the season now) but no transport, so arrange a ride.",
+        "address": "Cape Merry, Churchill, MB R0B 0E0",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22426630"
+        },
+        "match": {
+          "query": "Cape Merry National Historic Site"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prince-of-wales-fort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.21329,
+          58.79715
+        ]
+      },
+      "properties": {
+        "name": "Prince of Wales Fort National Historic Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The stone ruins of an 18th-century Hudson's Bay Company fort across the river mouth from Churchill. Guided tours run in July and August, weather and tides allowing; boats go with Sea North Tours, Lazy Bear Expeditions or Custom Churchill Tours. Closed for the season now.",
+        "address": "Prince of Wales Fort, Churchill, MB",
+        "locality": "Churchill",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q1143671"
+        },
+        "match": {
+          "query": "Prince of Wales Fort"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}
