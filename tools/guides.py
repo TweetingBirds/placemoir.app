@@ -109,12 +109,12 @@ NOTES_MAX = 300
 
 # MARK: Sources
 
-# Field Guide format 0.2: each source is guides/src/<slug>.guide.geojson, a GeoJSON
-# FeatureCollection with a `guide` object, one Point feature per place and optional route
-# lines. The spec lives in the private repo natebird/placemoir-guide-spec; this file checks the
-# same rules with the standard library and turns each source into the shape the rest of the
-# script builds from.
-FORMAT_VERSION = "0.2"
+# Field Guide format 0.2 or 0.3 (0.3 adds the checklist kind): each source is
+# guides/src/<slug>.guide.geojson, a GeoJSON FeatureCollection with a `guide` object, one Point
+# feature per place and optional route lines. The spec lives in the private repo
+# natebird/placemoir-guide-spec; this file checks the same rules with the standard library and
+# turns each source into the shape the rest of the script builds from.
+FORMAT_VERSIONS = {"0.2", "0.3"}
 STATUSES = ("draft", "published", "retired")
 # Guide categories, and the Placemoir category each one imports as (category-map.json in the spec).
 SPEC_CATEGORIES = {
@@ -194,8 +194,8 @@ def validate(doc, stem):
     problems = []
     if not isinstance(doc, dict) or doc.get("type") != "FeatureCollection":
         return ["type: must be \"FeatureCollection\""]
-    if doc.get("placemoirGuide") != FORMAT_VERSION:
-        problems.append(f"placemoirGuide: must be \"{FORMAT_VERSION}\"")
+    if doc.get("placemoirGuide") not in FORMAT_VERSIONS:
+        problems.append('placemoirGuide: must be "0.2" or "0.3"')
     for key in unknown(doc, {"type", "placemoirGuide", "guide", "features", "bbox"}):
         problems.append(f"{key}: unknown field (extensions start with x-)")
     guide, features = doc.get("guide"), doc.get("features")
