@@ -1,0 +1,652 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "kenai-fjords",
+    "status": "draft",
+    "kind": "park",
+    "name": "Kenai Fjords from Exit Glacier to Aialik Bay",
+    "description": "Seward is the way in: walk to the edge of Exit Glacier, climb toward the Harding Icefield, then spend a long day on the water among tidewater glaciers, whales and sea lions. The road to Exit Glacier closes to cars from about late October to mid-May, and most services run Memorial Day to Labor Day.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alaska",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "denali",
+      "glacier-bay"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/kefj/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "travel-alaska",
+        "name": "Travel Alaska (State of Alaska tourism)",
+        "url": "https://www.travelalaska.com"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "adn",
+        "name": "Anchorage Daily News",
+        "url": "https://www.adn.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "exit-glacier-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.61812,
+          60.19097
+        ]
+      },
+      "properties": {
+        "name": "Exit Glacier Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only campground: 12 walk-in tent sites a short way before the nature center, free and first-come, with a 14-day limit. Cook and store food only in the shared shelter. No RVs or sleeping in cars. In July and August it often fills by early evening.",
+        "address": "Herman Leirer Rd, Seward, AK 99664",
+        "locality": "Exit Glacier",
+        "match": {
+          "query": "Exit Glacier Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kenai-fjords-glacier-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.78056,
+          59.89278
+        ]
+      },
+      "properties": {
+        "name": "Kenai Fjords Glacier Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The only lodge on the park's coast, on Native-owned land at Pedersen Lagoon and reached only by boat from Seward Harbor in summer. Sixteen cabins with private baths, guided kayaking and canoe outings, and dinners in the lodge. Open June to September; plan a night in Seward first.",
+        "address": "Pedersen Lagoon, Aialik Bay, AK",
+        "locality": "Kenai Fjords coast",
+        "match": {
+          "query": "Kenai Fjords Glacier Lodge"
+        },
+        "sources": [
+          "official",
+          "nps",
+          "fodors",
+          "travel-alaska"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kenai-fjords-wilderness-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.32889,
+          59.92722
+        ]
+      },
+      "properties": {
+        "name": "Kenai Fjords Wilderness Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Cabins on Fox Island in Resurrection Bay, just outside the park and 45 minutes by boat from Seward. Every stay includes a guided sea kayak outing, and the trip home is a long cruise into the fjords. Pack light: extra bags can wait at the Seward office.",
+        "address": "Fox Island, Resurrection Bay, Seward, AK 99664",
+        "locality": "Resurrection Bay",
+        "match": {
+          "query": "Kenai Fjords Wilderness Lodge"
+        },
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "seward-windsong-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.43119,
+          60.15101
+        ]
+      },
+      "properties": {
+        "name": "Seward Windsong Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Lodge rooms in the spruce by the Resurrection River, about four miles from downtown on the road to Exit Glacier, with Resurrection Roadhouse on site. Hourly shuttles run to town and the harbor in season. Open May 13 to September 14 in 2027.",
+        "address": "31772 Herman Leirer Rd, Seward, AK 99664",
+        "locality": "Seward",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hotel-seward",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.43891,
+          60.1014
+        ]
+      },
+      "properties": {
+        "name": "Hotel Seward",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A downtown hotel, in business since 1905, a short walk from the Alaska SeaLife Center, shops and restaurants. Handy if you are arriving by train or cruise ship and don't want a car.",
+        "address": "221 5th Ave, Seward, AK 99664",
+        "locality": "Seward",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "breeze-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.44023,
+          60.11855
+        ]
+      },
+      "properties": {
+        "name": "Breeze Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A hotel in the heart of the small boat harbor, close to the tour docks, and one of the few in Seward open all year. Its restaurant and lounge serve breakfast, lunch and dinner daily, so an early boat departure is easy.",
+        "address": "303 N Harbor Dr, Seward, AK 99664",
+        "locality": "Seward",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chinooks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.43996,
+          60.11893
+        ]
+      },
+      "properties": {
+        "name": "Chinooks Seafood and Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A locally owned seafood restaurant in the middle of the harbor, with Alaska beers and cocktails. Dinner only in summer, and it takes reservations just for groups of 10 or more, so go early. It stays open in winter but closes January and February.",
+        "address": "1404 4th Ave, Seward, AK 99664",
+        "locality": "Seward",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-cookery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.4389,
+          60.10119
+        ]
+      },
+      "properties": {
+        "name": "The Cookery",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Chef Kevin Lane and Stacey Lane's downtown restaurant, open since 2015: oysters brought in daily, local meats and Kenai Peninsula produce. Seasonal, back in 2027. No reservations and no waiting room; join the waitlist and walk the bay until your table is ready.",
+        "address": "209 5th Ave, Seward, AK 99664",
+        "locality": "Seward",
+        "sources": [
+          "official",
+          "adn",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lone-chicharron",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.44063,
+          60.1013
+        ]
+      },
+      "properties": {
+        "name": "The Lone Chicharron Taqueria",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Seward's first taqueria, opened in 2019 by the owners of The Cookery across the alley. Street tacos come with cabbage, cilantro and onion and are served family style. Ask for an extra plate if you are sharing; check hours before you go.",
+        "address": "215 4th Ave, Seward, AK 99664",
+        "locality": "Seward",
+        "match": {
+          "query": "The Lone Chicharron"
+        },
+        "sources": [
+          "official",
+          "adn",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kenai-fjords-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.43974,
+          60.11627
+        ]
+      },
+      "properties": {
+        "name": "Kenai Fjords National Park Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main visitor center sits outside the park at the Seward small boat harbor: a film, exhibits, a bookstore and rangers. Open daily 9 to 5:30 from Memorial Day weekend to Labor Day. Look up for the traditional Sugpiaq qayaq hanging inside.",
+        "address": "1212 4th Ave, Seward, AK 99664",
+        "locality": "Seward",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "exit-glacier-nature-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.63165,
+          60.18833
+        ]
+      },
+      "properties": {
+        "name": "Exit Glacier Nature Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Where every Exit Glacier trail begins: exhibits, a bookstore and rangers to check your hiking plans, open 9:30 to 5 from Memorial Day weekend to Labor Day. There is no cell service, and the lot fills from mid-morning to mid-afternoon in summer.",
+        "address": "24620 Herman Leirer Rd, Seward, AK 99664",
+        "locality": "Exit Glacier",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "herman-leirer-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.61812,
+          60.19097
+        ]
+      },
+      "properties": {
+        "name": "Herman Leirer Road (Exit Glacier Road)",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The only road into the park, leaving the Seward Highway north of town for the Exit Glacier lot. It isn't plowed, so it's closed to cars from about late October to mid-May and becomes a route for skis and fat bikes, and for snowmachines once the park opens it to them. Check road status first.",
+        "address": "Herman Leirer Rd, Seward, AK 99664",
+        "locality": "Exit Glacier",
+        "match": {
+          "skip": "A road, not a single place; pinned near the campground inside the park"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "exit-glacier-outwash-plain",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.63472,
+          60.18247
+        ]
+      },
+      "properties": {
+        "name": "Exit Glacier Outwash Plain",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The gravel flats below the glacier, crossed by its meltwater streams. The canyon from the ice down to the plain is closed because outburst floods can surge through at any time, in any weather. If you walk out onto the plain, watch for water rising fast.",
+        "address": "Herman Leirer Rd, Seward, AK 99664",
+        "locality": "Exit Glacier",
+        "match": {
+          "skip": "An open gravel plain, not a single named spot"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alaska-sealife-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.44195,
+          60.10004
+        ]
+      },
+      "properties": {
+        "name": "Alaska SeaLife Center",
+        "category": "aquarium",
+        "section": "see",
+        "notes": "A public aquarium that is also a marine research and wildlife rescue center, at the downtown end of the waterfront path. Good on a day too rough for boats. Open all year; from fall to spring it keeps shorter hours and closes some weekdays, so check first.",
+        "address": "301 Railway Ave, Seward, AK 99664",
+        "locality": "Seward",
+        "ids": {
+          "wikidata": "Q4708604"
+        },
+        "sources": [
+          "official",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "major-marine-tours",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.43991,
+          60.11942
+        ]
+      },
+      "properties": {
+        "name": "Major Marine Tours",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A family-owned Seward company running glacier and wildlife cruises of four to eight and a half hours, from big catamarans to small boats. The 2027 season runs March 20 to October 10. If you get seasick, pick a shorter trip in Resurrection Bay.",
+        "address": "1412 4th Ave, Seward, AK 99664",
+        "locality": "Seward",
+        "match": {
+          "query": "Major Marine Tours"
+        },
+        "sources": [
+          "official",
+          "frommers",
+          "adn"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kenai-fjords-tours",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.43999,
+          60.11721
+        ]
+      },
+      "properties": {
+        "name": "Kenai Fjords Tours",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Seward's original glacier and wildlife cruise company, with trips from a three-hour bay run to a full day in Northwestern Fjord. One noon departure is timed to the morning train from Anchorage. Dress for cold wind on deck, even on a sunny day.",
+        "address": "1304 4th Ave, Seward, AK 99664",
+        "locality": "Seward",
+        "match": {
+          "query": "Kenai Fjords Tours"
+        },
+        "sources": [
+          "official",
+          "frommers",
+          "adn"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aialik-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.71122,
+          59.84386
+        ]
+      },
+      "properties": {
+        "name": "Aialik Bay",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A main kayak drop-off. Don't paddle here from Seward: come with a guide, water taxi or charter. Two rustic cabins, Aialik and Holgate ($75 a night, summer only), are booked on Recreation.gov from January 1. Keep half a mile from glacier faces.",
+        "address": "Aialik Bay, Kenai Fjords National Park, AK",
+        "locality": "Kenai Fjords coast",
+        "match": {
+          "skip": "A large bay reached only by water; pinned at its center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "holgate-glacier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.91667,
+          59.86667
+        ]
+      },
+      "properties": {
+        "name": "Holgate Glacier",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A tidewater glacier at the head of Holgate Arm off Aialik Bay, where you may hear ice calving. Swell, glacier winds and boat wakes can make the arm rough for kayaks; avoid the small beaches near the ice, which glacier waves can sweep.",
+        "address": "Holgate Arm, Aialik Bay, Kenai Fjords National Park, AK",
+        "locality": "Kenai Fjords coast",
+        "match": {
+          "skip": "Reached only by boat; pinned on the glacier"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "northwestern-fjord",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.03154,
+          59.87335
+        ]
+      },
+      "properties": {
+        "name": "Northwestern Fjord",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The long fjord west of Aialik Bay, ending at Northwestern Glacier; Kenai Fjords Tours' eight-hour cruise, with breakfast and lunch aboard, heads here. Kayakers dropped off by water taxi will find long, flat camping beaches.",
+        "address": "Northwestern Fiord, Kenai Fjords National Park, AK",
+        "locality": "Kenai Fjords coast",
+        "match": {
+          "skip": "Reached only by boat; pinned at Northwestern Glacier"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bear-glacier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.6361,
+          59.9917
+        ]
+      },
+      "properties": {
+        "name": "Bear Glacier",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park's longest glacier, ending in a lagoon full of building-sized icebergs about 12 miles southwest of Seward. Icebergs can roll without warning, so stay well back. Fog and surf are common; NPS advises a water taxi over paddling there.",
+        "address": "Bear Glacier, Kenai Fjords National Park, AK",
+        "locality": "Kenai Fjords coast",
+        "match": {
+          "skip": "Reached only by water; pinned on the glacier"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "harding-icefield-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.63776,
+          60.184
+        ]
+      },
+      "properties": {
+        "name": "Harding Icefield Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 7.8-mile round trip from the valley floor to a view over the icefield, gaining about 1,000 feet a mile. Allow 6 to 8 hours. Snow can cover the upper trail into July. Black bears are seen most days; carry bear spray and at least 2 liters of water.",
+        "address": "Herman Leirer Rd, Seward, AK 99664",
+        "locality": "Exit Glacier",
+        "match": {
+          "query": "Harding Icefield Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-view-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.63134,
+          60.18829
+        ]
+      },
+      "properties": {
+        "name": "Glacier View Loop Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile accessible loop from the nature center through cottonwood forest to a wide view of Exit Glacier coming down from the icefield. The easiest way to see the glacier. No pets or bikes on the trails.",
+        "address": "Herman Leirer Rd, Seward, AK 99664",
+        "locality": "Exit Glacier",
+        "match": {
+          "query": "Glacier View Loop Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-overlook-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.64539,
+          60.18017
+        ]
+      },
+      "properties": {
+        "name": "Glacier Overlook Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the kiosk on the Glacier View Loop, a moderately strenuous 0.6 miles more to the Exit Glacier Overlook. The trail stays out of the flood-prone canyon below the ice, so keep to it.",
+        "address": "Herman Leirer Rd, Seward, AK 99664",
+        "locality": "Exit Glacier",
+        "match": {
+          "query": "Glacier Overlook Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

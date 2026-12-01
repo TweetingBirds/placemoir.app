@@ -1,0 +1,471 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "gates-of-the-arctic",
+    "status": "draft",
+    "kind": "park",
+    "name": "Gates of the Arctic from Coldfoot to Anaktuvuk Pass",
+    "description": "A trip into the roadless, trail-less Brooks Range above the Arctic Circle: a backcountry orientation in Fairbanks or Coldfoot, a bush plane from Bettles or Coldfoot, or a walk out of Anaktuvuk Pass, with a night at the Dalton Highway truck stop on either end.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alaska",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "denali"
+    ],
+    "sources": [
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "travel-alaska",
+        "name": "Travel Alaska (State of Alaska tourism)",
+        "url": "https://www.travelalaska.com"
+      },
+      {
+        "id": "explore-fairbanks",
+        "name": "Explore Fairbanks (Fairbanks visitors bureau)",
+        "url": "https://www.explorefairbanks.com"
+      },
+      {
+        "id": "blm",
+        "name": "Bureau of Land Management",
+        "url": "https://www.blm.gov",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/gaar/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "coldfoot-camp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.17611,
+          67.25139
+        ]
+      },
+      "properties": {
+        "name": "Coldfoot Camp",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The year-round truck stop at Mile 175, with fuel, a cafe and a saloon. Rooms are refurbished pipeline-camp trailers with two twin beds and a private bath. Summer tent camping is free if you check in at the front desk first.",
+        "address": "Mile 175 Dalton Hwy, Coldfoot, AK 99701",
+        "locality": "Coldfoot",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors",
+          "travel-alaska",
+          "explore-fairbanks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marion-creek-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.15905,
+          67.31679
+        ]
+      },
+      "properties": {
+        "name": "Marion Creek Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A BLM campground in spruce forest five miles north of Coldfoot, with 27 first-come sites, water, vault toilets and Brooks Range views. Open mid-May to the end of September, snow permitting; download the Recreation.gov app before you lose signal, since you pay on site.",
+        "address": "Mile 180 Dalton Hwy, Coldfoot, AK 99701",
+        "locality": "Coldfoot",
+        "sources": [
+          "blm",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "truckers-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.17611,
+          67.25139
+        ]
+      },
+      "properties": {
+        "name": "Trucker's Cafe",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The only restaurant for a long way in either direction, inside Coldfoot Camp. In summer it serves breakfast and dinner buffets, with a menu the rest of the year. Order a sack lunch the night before to carry on the road or a hike.",
+        "address": "Mile 175 Dalton Hwy, Coldfoot, AK 99701",
+        "locality": "Coldfoot",
+        "match": {
+          "query": "Coldfoot Camp"
+        },
+        "sources": [
+          "official",
+          "frommers",
+          "explore-fairbanks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fairbanks-public-lands-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.71271,
+          64.84609
+        ]
+      },
+      "properties": {
+        "name": "Fairbanks Alaska Public Lands Information Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's year-round information desk, inside the Morris Thompson Cultural & Visitors Center downtown. Get a backcountry orientation, trip-planning help and a free bear-resistant food container before you fly north; containers go first come, first served.",
+        "address": "101 Dunkel St, Fairbanks, AK 99701",
+        "locality": "Fairbanks",
+        "match": {
+          "query": "Morris Thompson Cultural and Visitors Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arctic-interagency-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.18695,
+          67.25273
+        ]
+      },
+      "properties": {
+        "name": "Arctic Interagency Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Run by the BLM, Fish and Wildlife Service and Park Service across the highway from Coldfoot Camp, with exhibits, films, evening programs and short nature trails. Open in summer only, from late May into September. Stop for an orientation and bear canister before hiking or flying in.",
+        "address": "Mile 175 Dalton Hwy, Coldfoot, AK 99701",
+        "locality": "Coldfoot",
+        "sources": [
+          "nps",
+          "blm"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bettles-ranger-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.51407,
+          66.91921
+        ]
+      },
+      "properties": {
+        "name": "Bettles Ranger Station and Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A small summer visitor center across Airport Road from the Bettles airstrip, about 20 miles south of the park. Rangers give backcountry orientations and loan bear-resistant food containers; call ahead, since hours are short and change.",
+        "address": "Airport Rd, Bettles, AK 99726",
+        "locality": "Bettles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anaktuvuk-pass-ranger-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.73701,
+          68.14221
+        ]
+      },
+      "properties": {
+        "name": "Anaktuvuk Pass Ranger Station",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The only staffed park facility inside the boundary, on Main Street in this Nunamiut village. Usually open weekdays in summer, but rangers are often out in the field. Ask about routes and borrow a bear canister; the outdoor display is up all year.",
+        "address": "3030 Main St, Anaktuvuk Pass, AK 99721",
+        "locality": "Anaktuvuk Pass",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "simon-paneak-memorial-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.73656,
+          68.14412
+        ]
+      },
+      "properties": {
+        "name": "Simon Paneak Memorial Museum",
+        "category": "museum",
+        "section": "see",
+        "notes": "Exhibits on the history, life and culture of the Nunamiut people of Anaktuvuk Pass, with a gift shop of Alaska Native crafts and a park passport stamp. There's an admission fee, and village businesses often close for lunch.",
+        "address": "Anaktuvuk Pass, AK 99721",
+        "locality": "Anaktuvuk Pass",
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wiseman",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.10972,
+          67.40944
+        ]
+      },
+      "properties": {
+        "name": "Wiseman",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A 1908 gold-rush village of old log cabins, three miles off the Dalton north of Coldfoot. Bob Marshall based his 1930s Brooks Range trips here and wrote Arctic Village about it. People still live here, so respect their privacy and ask before taking photos.",
+        "address": "Wiseman, AK 99790",
+        "locality": "Wiseman",
+        "match": {
+          "query": "Wiseman, Alaska"
+        },
+        "sources": [
+          "nps",
+          "blm"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-gates-of-the-arctic",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.86139,
+          67.82722
+        ]
+      },
+      "properties": {
+        "name": "The Gates of the Arctic",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Frigid Crags and Boreal Mountain, the twin peaks on the North Fork of the Koyukuk River that Bob Marshall named and the park is named for. Getting there means flying in or floating the river; a flightseeing trip by air taxi from Coldfoot or Bettles is the easy way to look.",
+        "address": "North Fork Koyukuk River, AK",
+        "locality": "North Fork Koyukuk",
+        "match": {
+          "skip": "Two remote mountains with no road or address; pinned midway between the two summits"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coyote-air",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.204,
+          67.2522
+        ]
+      },
+      "properties": {
+        "name": "Coyote Air",
+        "category": "airport",
+        "section": "see",
+        "notes": "A family-run air taxi at the Coldfoot runway, flying Beavers and Cessna 185s for drop-offs, pickups and flightseeing over Gates of the Arctic and Kobuk Valley. Weather sets the schedule, so leave spare days in your plan.",
+        "address": "Coldfoot Airport, Coldfoot, AK 99701",
+        "locality": "Coldfoot",
+        "match": {
+          "query": "Coyote Air Service"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brooks-range-aviation",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.52917,
+          66.91389
+        ]
+      },
+      "properties": {
+        "name": "Brooks Range Aviation",
+        "category": "airport",
+        "section": "see",
+        "notes": "A Bettles air taxi for backpackers, river floaters and flightseers headed into Gates of the Arctic, Noatak and Kobuk Valley. Talk through your drop-off and pickup spots with them before you settle on a route.",
+        "address": "Bettles Airport, Bettles, AK 99726",
+        "locality": "Bettles",
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wright-air-service",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.85059,
+          64.80862
+        ]
+      },
+      "properties": {
+        "name": "Wright Air Service",
+        "category": "airport",
+        "section": "see",
+        "notes": "The Fairbanks airline with daily scheduled flights to Bettles and Anaktuvuk Pass and service to Coldfoot, plus charters. Check in an hour and a half before departure, and mind the 40-pound baggage allowance when packing food for a long trip.",
+        "address": "3842 University Ave S, Fairbanks, AK 99709",
+        "locality": "Fairbanks",
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anaktuvuk-pass-walk-in",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.73364,
+          68.14306
+        ]
+      },
+      "properties": {
+        "name": "Walking in from Anaktuvuk Pass",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Fly in on a scheduled flight and start walking from the airstrip; there are no trails, and Native corporation land runs for miles around the village. An easement lets you cross it and camp a night while en route to park land, away from subsistence camps.",
+        "address": "Anaktuvuk Pass, AK 99721",
+        "locality": "Anaktuvuk Pass",
+        "match": {
+          "skip": "Trail-less backcountry route with no trailhead; pinned at the village"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dalton-highway-walk-in",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.10972,
+          67.40944
+        ]
+      },
+      "properties": {
+        "name": "Hiking in from the Dalton Highway",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The highway parallels the park's eastern edge, so you can walk west into it, but expect river crossings, tussocks and bogs with no trail; six miles is a good day. The road is a mostly gravel industrial route with almost no services between Fairbanks and Coldfoot.",
+        "address": "Dalton Hwy, Wiseman, AK 99790",
+        "locality": "Dalton Highway",
+        "match": {
+          "skip": "A trail-less route off a long highway; pinned near Wiseman"
+        },
+        "sources": [
+          "nps",
+          "blm"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marion-creek-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.15905,
+          67.31679
+        ]
+      },
+      "properties": {
+        "name": "Marion Creek Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An undeveloped trail from the north side of Marion Creek Campground to a waterfall a little under two miles away. A good leg-stretch with Brooks Range views if you aren't flying into the park; carry bear spray.",
+        "address": "Marion Creek Campground, Mile 180 Dalton Hwy, Coldfoot, AK 99701",
+        "locality": "Coldfoot",
+        "match": {
+          "skip": "Undeveloped trail with no Apple listing; trailhead is on the north side of Marion Creek Campground, pinned there"
+        },
+        "sources": [
+          "blm"
+        ]
+      }
+    }
+  ]
+}
