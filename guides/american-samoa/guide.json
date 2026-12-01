@@ -119,11 +119,12 @@
       "address": "MHJ Building, Pago Pago, AS 96799",
       "locality": "Pago Pago",
       "country": "United States",
-      "latitude": -14.27441,
-      "longitude": -170.69695,
+      "latitude": -14.274443,
+      "longitude": -170.696938,
       "wantToGo": true,
       "notes": "Start here, across from the Pago Way service station: exhibits in Samoan and English, passport stamps, and rangers who know which trails are open. Open weekdays 8 am to 3 pm; closed weekends and federal holidays. The park charges no entrance fee.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IFF6C982D680FE680"
     },
     {
       "id": "guide:american-samoa/rainmaker-mountain",
@@ -184,8 +185,8 @@
       "address": "Vatia Rd, Vatia, AS 96799",
       "locality": "Vatia",
       "country": "United States",
-      "latitude": -14.2455,
-      "longitude": -170.6655,
+      "latitude": -14.242969,
+      "longitude": -170.67165,
       "wantToGo": true,
       "notes": "A 0.1-mile walk to a rocky beach facing Pola Island, where seabirds nest. The park says to drive past the last house at the end of Vatia's paved road, because of unfriendly dogs, then follow the rough road to the exhibits and trailhead. Morning light is best.",
       "section": "Hike"
@@ -197,8 +198,8 @@
       "address": "Vatia Rd, Afono, AS 96799",
       "locality": "Tutuila",
       "country": "United States",
-      "latitude": -14.2555,
-      "longitude": -170.66,
+      "latitude": -14.247205,
+      "longitude": -170.661435,
       "wantToGo": true,
       "notes": "From the park's fale pullout on the road to Vatia, 4.1 miles past Aua, a 0.4-mile round trip climbs gently to an ancient star mound, with exhibits and views of Vaiʻava Strait and Pola Island. It's the park's one overlook usable with assistance.",
       "section": "Hike"
@@ -210,8 +211,8 @@
       "address": "Vatia Rd, Vatia, AS 96799",
       "locality": "Vatia",
       "country": "United States",
-      "latitude": -14.2515,
-      "longitude": -170.6745,
+      "latitude": -14.244802,
+      "longitude": -170.676352,
       "wantToGo": true,
       "notes": "Switchbacks from Vatia, starting just before Mount ʻAlava Elementary School, climb through rainforest, then ladders and ropes drop to a rocky beach facing Pola Island: 2.2 miles round trip. Closed on Sundays. The surf there is dangerous, so stay out of the water.",
       "section": "Hike"

@@ -28,11 +28,12 @@
       "address": "North Shore Rd, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.35322,
-      "longitude": -64.75523,
+      "latitude": 18.35231,
+      "longitude": -64.754081,
       "wantToGo": true,
       "notes": "The only camping in the park: bare sites, platform tents, eco-tents and cottages behind the island's longest beach. The Rain Tree Cafe serves breakfast and dinner. Book on the campground's own website or by phone.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I6A912320C7ADF12D"
     },
     {
       "id": "guide:virgin-islands/gallows-point-resort",
@@ -41,11 +42,12 @@
       "address": "Gallows Point, Cruz Bay, St. John, VI 00830",
       "locality": "Cruz Bay",
       "country": "United States",
-      "latitude": 18.3302,
-      "longitude": -64.7972,
+      "latitude": 18.330044,
+      "longitude": -64.798661,
       "wantToGo": true,
       "notes": "Suites with kitchens and balconies on a small landscaped peninsula, about a five-minute stroll from the middle of Cruz Bay. Handy without a car; Ocean 362 is on the grounds for dinner.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I47B8165D1D337487"
     },
     {
       "id": "guide:virgin-islands/westin-st-john",
@@ -54,11 +56,12 @@
       "address": "300B Chocolate Hole, St. John, VI 00830",
       "locality": "Great Cruz Bay",
       "country": "United States",
-      "latitude": 18.32314,
-      "longitude": -64.78639,
+      "latitude": 18.324262,
+      "longitude": -64.785494,
       "wantToGo": true,
       "notes": "A big villa resort on its own beach, a short drive south of town. Ferries land in Cruz Bay, so arrange a taxi or rental car for the last stretch.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I365191601EA58AA9"
     },
     {
       "id": "guide:virgin-islands/estate-lindholm",
@@ -67,11 +70,12 @@
       "address": "6B Estate Caneel Bay, St. John, VI 00830",
       "locality": "Cruz Bay",
       "country": "United States",
-      "latitude": 18.3345,
-      "longitude": -64.7925,
+      "latitude": 18.335671,
+      "longitude": -64.793898,
       "wantToGo": true,
       "notes": "A small inn on the hill above Cruz Bay, built among the restored ruins of an estate first settled in the 1720s, right next to the national park. Check dates with the booking page on its site before you write to ask.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ICF2B5DCECC91FABB"
     },
     {
       "id": "guide:virgin-islands/morgans-mango",
@@ -80,11 +84,12 @@
       "address": "Cruz Bay, St. John, VI 00830",
       "locality": "Cruz Bay",
       "country": "United States",
-      "latitude": 18.3327,
-      "longitude": -64.7946,
+      "latitude": 18.332297,
+      "longitude": -64.79282,
       "wantToGo": true,
       "notes": "A Cruz Bay restaurant serving Caribbean seafood since 1992, with tropical frozen drinks and a long wine list. Tuesday and Saturday are lobster nights; reserve ahead for those.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I409639518CE8E4F2"
     },
     {
       "id": "guide:virgin-islands/la-tapa-plage",
@@ -93,11 +98,12 @@
       "address": "Wharfside Village, Strand Gade, Cruz Bay, St. John, VI 00830",
       "locality": "Cruz Bay",
       "country": "United States",
-      "latitude": 18.3305,
-      "longitude": -64.7958,
+      "latitude": 18.330765,
+      "longitude": -64.795526,
       "wantToGo": true,
       "notes": "The long-running La Tapa left its Main Street house in 2022 and now cooks on the beach at Wharfside Village. Dinner only, every night from 5 to 9:30; book a table for sunset.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I5FEF9D4EF5A7B04C"
     },
     {
       "id": "guide:virgin-islands/st-john-brewers-tap-room",
@@ -106,11 +112,12 @@
       "address": "Mongoose Junction, Cruz Bay, St. John, VI 00830",
       "locality": "Cruz Bay",
       "country": "United States",
-      "latitude": 18.334,
-      "longitude": -64.793,
+      "latitude": 18.332488,
+      "longitude": -64.79216,
       "wantToGo": true,
       "notes": "The island brewery's taproom, upstairs in Mongoose Junction, pouring its own beers and sodas with food. You can order food online for pickup before a beach day.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IFE89FC21335A691B"
     },
     {
       "id": "guide:virgin-islands/skinny-legs",
@@ -119,11 +126,12 @@
       "address": "9901 Estate Emmaus, St. John, VI 00830",
       "locality": "Coral Bay",
       "country": "United States",
-      "latitude": 18.3463,
-      "longitude": -64.7135,
+      "latitude": 18.347444,
+      "longitude": -64.711198,
       "wantToGo": true,
       "notes": "A casual bar and grill in Coral Bay, on the quieter east side of the island, open daily 11 am to 8 pm. Plan it as lunch on a day at Salt Pond Bay or Ram Head.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I699896044E38CB94"
     },
     {
       "id": "guide:virgin-islands/cruz-bay-visitor-center",
@@ -132,11 +140,12 @@
       "address": "1300 Cruz Bay Creek, St. John, VI 00830",
       "locality": "Cruz Bay",
       "country": "United States",
-      "latitude": 18.33275,
-      "longitude": -64.79363,
+      "latitude": 18.332728,
+      "longitude": -64.79382,
       "wantToGo": true,
       "notes": "About two blocks from the passenger ferry dock, where boats arrive from Red Hook on St. Thomas. Pick up trail maps and ranger program times. Open Mon to Thu 8:15 to 4 and Fri 8:15 to 1:30. Passes are sold by card only. On the road, drive on the left.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I1AAACA68A81E52F0"
     },
     {
       "id": "guide:virgin-islands/trunk-bay",
@@ -145,11 +154,12 @@
       "address": "North Shore Rd, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.35338,
-      "longitude": -64.76996,
+      "latitude": 18.352885,
+      "longitude": -64.768129,
       "wantToGo": true,
       "notes": "The park's famous beach, with a 225-yard underwater snorkel trail along the reef. A $5 fee applies from age 16, and since Oct 2026 it's card or phone only. Facilities 8 to 4; no lifeguards.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I323C707F30CD7F46"
     },
     {
       "id": "guide:virgin-islands/cinnamon-bay-beach",
@@ -158,11 +168,12 @@
       "address": "North Shore Rd, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.35634,
-      "longitude": -64.75236,
+      "latitude": 18.3547,
+      "longitude": -64.753677,
       "wantToGo": true,
       "notes": "The park's longest beach, with a watersports center renting snorkel gear, kayaks and paddleboards. Across the road, an easy half-mile nature loop and boardwalk wind through sugar plantation ruins.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I43142B2CDF4A0B4"
     },
     {
       "id": "guide:virgin-islands/maho-bay",
@@ -171,11 +182,12 @@
       "address": "North Shore Rd, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.35726,
-      "longitude": -64.74518,
+      "latitude": 18.356833,
+      "longitude": -64.745304,
       "wantToGo": true,
       "notes": "Calm water over wide seagrass beds where sea turtles graze, so it's the easiest place to see one. Restrooms are at the west end. Park in the big lot at the east end, never on plants.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I8B7447CFC7016065"
     },
     {
       "id": "guide:virgin-islands/francis-bay",
@@ -184,11 +196,12 @@
       "address": "Francis Bay Rd, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.36495,
-      "longitude": -64.74347,
+      "latitude": 18.364712,
+      "longitude": -64.743483,
       "wantToGo": true,
       "notes": "A quieter beach past Maho, good for long swims and turtles, with snorkeling along the rocks at the north end. A boardwalk behind the sand leads to bird platforms on the salt pond.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I9E37915099BC0913"
     },
     {
       "id": "guide:virgin-islands/hawksnest-beach",
@@ -197,11 +210,12 @@
       "address": "North Shore Rd, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.34705,
-      "longitude": -64.77872,
+      "latitude": 18.346122,
+      "longitude": -64.780629,
       "wantToGo": true,
       "notes": "A short, tree-shaded family beach close to Cruz Bay with three small elkhorn coral reefs to snorkel, plus picnic tables, grills and beach ramps. The lot is small and is often full by mid-morning.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE0E41F28BE6DD745"
     },
     {
       "id": "guide:virgin-islands/honeymoon-beach",
@@ -223,11 +237,12 @@
       "address": "Leinster Bay Rd, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.36444,
-      "longitude": -64.72889,
+      "latitude": 18.363003,
+      "longitude": -64.729477,
       "wantToGo": true,
       "notes": "Ruins of the island's biggest sugar estate, where more than 600 enslaved Africans worked: windmill, factory and quarters. Its shore is on the Network to Freedom. Docents are there weekdays 10 to 2, Nov to Apr.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I5096016AF69296B4"
     },
     {
       "id": "guide:virgin-islands/salt-pond-bay",
@@ -236,11 +251,12 @@
       "address": "Route 107, St. John, VI 00830",
       "locality": "Salt Pond Bay",
       "country": "United States",
-      "latitude": 18.31222,
-      "longitude": -64.70795,
+      "latitude": 18.308566,
+      "longitude": -64.705135,
       "wantToGo": true,
       "notes": "A curved, gently sloping beach on the southeast shore, reached by a quarter-mile rocky path. Good swimming and snorkeling; parking is tight, so the VITRAN bus is an option. Ram Head and Drunk Bay trails start here.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I73D6C4F82EFCCE2A"
     },
     {
       "id": "guide:virgin-islands/reef-bay-trail",
@@ -249,11 +265,12 @@
       "address": "Centerline Rd, St. John, VI 00830",
       "locality": "Centerline Road",
       "country": "United States",
-      "latitude": 18.34811,
-      "longitude": -64.74265,
+      "latitude": 18.34752,
+      "longitude": -64.74262,
       "wantToGo": true,
       "notes": "About three miles down through forest and plantation ruins to a steam-era sugar factory by the sea, with a side trail at mile 1.6 to Taino petroglyphs. Starts near mile marker 5 on Centerline Rd. Steep and rocky; save energy for the climb back.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I78884492922FB7E9"
     },
     {
       "id": "guide:virgin-islands/ram-head-trail",
@@ -262,8 +279,8 @@
       "address": "Salt Pond Bay, Route 107, St. John, VI 00830",
       "locality": "Salt Pond Bay",
       "country": "United States",
-      "latitude": 18.30861,
-      "longitude": -64.705,
+      "latitude": 18.305223,
+      "longitude": -64.705891,
       "wantToGo": true,
       "notes": "A steep, strenuous 0.9 mile each way from Salt Pond Bay out to the headland of Ram Head over the Caribbean. Go early in the day and carry more water than you think you need.",
       "section": "Hike"
@@ -275,8 +292,8 @@
       "address": "Cruz Bay Visitor Center, St. John, VI 00830",
       "locality": "Cruz Bay",
       "country": "United States",
-      "latitude": 18.3335,
-      "longitude": -64.7935,
+      "latitude": 18.336707,
+      "longitude": -64.79322,
       "wantToGo": true,
       "notes": "A mile-long trail from behind the visitor center to Salomon and Honeymoon beaches, so you can walk straight off the ferry to snorkel. There's also a trail lot at the top of North Shore Road.",
       "section": "Hike"
@@ -288,8 +305,8 @@
       "address": "North Shore Rd, St. John, VI 00830",
       "locality": "Cruz Bay",
       "country": "United States",
-      "latitude": 18.3338,
-      "longitude": -64.7905,
+      "latitude": 18.335017,
+      "longitude": -64.791381,
       "wantToGo": true,
       "notes": "A hard one-mile climb from the hill above Cruz Bay to an observation deck over the north shore bays, with the option to go on to Margaret Hill. It's slick after rain, so wear shoes with good tread.",
       "section": "Hike"
@@ -301,8 +318,8 @@
       "address": "Francis Bay Rd, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.3655,
-      "longitude": -64.7425,
+      "latitude": 18.365678,
+      "longitude": -64.742192,
       "wantToGo": true,
       "notes": "An easy loop past the Francis Bay sugar factory and Mary's Point estate house, around a salt pond full of birds. The boardwalk to the two viewing platforms is wheelchair accessible; park at the beach end to skip the steep start.",
       "section": "Hike"
@@ -314,8 +331,8 @@
       "address": "Centerline Rd, St. John, VI 00830",
       "locality": "Centerline Road",
       "country": "United States",
-      "latitude": 18.34028,
-      "longitude": -64.75917,
+      "latitude": 18.337579,
+      "longitude": -64.760198,
       "wantToGo": true,
       "notes": "An old Danish road 2.6 miles down to the south shore, past early plantation ruins and the island's only baobab tree. It's mostly unshaded, so bring a hat; strong hikers go down here and climb back up Reef Bay.",
       "section": "Hike"
@@ -327,8 +344,8 @@
       "address": "Leinster Bay, St. John, VI 00830",
       "locality": "North Shore",
       "country": "United States",
-      "latitude": 18.3645,
-      "longitude": -64.721,
+      "latitude": 18.365435,
+      "longitude": -64.71927,
       "wantToGo": true,
       "notes": "A strenuous 1.8 miles from the east end of Waterlemon Bay on Leinster Bay, up over ridges with views of Coral Bay. Do just the first hill if it's hot, then snorkel the bay, where turtles are common.",
       "section": "Hike"

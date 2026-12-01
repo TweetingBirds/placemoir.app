@@ -1,0 +1,27 @@
+{
+  "lower-sauma-ridge-trail": {
+    "address": "Lower Sauma Ridge Trail, American Samoa",
+    "latitude": -14.247205,
+    "longitude": -170.661435,
+    "name": "Lower Sauma Ridge Trail"
+  },
+  "npsa-visitor-center": {
+    "address": "",
+    "appleMapsID": "IFF6C982D680FE680",
+    "latitude": -14.274443,
+    "longitude": -170.696938,
+    "name": "National Park of American Samoa Visitor Center"
+  },
+  "pola-island-trail": {
+    "address": "Pola Island Trail, American Samoa",
+    "latitude": -14.242969,
+    "longitude": -170.67165,
+    "name": "Pola Island Trail"
+  },
+  "tuafanua-trail": {
+    "address": "Tuafanua Trail, American Samoa",
+    "latitude": -14.244802,
+    "longitude": -170.676352,
+    "name": "Tuafanua Trail"
+  }
+}

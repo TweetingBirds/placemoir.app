@@ -67,11 +67,12 @@
       "address": "1050 Schooner Dr, Ventura, CA 93001",
       "locality": "Ventura Harbor",
       "country": "United States",
-      "latitude": 34.2488,
-      "longitude": -119.25918,
+      "latitude": 34.247803,
+      "longitude": -119.25922,
       "wantToGo": true,
       "notes": "A harbor hotel a short drive from the Island Packers dock, handy for an early boat, with an outdoor pool and a hot tub. Dogs can stay for a fee, but remember that pets aren't allowed on the islands, so plan for yours on boat days.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IADBC7B701CE1632C"
     },
     {
       "id": "guide:channel-islands/zachari-dunes",
@@ -80,11 +81,12 @@
       "address": "2101 Mandalay Beach Rd, Oxnard, CA 93035",
       "locality": "Oxnard",
       "country": "United States",
-      "latitude": 34.1791,
-      "longitude": -119.23504,
+      "latitude": 34.178887,
+      "longitude": -119.235637,
       "wantToGo": true,
       "notes": "The former Embassy Suites on Mandalay Beach, now an all-suite resort right on the sand near Channel Islands Harbor in Oxnard. Pool, hot tub, a spa and free beach cruisers. A good pick when your Anacapa boat leaves from Oxnard.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8C59E0CA1BBE973A"
     },
     {
       "id": "guide:channel-islands/andrias-seafood",
@@ -93,11 +95,12 @@
       "address": "1449 Spinnaker Dr, Ventura, CA 93001",
       "locality": "Ventura Harbor",
       "country": "United States",
-      "latitude": 34.24046,
-      "longitude": -119.26302,
+      "latitude": 34.240454,
+      "longitude": -119.263146,
       "wantToGo": true,
       "notes": "A family-run fish house and market in Ventura Harbor Village, known for hand-battered fish and chips and house clam chowder, with patios over the water. Open daily 11 to 8; no reservations and no phone orders, so just walk over after the boat docks.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IBFA3D8C0E7DAE78B"
     },
     {
       "id": "guide:channel-islands/lure-fish-house-ventura",
@@ -106,11 +109,12 @@
       "address": "60 S California St, Ventura, CA 93001",
       "locality": "Downtown Ventura",
       "country": "United States",
-      "latitude": 34.28005,
-      "longitude": -119.29303,
+      "latitude": 34.28009,
+      "longitude": -119.292914,
       "wantToGo": true,
       "notes": "A downtown Ventura seafood house that buys from certified sustainable fisheries and cooks without seed oils. Book ahead online, and park free on the second level of the parking structure behind the restaurant.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I6E8C12CF4934B9EB"
     },
     {
       "id": "guide:channel-islands/cafe-zack",
@@ -119,11 +123,12 @@
       "address": "1095 E Thompson Blvd, Ventura, CA 93001",
       "locality": "Ventura",
       "country": "United States",
-      "latitude": 34.27743,
-      "longitude": -119.284,
+      "latitude": 34.27764,
+      "longitude": -119.284186,
       "wantToGo": true,
       "notes": "A dress-up dinner on the east side of Ventura, with filet mignon as the house signature and a full bar. Lunch on weekdays, dinner Monday to Saturday, closed Sunday. Reservations are by phone only, so call ahead.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IE98EEB5F2927B21"
     },
     {
       "id": "guide:channel-islands/lagomarsino-visitor-center",
@@ -132,11 +137,12 @@
       "address": "1901 Spinnaker Dr, Ventura, CA 93001",
       "locality": "Ventura Harbor",
       "country": "United States",
-      "latitude": 34.2483,
-      "longitude": -119.2665,
+      "latitude": 34.248257,
+      "longitude": -119.266543,
       "wantToGo": true,
       "notes": "The park's mainland base at the end of Spinnaker Drive, with island exhibits, live sea creatures and a 25-minute film. Open 8:30 to 5 daily except Thanksgiving and December 25; free ranger talks at 11 and 3 on weekends. Park in the beach lot south of the building.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IFEA203C3609F3447"
     },
     {
       "id": "guide:channel-islands/island-packers",
@@ -145,11 +151,12 @@
       "address": "1691 Spinnaker Dr, Ventura, CA 93001",
       "locality": "Ventura Harbor",
       "country": "United States",
-      "latitude": 34.24421,
-      "longitude": -119.26521,
+      "latitude": 34.244209,
+      "longitude": -119.265384,
       "wantToGo": true,
       "notes": "The park's boat concessioner, sailing all year from Ventura and, for some trips, Channel Islands Harbor in Oxnard. The galley sells snacks and drinks. Keep each bag under 45 pounds and book well ahead for summer.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I58CB0A3F8AA932E1"
     },
     {
       "id": "guide:channel-islands/scorpion-ranch",
@@ -223,8 +230,8 @@
       "address": "Scorpion Anchorage, Santa Cruz Island, CA",
       "locality": "Santa Cruz Island",
       "country": "United States",
-      "latitude": 34.05475,
-      "longitude": -119.56482,
+      "latitude": 34.052819,
+      "longitude": -119.565851,
       "wantToGo": true,
       "notes": "Two miles from Scorpion Beach to cliff-top views and, in season, whales. Go clockwise, starting in the campground near site 22, to skip the steep climb, and come back down to the anchorage. Add the North Bluff Trail if you have time left.",
       "section": "Hike"
@@ -236,8 +243,8 @@
       "address": "Scorpion Anchorage, Santa Cruz Island, CA",
       "locality": "Santa Cruz Island",
       "country": "United States",
-      "latitude": 34.0482,
-      "longitude": -119.58832,
+      "latitude": 34.048587,
+      "longitude": -119.587669,
       "wantToGo": true,
       "notes": "Five miles round trip from Scorpion Beach, out along the bluffs to a wide coastal view over the harbor. There's no way down to the water from the overlook. Combine it with Cavern Point for a long morning before the boat.",
       "section": "Hike"
@@ -249,8 +256,8 @@
       "address": "Scorpion Anchorage, Santa Cruz Island, CA",
       "locality": "Santa Cruz Island",
       "country": "United States",
-      "latitude": 34.04115,
-      "longitude": -119.5742,
+      "latitude": 34.03948,
+      "longitude": -119.569239,
       "wantToGo": true,
       "notes": "A 4.5-mile loop into the island's interior, best hiked clockwise: up Smugglers Road past the old oil well, then down Scorpion Canyon to the beach. Watch the brush for the island scrub-jay, found nowhere else on earth.",
       "section": "Hike"
@@ -275,8 +282,8 @@
       "address": "East Anacapa Island, Anacapa Island, CA",
       "locality": "Anacapa Island",
       "country": "United States",
-      "latitude": 34.01291,
-      "longitude": -119.37422,
+      "latitude": 34.013954,
+      "longitude": -119.373404,
       "wantToGo": true,
       "notes": "An easy 1.5 miles round trip from the visitor center to what the park calls one of its best views. Stay on the trail: from late April into summer, western gulls nest just inches from the path.",
       "section": "Hike"
@@ -288,8 +295,8 @@
       "address": "Bechers Bay, Santa Rosa Island, CA",
       "locality": "Santa Rosa Island",
       "country": "United States",
-      "latitude": 34.00057,
-      "longitude": -120.0592,
+      "latitude": 33.995662,
+      "longitude": -120.057118,
       "wantToGo": true,
       "notes": "A 3.5-mile loop from the pier up a canyon with a seasonal creek to the terrace above Bechers Bay, back by the coast road. Only part of it may be open while the 2026 burn heals; check the park's status map, and stay out of closed areas.",
       "section": "Hike"

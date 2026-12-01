@@ -1,0 +1,162 @@
+{
+  "cafe-100": {
+    "address": "969 Kīlauea Ave, Hilo, HI 96720, United States",
+    "appleMapsID": "IB8D0E3A8E07EB2C7",
+    "latitude": 19.714395,
+    "longitude": -155.077129,
+    "name": "Cafe 100"
+  },
+  "devastation-trail": {
+    "address": "Hawaii County, HI, United States",
+    "appleMapsID": "IEDB4820E7B900D1C",
+    "latitude": 19.406729,
+    "longitude": -155.2528,
+    "name": "Devastation Trail"
+  },
+  "grand-naniloa-hotel-hilo": {
+    "address": "93 Banyan Dr, Hilo, HI 96720, United States",
+    "appleMapsID": "I31EB241534DAB978",
+    "latitude": 19.729663,
+    "longitude": -155.064982,
+    "name": "Grand Naniloa Hotel Hilo - a DoubleTree by Hilton"
+  },
+  "haakulamanu-sulphur-banks": {
+    "address": "Hawaii County, HI, United States",
+    "appleMapsID": "IAC84DBAAE3980B58",
+    "latitude": 19.429724,
+    "longitude": -155.258456,
+    "name": "Sulphur Banks Trail"
+  },
+  "hilo-bay-cafe": {
+    "address": "123 Lihiwai St, Hilo, HI 96720, United States",
+    "appleMapsID": "IBE3DEC5C3064245C",
+    "latitude": 19.724992,
+    "longitude": -155.070436,
+    "name": "Hilo Bay Cafe"
+  },
+  "kahuku-unit": {
+    "address": "Captain Cook, HI 96772, United States",
+    "appleMapsID": "I1F0E3E971A12E602",
+    "latitude": 19.064111,
+    "longitude": -155.677993,
+    "name": "Kahuku Visitor Contact Station"
+  },
+  "kens-house-of-pancakes": {
+    "address": "1730 Kamehameha Ave, Hilo, HI 96720, United States",
+    "appleMapsID": "IBF396C5249E9C04",
+    "latitude": 19.722282,
+    "longitude": -155.064704,
+    "name": "Ken's House of Pancakes"
+  },
+  "kilauea-iki-trail": {
+    "address": "Pahoa, HI 96778, United States",
+    "appleMapsID": "ICF5EF4647D65B486",
+    "latitude": 19.41355,
+    "longitude": -155.238782,
+    "name": "Kīlauea Iki Trailhead"
+  },
+  "kilauea-lodge": {
+    "address": "19-3948 Old Volcano Rd, Volcano, HI 96785, United States",
+    "appleMapsID": "ID20B2D47C3FFB7A6",
+    "latitude": 19.430933,
+    "longitude": -155.231125,
+    "name": "Kilauea Lodge"
+  },
+  "kilauea-lodge-restaurant": {
+    "address": "19-3948 Old Volcano Rd, Volcano, HI 96785, United States",
+    "appleMapsID": "ID20B2D47C3FFB7A6",
+    "latitude": 19.430933,
+    "longitude": -155.231125,
+    "name": "Kilauea Lodge"
+  },
+  "kilauea-overlook": {
+    "address": "Crater Rim Trail, Pahoa, HI 96778, United States",
+    "appleMapsID": "IC394F0F2CDFB61B9",
+    "latitude": 19.423138,
+    "longitude": -155.284058,
+    "name": "Kīlauea Overlook"
+  },
+  "kilauea-visitor-center": {
+    "address": "99-150 Crater Rim Dr, HI 96778, United States",
+    "appleMapsID": "I2D11B6AF0828115B",
+    "latitude": 19.429601,
+    "longitude": -155.257164,
+    "name": "Kīlauea Visitor Center"
+  },
+  "kulanaokuaiki-campground": {
+    "address": "Hilina Pali Rd, Hawai'i, HI 96778, United States",
+    "appleMapsID": "I5C6F9F5DE47C4093",
+    "latitude": 19.343667,
+    "longitude": -155.274076,
+    "name": "Kulanaokuaiki Campground"
+  },
+  "mauna-loa-lookout": {
+    "address": "Hawai‘i Volcanoes National Park, 1 Crater Rim Drive, Hawaii National Park, HI 96718, United States",
+    "appleMapsID": "I63BFCA256CD1F6E5",
+    "latitude": 19.49283,
+    "longitude": -155.385213,
+    "name": "Mauna Loa"
+  },
+  "nahuku-lava-tube": {
+    "address": "Nāhuku Trail, Pahoa, HI 96778, United States",
+    "appleMapsID": "I538C1BF8C230643E",
+    "latitude": 19.413695,
+    "longitude": -155.238442,
+    "name": "Thurston Lava Tube"
+  },
+  "namakanipaio-campground": {
+    "address": "New Volcano Rd, Captain Cook, HI 96704, United States",
+    "appleMapsID": "I7C6390DB62FAA987",
+    "latitude": 19.425374,
+    "longitude": -155.295879,
+    "name": "Nāmakanipaio Campground"
+  },
+  "pauahi-crater": {
+    "address": "Hawaii County, HI, United States",
+    "appleMapsID": "IE3998A1DA9D347E2",
+    "latitude": 19.369493,
+    "longitude": -155.222894,
+    "name": "Pauahi Crater"
+  },
+  "puuloa-petroglyphs": {
+    "address": "Pu'u Loa Petroglyphs Trail, Pahoa, HI 96778, United States",
+    "latitude": 19.291248,
+    "longitude": -155.12574,
+    "name": "Pu'u Loa Petroglyphs Trail"
+  },
+  "the-rim": {
+    "address": "1 Crater Rim Dr, HI 96718, United States",
+    "appleMapsID": "I5E1D1F18AA712034",
+    "latitude": 19.428562,
+    "longitude": -155.258292,
+    "name": "The Rim at Volcano House"
+  },
+  "uekahuna": {
+    "address": "Crater Rim Dr, Pahoa, HI 96778, United States",
+    "appleMapsID": "IFA88D545234258F1",
+    "latitude": 19.420228,
+    "longitude": -155.288968,
+    "name": "Uēkahuna Parking"
+  },
+  "volcano-house": {
+    "address": "1 Crater Rim Dr, Hawaii Volcanoes National Park, HI 96718, United States",
+    "appleMapsID": "IF08C2BA196E65A3E",
+    "latitude": 19.428741,
+    "longitude": -155.258361,
+    "name": "Volcano House"
+  },
+  "volcano-village-lodge": {
+    "address": "19-4183 Kawailehua Rd, Volcano, HI 96785, United States",
+    "appleMapsID": "I29E640392EB5080C",
+    "latitude": 19.444799,
+    "longitude": -155.230993,
+    "name": "Volcano Village Lodge"
+  },
+  "wahinekapu-steaming-bluff": {
+    "address": "Hawaii National Park, HI 96718, United States",
+    "appleMapsID": "I719541CF7A7F17D7",
+    "latitude": 19.430476,
+    "longitude": -155.267833,
+    "name": "Steam Vents"
+  }
+}

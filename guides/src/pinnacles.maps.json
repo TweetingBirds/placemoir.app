@@ -1,0 +1,132 @@
+{
+  "balconies-cliffs-cave-loop": {
+    "address": "Balconies Trail, Paicines, CA 95043, United States",
+    "latitude": 36.494755,
+    "longitude": -121.20607,
+    "name": "Balconies Trail"
+  },
+  "bear-gulch-nature-center": {
+    "address": "5000 E Entrance Rd, Paicines, CA 95043, United States",
+    "appleMapsID": "IE25EB58168A878F7",
+    "latitude": 36.481346,
+    "longitude": -121.180776,
+    "name": "Bear Gulch Nature Center"
+  },
+  "bear-gulch-reservoir": {
+    "address": "San Benito County, CA, United States",
+    "latitude": 36.472256,
+    "longitude": -121.189271,
+    "name": "Bear Gulch Reservoir"
+  },
+  "calera-wine-company": {
+    "address": "11300 Cienega Rd, Hollister, CA 95023, United States",
+    "appleMapsID": "I3B3D9B2CD69093F0",
+    "latitude": 36.738691,
+    "longitude": -121.371181,
+    "name": "Calera"
+  },
+  "cocuyos-restaurant": {
+    "address": "185 Kidder St, Soledad, CA 93960, United States",
+    "appleMapsID": "I57E7B1C0B56E7E65",
+    "latitude": 36.426644,
+    "longitude": -121.326555,
+    "name": "Cocuyos Restaurant"
+  },
+  "condor-gulch-high-peaks": {
+    "address": "Paicines, CA 95043, United States",
+    "appleMapsID": "IB9F2EB8B65192FCE",
+    "latitude": 36.481436,
+    "longitude": -121.181448,
+    "name": "Condor Gulch Trail"
+  },
+  "eden-rift-vineyards": {
+    "address": "10034 Cienega Road, Hollister, CA 95023, United States",
+    "appleMapsID": "I55EC953969AE2781",
+    "latitude": 36.747542,
+    "longitude": -121.39126,
+    "name": "Eden Rift Vineyards"
+  },
+  "inn-at-the-pinnacles": {
+    "address": "32025 Stonewall Canyon Rd, Soledad, CA 93960, United States",
+    "appleMapsID": "I52952E5B8D770F49",
+    "latitude": 36.456429,
+    "longitude": -121.236868,
+    "name": "Inn At The Pinnacles"
+  },
+  "inn-at-tres-pinos": {
+    "address": "6991 Airline Hwy, Tres Pinos, CA 95075, United States",
+    "appleMapsID": "I74CFA30EA5793613",
+    "latitude": 36.789448,
+    "longitude": -121.319693,
+    "name": "Inn at Tres Pinos"
+  },
+  "juniper-canyon-loop": {
+    "address": "San Benito County, CA, United States",
+    "appleMapsID": "IA024D739A0EA8E30",
+    "latitude": 36.491662,
+    "longitude": -121.209232,
+    "name": "Juniper Canyon Trail"
+  },
+  "mission-soledad": {
+    "address": "36641 Fort Romie Road, Soledad, CA 93960, United States",
+    "appleMapsID": "I8F5AECB3EA13B01B",
+    "latitude": 36.404744,
+    "longitude": -121.355619,
+    "name": "Mission Soledad"
+  },
+  "moses-spring-rim-trail": {
+    "address": "Paicines, CA 95043, United States",
+    "appleMapsID": "I5E34780367C8A39A",
+    "latitude": 36.47847,
+    "longitude": -121.18362,
+    "name": "Moses Spring Trailhead"
+  },
+  "old-pinnacles-trail": {
+    "address": "Old Pinnacles Trail, Paicines, CA 95043, United States",
+    "appleMapsID": "I85296E14EB8F0F81",
+    "latitude": 36.494997,
+    "longitude": -121.173041,
+    "name": "Old Pinnacles Trailhead"
+  },
+  "peaks-view": {
+    "address": "Bench Trail, Paicines, CA 95043, United States",
+    "appleMapsID": "IACF6CCA5D750E1F8",
+    "latitude": 36.48255,
+    "longitude": -121.161924,
+    "name": "Peaks View Parking Area"
+  },
+  "pinnacles-campground": {
+    "address": "2400 Hwy 146 Pinnacles Area, Paicines, CA 95043, United States",
+    "appleMapsID": "ICE4C48E8F1ECAC31",
+    "latitude": 36.491818,
+    "longitude": -121.147198,
+    "name": "Pinnacles Campground"
+  },
+  "pinnacles-visitor-center": {
+    "address": "5000 Highway 146, Paicines, CA 95043, United States",
+    "appleMapsID": "I498B1CBB39CD7226",
+    "latitude": 36.493752,
+    "longitude": -121.146423,
+    "name": "Pinnacles Visitor Center"
+  },
+  "prewett-point-trail": {
+    "address": "Prewett Point Trail, Paicines, CA 95043, United States",
+    "latitude": 36.480158,
+    "longitude": -121.223253,
+    "name": "Prewett Point Trail"
+  },
+  "west-pinnacles-visitor-contact-station": {
+    "address": "Prewett Point Trail, Paicines, CA 95043, United States",
+    "appleMapsID": "IE16FB33976793B18",
+    "latitude": 36.477513,
+    "longitude": -121.225882,
+    "name": "West Pinnacles Visitor Contact Station"
+  },
+  "windmill-restaurant": {
+    "address": "1167 Front St, Soledad, CA 93960, United States",
+    "appleMapsID": "I361B45BD7D6B1D73",
+    "latitude": 36.419111,
+    "longitude": -121.321849,
+    "name": "The Windmill"
+  }
+}

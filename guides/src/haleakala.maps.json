@@ -1,0 +1,161 @@
+{
+  "casanova-makawao": {
+    "address": "1188 Makawao Ave, Makawao, HI 96768, United States",
+    "appleMapsID": "I4925E9B05F036BC3",
+    "latitude": 20.853602,
+    "longitude": -156.310322,
+    "name": "Casanova"
+  },
+  "grandmas-coffee-house": {
+    "address": "9232 Kula Hwy, Kula, HI 96790, United States",
+    "appleMapsID": "IEDA950705E065FC4",
+    "latitude": 20.705289,
+    "longitude": -156.356715,
+    "name": "Grandma's Coffee House"
+  },
+  "haleakala-visitor-center": {
+    "address": "Pa Ka'oao Trail, Kula, HI 96790, United States",
+    "appleMapsID": "I1EF8677F7B600B16",
+    "latitude": 20.715085,
+    "longitude": -156.249822,
+    "name": "Haleakalā Visitor Center"
+  },
+  "halemauu-trail": {
+    "address": "30271–30273 Crater Rd, Kula, HI 96790, United States",
+    "appleMapsID": "I55A283FB16207A99",
+    "latitude": 20.75231,
+    "longitude": -156.22845,
+    "name": "Halemau'u Trailhead"
+  },
+  "haliimaile-general-store": {
+    "address": "900 Haliimaile Rd, Makawao, HI 96768, United States",
+    "appleMapsID": "I1351FAAC98F8D6BC",
+    "latitude": 20.868153,
+    "longitude": -156.340013,
+    "name": "Hali'imaile General Store"
+  },
+  "hana-kai-maui": {
+    "address": "4865 Uakea Rd, Hana, HI 96713, United States",
+    "appleMapsID": "I738C18DB3A58D0EB",
+    "latitude": 20.759441,
+    "longitude": -155.986947,
+    "name": "Hana Kai Maui"
+  },
+  "hana-maui-resort": {
+    "address": "5031 Hana Hwy, Hana, HI 96713, United States",
+    "appleMapsID": "I500F3D45797FAB94",
+    "latitude": 20.75394,
+    "longitude": -155.987072,
+    "name": "Hana-Maui Resort, a Destination by Hyatt Hotel"
+  },
+  "hana-ranch-restaurant": {
+    "address": "5031 Hana Hwy, Hana, HI 96713, United States",
+    "appleMapsID": "I97804A74A812CBF3",
+    "latitude": 20.75037,
+    "longitude": -155.987416,
+    "name": "Hana Ranch Restaurant"
+  },
+  "headquarters-visitor-center": {
+    "address": "30228–30230 Crater Rd, Kula, HI 96790, United States",
+    "appleMapsID": "IC7EE541233EB072C",
+    "latitude": 20.75944,
+    "longitude": -156.246722,
+    "name": "Park Headquarters Visitor Center"
+  },
+  "hosmer-grove-campground": {
+    "address": "Haleakala highway, Kula, HI 96790, United States",
+    "appleMapsID": "IB88A01BAD3F2C91B",
+    "latitude": 20.768288,
+    "longitude": -156.237795,
+    "name": "Hosmer Grove Campground"
+  },
+  "hosmer-grove-trail": {
+    "address": "Hosmer Nature Trail, Kula, HI 96790, United States",
+    "latitude": 20.767602,
+    "longitude": -156.23672,
+    "name": "Hosmer Nature Trail"
+  },
+  "kalahaku-overlook": {
+    "address": "Kula, HI 96790, United States",
+    "appleMapsID": "I4AED2939176BD342",
+    "latitude": 20.73685,
+    "longitude": -156.233954,
+    "name": "Kalahaku Overlook"
+  },
+  "keoneheehee-trail": {
+    "address": "Maui County, HI, United States",
+    "appleMapsID": "I1A156D96D19F67F6",
+    "latitude": 20.714546,
+    "longitude": -156.250401,
+    "name": "Sliding Sands Trail"
+  },
+  "kipahulu-campground": {
+    "address": "Hana, HI 96713, United States",
+    "appleMapsID": "IFCC19959384F5075",
+    "latitude": 20.65961,
+    "longitude": -156.044601,
+    "name": "Kipahulu Campground"
+  },
+  "kipahulu-visitor-center": {
+    "address": "Hana, HI 96713, United States",
+    "appleMapsID": "I195227456C612D7E",
+    "latitude": 20.661661,
+    "longitude": -156.044543,
+    "name": "Kipahulu Visitor Center"
+  },
+  "komoda-store-bakery": {
+    "address": "3674 Baldwin Ave, Makawao, HI 96768, United States",
+    "appleMapsID": "I69ECB49DCF251EF4",
+    "latitude": 20.854014,
+    "longitude": -156.310682,
+    "name": "T Komoda Store & Bakery"
+  },
+  "kula-bistro": {
+    "address": "4566 Lower Kula Rd, Kula, HI 96790, United States",
+    "appleMapsID": "I7658B35AF6E5801B",
+    "latitude": 20.75969,
+    "longitude": -156.327505,
+    "name": "Kula Bistro"
+  },
+  "kula-lodge": {
+    "address": "15200 Haleakala Hwy, Route 377, Kula, HI 96790, United States",
+    "appleMapsID": "I98FD7FA5ACDF0B46",
+    "latitude": 20.778329,
+    "longitude": -156.308294,
+    "name": "Kula Lodge & Restaurant"
+  },
+  "kuloa-point-trail": {
+    "address": "Kuloa Pt Loop Trail, Hana, HI 96713, United States",
+    "latitude": 20.662121,
+    "longitude": -156.043482,
+    "name": "Kuloa Pt Loop Trail"
+  },
+  "leleiwi-overlook": {
+    "address": "Leleiwi Overlook Trail, Kula, HI 96790, United States",
+    "appleMapsID": "IF4EBDA04B3407898",
+    "latitude": 20.744236,
+    "longitude": -156.228477,
+    "name": "Leleiwi Overlook"
+  },
+  "mamas-fish-house": {
+    "address": "799 Poho Place, Paia, HI 96779, United States",
+    "appleMapsID": "I1FE7550CF673E539",
+    "latitude": 20.928996,
+    "longitude": -156.367018,
+    "name": "Mama's Fish House"
+  },
+  "paia-inn": {
+    "address": "93 Hana Hwy, Paia, HI 96779, United States",
+    "appleMapsID": "IEFA026F7A866AAAE",
+    "latitude": 20.915905,
+    "longitude": -156.381899,
+    "name": "Paia Inn"
+  },
+  "pipiwai-trail": {
+    "address": "Maui County, HI, United States",
+    "appleMapsID": "IEA1B27E6641A914C",
+    "latitude": 20.663175,
+    "longitude": -156.045126,
+    "name": "Pipiwai Trail"
+  }
+}

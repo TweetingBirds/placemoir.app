@@ -1,0 +1,142 @@
+{
+  "49th-state-brewing-denali": {
+    "address": "248 Parks Highway, Healy, AK 99743, United States",
+    "appleMapsID": "I26A4129F8B5C6847",
+    "latitude": 63.86386,
+    "longitude": -149.016463,
+    "name": "49th State Brewing Co"
+  },
+  "camp-denali": {
+    "address": "Camp Denali Rd, Healy, AK 99743, United States",
+    "latitude": 63.518368,
+    "longitude": -150.90633,
+    "name": "Camp Denali Rd"
+  },
+  "denali-visitor-center": {
+    "address": "McKinley Station Trail, Healy, AK 99743, United States",
+    "appleMapsID": "I8FF7BC746C1E9204",
+    "latitude": 63.730872,
+    "longitude": -148.917097,
+    "name": "Denali Visitor Center"
+  },
+  "earthsong-lodge": {
+    "address": "Stampede Trail, Healy, AK 99743, United States",
+    "appleMapsID": "IC2C25C879457E987",
+    "latitude": 63.88398,
+    "longitude": -149.162354,
+    "name": "EarthSong Lodge"
+  },
+  "horseshoe-lake-trail": {
+    "address": "Horseshoe Lake Trail, Healy, AK 99743, United States",
+    "appleMapsID": "I3F0099EE040A40FB",
+    "latitude": 63.736872,
+    "longitude": -148.914746,
+    "name": "Horseshoe Lake Trailhead"
+  },
+  "kantishna-roadhouse": {
+    "address": "Mile 95 Park Rd, Denali, AK 99743, United States",
+    "appleMapsID": "I9D8C7E614F4AF563",
+    "latitude": 63.524886,
+    "longitude": -150.960551,
+    "name": "Kantishna Roadhouse"
+  },
+  "mckinley-bar-trail": {
+    "address": "McKinley Bar Trail, Healy, AK 99743, United States",
+    "latitude": 63.442947,
+    "longitude": -150.836272,
+    "name": "McKinley Bar Trail"
+  },
+  "mount-healy-overlook-trail": {
+    "address": "Mount Healy Overlook Trail, Healy, AK 99743, United States",
+    "latitude": 63.737394,
+    "longitude": -148.943393,
+    "name": "Mount Healy Overlook Trail"
+  },
+  "murie-science-learning-center": {
+    "address": "Murie Science and Learning Center Trail, Healy, AK 99743, United States",
+    "appleMapsID": "I2C61B5D10926EB00",
+    "latitude": 63.733501,
+    "longitude": -148.917723,
+    "name": "Murie Science and Learning Center"
+  },
+  "polychrome-overlook": {
+    "address": "Polychrome Trail, Healy, AK 99743, United States",
+    "appleMapsID": "IC0CEA3540EED7E53",
+    "latitude": 63.535872,
+    "longitude": -149.828621,
+    "name": "Polychrome Overlook"
+  },
+  "prospectors-pizzeria": {
+    "address": "2389 George Parks Hwy, McKinley Park, AK 99755, United States",
+    "appleMapsID": "I85480564194A69ED",
+    "latitude": 63.749113,
+    "longitude": -148.898852,
+    "name": "Prospectors Historic Pizzeria & Alehouse"
+  },
+  "riley-creek-campground": {
+    "address": "Denali Park Rd, Healy, AK 99755, United States",
+    "appleMapsID": "IC0A83009013F1E13",
+    "latitude": 63.733278,
+    "longitude": -148.894829,
+    "name": "Riley Creek Campground"
+  },
+  "rock-creek-trail": {
+    "address": "Rock Creek Trail, Healy, AK 99743, United States",
+    "latitude": 63.723431,
+    "longitude": -148.963414,
+    "name": "Rock Creek Trail"
+  },
+  "talkeetna-air-taxi": {
+    "address": "14212 E Second St, Talkeetna, AK 99676, United States",
+    "appleMapsID": "I949E5846D479427F",
+    "latitude": 62.321193,
+    "longitude": -150.098049,
+    "name": "Talkeetna Air Taxi"
+  },
+  "talkeetna-alaskan-lodge": {
+    "address": "23601 S Talkeetna Spur, Talkeetna, AK 99676, United States",
+    "appleMapsID": "IE325FD8F380A40F4",
+    "latitude": 62.307916,
+    "longitude": -150.09485,
+    "name": "Talkeetna Alaskan Lodge"
+  },
+  "talkeetna-ranger-station": {
+    "address": "22241 B St, Talkeetna, AK 99676, United States",
+    "appleMapsID": "I11532C4E5AE2076A",
+    "latitude": 62.322493,
+    "longitude": -150.117156,
+    "name": "Walter Harper Talkeetna Ranger Station"
+  },
+  "teklanika-river-campground": {
+    "address": "Denali Park Road, Denali Park, AK 99743, United States",
+    "appleMapsID": "IA9578E087FB59FDE",
+    "latitude": 63.670498,
+    "longitude": -149.580974,
+    "name": "Teklanika River Campground"
+  },
+  "toklat-river": {
+    "address": "Healy, AK 99743, United States",
+    "appleMapsID": "I352D3A0307299E7A",
+    "latitude": 63.521533,
+    "longitude": -150.043271,
+    "name": "Toklat River Contact Station"
+  },
+  "triple-lakes-trail": {
+    "address": "Triple Lakes Trail, Healy, AK 99743, United States",
+    "latitude": 63.727463,
+    "longitude": -148.915173,
+    "name": "Triple Lakes Trail"
+  },
+  "wonder-lake": {
+    "address": "Denali Borough, AK, United States",
+    "latitude": 63.481358,
+    "longitude": -150.879429,
+    "name": "Wonder Lake"
+  },
+  "wonder-lake-campground": {
+    "address": "Wonder Lake Campground Trail, Healy, AK 99743, United States",
+    "latitude": 63.453846,
+    "longitude": -150.861781,
+    "name": "Wonder Lake Campground Trail"
+  }
+}

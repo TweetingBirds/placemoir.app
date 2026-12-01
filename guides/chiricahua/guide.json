@@ -28,11 +28,12 @@
       "address": "Bonita Canyon Rd, Willcox, AZ 85643",
       "locality": "Bonita Canyon",
       "country": "United States",
-      "latitude": 32.01155,
-      "longitude": -109.35506,
+      "latitude": 32.022538,
+      "longitude": -109.339388,
       "wantToGo": true,
       "notes": "The park's one place to sleep: 23 shaded sites, all reserved on Recreation.gov, with flush toilets and water but no hookups or showers. Book up to three months ahead for January to April, and note the 29 ft limit set by a dip in the campground road.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I5F44CFE3FA2BD34A"
     },
     {
       "id": "guide:chiricahua/la-unica-willcox",
@@ -41,11 +42,12 @@
       "address": "142 N Haskell Ave, Willcox, AZ 85643",
       "locality": "Willcox",
       "country": "United States",
-      "latitude": 32.25309,
-      "longitude": -109.8322,
+      "latitude": 32.253238,
+      "longitude": -109.832226,
       "wantToGo": true,
       "notes": "A Mexican restaurant and tortilla maker on Haskell Avenue in Willcox, an easy stop for a plate of tacos on the way to or from the park. Call ahead to confirm hours before driving in late.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I22AEC228975A6089"
     },
     {
       "id": "guide:chiricahua/apple-annies-country-store",
@@ -54,11 +56,12 @@
       "address": "1510 N Circle I Rd, Willcox, AZ 85643",
       "locality": "Willcox",
       "country": "United States",
-      "latitude": 32.2729,
-      "longitude": -109.84135,
+      "latitude": 32.272572,
+      "longitude": -109.840982,
       "wantToGo": true,
       "notes": "The year-round farm store of a Willcox orchard family, right off I-10, with fresh-baked pies, apple bread, fudge and weekday lunch sandwiches. Open daily 9 to 5 except major holidays; pick up a pie for the campground.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I6FB01F72FB6C11CF"
     },
     {
       "id": "guide:chiricahua/keeling-schaefer-tasting-room",
@@ -80,11 +83,12 @@
       "address": "145 N Railview Ave, Willcox, AZ 85643",
       "locality": "Willcox",
       "country": "United States",
-      "latitude": 32.25219,
-      "longitude": -109.83029,
+      "latitude": 32.252045,
+      "longitude": -109.829666,
       "wantToGo": true,
       "notes": "A Willcox winery whose downtown tasting room is a short walk from Keeling Schaefer. Open noon to 6 Tuesday to Sunday and closed Mondays, so plan the wine stop around that.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IB192429D90038B11"
     },
     {
       "id": "guide:chiricahua/chiricahua-visitor-center",
@@ -119,11 +123,12 @@
       "address": "Bonita Canyon Rd, Willcox, AZ 85643",
       "locality": "Bonita Canyon",
       "country": "United States",
-      "latitude": 32.01056,
-      "longitude": -109.37306,
+      "latitude": 32.010556,
+      "longitude": -109.373056,
       "wantToGo": true,
       "notes": "The Erickson family's homestead, later the guest ranch whose owners built the first trails into the rocks. Stroll the grounds and read the signs along the way. Its parking lot is one of the park's best spots for stargazing.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IF1A02428524621F2"
     },
     {
       "id": "guide:chiricahua/massai-point",
@@ -132,11 +137,12 @@
       "address": "Massai Point, Bonita Canyon Rd, Willcox, AZ 85643",
       "locality": "High Country",
       "country": "United States",
-      "latitude": 32.0076,
-      "longitude": -109.31198,
+      "latitude": 32.00822,
+      "longitude": -109.31166,
       "wantToGo": true,
       "notes": "The top of the scenic drive at 6,870 feet, with a 360-degree view over the pinnacles, an exhibit building and a half-mile nature trail. The small lot is often full from 9 to 3; come early or late.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID442BFF98C74CEC2"
     },
     {
       "id": "guide:chiricahua/echo-canyon-loop",
@@ -145,11 +151,12 @@
       "address": "Echo Canyon Trailhead, Bonita Canyon Rd, Willcox, AZ 85643",
       "locality": "High Country",
       "country": "United States",
-      "latitude": 32.01202,
-      "longitude": -109.31584,
+      "latitude": 32.011635,
+      "longitude": -109.315741,
       "wantToGo": true,
       "notes": "The park's signature moderate hike, about 3.4 miles through the grottoes and past towering pinnacles. Go right (counterclockwise) as rangers suggest. The 19-space lot fills early, especially from February to April.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IC18B9BD0E21A1838"
     },
     {
       "id": "guide:chiricahua/heart-of-rocks-loop",
@@ -197,8 +204,8 @@
       "address": "Chiricahua Visitor Center, 13063 E Bonita Canyon Rd, Willcox, AZ 85643",
       "locality": "Bonita Canyon",
       "country": "United States",
-      "latitude": 32.00922,
-      "longitude": -109.35915,
+      "latitude": 32.009632,
+      "longitude": -109.357147,
       "wantToGo": true,
       "notes": "An easy 1.2-mile walk from the visitor center past Faraway Ranch and the 1880s Stafford Cabin to an old guest-ranch meadow. One of the few park trails open to dogs; washes can run high in snowmelt and monsoon season.",
       "section": "Hike"
@@ -210,8 +217,8 @@
       "address": "Bonita Creek Picnic Area, Bonita Canyon Rd, Willcox, AZ 85643",
       "locality": "Bonita Canyon",
       "country": "United States",
-      "latitude": 32.00987,
-      "longitude": -109.38428,
+      "latitude": 32.009895,
+      "longitude": -109.380789,
       "wantToGo": true,
       "notes": "A flat, wheelchair-accessible 0.2-mile loop around the Bonita Creek picnic area, often the park's best birding stop. Look for whitetail deer in the grass, and bring lunch: there are picnic tables and a toilet.",
       "section": "Hike"

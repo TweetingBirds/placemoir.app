@@ -1,0 +1,63 @@
+{
+  "apple-annies-country-store": {
+    "address": "1510 N Circle I Rd, Willcox, AZ 85643, United States",
+    "appleMapsID": "I6FB01F72FB6C11CF",
+    "latitude": 32.272572,
+    "longitude": -109.840982,
+    "name": "Apple Annie’s"
+  },
+  "aridus-willcox-tasting-room": {
+    "address": "145 N Railview Ave, Willcox, AZ 85643, United States",
+    "appleMapsID": "IB192429D90038B11",
+    "latitude": 32.252045,
+    "longitude": -109.829666,
+    "name": "Aridus Wine Company"
+  },
+  "bonita-canyon-campground": {
+    "address": "Cochise County, AZ, United States",
+    "appleMapsID": "I5F44CFE3FA2BD34A",
+    "latitude": 32.022538,
+    "longitude": -109.339388,
+    "name": "Bonita Canyon"
+  },
+  "bonita-creek-loop": {
+    "address": "Bonita Creek Trail, Willcox, AZ 85643, United States",
+    "latitude": 32.009895,
+    "longitude": -109.380789,
+    "name": "Bonita Creek Trail"
+  },
+  "echo-canyon-loop": {
+    "address": "Cochise County, AZ, United States",
+    "appleMapsID": "IC18B9BD0E21A1838",
+    "latitude": 32.011635,
+    "longitude": -109.315741,
+    "name": "Echo Canyon Trail"
+  },
+  "faraway-ranch": {
+    "address": "12707 E Faraway Trail, Willcox, AZ 85643, United States",
+    "appleMapsID": "IF1A02428524621F2",
+    "latitude": 32.010556,
+    "longitude": -109.373056,
+    "name": "Faraway Ranch Historic District"
+  },
+  "la-unica-willcox": {
+    "address": "142 N Haskell Ave, Willcox, AZ 85643, United States",
+    "appleMapsID": "I22AEC228975A6089",
+    "latitude": 32.253238,
+    "longitude": -109.832226,
+    "name": "La Unica Restaurant and Tortilleria"
+  },
+  "massai-point": {
+    "address": "Cochise County, AZ, United States",
+    "appleMapsID": "ID442BFF98C74CEC2",
+    "latitude": 32.00822,
+    "longitude": -109.31166,
+    "name": "Massai Point"
+  },
+  "silver-spur-meadow-trail": {
+    "address": "Silver Spur Meadow Trail, Willcox, AZ 85643, United States",
+    "latitude": 32.009632,
+    "longitude": -109.357147,
+    "name": "Silver Spur Meadow Trail"
+  }
+}
