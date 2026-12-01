@@ -262,8 +262,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -1.5033,
-          42.9299
+          -1.5031,
+          42.9297
         ]
       },
       "properties": {
@@ -272,7 +272,7 @@
         "section": "stage-2",
         "position": 6,
         "notes": "The medieval bridge over the Arga that leads into Zubiri. Local lore said walking an animal around its central pillar cured rabies. Most pilgrims cool their feet in the river below.",
-        "address": "Calle del Puente de la Rabia, 31630 Esteribar, Navarra",
+        "address": "Calle Camino de Santiago, 2, 31630 Zubiri, Navarra",
         "locality": "Zubiri"
       }
     },
@@ -1056,7 +1056,10 @@
         "position": 43,
         "notes": "A hotel in a Benedictine monastery across the river from Carrión, with a Renaissance cloister open to visitors. A quiet, comfortable splurge on the meseta.",
         "address": "Calle Obispo Soto Vizoso s/n, 34120 Carrión de los Condes, Palencia",
-        "locality": "Carrión de los Condes"
+        "locality": "Carrión de los Condes",
+        "match": {
+          "skip": "Apple's search returns it only on some runs"
+        }
       }
     },
     {
@@ -1076,7 +1079,10 @@
         "position": 44,
         "notes": "The parish hostel run by the Augustinian sisters, known for an evening of singing and conversation with pilgrims before Mass.",
         "address": "Calle Clérigo Pastor 2, 34120 Carrión de los Condes, Palencia",
-        "locality": "Carrión de los Condes"
+        "locality": "Carrión de los Condes",
+        "match": {
+          "query": "Albergue Parroquial de Santa María Carrión de los Condes"
+        }
       }
     },
     {
@@ -1136,7 +1142,10 @@
         "position": 47,
         "notes": "A Baroque gate that is nearly all that survives of the once-powerful Benedictine monastery of Sahagún. The brick Mudéjar churches nearby are the town's real character.",
         "address": "Avenida Doctores Bermejo y Calderón, 24320 Sahagún, León",
-        "locality": "Sahagún"
+        "locality": "Sahagún",
+        "match": {
+          "query": "Arco de San Benito Sahagún"
+        }
       }
     },
     {
@@ -1540,7 +1549,10 @@
         "position": 66,
         "notes": "A small family hostal at the end of the bridge, with a terrace restaurant over the river. Private rooms for a night off from bunks.",
         "address": "Calle El Palacio 19, 24413 Molinaseca, León",
-        "locality": "Molinaseca"
+        "locality": "Molinaseca",
+        "match": {
+          "skip": "Apple's search returns it only on some runs"
+        }
       }
     },
     {
@@ -1742,7 +1754,7 @@
         "address": "Rúa Compostela, 27620 Samos, Lugo",
         "locality": "Samos",
         "match": {
-          "query": "Monasterio de Samos"
+          "query": "Monasterio de San Julián de Samos"
         }
       }
     },
@@ -1958,7 +1970,10 @@
         "position": 85,
         "notes": "The hill where pilgrims got their first view of the cathedral spires, marked by a monument for the 1989 papal visit and statues of two pilgrims pointing west. About 5 km to go.",
         "address": "Monte do Gozo, 15892 Santiago de Compostela, A Coruña",
-        "locality": "Santiago de Compostela"
+        "locality": "Santiago de Compostela",
+        "match": {
+          "skip": "Apple's Monte do Gozo listing is 615 m off, at the albergue on Rúa do Gozo"
+        }
       }
     },
     {

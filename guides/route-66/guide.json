@@ -785,12 +785,11 @@
       "address": "301 W Chino Ave, Seligman, AZ 86337",
       "locality": "Seligman",
       "country": "United States",
-      "latitude": 35.32607,
-      "longitude": -112.872952,
+      "latitude": 35.3261,
+      "longitude": -112.873,
       "wantToGo": true,
       "notes": "A burger stand opened in 1953 by Juan Delgadillo, known for its pranks: fake mustard bottles and a menu of jokes. The family still runs it.",
-      "section": "Day 8 · Flagstaff to Barstow, California · 390 mi",
-      "appleMapsID": "I4C95A99F395BF52D"
+      "section": "Day 8 · Flagstaff to Barstow, California · 390 mi"
     },
     {
       "id": "guide:route-66/angel-vilma-delgadillos-gift-shop",

@@ -132,7 +132,10 @@
         "notes": "Barbecue in a working gas station. Order the Z-Man sandwich, and expect a line out the door.",
         "address": "3002 W 47th Ave, Kansas City, KS 66103",
         "locality": "Kansas City, Kansas",
-        "lastVerified": "2026-11-07"
+        "lastVerified": "2026-11-07",
+        "match": {
+          "query": "Joe's Kansas City Bar-B-Que 47th Ave"
+        }
       }
     },
     {

@@ -151,7 +151,10 @@
         "section": "westside-and-midtown",
         "notes": "A fully vegan bakery and coffee shop on Huff Road where the croissants and laminated pastries hold their own against any butter-based shop. Things sell out, so come early.",
         "address": "1133 Huff Rd NW, Suite F, Atlanta, GA 30318",
-        "locality": "West Midtown"
+        "locality": "West Midtown",
+        "match": {
+          "query": "Flour + Time"
+        }
       }
     },
     {

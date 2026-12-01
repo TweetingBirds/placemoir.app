@@ -1170,7 +1170,7 @@
         "address": "233 N Grand Canyon Blvd, Williams, AZ 86046",
         "locality": "Williams",
         "match": {
-          "query": "Grand Canyon Railway Williams Depot"
+          "query": "Williams Depot"
         }
       }
     },
@@ -1191,7 +1191,10 @@
         "position": 55,
         "notes": "A burger stand opened in 1953 by Juan Delgadillo, known for its pranks: fake mustard bottles and a menu of jokes. The family still runs it.",
         "address": "301 W Chino Ave, Seligman, AZ 86337",
-        "locality": "Seligman"
+        "locality": "Seligman",
+        "match": {
+          "skip": "Apple now lists it at 22235 Historic Route 66; ours is 301 W Chino Ave"
+        }
       }
     },
     {

@@ -41,6 +41,13 @@
     "longitude": -122.681901,
     "name": "Deschutes Brewery"
   },
+  "forest-park": {
+    "address": "Portland, OR 97231, United States",
+    "appleMapsID": "I92578B5CA761C8FE",
+    "latitude": 45.58242,
+    "longitude": -122.76811,
+    "name": "Forest Park - Ridge Trail"
+  },
   "haystack-rock": {
     "address": "Clatsop County, OR, United States",
     "appleMapsID": "I7B3F7930B65BF08D",

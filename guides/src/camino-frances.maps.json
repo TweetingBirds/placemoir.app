@@ -309,20 +309,6 @@
     "longitude": -1.334982,
     "name": "Hotel Burguete"
   },
-  "hostal-el-palacio-molinaseca": {
-    "address": "Calle del Palacio, 19, 24413 Molinaseca, León, Spain",
-    "appleMapsID": "ID21615977894729C",
-    "latitude": 42.537698,
-    "longitude": -6.519131,
-    "name": "Hostal Restaurante El Palacio"
-  },
-  "hotel-real-monasterio-san-zoilo": {
-    "address": "San Zoilo, 1, 34120 Carrión de los Condes, Palencia, España",
-    "appleMapsID": "I8BFA200887E1D6AE",
-    "latitude": 42.340274,
-    "longitude": -4.611089,
-    "name": "Monasterio de San Zoilo"
-  },
   "hotel-san-anton-abad": {
     "address": "Calle del Hospital, 4, 09257 Villafranca Montes de Oca, Burgos, Spain",
     "appleMapsID": "IE326C28B5C33D230",
@@ -378,13 +364,6 @@
     "latitude": 42.376025,
     "longitude": -3.436945,
     "name": "Monasterio de San Juan de Ortega"
-  },
-  "monte-do-gozo": {
-    "address": "",
-    "appleMapsID": "I79E7E8A11E3FBB04",
-    "latitude": 42.88927,
-    "longitude": -8.493268,
-    "name": "Monte do Gozo"
   },
   "mosteiro-de-samos": {
     "address": "Avenida de Compostela, 1, 27620 Samos, Lugo, Spain",
