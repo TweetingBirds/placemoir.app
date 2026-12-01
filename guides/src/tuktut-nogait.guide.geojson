@@ -1,0 +1,283 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "tuktut-nogait",
+    "status": "draft",
+    "kind": "park",
+    "name": "Tuktut Nogait from Paulatuk to the Hornaday River",
+    "description": "A fly-in trip to the tundra hills east of Paulatuk: the interpretation centre in the hamlet, a floatplane to the upper Hornaday River for eight to twelve days of paddling to Uyarsivik Lake, the red canyons of the Brock, and the Bluenose West caribou coming in to calve in June.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Northwest Territories",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "ivvavik",
+      "aulavik"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nt/tuktutnogait",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tuktut-nogait-backcountry-camping",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.00221,
+          69.25028
+        ]
+      },
+      "properties": {
+        "name": "Tuktut Nogait Backcountry Camping",
+        "category": "campground",
+        "section": "stay",
+        "notes": "No campgrounds or facilities: pitch on gravel, rock or sand anywhere but on tent rings and old caches. Campfires are banned, so bring a stove. Scheduled flights won't carry fuel, but charters often will if asked, and Paulatuk stocks some. The permit runs $37 a night or $259 a year per person.",
+        "address": "Tuktut Nogait National Park, NT",
+        "locality": "Tuktut Nogait National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Camping anywhere in the park, not a campground; pinned at the park centre from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paulatuk-parks-canada-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.069,
+          69.35025
+        ]
+      },
+      "properties": {
+        "name": "Parks Canada Office and Tuktut Nogait Interpretation Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's office in Paulatuk, with exhibits, maps and local carvings, in the same building as the hotel and Northern Store. It sells fishing permits, but registration and the hour-long orientation are booked with the Inuvik office. Aklak Air flies in Tuesday, Wednesday and Friday.",
+        "address": "Paulatuk, NT X0E 1N0",
+        "locality": "Paulatuk",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Government office with only a P.O. box address; pinned at the hamlet centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uyarsivik-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.83728,
+          68.89161
+        ]
+      },
+      "properties": {
+        "name": "Uyarsivik (Cache) Lake",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The lake where most Hornaday trips end, with a park cabin and a set of red chairs. There are no airstrips in the park, only lake landings, so charter a floatplane with a park business licence; your free landing permit comes with registration. Plan two spare days for weather.",
+        "address": "Uyarsivik Lake, Tuktut Nogait National Park, NT",
+        "locality": "Tuktut Nogait National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in lake with no address; pinned at the Parks Canada red chair coordinates for the cabin"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hornaday-river",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.845,
+          68.89
+        ]
+      },
+      "properties": {
+        "name": "Hornaday River",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park's big trip: 145 km on the main river, or 185 km from Hornaday Lake down the Little Hornaday's Class III water, eight to twelve days to Uyarsivik Lake. July is best. Parks Canada urges two boats per party and requires a satellite messenger; ask Inuvik for its river guide.",
+        "address": "Hornaday River, Tuktut Nogait National Park, NT",
+        "locality": "Tuktut Nogait National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A river, not a single place; pinned near Uyarsivik Lake, where most trips end"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-ronciere-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.88559,
+          69.13359
+        ]
+      },
+      "properties": {
+        "name": "La Roncière Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "A 21-m drop in the last of the Hornaday's three canyon sections, but out of reach for now: Parks Canada bans paddling and hiking in the canyons below Uyarsivik Lake, falls included. All water below the falls is closed to fishing too.",
+        "address": "Hornaday River, Tuktut Nogait National Park, NT",
+        "locality": "Tuktut Nogait National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A waterfall in a closed roadless canyon; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bluenose-west-calving-grounds",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.00221,
+          69.25028
+        ]
+      },
+      "properties": {
+        "name": "Bluenose West Caribou Calving Grounds",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park takes its name from young caribou: the Bluenose West herd, about 20,000 strong, comes here to calve each June. Come late June for the herd and the wildflowers together. Pilots are asked to steer clear of calving grounds, and drones are banned, with fines up to $25,000.",
+        "address": "Tuktut Nogait National Park, NT",
+        "locality": "Tuktut Nogait National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A calving range across the park, not a single place; pinned at the park centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "darnley-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.66902,
+          69.5836
+        ]
+      },
+      "properties": {
+        "name": "Darnley Bay",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The bay off Paulatuk, where the Brock and Hornaday deltas make a sea-level start for hikes into the park. Local operators sometimes run boat shuttles along the coast; call the Paulatuk Hunters and Trappers Committee at 867-580-3004, who also handle permission to fish on Inuvialuit land.",
+        "address": "Darnley Bay, Amundsen Gulf, NT",
+        "locality": "Paulatuk",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A bay on a roadless coast; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brock-river-canyons",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.40232,
+          69.45026
+        ]
+      },
+      "properties": {
+        "name": "Brock River Canyons",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A multi-day backpack to red and amber canyons up to 170 m deep, raptors nesting in the walls. Start at the Brock delta on Darnley Bay or fly to the headwater lakes. No trails, only landmarks like creeks and eskers: get route notes in Inuvik and carry 1:50,000 maps. Mid-June to mid-August.",
+        "address": "Brock River delta, Darnley Bay, NT",
+        "locality": "Paulatuk",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked route; pinned at the Canadian Geographical Names Database point for the Brock River, at its mouth on Darnley Bay where coastal starts begin, outside the park"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hornaday-west-bank-route",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.069,
+          69.35025
+        ]
+      },
+      "properties": {
+        "name": "Hornaday West Bank Route from Paulatuk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "No trail reaches the park, but you can walk 15 km to the Hornaday delta, then follow the west bank about 40 km to the boundary. It crosses Inuvialuit land, so contact the Inuvialuit Land Administration first. It reaches the park at the closed canyons below Uyarsivik Lake: plan it at orientation.",
+        "address": "Paulatuk, NT X0E 1N0",
+        "locality": "Paulatuk",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked overland route; pinned at Paulatuk, where it starts"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

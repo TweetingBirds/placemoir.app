@@ -1,0 +1,259 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "aulavik",
+    "status": "draft",
+    "kind": "park",
+    "name": "Aulavik down the Thomsen River to Castel Bay",
+    "description": "A charter flight to the top of Banks Island and two or three weeks on the Thomsen, one of North America's most northerly navigable rivers: put in near Green Cabin, paddle past muskoxen and old Inuvialuit hunting camps at Head Hill, and finish on the Arctic coast at Castel Bay, a walk from the Investigator site at Mercy Bay.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Northwest Territories",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "ivvavik"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nt/aulavik",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "thomsen-river-backcountry-camping",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.53806,
+          73.23028
+        ]
+      },
+      "properties": {
+        "name": "Thomsen River Backcountry Camping",
+        "category": "campground",
+        "section": "stay",
+        "notes": "There are no campgrounds: you pitch a tent wherever you like on the tundra, except on archaeological sites. Parks Canada's Thomsen River Guide, a free PDF map on the paddling page, marks suggested sites. Bring a tent built for long, hard wind, and cook and store food at least 50 m from it.",
+        "address": "Thomsen River, Aulavik National Park, NT",
+        "locality": "Aulavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Camping anywhere along the river, not a campground; pinned at the Green Cabin Landing Site from the Parks Canada Thomsen River Guide"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thomsen-river",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.75299,
+          74.1339
+        ]
+      },
+      "properties": {
+        "name": "Thomsen River",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A slow Class 1 river with no rapids, flowing 160 km north through the park's greenest valley. It can stay iced over until mid-June and runs too shallow low down by early August, so aim for late June to late July. Parties paddling on their own need two boats and a satellite messenger.",
+        "address": "Thomsen River, Aulavik National Park, NT",
+        "locality": "Aulavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A 160-km river; pinned near its mouth from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-cabin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.54066,
+          73.2307
+        ]
+      },
+      "properties": {
+        "name": "Green Cabin",
+        "category": "landmark",
+        "section": "see",
+        "notes": "An emergency cabin on the upper Thomsen, with a landing strip beside it, and a common starting point for river trips. Once the plane leaves you are on your own; weather often delays the pickup, so carry food and fuel for at least two extra days.",
+        "address": "Green Cabin, Thomsen River, Aulavik National Park, NT",
+        "locality": "Aulavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in landing with no address; pinned from the coordinates in the Parks Canada Thomsen River Guide"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "castel-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.58633,
+          74.20057
+        ]
+      },
+      "properties": {
+        "name": "Castel Bay",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The inlet on M'Clure Strait where many Thomsen trips end; the pickup landing site is a few km up the river. Polar bears turn up more often here and along the north coast, and sea ice in the strait brings frequent fog. Keep bear spray and air horns at hand, and pitch tents in a line about 5 m apart.",
+        "address": "Castel Bay, Aulavik National Park, NT",
+        "locality": "Aulavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A bay on a roadless coast; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mercy-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.96051,
+          74.11358
+        ]
+      },
+      "properties": {
+        "name": "Mercy Bay and McClure's Cache",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "HMS Investigator was trapped in the ice here in 1851 and abandoned in 1853. The wreck, still upright on the seabed, lies just outside the park; on shore are McClure's Cache and three crewmen's graves. Barrel staves and a coal pile remain. Leave every piece where it lies, and watch for polar bears.",
+        "address": "Mercy Bay, Aulavik National Park, NT",
+        "locality": "Aulavik National Park",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q6818718"
+        },
+        "match": {
+          "skip": "A bay on a roadless coast; pinned from Wikidata"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nangmagvik-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.00302,
+          74.15056
+        ]
+      },
+      "properties": {
+        "name": "Nangmagvik Lake",
+        "category": "landmark",
+        "section": "see",
+        "notes": "One of the park's larger lakes, near the north coast west of the Thomsen's mouth, with landlocked Arctic char. Anglers need a national park fishing permit, sold at the Inuvik and Sachs Harbour offices, and may keep only one fish a day in total, which is also the possession limit.",
+        "address": "Nangmagvik Lake, Aulavik National Park, NT",
+        "locality": "Aulavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A lake, listed at its centre; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "head-hill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.98732,
+          73.8359
+        ]
+      },
+      "properties": {
+        "name": "Head Hill",
+        "category": "historic-site",
+        "section": "hike",
+        "notes": "A hill above the meeting of the Thomsen and Muskox rivers, scattered with over 500 muskox skulls, 29 meat caches and 17 tent rings from old hunts. Walk up from the river, but don't camp on the site. Muskox bulls get touchy from late July, so keep a ravine or creek between you and them.",
+        "address": "Naquk (Head Hill), Thomsen River, Aulavik National Park, NT",
+        "locality": "Aulavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An archaeological site with no trail; pinned from the coordinates in the Parks Canada Thomsen River Guide"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shoran-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.09289,
+          73.5431
+        ]
+      },
+      "properties": {
+        "name": "Shoran Lake Trailhead",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A river campsite for walks west to Shoran Lake, near the park's oldest known sites: Pre-Dorset tent rings from about 1500 BC. There is no marked trail, so give the park your route on 1:50,000 maps before you go. Wear boots with ankle support and cross creeks early in the day, when they're lowest.",
+        "address": "Shoran Lake Trailhead Campsite, Thomsen River, Aulavik National Park, NT",
+        "locality": "Aulavik National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A river campsite with no road or listing; pinned at the Shoran Lake Trailhead Campsite from the Parks Canada Thomsen River Guide"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

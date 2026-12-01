@@ -1,0 +1,141 @@
+{
+  "format": "placemoir-library",
+  "formatVersion": 1,
+  "exportedAt": "2026-11-29",
+  "generator": "Placemoir Field Guides",
+  "guide": {
+    "slug": "quttinirpaaq",
+    "title": "Quttinirpaaq from Resolute to Tanquary Fiord",
+    "author": "friends of Placemoir",
+    "language": "en",
+    "summary": "A trip to 'the land at the top of the world' on northern Ellesmere Island: fly to Resolute, charter a Twin Otter 800 km north to Tanquary Fiord, register with Parks Canada, then hike the ancient Muskox Way under the midnight sun among glaciers, ice caps and muskoxen.",
+    "sections": [
+      "Stay",
+      "See",
+      "Hike"
+    ],
+    "updatedAt": "2026-11-29",
+    "url": "https://placemoir.app/guides/quttinirpaaq/",
+    "kind": "park",
+    "region": "Nunavut"
+  },
+  "places": [
+    {
+      "id": "guide:quttinirpaaq/tanquary-fiord-weatherhaven",
+      "name": "Weatherhaven at Tanquary Fiord",
+      "category": "hotel",
+      "address": "Tanquary Fiord, Quttinirpaaq National Park, NU",
+      "locality": "Tanquary Fiord",
+      "country": "Canada",
+      "latitude": 81.409,
+      "longitude": -76.879,
+      "wantToGo": true,
+      "notes": "The park's only roof: one insulated tent-cabin with four double bedrooms, bedding supplied, beside a shared cook tent, outhouses and a solar shower. You book it for your whole stay through the park office. There's no cooking inside, so bring every meal and slippers.",
+      "section": "Stay"
+    },
+    {
+      "id": "guide:quttinirpaaq/tanquary-fiord-station",
+      "name": "Tanquary Fiord Operational Station",
+      "category": "attraction",
+      "address": "Tanquary Fiord, Quttinirpaaq National Park, NU",
+      "locality": "Tanquary Fiord",
+      "country": "Canada",
+      "latitude": 81.40944,
+      "longitude": -76.88167,
+      "wantToGo": true,
+      "notes": "Where most visitors land and do the mandatory two-hour registration and orientation; book a time with park staff well ahead (Iqaluit is the other option). Staffed early June to late July, with a small museum on 1960s research. Lake Hazen has a second station; Fort Conger is visited only with staff.",
+      "section": "See"
+    },
+    {
+      "id": "guide:quttinirpaaq/gull-glacier",
+      "name": "Gull Glacier",
+      "category": "park",
+      "address": "Tanquary Fiord, Quttinirpaaq National Park, NU",
+      "locality": "Tanquary Fiord",
+      "country": "Canada",
+      "latitude": 81.41,
+      "longitude": -77.41667,
+      "wantToGo": true,
+      "notes": "The glacier you can admire straight from Tanquary Fiord, and the backdrop of the Hunters' Walls lookout. Admire it from the moraine: only parties trained in crevasse rescue, with rope, probe, shovel and transceiver, should step onto the ice.",
+      "section": "See"
+    },
+    {
+      "id": "guide:quttinirpaaq/barbeau-peak",
+      "name": "Barbeau Peak",
+      "category": "park",
+      "address": "British Empire Range, Quttinirpaaq National Park, NU",
+      "locality": "Quttinirpaaq National Park",
+      "country": "Canada",
+      "latitude": 81.91472,
+      "longitude": -75.00917,
+      "wantToGo": true,
+      "notes": "The highest summit in eastern North America, a spring ski-touring objective for strong, glacier-trained parties. April and May bring steadier weather; carry crevasse-rescue gear and food for days of waiting, because rescue can take a week.",
+      "section": "See"
+    },
+    {
+      "id": "guide:quttinirpaaq/hunters-walls-hike",
+      "name": "Hunters' Walls Hike",
+      "category": "park",
+      "address": "Tanquary Fiord, Quttinirpaaq National Park, NU",
+      "locality": "Tanquary Fiord",
+      "country": "Canada",
+      "latitude": 81.4085,
+      "longitude": -76.878,
+      "wantToGo": true,
+      "notes": "An easy-to-moderate half-day outing: 6 km return, about 2 hours, south across old sea floor and mud flats to two stone walls that may have been hunting blinds, with a lookout over the fiord and Gull Glacier. Ford May Creek right by camp to keep your feet dry. Leave the walls untouched.",
+      "section": "Hike"
+    },
+    {
+      "id": "guide:quttinirpaaq/kettle-lake-loop",
+      "name": "Kettle Lake Loop",
+      "category": "park",
+      "address": "Tanquary Fiord, Quttinirpaaq National Park, NU",
+      "locality": "Tanquary Fiord",
+      "country": "Canada",
+      "latitude": 81.4,
+      "longitude": -76.71667,
+      "wantToGo": true,
+      "notes": "An easy-to-moderate 5-km, 2-3 hour walk from behind camp up a low ridge to a clear lake ringed by Paleo-Inuit and Thule sites. Grab the Kettle Lake Walking Tour pamphlet first. Keep 2 m from stone features, and don't camp within 1.5 km of the lake.",
+      "section": "Hike"
+    },
+    {
+      "id": "guide:quttinirpaaq/macdonald-river-waterfall-loop",
+      "name": "Macdonald River Valley Waterfall Loop",
+      "category": "park",
+      "address": "Tanquary Fiord, Quttinirpaaq National Park, NU",
+      "locality": "Tanquary Fiord",
+      "country": "Canada",
+      "latitude": 81.41,
+      "longitude": -76.875,
+      "wantToGo": true,
+      "notes": "A mostly flat 13-km loop, about 4 hours, up the Macdonald valley to a waterfall off the ridge; watch for grazing muskoxen. No crossing needed: stay on the river's near side. Banks get undercut, and the falls' spray makes footing slick, so hang back.",
+      "section": "Hike"
+    },
+    {
+      "id": "guide:quttinirpaaq/mount-timmia-loop",
+      "name": "Mount Timmia Loop",
+      "category": "park",
+      "address": "Tanquary Fiord, Quttinirpaaq National Park, NU",
+      "locality": "Tanquary Fiord",
+      "country": "Canada",
+      "latitude": 81.4196,
+      "longitude": -76.4896,
+      "wantToGo": true,
+      "notes": "A long day: 14 km and 860 m of climbing over 8-10 hours, for a 360-degree view of the fiord, Viking Ice Cap and Omega Lakes. You must ford the Macdonald River, which can stay too high for hours or days; it's usually lowest in the early-morning hours.",
+      "section": "Hike"
+    },
+    {
+      "id": "guide:quttinirpaaq/ad-astra-viking-ice-caps-loop",
+      "name": "Ad Astra and Viking Ice Caps Loop",
+      "category": "park",
+      "address": "Tanquary Fiord, Quttinirpaaq National Park, NU",
+      "locality": "Tanquary Fiord",
+      "country": "Canada",
+      "latitude": 81.4085,
+      "longitude": -76.884,
+      "wantToGo": true,
+      "notes": "The park's signature trek, a 9-10 day loop out of Tanquary Fiord around two ice caps on the ancient Muskox Way. There are no maintained trails; bring 1:50,000 maps, a satellite device and white gas bought in Resolute. Groups are capped at 9.",
+      "section": "Hike"
+    }
+  ]
+}

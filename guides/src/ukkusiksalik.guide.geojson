@@ -1,0 +1,207 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "ukkusiksalik",
+    "status": "draft",
+    "kind": "park",
+    "name": "Ukkusiksalik from Naujaat to Wager Bay",
+    "description": "A trip to the polar bear coast of Wager Bay, the inland sea on Hudson Bay's northwest shore: change planes in Rankin Inlet, register at the Parks Canada office in Naujaat, then ride a licensed outfitter's boat for about seven hours into the park, with a bear guard for every step ashore.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Nunavut",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "wapusk",
+      "auyuittuq"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nu/ukkusiksalik",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "nunatsiaq",
+        "name": "Nunatsiaq News",
+        "url": "https://nunatsiaq.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ukkusiksalik-naujaat-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.237,
+          66.523
+        ]
+      },
+      "properties": {
+        "name": "Ukkusiksalik National Park Office, Naujaat",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Every trip starts here with mandatory registration, orientation and fee payment, about two hours; arrange it at least two weeks ahead on 867-462-4500. Open weekdays 8:30 to 5 with a noon break, and no orientation starts after 3:30. Sign out within 24 hours of leaving the park, in person or by phone.",
+        "address": "Naujaat, NU X0C 0H0",
+        "locality": "Naujaat",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Government office with only a P.O. box address; pinned in the hamlet centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "naujat-co-op",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.237,
+          66.523
+        ]
+      },
+      "properties": {
+        "name": "Naujat Co-op",
+        "category": "market",
+        "section": "see",
+        "notes": "The hamlet's co-op store; the Northern Store is the other main shop. Fires are banned in the park and stove fuel flies only as dangerous goods, so buy white gas in Naujaat; phone 867-462-9943 to check stock. Bear spray can't go on scheduled flights, so ask here or borrow from Parks Canada.",
+        "address": "Naujaat, NU X0C 0H0",
+        "locality": "Naujaat",
+        "countryCode": "CA",
+        "match": {
+          "query": "Naujat Co-op"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ford-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.55,
+          65.9
+        ]
+      },
+      "properties": {
+        "name": "Ford Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The lake past the Reversing Falls at the head of Wager Bay. Floatplanes may land here in summer with Parks Canada's authorization. Small boats may enter only by a designated channel through the tidal rapids, which Parks Canada calls dangerous and doesn't recommend without a guide.",
+        "address": "Ford Lake, Ukkusiksalik National Park, NU",
+        "locality": "Wager Bay",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A lake in a roadless park; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wager-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.66667,
+          65.43333
+        ]
+      },
+      "properties": {
+        "name": "Wager Bay",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The inland sea at the heart of the park, reached by outfitter boat from mid-July to October. Polar bears are dense here, so a qualified bear guard is required and kayaking is discouraged. Sila Lodge drew visitors for about 15 years until the early 2000s; Parks Canada now uses its airstrip.",
+        "address": "Wager Bay, Ukkusiksalik National Park, NU",
+        "locality": "Wager Bay",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A large bay; pinned at its Canadian Geographical Names Database point"
+        },
+        "sources": [
+          "parks-canada",
+          "nunatsiaq"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "reversing-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.46667,
+          65.88333
+        ]
+      },
+      "properties": {
+        "name": "Reversing Falls",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Tidal falls at the head of Wager Bay that change direction with the tide. Above them stand the remains of a 1925 Hudson's Bay Company post, the only one run by an Inuk manager. Parks Canada isn't promoting the post now; ask staff about a trained guide if you hope to see it.",
+        "address": "Reversing Falls, Ukkusiksalik National Park, NU",
+        "locality": "Wager Bay",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Tidal falls in a roadless park; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wager-bay-coastal-hikes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.66667,
+          65.65
+        ]
+      },
+      "properties": {
+        "name": "Wager Bay Coastal Day Hikes",
+        "category": "landmark",
+        "section": "hike",
+        "notes": "Outfitters land groups on the shore for day hikes along the coast and over the rolling hills, with a bear guard throughout. The park has no facilities or services. Long summer daylight never limits a hike, but tides and long mudflats decide when boats can land and pick up.",
+        "address": "Douglas Harbour, Wager Bay, Ukkusiksalik National Park, NU",
+        "locality": "Wager Bay",
+        "countryCode": "CA",
+        "match": {
+          "skip": "No trailhead in a roadless park; pinned at Douglas Harbour on the north shore from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

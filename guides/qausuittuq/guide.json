@@ -1,0 +1,128 @@
+{
+  "format": "placemoir-library",
+  "formatVersion": 1,
+  "exportedAt": "2026-11-29",
+  "generator": "Placemoir Field Guides",
+  "guide": {
+    "slug": "qausuittuq",
+    "title": "Qausuittuq on northern Bathurst Island",
+    "author": "friends of Placemoir",
+    "language": "en",
+    "summary": "A charter flight from Resolute to the polar desert of northern Bathurst Island, where Peary caribou calve and muskoxen graze: base yourself at the public shelter at Dome Camp or the cabin at Dundee Bight, then walk the tundra, raised beaches and low plateaus between May Inlet, Young Inlet and the Franklin-search cairn on Helena Island.",
+    "sections": [
+      "Stay",
+      "See",
+      "Hike"
+    ],
+    "updatedAt": "2026-11-29",
+    "url": "https://placemoir.app/guides/qausuittuq/",
+    "kind": "park",
+    "region": "Nunavut"
+  },
+  "places": [
+    {
+      "id": "guide:qausuittuq/dome-camp",
+      "name": "Dome Camp",
+      "category": "hotel",
+      "address": "Erskine Inlet, Qausuittuq National Park, NU",
+      "locality": "Qausuittuq National Park",
+      "country": "Canada",
+      "latitude": 76.03333,
+      "longitude": -102.08333,
+      "wantToGo": true,
+      "notes": "A Parks Canada work camp on Erskine Inlet, on Bathurst's west side: two hard-sided domes, one of them open to visitors as a base or a pickup point, plus a toilet room with a honey bucket and WAG bags. Authorized planes can land here, and emergency supplies are kept on site.",
+      "section": "Stay"
+    },
+    {
+      "id": "guide:qausuittuq/dundee-bight-cabin",
+      "name": "Dundee Bight Cabin",
+      "category": "hotel",
+      "address": "Dundee Bight, Qausuittuq National Park, NU",
+      "locality": "Qausuittuq National Park",
+      "country": "Canada",
+      "latitude": 76.06667,
+      "longitude": -100.16667,
+      "wantToGo": true,
+      "notes": "Two hard-sided cabins, a storage shed, a toilet room and an outdoor shower used for park monitoring work. One cabin is open to visitors and for emergencies. Elsewhere you can camp anywhere except on archaeological sites, so bring a stove and white gas: fires are banned.",
+      "section": "Stay"
+    },
+    {
+      "id": "guide:qausuittuq/helena-island-cairn",
+      "name": "Helena Island Cairn",
+      "category": "attraction",
+      "address": "Helena Island, Qausuittuq National Park, NU",
+      "locality": "Qausuittuq National Park",
+      "country": "Canada",
+      "latitude": 76.65,
+      "longitude": -101.06667,
+      "wantToGo": true,
+      "notes": "A big stone cairn put up in 1853 by one of the British naval parties searching for Franklin's lost ships, on a small island off Bathurst's north coast. Look but don't touch: never disturb a cairn, tent ring or cache, and don't build cairns or markers of your own.",
+      "section": "See"
+    },
+    {
+      "id": "guide:qausuittuq/bracebridge-inlet",
+      "name": "Bracebridge Inlet",
+      "category": "attraction",
+      "address": "Bracebridge Inlet, Bathurst Island, NU",
+      "locality": "Qausuittuq National Park",
+      "country": "Canada",
+      "latitude": 75.58333,
+      "longitude": -100.33333,
+      "wantToGo": true,
+      "notes": "The inlet where the park's Late Dorset sites lie, camps used around 500 to 1200 AD. Such sites are hard to spot, so watch your feet: any ring of stones may be a tent ring or a fox trap. If you find an artefact, leave it in place and report it to the nearest Parks Canada office.",
+      "section": "See"
+    },
+    {
+      "id": "guide:qausuittuq/may-inlet",
+      "name": "May Inlet",
+      "category": "park",
+      "address": "May Inlet, Qausuittuq National Park, NU",
+      "locality": "Qausuittuq National Park",
+      "country": "Canada",
+      "latitude": 76.25,
+      "longitude": -100.75,
+      "wantToGo": true,
+      "notes": "Parks Canada's park map notes that the marine waters of May Inlet and Young Inlet lie inside the park. Ringed and bearded seals are among its marine species and polar bears roam here: consider a bear guard, and ask about recent sightings at your orientation.",
+      "section": "See"
+    },
+    {
+      "id": "guide:qausuittuq/young-inlet",
+      "name": "Young Inlet",
+      "category": "park",
+      "address": "Young Inlet, Qausuittuq National Park, NU",
+      "locality": "Qausuittuq National Park",
+      "country": "Canada",
+      "latitude": 76.55,
+      "longitude": -99.25,
+      "wantToGo": true,
+      "notes": "The park's other marine inlet, on the northeast coast. Snowy owls, king eiders, jaegers and snow geese are among the park's birds. Many Arctic birds nest right on the ground, so watch where you step and keep away from nests, chicks and known nesting areas.",
+      "section": "See"
+    },
+    {
+      "id": "guide:qausuittuq/dundee-bight-tundra-hiking",
+      "name": "Tundra Hiking from Dundee Bight",
+      "category": "park",
+      "address": "Dundee Bight, Qausuittuq National Park, NU",
+      "locality": "Qausuittuq National Park",
+      "country": "Canada",
+      "latitude": 76.06667,
+      "longitude": -100.16667,
+      "wantToGo": true,
+      "notes": "No designated campsites and few facilities: you plan your own route over tundra, wetlands and low plateaus that top out near 411 m. Peary caribou and muskoxen roam here; keep well back and avoid calving areas. Walk on rock or gravel where you can, and pack out everything, toilet paper included.",
+      "section": "Hike"
+    },
+    {
+      "id": "guide:qausuittuq/bathurst-island-ski-touring",
+      "name": "Spring Ski Touring from Dome Camp",
+      "category": "park",
+      "address": "Erskine Inlet, Qausuittuq National Park, NU",
+      "locality": "Qausuittuq National Park",
+      "country": "Canada",
+      "latitude": 76.03333,
+      "longitude": -102.08333,
+      "wantToGo": true,
+      "notes": "Parks Canada names mid-April to mid-May as the best window for winter trips like ski touring, and late June to early August for summer. A return Twin Otter charter from Resolute costs about $10,000, and weather often holds flights a day or two, so pack spare food and medication.",
+      "section": "Hike"
+    }
+  ]
+}
