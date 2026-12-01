@@ -98,7 +98,7 @@
           "wikidata": "Q63677112"
         },
         "match": {
-          "query": "Cinnamon Bay Campground"
+          "query": "Cinnamon Bay Beach and Campground"
         },
         "sources": [
           "concessioner",
@@ -375,7 +375,7 @@
         "address": "North Shore Rd, St. John, VI 00830",
         "locality": "North Shore",
         "match": {
-          "query": "Maho Bay Beach"
+          "query": "Maho Beach"
         },
         "sources": [
           "nps"
@@ -448,7 +448,10 @@
         "locality": "Cruz Bay",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's only Honeymoon Beach listing is on St. Thomas, 18 km away"
+        }
       }
     },
     {
@@ -472,7 +475,7 @@
           "wikidata": "Q4767740"
         },
         "match": {
-          "query": "Annaberg Plantation"
+          "query": "Annaberg Sugar Plantation Ruins"
         },
         "sources": [
           "nps"
@@ -497,7 +500,7 @@
         "address": "Route 107, St. John, VI 00830",
         "locality": "Salt Pond Bay",
         "match": {
-          "query": "Salt Pond Bay Beach"
+          "query": "Salt Pond Beach"
         },
         "sources": [
           "nps"

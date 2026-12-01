@@ -203,8 +203,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.98722,
-          20.75425
+          -155.9871,
+          20.7539
         ]
       },
       "properties": {
@@ -218,7 +218,10 @@
           "frommers",
           "fodors",
           "tpg"
-        ]
+        ],
+        "match": {
+          "query": "Hana-Maui Resort, a Destination by Hyatt Hotel"
+        }
       }
     },
     {
@@ -400,8 +403,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.9878,
-          20.7552
+          -155.9874,
+          20.7504
         ]
       },
       "properties": {
@@ -409,7 +412,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The Hāna-Maui Resort's casual restaurant, open 11 am to 9 pm with happy hour from 4 to 6. The menu leans on local farms, ranches and fish. Swimsuits must be covered. Reservations are taken; book dinner on a Kīpahulu day.",
-        "address": "2 Mill St, Hana, HI 96713",
+        "address": "5031 Hana Hwy, Hana, HI 96713",
         "locality": "Hāna",
         "sources": [
           "frommers",
@@ -480,7 +483,7 @@
         "address": "Haleakala Hwy, Kula, HI 96790",
         "locality": "Summit District",
         "match": {
-          "query": "Haleakalā Summit"
+          "skip": "Summit; Apple lists only the road and summit-area trail"
         },
         "sources": [
           "nps"
@@ -624,7 +627,7 @@
         "address": "Hosmer Grove, Haleakala Hwy, Kula, HI 96790",
         "locality": "Summit District",
         "match": {
-          "query": "Hosmer Grove Trail"
+          "query": "Hosmer Nature Trail"
         },
         "sources": [
           "nps"
@@ -649,7 +652,7 @@
         "address": "Kīpahulu Visitor Center, Hana Hwy, Hana, HI 96713",
         "locality": "Kīpahulu District",
         "match": {
-          "query": "Pīpīwai Trailhead"
+          "query": "Pipiwai Trail"
         },
         "sources": [
           "nps"
@@ -674,7 +677,7 @@
         "address": "Kīpahulu Visitor Center, Hana Hwy, Hana, HI 96713",
         "locality": "Kīpahulu District",
         "match": {
-          "query": "Kūloa Point Trail"
+          "query": "Kuloa Pt Loop Trail"
         },
         "sources": [
           "nps"

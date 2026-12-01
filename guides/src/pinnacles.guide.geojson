@@ -102,8 +102,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.14665,
-          36.49355
+          -121.1472,
+          36.4918
         ]
       },
       "properties": {
@@ -111,7 +111,7 @@
         "category": "campground",
         "section": "stay",
         "notes": "The park's only place to sleep, on the east side under valley oaks: tent, RV and group sites plus canvas tent cabins for up to four, open all year. There's a pool from about mid-April to September. Book on Recreation.gov up to six months out.",
-        "address": "5000 E Entrance Rd, Paicines, CA 95043",
+        "address": "2400 Hwy 146 Pinnacles Area, Paicines, CA 95043",
         "locality": "East Pinnacles",
         "sources": [
           "nps",
@@ -268,8 +268,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.14665,
-          36.49355
+          -121.1464,
+          36.4938
         ]
       },
       "properties": {
@@ -277,7 +277,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "East-side check-in at the campground, with the park store and the campground store. Map apps often send you to the wrong side; set your GPS to the park's east entrance coordinates. Phones may not work in the park, so plan meetups ahead.",
-        "address": "5000 E Entrance Rd, Paicines, CA 95043",
+        "address": "5000 Highway 146, Paicines, CA 95043",
         "locality": "East Pinnacles",
         "sources": [
           "nps"

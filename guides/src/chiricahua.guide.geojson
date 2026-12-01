@@ -165,7 +165,10 @@
           "explore-cochise",
           "az-daily-star",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -211,7 +214,10 @@
         "locality": "Bonita Canyon",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple lists only the park itself at this address"
+        }
       }
     },
     {
@@ -357,7 +363,7 @@
         "address": "Sugarloaf Trailhead, Bonita Canyon Rd, Willcox, AZ 85643",
         "locality": "High Country",
         "match": {
-          "query": "Sugarloaf Mountain Trailhead"
+          "skip": "Apple's search returns a trailhead in Michigan"
         },
         "sources": [
           "nps"
@@ -382,7 +388,7 @@
         "address": "Natural Bridge Trailhead, Bonita Canyon Rd, Willcox, AZ 85643",
         "locality": "Bonita Canyon",
         "match": {
-          "query": "Natural Bridge Trailhead"
+          "skip": "Apple's search returns a trailhead in California"
         },
         "sources": [
           "nps"

@@ -110,7 +110,10 @@
         "locality": "Savage River",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple lists only Savage Campground Rd"
+        }
       }
     },
     {
@@ -164,8 +167,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -150.905,
-          63.5
+          -150.8985,
+          63.5191
         ]
       },
       "properties": {
@@ -288,8 +291,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -148.893,
-          63.75
+          -148.8989,
+          63.7491
         ]
       },
       "properties": {
@@ -297,10 +300,10 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "Wood-stone pizza on the Glitter Gulch strip north of the entrance, in a room hung with old photos, maps and furs. Try a pie with Alaska toppings like salmon or king crab. Open in summer; it reopens in spring 2027.",
-        "address": "Mile 238.9 Parks Hwy, Denali Park, AK 99755",
+        "address": "2389 George Parks Hwy, McKinley Park, AK 99755",
         "locality": "Glitter Gulch",
         "match": {
-          "query": "Prospector's Pizzeria & Alehouse"
+          "query": "Prospectors Historic Pizzeria & Alehouse"
         },
         "sources": [
           "official",
@@ -330,7 +333,10 @@
           "official",
           "frommers",
           "fodors"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is 5 km from our pin"
+        }
       }
     },
     {
@@ -395,7 +401,7 @@
         "address": "Mile 3 Denali Park Rd, Denali Park, AK 99755",
         "locality": "Park Headquarters",
         "match": {
-          "query": "Denali Sled Dog Kennels"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"
@@ -445,7 +451,7 @@
         "address": "Mile 13 Denali Park Rd, Denali Park, AK 99755",
         "locality": "Savage River",
         "match": {
-          "query": "Mountain Vista Rest Area"
+          "skip": "Apple has no listing for the rest area"
         },
         "sources": [
           "nps"
@@ -470,7 +476,7 @@
         "address": "Mile 15 Denali Park Rd, Denali Park, AK 99755",
         "locality": "Savage River",
         "match": {
-          "query": "Savage River Rest Area"
+          "skip": "Apple has no listing for the rest area"
         },
         "sources": [
           "nps"
@@ -496,7 +502,10 @@
         "locality": "Denali Park Road",
         "sources": [
           "nps"
-        ]
+        ],
+        "match": {
+          "skip": "Apple lists only the river, 9 km away"
+        }
       }
     },
     {
@@ -755,7 +764,7 @@
         "address": "Mile 15 Denali Park Rd, Denali Park, AK 99755",
         "locality": "Savage River",
         "match": {
-          "query": "Savage River Loop Trail"
+          "skip": "Apple's Savage River listing is 19 km away"
         },
         "sources": [
           "nps"
@@ -780,7 +789,7 @@
         "address": "Mile 13 Denali Park Rd, Denali Park, AK 99755",
         "locality": "Savage River",
         "match": {
-          "query": "Savage Alpine Trail"
+          "skip": "Apple pins the trail 3 km from the trailhead"
         },
         "sources": [
           "nps"

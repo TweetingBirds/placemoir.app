@@ -279,8 +279,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.26699,
-          34.24884
+          -119.2665,
+          34.2483
         ]
       },
       "properties": {
@@ -291,7 +291,7 @@
         "address": "1901 Spinnaker Dr, Ventura, CA 93001",
         "locality": "Ventura Harbor",
         "match": {
-          "query": "Channel Islands National Park Visitor Center"
+          "query": "The Robert J. Lagomarsino Visitor Center at Channel Islands National Park"
         },
         "sources": [
           "nps"
@@ -514,7 +514,7 @@
         "address": "Scorpion Anchorage, Santa Cruz Island, CA",
         "locality": "Santa Cruz Island",
         "match": {
-          "query": "Scorpion Canyon Loop Trail"
+          "query": "Scorpion Loop"
         },
         "sources": [
           "nps"
@@ -539,7 +539,7 @@
         "address": "Scorpion Anchorage, Santa Cruz Island, CA",
         "locality": "Santa Cruz Island",
         "match": {
-          "query": "Smuggler's Cove Santa Cruz Island"
+          "skip": "Natural feature; Apple lists only Smugglers Rd"
         },
         "sources": [
           "nps"

@@ -172,7 +172,10 @@
           "fodors",
           "hawaii-magazine",
           "official"
-        ]
+        ],
+        "match": {
+          "query": "Kilauea Lodge"
+        }
       }
     },
     {
@@ -335,8 +338,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.07751,
-          19.71419
+          -155.0771,
+          19.7144
         ]
       },
       "properties": {
@@ -344,7 +347,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "An old Hilo plate-lunch counter that traces its history to 1946 and lists more than 30 kinds of loco moco. Cheap, filling and fast; grab a plate before the drive up to the volcano.",
-        "address": "969 Kilauea Ave, Hilo, HI 96720",
+        "address": "969 Kīlauea Ave, Hilo, HI 96720",
         "locality": "Hilo",
         "sources": [
           "hawaii-magazine",
@@ -359,8 +362,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -155.2571,
-          19.4295
+          -155.2572,
+          19.4296
         ]
       },
       "properties": {
@@ -368,7 +371,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "The park's main visitor center, renovated with a new outdoor hālau and due to reopen in early December 2026, daily 9 am to 5 pm. Until then rangers work from the temporary Welcome Center at Kilauea Military Camp, 9 am to 4:45 pm. Stop first for eruption news.",
-        "address": "1 Crater Rim Dr, Hawaii National Park, HI 96718",
+        "address": "99-150 Crater Rim Dr, HI 96778",
         "locality": "Kīlauea Summit",
         "match": {
           "query": "Kilauea Visitor Center"
@@ -709,7 +712,7 @@
         "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
         "locality": "Kīlauea Summit",
         "match": {
-          "query": "Waldron Ledge"
+          "skip": "Overlook; Apple has no listing"
         },
         "sources": [
           "nps"
@@ -734,7 +737,7 @@
         "address": "Chain of Craters Rd, Hawaii National Park, HI 96718",
         "locality": "Chain of Craters Road",
         "match": {
-          "query": "Puʻuloa Petroglyphs Trailhead"
+          "query": "Pu'u Loa Petroglyphs Trail"
         },
         "sources": [
           "nps"
@@ -759,7 +762,7 @@
         "address": "Chain of Craters Rd, Hawaii National Park, HI 96718",
         "locality": "Chain of Craters Road",
         "match": {
-          "query": "Mauna Ulu Trailhead"
+          "skip": "Apple has no listing for the Mauna Ulu trailhead"
         },
         "sources": [
           "nps"
@@ -784,7 +787,7 @@
         "address": "Kahuku Rd, Ocean View, HI 96737",
         "locality": "Kahuku",
         "match": {
-          "query": "Palm Trail Kahuku"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "nps"

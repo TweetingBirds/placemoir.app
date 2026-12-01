@@ -96,7 +96,10 @@
           "nzherald",
           "asvb",
           "latimes"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -119,7 +122,10 @@
         "sources": [
           "fodors",
           "asvb"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -142,7 +148,10 @@
         "sources": [
           "fodors",
           "asvb"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -165,7 +174,10 @@
         "sources": [
           "frommers",
           "asvb"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -189,7 +201,10 @@
           "asvb",
           "latimes",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -210,7 +225,7 @@
         "address": "Ottoville Rd, Tafuna, AS 96799",
         "locality": "Tafuna",
         "match": {
-          "query": "Equator Restaurant Tradewinds"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "fodors",
@@ -241,7 +256,10 @@
           "fodors",
           "asvb",
           "latimes"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -362,7 +380,7 @@
         "address": "Fagasa Pass, Fagasa Rd, Pago Pago, AS 96799",
         "locality": "Tutuila",
         "match": {
-          "query": "Mount Alava Trailhead"
+          "skip": "Apple pins the trail 3 km from Fagasa Pass"
         },
         "sources": [
           "nps"
