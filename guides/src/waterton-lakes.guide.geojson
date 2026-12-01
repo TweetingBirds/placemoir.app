@@ -408,10 +408,7 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ],
-        "match": {
-          "skip": "Apple's listing is named just \"Waterton Lakes\"; it can match once #54 is merged"
-        }
+        ]
       }
     },
     {
