@@ -733,7 +733,7 @@
         "locality": "Stanhope",
         "countryCode": "CA",
         "match": {
-          "query": "Bubbling Springs Trail"
+          "skip": "Apple's search returns it only on some runs"
         },
         "sources": [
           "parks-canada"
