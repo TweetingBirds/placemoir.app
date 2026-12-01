@@ -338,8 +338,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -115.8418,
-          33.8433
+          -116.3156,
+          34.1339
         ]
       },
       "properties": {
@@ -347,13 +347,13 @@
         "category": "national-park",
         "section": "pacific",
         "notes": "Where the Mojave meets the Colorado Desert: forests of spiky Joshua trees, giant boulder piles for scrambling and climbing, and some of the best stargazing near Los Angeles.",
-        "address": "74485 National Park Dr, Twentynine Palms, CA 92277",
+        "address": "6554 Park Blvd, Joshua Tree, CA 92252",
         "locality": "Twentynine Palms",
         "sources": [
           "nps"
         ],
         "match": {
-          "query": "Joshua Tree National Park"
+          "query": "Joshua Tree Visitor Center"
         }
       }
     },
@@ -432,8 +432,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.1022,
-          48.6293
+          -121.2667,
+          48.6663
         ]
       },
       "properties": {
@@ -447,7 +447,7 @@
           "nps"
         ],
         "match": {
-          "query": "North Cascades National Park"
+          "query": "North Cascades Visitor Center"
         }
       }
     },
@@ -670,8 +670,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -103.2298,
-          29.2982
+          -103.2061,
+          29.3275
         ]
       },
       "properties": {
@@ -685,7 +685,7 @@
           "nps"
         ],
         "match": {
-          "query": "Big Bend National Park"
+          "query": "Panther Junction Visitor Center"
         }
       }
     },
@@ -808,8 +808,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.1915,
-          36.2369
+          -112.109,
+          36.0591
         ]
       },
       "properties": {
@@ -823,7 +823,7 @@
           "nps"
         ],
         "match": {
-          "query": "Grand Canyon National Park"
+          "query": "Grand Canyon Visitor Center"
         }
       }
     },
@@ -833,8 +833,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -114.258,
-          38.9462
+          -114.2197,
+          39.0054
         ]
       },
       "properties": {
@@ -848,7 +848,7 @@
           "nps"
         ],
         "match": {
-          "query": "Great Basin National Park"
+          "query": "Lehman Caves Visitor Center"
         }
       }
     },
@@ -858,8 +858,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -104.8855,
-          31.923
+          -104.8295,
+          31.8975
         ]
       },
       "properties": {
@@ -873,7 +873,7 @@
           "nps"
         ],
         "match": {
-          "query": "Guadalupe Mountains National Park"
+          "query": "Pine Springs Visitor Center"
         }
       }
     },
@@ -905,8 +905,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -109.763,
-          34.9794
+          -109.7816,
+          35.0656
         ]
       },
       "properties": {
@@ -920,7 +920,7 @@
           "nps"
         ],
         "match": {
-          "query": "Petrified Forest National Park"
+          "query": "Petrified Forest National Park Visitor Center"
         }
       }
     },
@@ -1538,8 +1538,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.882,
-          25.3729
+          -80.5832,
+          25.3953
         ]
       },
       "properties": {
@@ -1547,13 +1547,13 @@
         "category": "national-park",
         "section": "florida-caribbean",
         "notes": "A slow-moving river of sawgrass full of alligators and wading birds. Walk the Anhinga Trail, ride the Shark Valley tram, or paddle mangrove tunnels; best in the dry winter.",
-        "address": "40001 SR-9336, Homestead, FL 33034",
+        "address": "40001 State Road 9336, Homestead, FL 33034",
         "locality": "Homestead",
         "sources": [
           "nps"
         ],
         "match": {
-          "query": "Everglades National Park"
+          "query": "Ernest F. Coe Visitor Center"
         }
       }
     },
