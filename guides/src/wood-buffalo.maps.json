@@ -1,0 +1,55 @@
+{
+  "berros-pizzeria": {
+    "address": "195 McDougal Centre, Fort Smith NT X0E 0P0, Canada",
+    "appleMapsID": "I1F1BE0CB20F19D5B",
+    "latitude": 60.006179,
+    "longitude": -111.885924,
+    "name": "Berro's Pizzeria"
+  },
+  "lakeside-trail": {
+    "address": "Pine Lake, Improvement District No. 24 Wood Buffalo AB, Canada",
+    "latitude": 59.542774,
+    "longitude": -112.236412,
+    "name": "Pine Lake"
+  },
+  "nsixty-trading-company": {
+    "address": "101 King St, Fort Smith NT X0E 0P0, Canada",
+    "appleMapsID": "I8632BE5B514129B2",
+    "latitude": 60.004917,
+    "longitude": -111.886526,
+    "name": "Nsixty Trading Company"
+  },
+  "pelican-rapids-inn": {
+    "address": "152 McDougal Rd, Fort Smith NT X0E 0P0, Canada",
+    "appleMapsID": "ID7F3CFF24CB090B",
+    "latitude": 60.005037,
+    "longitude": -111.8777,
+    "name": "Pelican Rapids Inn"
+  },
+  "pine-lake-campground": {
+    "address": "Wood Buffalo National Park, Fitzgerald AB, Canada",
+    "appleMapsID": "I477CD869FBB612B5",
+    "latitude": 59.535781,
+    "longitude": -112.23224,
+    "name": "Pine Lake Campground"
+  },
+  "queen-elizabeth-territorial-park": {
+    "address": "Teepee Trail, Fort Smith NT X0E 0P0, Canada",
+    "appleMapsID": "ID52597ECDE31CF8",
+    "latitude": 60.021876,
+    "longitude": -111.915644,
+    "name": "Queen Elizabeth Territorial Park"
+  },
+  "salt-river-meadows-loop": {
+    "address": "Improvement District No. 24 Wood Buffalo AB, Canada",
+    "latitude": 59.816699,
+    "longitude": -111.967607,
+    "name": "Salt River Meadows Trail"
+  },
+  "slave-river-rapids": {
+    "address": "Slave River, Fort Smith NT, Canada",
+    "latitude": 60.01699,
+    "longitude": -111.86883,
+    "name": "Rapids of the Drowned"
+  }
+}

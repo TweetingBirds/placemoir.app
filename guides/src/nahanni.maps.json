@@ -1,0 +1,30 @@
+{
+  "mackenzie-rest-inn": {
+    "address": "10518 99th Street, Fort Simpson NT X0E 0N0, Canada",
+    "appleMapsID": "I3ADB97ACCFB0C3DF",
+    "latitude": 61.869735,
+    "longitude": -121.365438,
+    "name": "MacKenzie Rest Inn"
+  },
+  "nahanni-inn": {
+    "address": "10001 Marc Andre Ave, Fort Simpson NT X0E 0N0, Canada",
+    "appleMapsID": "IDDAACFAEA21E3BE",
+    "latitude": 61.866218,
+    "longitude": -121.357448,
+    "name": "Nahanni Inn"
+  },
+  "nahanni-inn-dining-room": {
+    "address": "10001 Marc Andre Ave, Fort Simpson NT X0E 0N0, Canada",
+    "appleMapsID": "IDDAACFAEA21E3BE",
+    "latitude": 61.866218,
+    "longitude": -121.357448,
+    "name": "Nahanni Inn"
+  },
+  "south-nahanni-airways": {
+    "address": "Mackenzie Dr, Fort Simpson NT, Canada",
+    "appleMapsID": "I9D92B7E8E2781D72",
+    "latitude": 61.870203,
+    "longitude": -121.369052,
+    "name": "South Nahanni Airways"
+  }
+}

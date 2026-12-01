@@ -28,11 +28,12 @@
       "address": "206 Maple St, Tignish, PE C0B 2B0",
       "locality": "Tignish",
       "country": "Canada",
-      "latitude": 46.95402,
-      "longitude": -64.03651,
+      "latitude": 46.954318,
+      "longitude": -64.036889,
       "wantToGo": true,
       "notes": "The 1868 brick convent behind St. Simon and St. Jude Church, now a 16-room inn with big flower gardens and a small cafe. Open about mid-May to mid-October; you can walk to Tignish's shops and to the western start of the Confederation Trail.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I73D3E8437D8B3131"
     },
     {
       "id": "guide:pituamkek/northport-pier-inn",
@@ -41,11 +42,12 @@
       "address": "298 Route 152, Alberton, PE C0B 1B0",
       "locality": "Alberton",
       "country": "Canada",
-      "latitude": 46.7972,
-      "longitude": -64.0587,
+      "latitude": 46.797218,
+      "longitude": -64.05868,
       "wantToGo": true,
       "notes": "A small waterfront inn on Northport harbour, just outside Alberton, looking across to Cascumpec lighthouse, with a seasonal restaurant next door. Open about late May to early October; every room faces the harbour, and breakfast on the patio catches the sunrise.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I7BF516ABE9529E5F"
     },
     {
       "id": "guide:pituamkek/tyne-valley-teas-cafe",
@@ -54,11 +56,12 @@
       "address": "6980 - A Rte 12, Tyne Valley, PE C0B 2C0",
       "locality": "Tyne Valley",
       "country": "Canada",
-      "latitude": 46.5772,
-      "longitude": -63.9285,
+      "latitude": 46.577191,
+      "longitude": -63.928478,
       "wantToGo": true,
       "notes": "A cafe in Tyne Valley village, a short drive from the Lennox Island causeway, with dozens of loose teas, espresso, soups, salads and sandwiches on house bread. Open roughly May to October and closed Tuesdays and Wednesdays; call ahead to book the afternoon tea.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF7E2DE2206A1D745"
     },
     {
       "id": "guide:pituamkek/pituamkek-hog-island",
@@ -80,11 +83,12 @@
       "address": "8 Eagle Feather Trail, Lennox Island, PE C0B 1J0",
       "locality": "Lennox Island",
       "country": "Canada",
-      "latitude": 46.60013,
-      "longitude": -63.85586,
+      "latitude": 46.600141,
+      "longitude": -63.855859,
       "wantToGo": true,
       "notes": "The Lennox Island First Nation's centre, reached by a short causeway and bridge, with artifacts, language and history, a craft shop and hands-on sessions like quill work and drum making. Open about June 10 to September 19; book workshops ahead.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I9E7A892BD4937194"
     },
     {
       "id": "guide:pituamkek/north-cape",
@@ -106,8 +110,8 @@
       "address": "457 Church St, Alberton, PE",
       "locality": "Alberton",
       "country": "Canada",
-      "latitude": 46.8125,
-      "longitude": -64.0686,
+      "latitude": 46.812018,
+      "longitude": -64.069407,
       "wantToGo": true,
       "notes": "A small town museum in Alberton on how the area's early settlers lived and worked, with a genealogy centre for tracing West Prince families. Open about June to late September; call before you come if you plan to dig into family records.",
       "section": "See"
@@ -119,11 +123,12 @@
       "address": "360 Green Park Rd, Port Hill, PE",
       "locality": "Port Hill",
       "country": "Canada",
-      "latitude": 46.5895,
-      "longitude": -63.89146,
+      "latitude": 46.588914,
+      "longitude": -63.890229,
       "wantToGo": true,
       "notes": "A provincial museum on the old Yeo shipyard by Campbell Creek: shipbuilding exhibits, a guided tour of the restored Victorian Yeo House, a schoolhouse and a blacksmith shop. Open about June through August; pack a picnic for the lawns.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IF228177AC79C632B"
     },
     {
       "id": "guide:pituamkek/black-marsh-nature-trail",
@@ -132,11 +137,12 @@
       "address": "21831 Route 12, Tignish, PE C0B 2B0",
       "locality": "North Cape",
       "country": "Canada",
-      "latitude": 47.057,
-      "longitude": -63.9971,
+      "latitude": 47.056996,
+      "longitude": -63.997107,
       "wantToGo": true,
       "notes": "A 3.5-km (one way) nature trail from the North Cape centre at the island's windy northwestern tip, out past the wind turbines. Time it with low tide to see the reef, and bring a windproof layer even in summer.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I549DB6B49E89690B"
     },
     {
       "id": "guide:pituamkek/confederation-trail-tignish",
@@ -158,11 +164,12 @@
       "address": "360 Green Park Rd, Port Hill, PE",
       "locality": "Port Hill",
       "country": "Canada",
-      "latitude": 46.5895,
-      "longitude": -63.89146,
+      "latitude": 46.593493,
+      "longitude": -63.888674,
       "wantToGo": true,
       "notes": "Easy nature trails along Campbell Creek in a day-use provincial park on the old shipyard grounds, with a river beach. The park is open about early June to early October, and there are no lifeguards. Pair it with the shipbuilding museum.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I44DF5B84608596C1"
     }
   ]
 }

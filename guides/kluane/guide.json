@@ -28,11 +28,12 @@
       "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
       "locality": "Kathleen Lake",
       "country": "Canada",
-      "latitude": 60.57648,
-      "longitude": -137.21049,
+      "latitude": 60.576661,
+      "longitude": -137.210643,
       "wantToGo": true,
       "notes": "The park's one drive-in campground: 38 sites in the woods by Mät’àtäna Män (Kathleen Lake), with drinking water, firewood, food lockers and outhouses but no showers. Open mid-May to mid-September; some sites can be reserved, the rest are self-registration.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I814053727C1B8AF4"
     },
     {
       "id": "guide:kluane/kathleen-lake-otentik",
@@ -41,11 +42,12 @@
       "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
       "locality": "Kathleen Lake",
       "country": "Canada",
-      "latitude": 60.57596,
-      "longitude": -137.2092,
+      "latitude": 60.576661,
+      "longitude": -137.210643,
       "wantToGo": true,
       "notes": "Five oTENTik tent-cabins inside the Kathleen Lake campground, each sleeping six on three platforms, with a wood stove but no water or plumbing. Bring bedding and propane. Check in at the visitor centre in Haines Junction, 26 km north, or phone it after hours for the access code.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I814053727C1B8AF4"
     },
     {
       "id": "guide:kluane/mount-logan-ecolodge",
@@ -80,11 +82,12 @@
       "address": "Kluane St, Haines Junction, YT Y0B 1L0",
       "locality": "Haines Junction",
       "country": "Canada",
-      "latitude": 60.7533,
-      "longitude": -137.51529,
+      "latitude": 60.753268,
+      "longitude": -137.515311,
       "wantToGo": true,
       "notes": "Haines Junction's seasonal bakery and deli, known for its sourdough cheese sticks, with a big patio facing the mountains. Open daily late May to mid-September for breakfast and lunch, plus weekend dinners, a Friday salmon bake and live music. Pick up trail lunches here.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I100F74FF4170BF11"
     },
     {
       "id": "guide:kluane/da-ku-cultural-centre",
@@ -93,11 +96,12 @@
       "address": "280 Old Alaska Hwy, Haines Junction, YT Y0B 1L0",
       "locality": "Haines Junction",
       "country": "Canada",
-      "latitude": 60.7624,
-      "longitude": -137.5147,
+      "latitude": 60.762359,
+      "longitude": -137.514657,
       "wantToGo": true,
       "notes": "Da Kų, 'Our House', is run by Champagne and Aishihik First Nations in Dakwäkäda (Haines Junction), with beadwork, a map room and local art. Parks Canada's visitor centre inside has exhibits, a 3-D icefield model and the permit desk. Both open daily from mid-May into September.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I586425D5E2C0A901"
     },
     {
       "id": "guide:kluane/thechal-dhal-visitor-centre",
@@ -106,11 +110,12 @@
       "address": "Alaska Hwy, Haines Junction, YT Y0B 1L0",
       "locality": "Thechàl Dhâl",
       "country": "Canada",
-      "latitude": 61.0138,
-      "longitude": -138.527,
+      "latitude": 61.013773,
+      "longitude": -138.526966,
       "wantToGo": true,
       "notes": "Parks Canada's northern centre, an hour up the Alaska Highway below Thechàl Dhâl (Sheep Mountain), with Kluane First Nation beadwork and a deck scope for spotting Dall's sheep, best in spring and fall. Register here for Ä’äy Chù hikes. Open daily from about May 20 to September 6, 10 to 4.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IA5E3FF459B008A12"
     },
     {
       "id": "guide:kluane/kathleen-lake-day-use",
@@ -119,11 +124,12 @@
       "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
       "locality": "Kathleen Lake",
       "country": "Canada",
-      "latitude": 60.57641,
-      "longitude": -137.22283,
+      "latitude": 60.576086,
+      "longitude": -137.221146,
       "wantToGo": true,
       "notes": "A pebble beach, boat launch and picnic shelter on Mät’àtäna Män, 27 km south of town, looking across the water to the Kluane Range. Bears are often seen here, and kokanee may not be kept. Parks Canada's Northern Nights dark-sky festival is held here each September.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I1F4BEF67A820C333"
     },
     {
       "id": "guide:kluane/kluane-glacier-air-tours",
@@ -132,11 +138,12 @@
       "address": "Tait Rd, Haines Junction, YT Y0B 1L0",
       "locality": "Haines Junction",
       "country": "Canada",
-      "latitude": 60.79046,
-      "longitude": -137.54064,
+      "latitude": 60.789141,
+      "longitude": -137.538958,
       "wantToGo": true,
       "notes": "Scenic flights from the Haines Junction airport in a six-seat Cessna 206, over the Kaskawulsh and Lowell glaciers and the icefields around Mount Logan, Canada's highest peak, which can't be seen from any road. Tours run one to two hours, daily from April 15 to October 1; no deposit to book.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I56DB5656A7F662E4"
     },
     {
       "id": "guide:kluane/kings-throne",
@@ -197,11 +204,12 @@
       "address": "Alaska Hwy, Haines Junction, YT Y0B 1L0",
       "locality": "Alaska Highway",
       "country": "Canada",
-      "latitude": 60.84109,
-      "longitude": -137.76855,
+      "latitude": 60.840953,
+      "longitude": -137.768513,
       "wantToGo": true,
       "notes": "A 2-km self-guided loop 18 km north of town on the Alaska Highway, run by the Yukon government, explaining how spruce beetles killed the brown, dead spruce around you. A platform halfway looks over the valley; watch for roots and rocks underfoot.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I95EEDB72D06924F7"
     },
     {
       "id": "guide:kluane/rock-glacier-trail",
@@ -210,8 +218,8 @@
       "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
       "locality": "Haines Road",
       "country": "Canada",
-      "latitude": 60.45511,
-      "longitude": -137.0606,
+      "latitude": 60.45553,
+      "longitude": -137.059707,
       "wantToGo": true,
       "notes": "A short walk 44 km south of town: boardwalk across a marsh, then flat slabs up onto the toe of a rock glacier for a view of Dezadeash Lake. It is 1.6 km return. Wear sturdy shoes, as the rock and boards get slick in rain.",
       "section": "Hike"
@@ -249,8 +257,8 @@
       "address": "Thechàl Dhâl Trailhead, Alaska Hwy, Haines Junction, YT Y0B 1L0",
       "locality": "Thechàl Dhâl",
       "country": "Canada",
-      "latitude": 61.00475,
-      "longitude": -138.55849,
+      "latitude": 60.99559,
+      "longitude": -138.581518,
       "wantToGo": true,
       "notes": "A steady climb up the side of Thechàl Dhâl from the lot 2.6 km past the visitor centre, 10 km return, with views up the Ä’äy Chù Valley toward the Kaskawulsh Glacier. The south face is closed all year, and the ridge route from May 1 to June 15 for lambing.",
       "section": "Hike"

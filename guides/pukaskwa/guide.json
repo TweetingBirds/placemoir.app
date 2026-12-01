@@ -27,11 +27,12 @@
       "address": "Hwy 627, Heron Bay, ON P0T 1R0",
       "locality": "Hattie Cove",
       "country": "Canada",
-      "latitude": 48.592,
-      "longitude": -86.2851,
+      "latitude": 48.591146,
+      "longitude": -86.2933,
       "wantToGo": true,
       "notes": "The park's only drive-in campground: 67 sites on a sheltered cove, with showers and flush toilets. Sites can't be booked; claim one on arrival and register at the kiosk. The South Loop runs May 15 to Oct 14, the North Loop only in peak summer. Stock up in Marathon, about 25 km away.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I5CAE9C0B7A77B993"
     },
     {
       "id": "guide:pukaskwa/hattie-cove-otentiks",
@@ -53,11 +54,12 @@
       "address": "Hwy 627, Heron Bay, ON P0T 1R0",
       "locality": "Hattie Cove",
       "country": "Canada",
-      "latitude": 48.5915,
-      "longitude": -86.2821,
+      "latitude": 48.590398,
+      "longitude": -86.290404,
       "wantToGo": true,
       "notes": "Wildlife exhibits, a park shop, free Wi-Fi and trail advice on the shore of Hattie Cove; most day hikes start from its lot. Open daily 10 to 4 from June 15 to Sept 15. Outside those dates, check in at the park kiosk up the road instead; everything is closed from mid-October to mid-May.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE62A99C8232F398A"
     },
     {
       "id": "guide:pukaskwa/anishinaabe-camp",
@@ -79,11 +81,12 @@
       "address": "Hwy 627, Heron Bay, ON P0T 1R0",
       "locality": "Hattie Cove",
       "country": "Canada",
-      "latitude": 48.591,
-      "longitude": -86.2882,
+      "latitude": 48.589886,
+      "longitude": -86.296846,
       "wantToGo": true,
       "notes": "A crescent of sand and driftwood on Horseshoe Bay, reached by an easy boardwalk from the campground. July and August are the busy months. Pack a picnic, then stay for the sunset over the lake; the Southern Headland and Manito Miikana trails both start nearby.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I168BE6D1E9BE2600"
     },
     {
       "id": "guide:pukaskwa/hattie-cove-canoe-rentals",
@@ -105,11 +108,12 @@
       "address": "39 Howe St, Marathon, ON P0T 2E0",
       "locality": "Marathon",
       "country": "Canada",
-      "latitude": 48.70713,
-      "longitude": -86.38666,
+      "latitude": 48.707035,
+      "longitude": -86.387225,
       "wantToGo": true,
       "notes": "A two-kilometre shore of smooth, coloured cobbles in Marathon, a half-hour drive from the park, with a lookout at the end of Howe Street and a steep path down. The stones are hard going, so wear real shoes, and leave every pebble where it lies.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I6E57F13DAF49E203"
     },
     {
       "id": "guide:pukaskwa/southern-headland-trail",
@@ -118,11 +122,12 @@
       "address": "Hwy 627, Heron Bay, ON P0T 1R0",
       "locality": "Hattie Cove",
       "country": "Canada",
-      "latitude": 48.591,
-      "longitude": -86.2837,
+      "latitude": 48.590184,
+      "longitude": -86.290924,
       "wantToGo": true,
       "notes": "A 2.2-km return walk, about an hour and a quarter, over bare rock and stairs onto the point between Hattie Cove, Pulpwood Harbour and Horseshoe Bay. Look in rock cracks for tiny arctic-alpine plants. Begin at the Visitor Centre and finish on Horseshoe Beach.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I4E22C799A0C5144E"
     },
     {
       "id": "guide:pukaskwa/boardwalk-beach-trail",
@@ -131,11 +136,12 @@
       "address": "Hwy 627, Heron Bay, ON P0T 1R0",
       "locality": "Hattie Cove",
       "country": "Canada",
-      "latitude": 48.5922,
-      "longitude": -86.2824,
+      "latitude": 48.59061,
+      "longitude": -86.294255,
       "wantToGo": true,
       "notes": "The park's accessible walk: 1.2 km return, about half an hour, on boardwalk and firm gravel from the Visitor Centre past small dunes to Horseshoe Beach. It suits strollers and wheelchairs, and it's the easy way down to the water for sunset.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I708F6833AA5F8060"
     },
     {
       "id": "guide:pukaskwa/beach-trail",
@@ -170,11 +176,12 @@
       "address": "Hwy 627, Heron Bay, ON P0T 1R0",
       "locality": "Hattie Cove",
       "country": "Canada",
-      "latitude": 48.5943,
-      "longitude": -86.2866,
+      "latitude": 48.592211,
+      "longitude": -86.293412,
       "wantToGo": true,
       "notes": "The Walk of Teachings: a 3.7-km loop, about two hours, around Halfway Lake, with panels on the Seven Grandfather Teachings written by Anishinaabe elders and illustrated by local youth. Leave time to read. The trailhead is by the North Loop.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I6B32A6831AD003A"
     },
     {
       "id": "guide:pukaskwa/white-river-suspension-bridge",
@@ -183,11 +190,12 @@
       "address": "Coastal Hiking Trail, Pukaskwa National Park, ON",
       "locality": "Coastal Hiking Trail",
       "country": "Canada",
-      "latitude": 48.55889,
-      "longitude": -86.2325,
+      "latitude": 48.559621,
+      "longitude": -86.233165,
       "wantToGo": true,
       "notes": "An 18-km return day on the Coastal Hiking Trail, eight to nine hours over rough Shield rock and boardwalk, to a bridge swinging 23 m over Chigamiwinigum Falls. Start early, carry food, water and a map, and sign the logbook. Check trail conditions with park staff first; open May to mid-October.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IE0D2A470FCD3B8AD"
     },
     {
       "id": "guide:pukaskwa/coastal-hiking-trail",

@@ -28,11 +28,12 @@
       "address": "10001 Marc Andre Ave, Fort Simpson, NT X0E 0N0",
       "locality": "Fort Simpson",
       "country": "Canada",
-      "latitude": 61.86418,
-      "longitude": -121.35553,
+      "latitude": 61.866218,
+      "longitude": -121.357448,
       "wantToGo": true,
       "notes": "The old two-storey hotel downtown, near where the Liard meets the Mackenzie, with a dining room, a lounge and a coffee shop under one roof. It's pet friendly. Call 867-695-2201 to book, and settle your room before you settle your charter dates.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IDDAACFAEA21E3BE"
     },
     {
       "id": "guide:nahanni/mackenzie-rest-inn",
@@ -41,11 +42,12 @@
       "address": "10518 99th Street, Fort Simpson, NT X0E 0N0",
       "locality": "Fort Simpson",
       "country": "Canada",
-      "latitude": 61.8697,
-      "longitude": -121.3654,
+      "latitude": 61.869735,
+      "longitude": -121.365438,
       "wantToGo": true,
       "notes": "A six-room bed and breakfast in a 1952 building that began as the RCMP barracks and jail, with decks over the Mackenzie and the floatplane docks just below. A cooked breakfast comes with the room, handy before an early flight.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3ADB97ACCFB0C3DF"
     },
     {
       "id": "guide:nahanni/virginia-falls-campground",
@@ -67,11 +69,12 @@
       "address": "10001 Marc Andre Ave, Fort Simpson, NT X0E 0N0",
       "locality": "Fort Simpson",
       "country": "Canada",
-      "latitude": 61.86418,
-      "longitude": -121.35553,
+      "latitude": 61.866218,
+      "longitude": -121.357448,
       "wantToGo": true,
       "notes": "The licensed restaurant in the Nahanni Inn, open for breakfast, lunch and dinner with daily specials. Choices are few in Fort Simpson, so this is the reliable sit-down meal; stock up on trail food in town before you fly.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDDAACFAEA21E3BE"
     },
     {
       "id": "guide:nahanni/nahanni-park-office-fort-simpson",
@@ -119,11 +122,12 @@
       "address": "10565 Antoine Dr, Fort Simpson, NT X0E 0N0",
       "locality": "Fort Simpson",
       "country": "Canada",
-      "latitude": 61.869,
-      "longitude": -121.3665,
+      "latitude": 61.870203,
+      "longitude": -121.369052,
       "wantToGo": true,
       "notes": "Another Fort Simpson floatplane operator on the park's licensed list, known for its Twin Otter. It flies day trips to Virginia Falls and drops paddlers at Rabbitkettle Lake. The office answers 867-695-2263 on weekdays. Booking a flight does not replace a park trip reservation.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I9D92B7E8E2781D72"
     },
     {
       "id": "guide:nahanni/nahanni-butte",

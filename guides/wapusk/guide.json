@@ -27,11 +27,12 @@
       "address": "313 Kelsey Blvd, Churchill, MB R0B 0E0",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.771,
-      "longitude": -94.17,
+      "latitude": 58.765883,
+      "longitude": -94.164966,
       "wantToGo": true,
       "notes": "A hand-built 1999 lodge of reclaimed timber, with private baths, free wifi and a Scandinavian stone fireplace. Its sister outfit runs polar bear, beluga and aurora trips, so most fall guests come on a package; 2027 dates are already open.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I15A1341BCE8D5695"
     },
     {
       "id": "guide:wapusk/tundra-inn",
@@ -40,11 +41,12 @@
       "address": "34 Franklin St, Churchill, MB R0B 0E0",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.7705,
-      "longitude": -94.174,
+      "latitude": 58.770708,
+      "longitude": -94.172668,
       "wantToGo": true,
       "notes": "A family-run hotel on a quiet side street in the middle of town, with free breakfast and free airport pickup. Rooms cost most from October 8 to November 18, the height of bear season. The Tundra Pub is across the road.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I95498CE105BC8FF3"
     },
     {
       "id": "guide:wapusk/seaport-hotel",
@@ -53,11 +55,12 @@
       "address": "215 Kelsey Blvd, Churchill, MB R0B 0E0",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.7695,
-      "longitude": -94.1725,
+      "latitude": 58.769001,
+      "longitude": -94.171565,
       "wantToGo": true,
       "notes": "A 21-room hotel on the main street with its own restaurant and coffee shop, open all year. A free shuttle meets guests at the airport and the train station, and pets are allowed. A good fallback when the bear-season packages have filled the lodges.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I50097637C441119C"
     },
     {
       "id": "guide:wapusk/lazy-bear-cafe",
@@ -66,11 +69,12 @@
       "address": "313 Kelsey Blvd, Churchill, MB R0B 0E0",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.771,
-      "longitude": -94.17,
+      "latitude": 58.765883,
+      "longitude": -94.164966,
       "wantToGo": true,
       "notes": "The dining room of Lazy Bear Lodge, cooking northern game and fish such as elk and Arctic char, with produce from the lodge's own farm, Manitoba's northernmost. There's an espresso bar too. Book a table through the lodge's front desk.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I15A1341BCE8D5695"
     },
     {
       "id": "guide:wapusk/tundra-pub",
@@ -79,11 +83,12 @@
       "address": "23 Franklin St, Churchill, MB R0B 0E0",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.7707,
-      "longitude": -94.174,
+      "latitude": 58.77056,
+      "longitude": -94.173689,
       "wantToGo": true,
       "notes": "The Tundra Inn's pub, across the street from the hotel, known for its Borealis Burger and for weekly open mic and live music nights. It shuts for the winter and is closed now until summer 2027. Call 204-675-8831 to reserve or order takeout.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDEA74BF3812DC53"
     },
     {
       "id": "guide:wapusk/parks-canada-visitor-centre",
@@ -92,11 +97,12 @@
       "address": "1 Mantayo Seepee Meskanow, Churchill, MB R0B 0E0",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.7679,
-      "longitude": -94.1754,
+      "latitude": 58.767906,
+      "longitude": -94.175391,
       "wantToGo": true,
       "notes": "The park's visitor centre in Churchill's historic train station, where VIA Rail trains arrive. Exhibits include a life-size polar bear maternity den. It's closed now but can open on request: email or call Parks Canada in Churchill (204-675-8863) before you go.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I614185250B27D09D"
     },
     {
       "id": "guide:wapusk/churchill-airport",
@@ -105,11 +111,12 @@
       "address": "Churchill Airport, Churchill, MB R0B 0E0",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.73917,
-      "longitude": -94.06639,
+      "latitude": 58.748264,
+      "longitude": -94.074844,
       "wantToGo": true,
       "notes": "No road reaches Churchill, so you come by train or fly in: Calm Air runs scheduled direct flights from Winnipeg and Thompson. Planes and helicopters are also the only way into Wapusk itself, which has no roads at all. Book fall flights early.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I5B5545D37D5D51C1"
     },
     {
       "id": "guide:wapusk/wapusk-national-park",
@@ -170,11 +177,12 @@
       "address": "1 Launch Rd, Churchill, MB R0B 0E0",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.73751,
-      "longitude": -93.81909,
+      "latitude": 58.737793,
+      "longitude": -93.818096,
       "wantToGo": true,
       "notes": "A non-profit research station east of town, with business hours of 8 to 4. Walk the building on your own with a $5 day pass, or book guided tours of the green building or the old rocket range a day ahead. Its six-day Lords of the Arctic program runs in October and November.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ICBD97D308B9CAF3F"
     },
     {
       "id": "guide:wapusk/cape-merry-battery",
@@ -196,11 +204,12 @@
       "address": "Prince of Wales Fort, Churchill, MB",
       "locality": "Churchill",
       "country": "Canada",
-      "latitude": 58.79715,
-      "longitude": -94.21329,
+      "latitude": 58.797196,
+      "longitude": -94.213541,
       "wantToGo": true,
       "notes": "The stone ruins of an 18th-century Hudson's Bay Company fort across the river mouth from Churchill. Guided tours run in July and August, weather and tides allowing; boats go with Sea North Tours, Lazy Bear Expeditions or Custom Churchill Tours. Closed for the season now.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I887FBEF92D61644A"
     }
   ]
 }

@@ -28,11 +28,12 @@
       "address": "La Promenade, Shawinigan, QC G0X 2V0",
       "locality": "Rivière à la Pêche",
       "country": "Canada",
-      "latitude": 46.7552,
-      "longitude": -72.8092,
+      "latitude": 46.75508,
+      "longitude": -72.807932,
       "wantToGo": true,
       "notes": "The big campground 6 km from the Saint-Jean-des-Piles entrance: 222 sites, 98 with power, plus a loop of four-season oTENTiks you can book for winter too. Serviced sites run mid-May to early October. The trail network starts at the service centre next door.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC790CD047AEFDC41"
     },
     {
       "id": "guide:la-mauricie/mistagance-campground",
@@ -41,8 +42,8 @@
       "address": "La Promenade, Shawinigan, QC G0X 1N0",
       "locality": "Saint-Mathieu-du-Parc",
       "country": "Canada",
-      "latitude": 46.6653,
-      "longitude": -72.9947,
+      "latitude": 46.665718,
+      "longitude": -72.994866,
       "wantToGo": true,
       "notes": "A smaller campground 3 km inside the Saint-Mathieu entrance, with 91 sites and a loop of oTENTiks, open late May to early October. Les Cascades and the Shewenegan beach are within a kilometre, so it's the pick for families who want to swim.",
       "section": "Stay"
@@ -93,11 +94,12 @@
       "address": "2081 Principal, St-Mathieu-du-Parc, QC G0X 1N0",
       "locality": "Saint-Mathieu-du-Parc",
       "country": "Canada",
-      "latitude": 46.5782,
-      "longitude": -72.9278,
+      "latitude": 46.578163,
+      "longitude": -72.927761,
       "wantToGo": true,
       "notes": "A country inn on Lac Bellemare, ten minutes from the Saint-Mathieu entrance, where chef Samy Benabed cooks from nearby farms; Michelin gave it a Star and a Green Star. About ten rooms upstairs mean you can skip the drive after dinner. Call well ahead.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IFED01982BD4CBADE"
     },
     {
       "id": "guide:la-mauricie/trou-du-diable",
@@ -106,11 +108,12 @@
       "address": "412 Av Willow, Shawinigan, QC G9N 1X2",
       "locality": "Shawinigan",
       "country": "Canada",
-      "latitude": 46.5403,
-      "longitude": -72.7533,
+      "latitude": 46.540337,
+      "longitude": -72.753267,
       "wantToGo": true,
       "notes": "The brewpub of Shawinigan's well-known co-op brewery, with a chalkboard of house taps, a seasonal bistro menu and a big terrace. The pub opens Tuesday to Saturday from 3 pm, but the kitchen only serves Wednesday to Saturday, 5 to 9 pm.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I65FB1A6FC445774E"
     },
     {
       "id": "guide:la-mauricie/zele",
@@ -119,11 +122,12 @@
       "address": "3230 Ch.Ste-Flore, Shawinigan, QC G9T 1A3",
       "locality": "Shawinigan",
       "country": "Canada",
-      "latitude": 46.6155,
-      "longitude": -72.7359,
+      "latitude": 46.615538,
+      "longitude": -72.735927,
       "wantToGo": true,
       "notes": "A candlelit bistro in the village of Sainte-Flore, on the Shawinigan side of the park, with a chalkboard menu that follows local producers and a lively wine list. Order the black garlic fries. Expect loud music; it's a date-night place more than a quiet one.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "ID2F1FDE1198AB030"
     },
     {
       "id": "guide:la-mauricie/saint-jean-des-piles-entrance",
@@ -184,11 +188,12 @@
       "address": "La Promenade, Shawinigan, QC G0X 1N0",
       "locality": "Lac Wapizagonke",
       "country": "Canada",
-      "latitude": 46.68594,
-      "longitude": -73.00971,
+      "latitude": 46.686589,
+      "longitude": -73.018379,
       "wantToGo": true,
       "notes": "A 400-m path with stairs drops from the Promenade to a view along Lac Wapizagonke, the park's longest lake at 16 km, narrow and winding like a river. Remember the climb back up.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I8A3BC831955FFF0B"
     },
     {
       "id": "guide:la-mauricie/vide-bouteille-lookout",
@@ -262,8 +267,8 @@
       "address": "Ruisseau Brodeur Parking Lot, La Promenade, Shawinigan, QC G0X 1N0",
       "locality": "Lac Wapizagonke",
       "country": "Canada",
-      "latitude": 46.6662,
-      "longitude": -73.0095,
+      "latitude": 46.666956,
+      "longitude": -73.020524,
       "wantToGo": true,
       "notes": "A moderate 4-km loop, about 1.5 hours, up to two lookouts on top of the cliffs above Lac Wapizagonke. It links to Les Cascades, so you can finish with a dip.",
       "section": "Hike"

@@ -28,8 +28,8 @@
       "address": "Île aux Perroquets, Longue-Pointe-de-Mingan, QC",
       "locality": "Western Islands",
       "country": "Canada",
-      "latitude": 50.22047,
-      "longitude": -64.20667,
+      "latitude": 50.220456,
+      "longitude": -64.206664,
       "wantToGo": true,
       "notes": "Sleep in the keeper's or assistant keeper's house at the lighthouse station off Longue-Pointe-de-Mingan, with puffins and razorbills nesting all around. The 2026 season ran June 15 to September 1; book through the Corporation de l'Île aux Perroquets well ahead.",
       "section": "Stay"
@@ -54,11 +54,12 @@
       "address": "970 Rue de l'Escale, Havre-Saint-Pierre, QC G0G 1P0",
       "locality": "Havre-Saint-Pierre",
       "country": "Canada",
-      "latitude": 50.2444,
-      "longitude": -63.6058,
+      "latitude": 50.24444,
+      "longitude": -63.605787,
       "wantToGo": true,
       "notes": "A 70-unit hotel and motel in Havre-Saint-Pierre, open all year, with free parking and a restaurant on site. It is a short drive to the marina where the boats to Île Quarry and Île Niapiskau leave, so it suits an early departure.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I408CB2CC20157CFD"
     },
     {
       "id": "guide:mingan-archipelago/chez-julie",
@@ -67,11 +68,12 @@
       "address": "1023 Rue de la Dulcinée, Havre-Saint-Pierre, QC G0G 1P0",
       "locality": "Havre-Saint-Pierre",
       "country": "Canada",
-      "latitude": 50.2372,
-      "longitude": -63.60663,
+      "latitude": 50.243997,
+      "longitude": -63.605223,
       "wantToGo": true,
       "notes": "A seafood house in Havre-Saint-Pierre since 1977, with lobster, crab, scallops and Nordic shrimp on the menu. Dinner only, from 4 to 9 p.m. daily. Its separate shop of North Shore products is down by the water on Promenade des Anciens, next to the park's reception centre.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I76CBB4A01AA9E219"
     },
     {
       "id": "guide:mingan-archipelago/restaurant-la-promenade",
@@ -80,11 +82,12 @@
       "address": "1197 Promenade des Anciens, Havre-Saint-Pierre, QC G0G 1P0",
       "locality": "Havre-Saint-Pierre",
       "country": "Canada",
-      "latitude": 50.23936,
-      "longitude": -63.59783,
+      "latitude": 50.239482,
+      "longitude": -63.597799,
       "wantToGo": true,
       "notes": "A casual seafood restaurant right on the shore of Havre-Saint-Pierre, looking out toward the islands, open all year, with a patio. Breakfast from 7 a.m. Thursday to Sunday only; Monday to Wednesday it opens at 11, so plan early-boat breakfasts around that.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I1BD3AF2A56D94B5C"
     },
     {
       "id": "guide:mingan-archipelago/havre-saint-pierre-reception-centre",
@@ -106,8 +109,8 @@
       "address": "625 Rue du Centre, Longue-Pointe-de-Mingan, QC G0G 1V0",
       "locality": "Longue-Pointe-de-Mingan",
       "country": "Canada",
-      "latitude": 50.26091,
-      "longitude": -64.15754,
+      "latitude": 50.266247,
+      "longitude": -64.148525,
       "wantToGo": true,
       "notes": "The western centre, open daily from mid-June to early September, with the exhibit Des îles à la mer on the western islands, their seabirds and their Indigenous and Basque past. Check in here before a boat from the village to Île aux Perroquets or Île Nue.",
       "section": "See"
@@ -149,7 +152,8 @@
       "longitude": -64.2067,
       "wantToGo": true,
       "notes": "A red-and-white light station in service since 1888 on a small island named for its puffins, which nest here with razorbills. Boats from Longue-Pointe-de-Mingan land with a guide, and the foghorn shed holds an exhibit on keepers' lives. Hiker numbers are capped, so book early.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IBB780A410D729DF6"
     },
     {
       "id": "guide:mingan-archipelago/ile-du-fantome",

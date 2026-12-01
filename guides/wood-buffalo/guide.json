@@ -28,11 +28,12 @@
       "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
       "locality": "Pine Lake",
       "country": "Canada",
-      "latitude": 59.53566,
-      "longitude": -112.22888,
+      "latitude": 59.535781,
+      "longitude": -112.23224,
       "wantToGo": true,
       "notes": "The park's only drive-in campground: 18 sites without power beside a sinkhole lake, 60 km south of Fort Smith. Open from the Victoria Day weekend to September 30. Ten sites can be reserved; the rest are first come, first served, paid at the kiosk. The water isn't drinkable, so bring your own.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I477CD869FBB612B5"
     },
     {
       "id": "guide:wood-buffalo/queen-elizabeth-territorial-park",
@@ -41,11 +42,12 @@
       "address": "Teepee Trail, Fort Smith, NT X0E 0P0",
       "locality": "Fort Smith",
       "country": "Canada",
-      "latitude": 60.02377,
-      "longitude": -111.91163,
+      "latitude": 60.021876,
+      "longitude": -111.915644,
       "wantToGo": true,
       "notes": "A territorial campground on the edge of Fort Smith, with powered and group sites, showers, washrooms and walking trails into town. A comfortable base if you'd rather not drive 60 km to Pine Lake each night. Closed for winter now; book at nwtparks.ca.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ID52597ECDE31CF8"
     },
     {
       "id": "guide:wood-buffalo/pelican-rapids-inn",
@@ -54,11 +56,12 @@
       "address": "152 McDougal Rd, Fort Smith, NT X0E 0P0",
       "locality": "Fort Smith",
       "country": "Canada",
-      "latitude": 60.0044,
-      "longitude": -111.8938,
+      "latitude": 60.005037,
+      "longitude": -111.8777,
       "wantToGo": true,
       "notes": "Fort Smith's full-service hotel, a few steps along McDougal Road from the visitor centre: 42 rooms, a lounge, a gift store and the Pelican Boardroom Restaurant, open daily for all three meals. Handy after a long day on the gravel. Call 867-872-2789 to book.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ID7F3CFF24CB090B"
     },
     {
       "id": "guide:wood-buffalo/berros-pizzeria",
@@ -67,11 +70,12 @@
       "address": "195 McDougal Rd, Fort Smith, NT X0E 0P0",
       "locality": "Fort Smith",
       "country": "Canada",
-      "latitude": 60.0056,
-      "longitude": -111.8965,
+      "latitude": 60.006179,
+      "longitude": -111.885924,
       "wantToGo": true,
       "notes": "The town's pick for the best pizza in the territory; in 2025 it marked the prime minister's homecoming with a pie named the Carney-vore. Eat in, or call 867-872-3332 and take a pizza down to the picnic tables at Salt River.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I1F1BE0CB20F19D5B"
     },
     {
       "id": "guide:wood-buffalo/nsixty-trading-company",
@@ -80,11 +84,12 @@
       "address": "101 King St, Fort Smith, NT X0E 0P0",
       "locality": "Fort Smith",
       "country": "Canada",
-      "latitude": 60.0049,
-      "longitude": -111.8865,
+      "latitude": 60.004917,
+      "longitude": -111.886526,
       "wantToGo": true,
       "notes": "A self-styled 21st-century general store on King Street selling coffee and tea, specialty foods, games and electronics. Grab a coffee here in the morning and stock the cooler before heading into the park.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I8632BE5B514129B2"
     },
     {
       "id": "guide:wood-buffalo/fort-smith-visitor-centre",
@@ -210,8 +215,8 @@
       "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
       "locality": "Salt River",
       "country": "Canada",
-      "latitude": 59.8135,
-      "longitude": -111.974,
+      "latitude": 59.816699,
+      "longitude": -111.967607,
       "wantToGo": true,
       "notes": "A 2.2-km loop through wildflower meadows and beside a salty stream, from across Pine Lake Road from the day-use parking lot. It's open, but there are stream crossings, so wear shoes that can get wet.",
       "section": "Hike"
@@ -223,8 +228,8 @@
       "address": "Pine Lake Rd, Wood Buffalo National Park, AB",
       "locality": "Pine Lake",
       "country": "Canada",
-      "latitude": 59.531,
-      "longitude": -112.2365,
+      "latitude": 59.542774,
+      "longitude": -112.236412,
       "wantToGo": true,
       "notes": "A shoreline walk through spruce and aspen from the Pine Lake day-use area toward Kettle Point, 3.1 km one way. Only the stretch to the Lane Lake turnoff is open; the rest, and the Lane Lake Trail, are closed after the 2023 fires.",
       "section": "Hike"
