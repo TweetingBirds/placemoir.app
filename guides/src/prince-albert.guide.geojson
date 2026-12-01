@@ -175,8 +175,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -106.0822,
-          53.9226
+          -106.0717,
+          53.9635
         ]
       },
       "properties": {
@@ -188,7 +188,7 @@
         "locality": "Waskesiu Lake",
         "countryCode": "CA",
         "match": {
-          "skip": "Apple's listing is 4.6 km from our pin"
+          "query": "Prince Albert National Park-Visitor Centre"
         },
         "sources": [
           "parks-canada"
