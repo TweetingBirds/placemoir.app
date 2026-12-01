@@ -99,7 +99,8 @@ CATEGORIES = {"restaurant": "Restaurant", "cafe": "Café", "bar": "Bar", "hotel"
 # What a guide covers. "city" is the default when a source leaves "kind" out; the guides
 # list groups by kind, in this order, once more than one kind is published.
 KINDS = {"city": "Cities", "park": "National parks", "state-parks": "State parks", "route": "Trips",
-         "food": "Food", "theme": "Themed lists", "season": "Seasons", "weekend": "Weekends and day trips"}
+         "food": "Food", "theme": "Themed lists", "checklist": "Checklists", "season": "Seasons",
+         "weekend": "Weekends and day trips"}
 MOVED_METRES = 300
 SEARCH_RADIUS_METRES = 2000
 STREET_RADIUS_METRES = 5000
