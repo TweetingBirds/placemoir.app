@@ -197,8 +197,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -94.17431,
-          58.76778
+          -94.1754,
+          58.7679
         ]
       },
       "properties": {
@@ -213,7 +213,7 @@
           "wikidata": "Q3096230"
         },
         "match": {
-          "query": "Churchill Train Station"
+          "query": "Churchill Station"
         },
         "sources": [
           "parks-canada"
@@ -408,7 +408,7 @@
           "wikidata": "Q22426630"
         },
         "match": {
-          "query": "Cape Merry National Historic Site"
+          "skip": "Apple returns no results"
         },
         "sources": [
           "parks-canada"

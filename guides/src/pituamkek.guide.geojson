@@ -98,8 +98,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -64.05917,
-          46.79682
+          -64.0587,
+          46.7972
         ]
       },
       "properties": {
@@ -107,7 +107,7 @@
         "category": "inn",
         "section": "stay",
         "notes": "A small waterfront inn on Northport harbour, just outside Alberton, looking across to Cascumpec lighthouse, with a seasonal restaurant next door. Open about late May to early October; every room faces the harbour, and breakfast on the patio catches the sunrise.",
-        "address": "298 PE-152, Alberton, PE C0B 1B0",
+        "address": "298 Route 152, Alberton, PE C0B 1B0",
         "locality": "Alberton",
         "countryCode": "CA",
         "match": {
@@ -125,8 +125,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.92857,
-          46.57714
+          -63.9285,
+          46.5772
         ]
       },
       "properties": {
@@ -134,7 +134,7 @@
         "category": "cafe",
         "section": "eat",
         "notes": "A cafe in Tyne Valley village, a short drive from the Lennox Island causeway, with dozens of loose teas, espresso, soups, salads and sandwiches on house bread. Open roughly May to October and closed Tuesdays and Wednesdays; call ahead to book the afternoon tea.",
-        "address": "6980-A PE-12, Tyne Valley, PE",
+        "address": "6980-A Rte 12, Tyne Valley, PE C0B 2C0",
         "locality": "Tyne Valley",
         "countryCode": "CA",
         "sources": [
@@ -216,7 +216,7 @@
         "locality": "North Cape",
         "countryCode": "CA",
         "match": {
-          "query": "North Cape Wind Energy Interpretive Centre"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "tourism-pei",
@@ -283,8 +283,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -63.9949,
-          47.0561
+          -63.9971,
+          47.057
         ]
       },
       "properties": {
@@ -292,7 +292,7 @@
         "category": "trailhead",
         "section": "hike",
         "notes": "A 3.5-km (one way) nature trail from the North Cape centre at the island's windy northwestern tip, out past the wind turbines. Time it with low tide to see the reef, and bring a windproof layer even in summer.",
-        "address": "21817 PE-12, North Cape, PE",
+        "address": "21831 Route 12, Tignish, PE C0B 2B0",
         "locality": "North Cape",
         "countryCode": "CA",
         "match": {

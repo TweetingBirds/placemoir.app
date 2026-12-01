@@ -95,8 +95,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -121.3652,
-          61.8685
+          -121.3654,
+          61.8697
         ]
       },
       "properties": {
@@ -104,7 +104,7 @@
         "category": "inn",
         "section": "stay",
         "notes": "A six-room bed and breakfast in a 1952 building that began as the RCMP barracks and jail, with decks over the Mackenzie and the floatplane docks just below. A cooked breakfast comes with the room, handy before an early flight.",
-        "address": "10518 99 St, Fort Simpson, NT X0E 0N0",
+        "address": "10518 99th Street, Fort Simpson, NT X0E 0N0",
         "locality": "Fort Simpson",
         "countryCode": "CA",
         "sources": [
@@ -186,7 +186,7 @@
         "locality": "Fort Simpson",
         "countryCode": "CA",
         "match": {
-          "query": "Nahanni National Park Reserve Office"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -241,7 +241,7 @@
         "locality": "Fort Simpson",
         "countryCode": "CA",
         "match": {
-          "query": "Simpson Air"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",

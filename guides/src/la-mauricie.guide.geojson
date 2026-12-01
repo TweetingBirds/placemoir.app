@@ -84,7 +84,7 @@
         "locality": "Rivière à la Pêche",
         "countryCode": "CA",
         "match": {
-          "query": "Camping Rivière-à-la-Pêche"
+          "query": "Camping de la Riviere-a-la-Peche"
         },
         "sources": [
           "parks-canada"
@@ -136,7 +136,7 @@
         "locality": "Lac Wapizagonke",
         "countryCode": "CA",
         "match": {
-          "query": "Camping Wapizagonke"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -201,8 +201,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.92775,
-          46.57815
+          -72.9278,
+          46.5782
         ]
       },
       "properties": {
@@ -210,7 +210,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A country inn on Lac Bellemare, ten minutes from the Saint-Mathieu entrance, where chef Samy Benabed cooks from nearby farms; Michelin gave it a Star and a Green Star. About ten rooms upstairs mean you can skip the drive after dinner. Call well ahead.",
-        "address": "2081 Chemin Principal, Saint-Mathieu-du-Parc, QC G0X 1N0",
+        "address": "2081 Principal, St-Mathieu-du-Parc, QC G0X 1N0",
         "locality": "Saint-Mathieu-du-Parc",
         "countryCode": "CA",
         "sources": [
@@ -226,8 +226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.75343,
-          46.54021
+          -72.7533,
+          46.5403
         ]
       },
       "properties": {
@@ -235,7 +235,7 @@
         "category": "brewery",
         "section": "eat",
         "notes": "The brewpub of Shawinigan's well-known co-op brewery, with a chalkboard of house taps, a seasonal bistro menu and a big terrace. The pub opens Tuesday to Saturday from 3 pm, but the kitchen only serves Wednesday to Saturday, 5 to 9 pm.",
-        "address": "412 Avenue Willow, Shawinigan, QC G9N 1X2",
+        "address": "412 Av Willow, Shawinigan, QC G9N 1X2",
         "locality": "Shawinigan",
         "countryCode": "CA",
         "match": {
@@ -254,8 +254,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -72.73658,
-          46.61513
+          -72.7359,
+          46.6155
         ]
       },
       "properties": {
@@ -263,7 +263,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A candlelit bistro in the village of Sainte-Flore, on the Shawinigan side of the park, with a chalkboard menu that follows local producers and a lively wine list. Order the black garlic fries. Expect loud music; it's a date-night place more than a quiet one.",
-        "address": "3230 Chemin de Sainte-Flore, Shawinigan, QC G9T 1A3",
+        "address": "3230 Ch.Ste-Flore, Shawinigan, QC G9T 1A3",
         "locality": "Shawinigan",
         "countryCode": "CA",
         "match": {
@@ -294,7 +294,7 @@
         "locality": "Saint-Jean-des-Piles",
         "countryCode": "CA",
         "match": {
-          "query": "Parc national de la Mauricie Saint-Jean-des-Piles"
+          "skip": "Apple lists only the park itself, 18 km away"
         },
         "sources": [
           "parks-canada"
@@ -320,7 +320,7 @@
         "locality": "Rivière à la Pêche",
         "countryCode": "CA",
         "match": {
-          "query": "Centre de services de la Rivière-à-la-Pêche"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -346,7 +346,7 @@
         "locality": "Saint-Mathieu-du-Parc",
         "countryCode": "CA",
         "match": {
-          "query": "Parc national de la Mauricie Saint-Mathieu"
+          "skip": "Apple lists only the park itself, 18 km away"
         },
         "sources": [
           "parks-canada"
@@ -424,7 +424,7 @@
         "locality": "Lac Wapizagonke",
         "countryCode": "CA",
         "match": {
-          "query": "Belvédère du Vide-Bouteille"
+          "skip": "Overlook; Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -450,7 +450,7 @@
         "locality": "Lac Wapizagonke",
         "countryCode": "CA",
         "match": {
-          "query": "Aire de pique-nique Shewenegan"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -476,7 +476,7 @@
         "locality": "Lac Édouard",
         "countryCode": "CA",
         "match": {
-          "query": "Aire de pique-nique du Lac-Édouard"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -505,7 +505,7 @@
           "wikidata": "Q24013552"
         },
         "match": {
-          "query": "Chalet Wabenaki"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",
@@ -532,7 +532,7 @@
         "locality": "Lac Wapizagonke",
         "countryCode": "CA",
         "match": {
-          "query": "Sentier Les Cascades"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -584,7 +584,7 @@
         "locality": "Rivière à la Pêche",
         "countryCode": "CA",
         "match": {
-          "query": "Sentier du Lac-Solitaire"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -610,7 +610,7 @@
         "locality": "Rivière à la Pêche",
         "countryCode": "CA",
         "match": {
-          "query": "Sentier des Deux-Criques"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

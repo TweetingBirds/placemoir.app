@@ -146,7 +146,7 @@
         "locality": "Alaska Highway",
         "countryCode": "CA",
         "match": {
-          "query": "Mount Logan Lodge"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "travel-yukon",
@@ -178,7 +178,10 @@
           "western-producer",
           "islands",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is 38 km from our pin"
+        }
       }
     },
     {
@@ -216,8 +219,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -137.51428,
-          60.76246
+          -137.5147,
+          60.7624
         ]
       },
       "properties": {
@@ -225,7 +228,7 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "Da Kų, 'Our House', is run by Champagne and Aishihik First Nations in Dakwäkäda (Haines Junction), with beadwork, a map room and local art. Parks Canada's visitor centre inside has exhibits, a 3-D icefield model and the permit desk. Both open daily from mid-May into September.",
-        "address": "280 Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "address": "280 Old Alaska Hwy, Haines Junction, YT Y0B 1L0",
         "locality": "Haines Junction",
         "countryCode": "CA",
         "sources": [
@@ -240,8 +243,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -138.52293,
-          61.01595
+          -138.527,
+          61.0138
         ]
       },
       "properties": {
@@ -253,7 +256,7 @@
         "locality": "Thechàl Dhâl",
         "countryCode": "CA",
         "match": {
-          "query": "Tachal Dhal Visitor Centre"
+          "query": "Thechàl Dhâl Visitor Centre"
         },
         "sources": [
           "parks-canada"
@@ -330,7 +333,7 @@
         "locality": "Kathleen Lake",
         "countryCode": "CA",
         "match": {
-          "query": "King's Throne Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -356,7 +359,7 @@
         "locality": "Kathleen Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Kokanee Trail"
+          "skip": "Apple's Kokanee listing is 4 km away"
         },
         "sources": [
           "parks-canada"
@@ -382,7 +385,7 @@
         "locality": "Haines Road",
         "countryCode": "CA",
         "match": {
-          "query": "Auriol Trailhead"
+          "skip": "Apple lists only Auriol St"
         },
         "sources": [
           "parks-canada"
@@ -408,7 +411,7 @@
         "locality": "Haines Junction",
         "countryCode": "CA",
         "match": {
-          "query": "Dezadeash River Trail"
+          "skip": "Apple lists only Dezadeash St"
         },
         "sources": [
           "parks-canada"
@@ -512,7 +515,7 @@
         "locality": "Thechàl Dhâl",
         "countryCode": "CA",
         "match": {
-          "query": "Soldier's Summit Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -564,7 +567,7 @@
         "locality": "Thechàl Dhâl",
         "countryCode": "CA",
         "match": {
-          "query": "Slims River West Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -590,7 +593,7 @@
         "locality": "Alaska Highway",
         "countryCode": "CA",
         "match": {
-          "query": "Alsek Valley Trailhead"
+          "skip": "Apple lists only Alsek Valley Pl"
         },
         "sources": [
           "parks-canada"

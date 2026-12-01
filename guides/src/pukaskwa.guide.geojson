@@ -309,7 +309,7 @@
         "locality": "Hattie Cove",
         "countryCode": "CA",
         "match": {
-          "query": "Beach Trail Pukaskwa"
+          "skip": "Apple lists only New Pukaskwa Rd"
         },
         "sources": [
           "parks-canada"
@@ -335,7 +335,7 @@
         "locality": "Hattie Cove",
         "countryCode": "CA",
         "match": {
-          "query": "Manito Miikana Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -414,7 +414,7 @@
         "locality": "Coastal Hiking Trail",
         "countryCode": "CA",
         "match": {
-          "query": "Coastal Hiking Trail Pukaskwa"
+          "skip": "Apple's listing is 42 km along the trail from the trailhead"
         },
         "sources": [
           "parks-canada"

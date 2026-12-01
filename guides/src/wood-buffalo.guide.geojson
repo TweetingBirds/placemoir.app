@@ -199,8 +199,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.8885,
-          60.005
+          -111.8865,
+          60.0049
         ]
       },
       "properties": {
@@ -208,7 +208,7 @@
         "category": "cafe",
         "section": "eat",
         "notes": "A self-styled 21st-century general store on King Street selling coffee and tea, specialty foods, games and electronics. Grab a coffee here in the morning and stock the cooler before heading into the park.",
-        "address": "75 King St, Fort Smith, NT X0E 0P0",
+        "address": "101 King St, Fort Smith, NT X0E 0P0",
         "locality": "Fort Smith",
         "countryCode": "CA",
         "sources": [
@@ -237,7 +237,7 @@
         "locality": "Fort Smith",
         "countryCode": "CA",
         "match": {
-          "query": "Wood Buffalo National Park Visitor Centre"
+          "skip": "Apple lists only the park itself, 105 km away"
         },
         "sources": [
           "parks-canada"
@@ -315,7 +315,7 @@
         "locality": "Salt Plains",
         "countryCode": "CA",
         "match": {
-          "query": "Salt Plains Day Use Area"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -341,7 +341,7 @@
         "locality": "Salt River",
         "countryCode": "CA",
         "match": {
-          "query": "Salt River Day Use Area"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -367,7 +367,7 @@
         "locality": "Pine Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Pine Lake Day Use Area"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -451,7 +451,7 @@
         "locality": "Salt Plains",
         "countryCode": "CA",
         "match": {
-          "query": "Salt Plains Access Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
