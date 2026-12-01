@@ -52,7 +52,10 @@
         "notes": "A 1913 hotel with a walnut-paneled lobby, where presidents stay when they're in town.",
         "address": "309 SW Broadway, Portland, OR 97205",
         "locality": "Downtown",
-        "lastVerified": "2026-11-07"
+        "lastVerified": "2026-11-07",
+        "match": {
+          "query": "The Benson Portland, Curio Collection by Hilton"
+        }
       }
     },
     {
