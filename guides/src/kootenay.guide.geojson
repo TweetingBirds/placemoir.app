@@ -212,8 +212,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.06752,
-          50.62494
+          -116.0676,
+          50.6251
         ]
       },
       "properties": {
@@ -221,14 +221,17 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A small, family-run motel with an alpine look on Highway 93, about five minutes below the park gate. Some units have kitchenettes, and a light breakfast with home baking is set out each morning; good value for a night or two around the hot pools.",
-        "address": "4992 BC-93, Radium Hot Springs, BC V0A 1M0",
+        "address": "4992 Highway 93, Radium Hot Springs, BC V0A 1M0",
         "locality": "Radium Hot Springs",
         "countryCode": "CA",
         "sources": [
           "fodors",
           "hellobc",
           "kootenay-rockies"
-        ]
+        ],
+        "match": {
+          "query": "The Gateway"
+        }
       }
     },
     {
@@ -292,8 +295,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.0685,
-          50.6235
+          -116.0704,
+          50.6237
         ]
       },
       "properties": {
@@ -301,7 +304,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A chalet-style Austrian restaurant on the highway up to the park gate, cooking schnitzel and spaetzle since 1993. Open daily from 5 pm; order a schnitzel with house spaetzle, and in summer take a table on the covered patio.",
-        "address": "4943 BC-93, Radium Hot Springs, BC V0A 1M0",
+        "address": "4943 Highway 93, Radium Hot Springs, BC V0A 1M0",
         "locality": "Radium Hot Springs",
         "countryCode": "CA",
         "sources": [
@@ -391,8 +394,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.03972,
-          50.63457
+          -116.039,
+          50.6349
         ]
       },
       "properties": {
@@ -400,11 +403,11 @@
         "category": "spa",
         "section": "see",
         "notes": "A hot pool kept at 37 to 40 C between the walls of Sinclair Canyon, open every day of the year. No reservations or online tickets, and a park pass is required. In winter the hot pool opens at 11:30 on weekdays and 10:30 at weekends; the cool pool opens only Friday evening and weekends.",
-        "address": "5420 BC-93, Radium Hot Springs, BC V0A 1M0",
+        "address": "5420 Highway 93, Radium Hot Springs, BC V0A 1M0",
         "locality": "Radium Hot Springs",
         "countryCode": "CA",
         "match": {
-          "query": "Radium Hot Springs Pools"
+          "query": "Radium Hot Springs"
         },
         "sources": [
           "parks-canada"
@@ -430,7 +433,7 @@
         "locality": "Radium Hot Springs",
         "countryCode": "CA",
         "match": {
-          "query": "Sinclair Canyon"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -638,7 +641,7 @@
         "locality": "Radium Hot Springs",
         "countryCode": "CA",
         "match": {
-          "query": "Redstreak Loop Trail"
+          "skip": "Apple lists only Redstreak Rd"
         },
         "sources": [
           "parks-canada"
@@ -664,7 +667,7 @@
         "locality": "Radium Hot Springs",
         "countryCode": "CA",
         "match": {
-          "query": "Valleyview Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

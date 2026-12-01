@@ -320,7 +320,7 @@
         "locality": "Emerald Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Natural Bridge Yoho"
+          "skip": "Apple's listing is 2.5 km from our pin"
         },
         "sources": [
           "parks-canada"
@@ -566,7 +566,7 @@
         "locality": "Emerald Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Hamilton Lake Trailhead"
+          "skip": "Lake; Apple lists only the lake, 3.5 km from the trailhead"
         },
         "sources": [
           "parks-canada"
@@ -592,7 +592,7 @@
         "locality": "Yoho Valley",
         "countryCode": "CA",
         "match": {
-          "query": "Yoho Valley Trailhead"
+          "skip": "Apple lists only Yoho Valley Rd"
         },
         "sources": [
           "parks-canada"
@@ -644,7 +644,7 @@
         "locality": "Yoho Valley",
         "countryCode": "CA",
         "match": {
-          "query": "Yoho Lake Trail"
+          "skip": "Lake; Apple lists only the lake, 2 km from the trailhead"
         },
         "sources": [
           "parks-canada"
@@ -696,7 +696,7 @@
         "locality": "Kicking Horse Pass",
         "countryCode": "CA",
         "match": {
-          "query": "Sherbrooke Lake Trailhead"
+          "skip": "Lake; Apple lists only the lake, 3.3 km from the trailhead"
         },
         "sources": [
           "parks-canada"
@@ -748,7 +748,7 @@
         "locality": "Lake O'Hara",
         "countryCode": "CA",
         "match": {
-          "query": "Lake McArthur Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

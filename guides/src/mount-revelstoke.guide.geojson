@@ -150,7 +150,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.19591,
+          -118.196,
           50.999
         ]
       },
@@ -159,7 +159,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The dinner splurge in town, at street level in Eleven Revelstoke Lodge, cooking from B.C. farms, ranches and fisheries on a menu that changes with the season. It's dinner only and reservations are recommended, so book before you head up the mountain.",
-        "address": "109 1st St W, Revelstoke, BC V0E 2S0",
+        "address": "111 First St W, Revelstoke, BC V0E 2S0",
         "locality": "Revelstoke",
         "countryCode": "CA",
         "sources": [
@@ -345,7 +345,10 @@
         },
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -367,7 +370,7 @@
         "locality": "Revelstoke",
         "countryCode": "CA",
         "match": {
-          "query": "Parks Canada Mount Revelstoke and Glacier"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -448,7 +451,7 @@
         "locality": "Mount Revelstoke Summit",
         "countryCode": "CA",
         "match": {
-          "query": "First Footsteps Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -474,7 +477,7 @@
         "locality": "Mount Revelstoke Summit",
         "countryCode": "CA",
         "match": {
-          "query": "Eva Lake Trailhead"
+          "skip": "Lake; Apple lists only the lake, 4.5 km from the trailhead"
         },
         "sources": [
           "parks-canada"

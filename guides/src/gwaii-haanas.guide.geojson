@@ -81,8 +81,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -132.07542,
-          53.25482
+          -132.0755,
+          53.2548
         ]
       },
       "properties": {
@@ -90,7 +90,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A 1910 hotel on the Daajing Giids waterfront, the oldest on the islands. Every room has its own bathroom; some have kitchens and the oceanview suites look over the inlet. The harbour is a short walk away, handy if your boat or tour leaves from there.",
-        "address": "3101 Oceanview Dr, Daajing Giids, BC V0T 1S0",
+        "address": "3105 Oceanview Dr, Daajing Giids, BC V0T 1S0",
         "locality": "Daajing Giids",
         "countryCode": "CA",
         "sources": [
@@ -106,8 +106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -132.07512,
-          53.25577
+          -132.0751,
+          53.2557
         ]
       },
       "properties": {
@@ -115,7 +115,7 @@
         "category": "lodge",
         "section": "stay",
         "notes": "Two Haida-owned suites on the hillside above Daajing Giids, each with two bedrooms with their own bathrooms, a full kitchen and a covered deck. Each sleeps four, so it suits a small group cooking for itself before or after a trip south.",
-        "address": "3105 2nd Ave, Daajing Giids, BC V0T 1S0",
+        "address": "3105 2 Ave, Daajing Giids, BC V0T 1S0",
         "locality": "Daajing Giids",
         "countryCode": "CA",
         "sources": [
@@ -204,7 +204,10 @@
           "itbc",
           "ghg",
           "hellobc"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is 3.4 km from our pin, in Sandspit"
+        }
       }
     },
     {
@@ -242,8 +245,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -131.9998,
-          53.2481
+          -131.9975,
+          53.2483
         ]
       },
       "properties": {
@@ -251,7 +254,7 @@
         "category": "museum",
         "section": "see",
         "notes": "The Haida Nation's cultural centre on the old village site of Ḵay Llnagaay, Sea-Lion Town, with the Gwaii Haanas office in the complex. Open 10 to 5, Tuesday to Saturday from September to April and Monday to Saturday from May to August; daily cultural tours run June to August.",
-        "address": "2 Second Beach Rd, Skidegate, BC V0T 1S1",
+        "address": "2-2 Beach Rd, Skidegate, BC V0T 1S1",
         "locality": "HlG̱aagilda Skidegate",
         "countryCode": "CA",
         "match": {
@@ -541,7 +544,7 @@
         "locality": "Daajing Giids",
         "countryCode": "CA",
         "match": {
-          "query": "Gore Brook Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "official"
@@ -567,7 +570,7 @@
         "locality": "Daajing Giids",
         "countryCode": "CA",
         "match": {
-          "query": "Sleeping Beauty Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "official"
@@ -593,7 +596,7 @@
         "locality": "K’il Kun Sandspit",
         "countryCode": "CA",
         "match": {
-          "query": "Haans Creek Loop Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "official"

@@ -64,11 +64,11 @@
       "id": "guide:mount-revelstoke/quartermaster-eatery",
       "name": "Quartermaster Eatery",
       "category": "restaurant",
-      "address": "109 1st St W, Revelstoke, BC V0E 2S0",
+      "address": "111 First St W, Revelstoke, BC V0E 2S0",
       "locality": "Revelstoke",
       "country": "Canada",
       "latitude": 50.999,
-      "longitude": -118.19591,
+      "longitude": -118.196,
       "wantToGo": true,
       "notes": "The dinner splurge in town, at street level in Eleven Revelstoke Lodge, cooking from B.C. farms, ranches and fisheries on a menu that changes with the season. It's dinner only and reservations are recommended, so book before you head up the mountain.",
       "section": "Eat"

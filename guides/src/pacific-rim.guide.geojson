@@ -113,8 +113,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -125.7205,
-          49.0555
+          -125.7219,
+          49.0563
         ]
       },
       "properties": {
@@ -122,7 +122,7 @@
         "category": "campground",
         "section": "stay",
         "notes": "The only campground in the Long Beach Unit, on a bluff above the sand, 12 km north of the Tofino-Ucluelet junction. Drive-in sites with power, 20 walk-in tent sites and one oTENTik, with showers. Open May to mid-October; book ahead, stays are capped at 7 nights.",
-        "address": "2075 Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
+        "address": "2040 Pacific Rim Hwy, Tofino, BC V0R 3A0",
         "locality": "Long Beach Unit",
         "countryCode": "CA",
         "sources": [
@@ -510,7 +510,7 @@
         "locality": "Long Beach Unit",
         "countryCode": "CA",
         "match": {
-          "query": "Long Beach Pacific Rim National Park"
+          "skip": "Natural feature; Apple lists only the access road"
         },
         "sources": [
           "parks-canada"
@@ -536,7 +536,7 @@
         "locality": "Long Beach Unit",
         "countryCode": "CA",
         "match": {
-          "query": "Incinerator Rock"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

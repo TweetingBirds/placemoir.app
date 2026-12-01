@@ -256,7 +256,7 @@
         "locality": "Sidney",
         "countryCode": "CA",
         "match": {
-          "query": "McDonald Campground"
+          "query": "Smoneçten Campground - Gulf Islands National Park Reserve"
         },
         "sources": [
           "parks-canada"
@@ -269,8 +269,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -123.2006,
-          48.7984
+          -123.2015,
+          48.7976
         ]
       },
       "properties": {
@@ -278,7 +278,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The pub beside the ferry and public dock at Lyall Harbour, with local lamb and seafood on the menu and a patio for sunsets. It takes no reservations in summer; if you have a sailing to catch, phone in a takeout order.",
-        "address": "100 East Point Rd, Saturna Island, BC",
+        "address": "104 E Point Rd, Saturna, BC V0N 2Y0",
         "locality": "Saturna Island",
         "countryCode": "CA",
         "sources": [
@@ -308,7 +308,7 @@
         "locality": "North Pender",
         "countryCode": "CA",
         "match": {
-          "query": "Coffee + Kitchen WOODS on Pender"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "sgi",
@@ -385,7 +385,7 @@
         "locality": "Sidney Island",
         "countryCode": "CA",
         "match": {
-          "query": "Sidney Spit"
+          "skip": "Natural feature; Apple's listing is 5 km off"
         },
         "sources": [
           "parks-canada",
@@ -493,7 +493,7 @@
         "locality": "Mayne Island",
         "countryCode": "CA",
         "match": {
-          "query": "Georgina Point Lighthouse"
+          "skip": "Apple lists only Georgina Point Rd"
         },
         "sources": [
           "parks-canada"
@@ -519,7 +519,7 @@
         "locality": "Mayne Island",
         "countryCode": "CA",
         "match": {
-          "query": "Japanese Memorial Garden Mayne Island"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "sgi"
@@ -571,7 +571,7 @@
         "locality": "South Pender",
         "countryCode": "CA",
         "match": {
-          "query": "Mount Norman Trailhead"
+          "skip": "Apple lists only the access road"
         },
         "sources": [
           "parks-canada"
@@ -597,7 +597,7 @@
         "locality": "Mayne Island",
         "countryCode": "CA",
         "match": {
-          "query": "Campbell Point Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -623,7 +623,7 @@
         "locality": "Saturna Island",
         "countryCode": "CA",
         "match": {
-          "query": "Winter Cove Park"
+          "skip": "Apple lists only Winter Cove Rd"
         },
         "sources": [
           "parks-canada"

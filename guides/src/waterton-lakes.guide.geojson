@@ -130,8 +130,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.90974,
-          49.05297
+          -113.91,
+          49.053
         ]
       },
       "properties": {
@@ -139,7 +139,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "An all-suite hotel in the middle of the village, each suite with a fireplace. It stays open all year, which makes it one of the few winter bases in Waterton when most of the townsite shuts down.",
-        "address": "107 Windflower Ave, Waterton Park, AB T0K 2M0",
+        "address": "51-107 Windflower Ave, Waterton Park, AB T0K 2M0",
         "locality": "Waterton Park",
         "countryCode": "CA",
         "sources": [
@@ -207,8 +207,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.9125,
-          49.0462
+          -113.9095,
+          49.0486
         ]
       },
       "properties": {
@@ -216,7 +216,7 @@
         "category": "campground",
         "section": "stay",
         "notes": "246 sites at the south end of the village, from full hookups to walk-in tent sites, a few minutes on foot from the lake and Cameron Falls. Open May 1 to October 11, 2027. Bookings open January 20, 2027 at 8 am; July and August fill fast.",
-        "address": "200 Vimy Ave, Waterton Park, AB T0K 2M0",
+        "address": "4 Windflower Ave, Waterton Park, AB T0K 2M0",
         "locality": "Waterton Park",
         "countryCode": "CA",
         "sources": [
@@ -285,8 +285,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.90615,
-          49.05266
+          -113.9066,
+          49.052
         ]
       },
       "properties": {
@@ -294,7 +294,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "The Bayshore Inn's restaurant, with a lakefront dining room and patio a few steps from the water. It serves breakfast, lunch and dinner while the hotel is open, early May to mid-October. On a calm evening, take the patio.",
-        "address": "111 Waterton Ave, Waterton Park, AB T0K 2M0",
+        "address": "101-111 Waterton Ave, Waterton Park, AB T0K 2M0",
         "locality": "Waterton Park",
         "countryCode": "CA",
         "match": {
@@ -408,7 +408,10 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is named just \"Waterton Lakes\"; it can match once #54 is merged"
+        }
       }
     },
     {
@@ -533,7 +536,7 @@
         "locality": "Red Rock Parkway",
         "countryCode": "CA",
         "match": {
-          "query": "Red Rock Canyon Waterton"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -612,7 +615,7 @@
         "locality": "Waterton Park",
         "countryCode": "CA",
         "match": {
-          "query": "Bison Paddock Loop Road"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",
@@ -665,7 +668,7 @@
         "locality": "Waterton Park",
         "countryCode": "CA",
         "match": {
-          "query": "Bertha Lake Trailhead"
+          "skip": "Lake; Apple lists only the lake, 3.3 km from the trailhead"
         },
         "sources": [
           "parks-canada"
@@ -691,7 +694,7 @@
         "locality": "Waterton Park",
         "countryCode": "CA",
         "match": {
-          "query": "Crypt Lake Trailhead"
+          "skip": "Lake; Apple lists only the lake, 5 km from the trailhead"
         },
         "sources": [
           "parks-canada",
@@ -770,7 +773,7 @@
         "locality": "Waterton Park",
         "countryCode": "CA",
         "match": {
-          "query": "Prince of Wales Trail"
+          "query": "Prince Of Wales Hill Trail"
         },
         "sources": [
           "parks-canada"
