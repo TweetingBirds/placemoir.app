@@ -529,7 +529,10 @@
         "position": 18,
         "notes": "The municipal hostel at the far edge of Los Arcos, run by volunteers. A walled patio for stretching out after the long, dry walk from Villamayor. It closes for the winter, roughly November to March.",
         "address": "Calle San Lázaro s/n, 31210 Los Arcos, Navarra",
-        "locality": "Los Arcos"
+        "locality": "Los Arcos",
+        "match": {
+          "skip": "Apple's search returns it only on some runs"
+        }
       }
     },
     {
