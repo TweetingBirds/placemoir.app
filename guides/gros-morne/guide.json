@@ -28,11 +28,12 @@
       "address": "38-42 Main St, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.5912,
-      "longitude": -57.917,
+      "latitude": 49.590421,
+      "longitude": -57.916173,
       "wantToGo": true,
       "notes": "A Rocky Harbour landmark since 1971, on the harbour front, with the Oceans Room dining room on the second floor, the Anchor Pub and live music most summer nights. Ask for an ocean-view room. It closes for winter, so book early for July and August.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I33C8DB48D13D472E"
     },
     {
       "id": "guide:gros-morne/fishermans-landing-inn",
@@ -41,11 +42,12 @@
       "address": "21-29 West Link Rd, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.58309,
-      "longitude": -57.91001,
+      "latitude": 49.583534,
+      "longitude": -57.908292,
       "wantToGo": true,
       "notes": "A quiet inn on West Link Road beside a stream, with an outdoor hot tub and fire pit, a walk from the waterfront restaurants. A good base for the north of the park: Western Brook Pond and Green Point are a short drive up Route 430.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IEC1AA2068E635E19"
     },
     {
       "id": "guide:gros-morne/neddies-harbour-inn",
@@ -54,11 +56,12 @@
       "address": "7 Beach Rd, Norris Point, NL A0K 3V0",
       "locality": "Norris Point",
       "country": "Canada",
-      "latitude": 49.52485,
-      "longitude": -57.86069,
+      "latitude": 49.52482,
+      "longitude": -57.860689,
       "wantToGo": true,
       "notes": "A 15-room inn on the shore at Norris Point, looking across Bonne Bay toward the Tablelands. It opens from May into October. The Black Spruce, one of the best dining rooms around the park, is downstairs.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IA26AC43AB3D350DE"
     },
     {
       "id": "guide:gros-morne/sugar-hill-inn",
@@ -67,11 +70,12 @@
       "address": "115 Main St, Norris Point, NL A0K 3V0",
       "locality": "Norris Point",
       "country": "Canada",
-      "latitude": 49.52655,
-      "longitude": -57.88441,
+      "latitude": 49.536845,
+      "longitude": -57.878253,
       "wantToGo": true,
       "notes": "A small country inn on the hill above Norris Point, open since 1992, with suites and its own restaurant, Chanterelles, and wine list. Breakfast comes with the room; book dinner when you reserve.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I36DC555E3B29C719"
     },
     {
       "id": "guide:gros-morne/berry-hill-campground",
@@ -80,11 +84,12 @@
       "address": "Route 430, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.62,
-      "longitude": -57.929,
+      "latitude": 49.622715,
+      "longitude": -57.92475,
       "wantToGo": true,
       "notes": "The park's biggest campground, 5 km north of Rocky Harbour: 69 sites, some with power, plus oTENTiks and rustic cabins. Open late May to late September. The Berry Hill and Baker's Brook Falls trails start here. Reserve ahead.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE921517E59FB2CC1"
     },
     {
       "id": "guide:gros-morne/green-point-campground",
@@ -93,11 +98,12 @@
       "address": "Route 430, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.678,
-      "longitude": -57.957,
+      "latitude": 49.6803,
+      "longitude": -57.955832,
       "wantToGo": true,
       "notes": "A small campground on the open coast north of Rocky Harbour, 33 sites with a few serviced ones. It is the only one that stays open after Thanksgiving, unserviced and by self-registration. The Green Point cliffs are 500 m up the road.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I773D9C028670B047"
     },
     {
       "id": "guide:gros-morne/trout-river-campground",
@@ -106,11 +112,12 @@
       "address": "Route 431, Trout River, NL A0K 5P0",
       "locality": "Trout River",
       "country": "Canada",
-      "latitude": 49.464,
-      "longitude": -58.112,
+      "latitude": 49.448028,
+      "longitude": -58.120711,
       "wantToGo": true,
       "notes": "38 unserviced sites above Trout River Pond at the south end of the park, with tiny cabins and oTENTiks, showers and Wi-Fi but no dump station. Open late May to late September; the Tablelands and Green Gardens are a short drive.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF450EE2E60D2753D"
     },
     {
       "id": "guide:gros-morne/shallow-bay-campground",
@@ -119,11 +126,12 @@
       "address": "Route 430, Cow Head, NL A0K 2A0",
       "locality": "Cow Head",
       "country": "Canada",
-      "latitude": 49.938,
-      "longitude": -57.783,
+      "latitude": 49.937736,
+      "longitude": -57.761049,
       "wantToGo": true,
       "notes": "62 sites behind a long sandy beach at the park's north end, near Cow Head. Open late May to late September. The Old Mail Road walk starts at the day-use area and comes back along the sand.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ID54765080AC2D38D"
     },
     {
       "id": "guide:gros-morne/java-jacks",
@@ -132,11 +140,12 @@
       "address": "88 Main St N, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.59619,
-      "longitude": -57.92065,
+      "latitude": 49.594203,
+      "longitude": -57.917524,
       "wantToGo": true,
       "notes": "A restaurant that doubles as an art gallery on Rocky Harbour's main street, with a casual café downstairs and a dining room upstairs. It serves breakfast, lunch and dinner, 8 am to 8 pm in season; reserve for the evening.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDD1B5B01EE5DE046"
     },
     {
       "id": "guide:gros-morne/treasure-box",
@@ -145,11 +154,12 @@
       "address": "72 Main St N, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.59408,
-      "longitude": -57.91827,
+      "latitude": 49.592795,
+      "longitude": -57.917613,
       "wantToGo": true,
       "notes": "Half gift shop, half small café, on Rocky Harbour's main street, known for its fish cakes. Soups, chowder and moose burgers are made from scratch, and the pancakes and muffins use local blueberries and partridgeberries. A good cheap breakfast or lunch.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF83F02314CB0A994"
     },
     {
       "id": "guide:gros-morne/black-spruce",
@@ -171,11 +181,12 @@
       "address": "8 Water St, Woody Point, NL A0K 1P0",
       "locality": "Woody Point",
       "country": "Canada",
-      "latitude": 49.503,
-      "longitude": -57.9133,
+      "latitude": 49.50057,
+      "longitude": -57.91357,
       "wantToGo": true,
       "notes": "A casual seafood restaurant in a 1936 merchant's loft on the Woody Point waterfront, inside the heritage district. Order the cod. It's the natural lunch stop on a Tablelands day.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I19C8C26187CD12D8"
     },
     {
       "id": "guide:gros-morne/seaside-restaurant",
@@ -184,11 +195,12 @@
       "address": "263 Main St, Trout River, NL A0K 5P0",
       "locality": "Trout River",
       "country": "Canada",
-      "latitude": 49.48129,
-      "longitude": -58.12594,
+      "latitude": 49.481743,
+      "longitude": -58.125175,
       "wantToGo": true,
       "notes": "A family seafood restaurant on the Trout River waterfront since 1979, at the end of the scenic road from Woody Point. Sit upstairs at sunset. Open daily from noon, mid-May through September; no reservation needed.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "ID9E566A31D1151DC"
     },
     {
       "id": "guide:gros-morne/gros-morne-visitor-centre",
@@ -223,11 +235,12 @@
       "address": "Lobster Cove Head, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.60278,
-      "longitude": -57.95667,
+      "latitude": 49.60294,
+      "longitude": -57.955713,
       "wantToGo": true,
       "notes": "A century-old lighthouse on the headland north of Rocky Harbour, with an exhibit on lightkeepers and coastal life, open daily mid-May to mid-October. The grounds stay open all year; come back for sunset and the tide pools below.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IF99118E7A0B6219E"
     },
     {
       "id": "guide:gros-morne/western-brook-pond-boat-tour",
@@ -249,11 +262,12 @@
       "address": "Route 430, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.6835,
-      "longitude": -57.959,
+      "latitude": 49.683152,
+      "longitude": -57.962923,
       "wantToGo": true,
       "notes": "Layered sea cliffs where geologists drew the world boundary between the Cambrian and Ordovician periods. A short path drops to the shore. Go at low tide, stay back from the cliff foot, and join a guided walk in summer.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC93B2BCDA98D28ED"
     },
     {
       "id": "guide:gros-morne/broom-point",
@@ -314,11 +328,12 @@
       "address": "Route 430, St. Pauls, NL A0K 4Y0",
       "locality": "Western Brook Pond",
       "country": "Canada",
-      "latitude": 49.788,
-      "longitude": -57.879,
+      "latitude": 49.787318,
+      "longitude": -57.874324,
       "wantToGo": true,
       "notes": "A flat 6-km return walk over bog and low ridges to the shore of the fjord and the boat dock, 27 km north of Rocky Harbour. The view is worth it without the boat; add the 1.8-km scenic loop to Western Brook.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "ICFF7ACD938D1FBE"
     },
     {
       "id": "guide:gros-morne/gros-morne-mountain-trail",
@@ -353,8 +368,8 @@
       "address": "Discovery Centre, Route 431, Woody Point, NL A0K 1P0",
       "locality": "Woody Point",
       "country": "Canada",
-      "latitude": 49.493,
-      "longitude": -57.9262,
+      "latitude": 49.50281,
+      "longitude": -57.916332,
       "wantToGo": true,
       "notes": "A 5.8-km loop that climbs 363 m from the Discovery Centre to a platform on Partridgeberry Hill, looking over Bonne Bay, the Tablelands and Gros Morne Mountain. Allow two to three hours.",
       "section": "Hike"
@@ -366,11 +381,12 @@
       "address": "Berry Hill Campground, Route 430, Rocky Harbour, NL A0K 4N0",
       "locality": "Rocky Harbour",
       "country": "Canada",
-      "latitude": 49.6205,
-      "longitude": -57.9275,
+      "latitude": 49.62473,
+      "longitude": -57.929771,
       "wantToGo": true,
       "notes": "A 10-km return walk from Berry Hill Campground through fir forest and bog to a broad stairstep waterfall. Rated moderate, and mostly sheltered from the wind, so bring bug spray in summer.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I8D961991CD8BD57"
     }
   ]
 }

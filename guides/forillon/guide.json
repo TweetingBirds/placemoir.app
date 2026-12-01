@@ -28,11 +28,12 @@
       "address": "137 Rue Jacques-Cartier, Gaspé, QC G4X 1M8",
       "locality": "Gaspé",
       "country": "Canada",
-      "latitude": 48.83125,
-      "longitude": -64.48512,
+      "latitude": 48.831028,
+      "longitude": -64.485146,
       "wantToGo": true,
       "notes": "A downtown Gaspé hotel open all year, with an indoor pool, a spa, a terrace and a view of the bay. Some rooms and studios have kitchenettes, handy for packing picnic lunches before a day in the park.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I92E582867B10763F"
     },
     {
       "id": "guide:forillon/motel-du-haut-phare",
@@ -41,11 +42,12 @@
       "address": "1334 Boulevard de Cap-des-Rosiers, Gaspé, QC G4X 6H3",
       "locality": "Cap-des-Rosiers",
       "country": "Canada",
-      "latitude": 48.85578,
-      "longitude": -64.20445,
+      "latitude": 48.856113,
+      "longitude": -64.203713,
       "wantToGo": true,
       "notes": "A small seafront motel facing the Cap-des-Rosiers lighthouse, just outside the park's North Area, with motel rooms and a few cottages; many units have kitchenettes, and there is a barbecue on site. It opens for the summer season only, and dates are set each year, so check before you book.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I768F55861B1255EA"
     },
     {
       "id": "guide:forillon/oasis-des-rosiers",
@@ -67,8 +69,8 @@
       "address": "Boulevard de Grande-Grève, Gaspé, QC",
       "locality": "South Area",
       "country": "Canada",
-      "latitude": 48.81,
-      "longitude": -64.25833,
+      "latitude": 48.807224,
+      "longitude": -64.251311,
       "wantToGo": true,
       "notes": "The wooded campground in the South Area, with paved loops, sites with and without power, and the recreation centre's heated pool and laundry close by. Every site can be booked. Tap water is sometimes not drinkable, so bring a supply.",
       "section": "Stay"
@@ -80,11 +82,12 @@
       "address": "122 Boul de Gaspé, Gaspé, QC G4X 1A9",
       "locality": "North Area",
       "country": "Canada",
-      "latitude": 48.8291,
-      "longitude": -64.2246,
+      "latitude": 48.829106,
+      "longitude": -64.224579,
       "wantToGo": true,
       "notes": "A semi-wooded campground near the sea in the North Area, next to the visitor and discovery centre and a playground. About 40 sites have power. If you arrive after hours, look for your name and site number posted at the entrance kiosk, then register by 10:30 the next morning.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I748A654ABC3B455"
     },
     {
       "id": "guide:forillon/brise-bise",
@@ -93,11 +96,12 @@
       "address": "135 Rue de la Reine, Gaspé, QC G4X 1T5",
       "locality": "Gaspé",
       "country": "Canada",
-      "latitude": 48.8301,
-      "longitude": -64.4829,
+      "latitude": 48.829399,
+      "longitude": -64.483885,
       "wantToGo": true,
       "notes": "A downtown Gaspé bistro-bar that has staged live shows since the 1980s, with seafood at the heart of the menu. It opens daily from 11 a.m.; call 418-368-1456 to reserve. Café des Artistes is a short walk along Rue de la Reine.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I7331D129936A9A54"
     },
     {
       "id": "guide:forillon/cafe-des-artistes",
@@ -106,11 +110,12 @@
       "address": "101 Rue de la Reine, Gaspé, QC",
       "locality": "Gaspé",
       "country": "Canada",
-      "latitude": 48.8306,
-      "longitude": -64.4837,
+      "latitude": 48.830066,
+      "longitude": -64.48267,
       "wantToGo": true,
       "notes": "A family-run café and coffee roastery in the centre of Gaspé, with a terrace and a view. Breakfast is served until 11, and supper from 4 p.m. Come early for coffee and pick up a bag of beans roasted on site.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4E690BB6C1D4FCDF"
     },
     {
       "id": "guide:forillon/visitor-discovery-centre",
@@ -119,11 +124,12 @@
       "address": "1438 Chemin du Cap-Bon-Ami, Gaspé, QC",
       "locality": "North Area",
       "country": "Canada",
-      "latitude": 48.8383,
-      "longitude": -64.21482,
+      "latitude": 48.83852,
+      "longitude": -64.214337,
       "wantToGo": true,
       "notes": "The park's main centre in the North Area, with camper registration, an exhibit on Forillon's rocks and wildlife, a space for the Mi'gmaq of Gespeg, a shop and EV chargers. The Prélude-à-Forillon boardwalk starts outside. Closed in the off-season.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I1FCB4D8FA6B055BB"
     },
     {
       "id": "guide:forillon/penouille",
@@ -132,8 +138,8 @@
       "address": "1238 Boulevard de Forillon, Gaspé, QC",
       "locality": "Penouille",
       "country": "Canada",
-      "latitude": 48.84972,
-      "longitude": -64.4325,
+      "latitude": 48.858967,
+      "longitude": -64.424773,
       "wantToGo": true,
       "notes": "A sand spit inside Gaspé Bay, where the sheltered water gets warm enough for a swim; there are no lifeguards. A small visitor centre at the entrance has a beach wheelchair and an adapted electric cart. Stay out of the salt marsh on the north side.",
       "section": "See"
@@ -158,11 +164,12 @@
       "address": "Boulevard de Grande-Grève, Gaspé, QC",
       "locality": "South Area",
       "country": "Canada",
-      "latitude": 48.79138,
-      "longitude": -64.22301,
+      "latitude": 48.791367,
+      "longitude": -64.222861,
       "wantToGo": true,
       "notes": "The old cod-fishing settlement in the South Area: the Hyman & Sons general store, still stocked as in its company-store days, a warehouse exhibit on the cod trade and the Dolbel-Roberts house. Open in summer. The Gavey-Bartlett houses area is closed.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I18091A55EAC82D27"
     },
     {
       "id": "guide:forillon/anse-blanchette",
@@ -171,11 +178,12 @@
       "address": "Les Graves Trail, Gaspé, QC",
       "locality": "South Area",
       "country": "Canada",
-      "latitude": 48.7869,
-      "longitude": -64.218,
+      "latitude": 48.786905,
+      "longitude": -64.21799,
       "wantToGo": true,
       "notes": "The Blanchette family's fisher-farmer homestead in a cove south of Grande-Grave: house, barn, fish shed and cod-drying racks, with costumed interpreters in summer. Leave time for the short film shown in the barn.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IFC89F1FC6A986AD"
     },
     {
       "id": "guide:forillon/cap-bon-ami",
@@ -184,8 +192,8 @@
       "address": "Chemin du Cap-Bon-Ami, Gaspé, QC",
       "locality": "North Area",
       "country": "Canada",
-      "latitude": 48.80694,
-      "longitude": -64.21944,
+      "latitude": 48.81378,
+      "longitude": -64.222991,
       "wantToGo": true,
       "notes": "A pebble beach and lookout under the cliffs at the end of Chemin du Cap-Bon-Ami, good for watching the seabirds that nest and feed here. The steep Mont-Saint-Alban trail starts here too, and a tents-only campground sits nearby.",
       "section": "See"
@@ -197,11 +205,12 @@
       "address": "2448 Grande-Greve Blvd, Gaspé, QC G4X 6L7",
       "locality": "South Area",
       "country": "Canada",
-      "latitude": 48.7921,
-      "longitude": -64.2246,
+      "latitude": 48.79208,
+      "longitude": -64.224568,
       "wantToGo": true,
       "notes": "Croisières Baie de Gaspé runs 2.5-hour trips daily from early June to late October, on a 47-seat boat or two 12-seat Zodiacs, looking for humpback and blue whales and white-sided dolphins. Suits are provided but bring warm layers. Park entry fees apply in season.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IB19A7CF1F2F55F1D"
     },
     {
       "id": "guide:forillon/croisiere-forillon",
@@ -249,11 +258,12 @@
       "address": "Route 132, Gaspé, QC",
       "locality": "Route 132",
       "country": "Canada",
-      "latitude": 48.84296,
-      "longitude": -64.26511,
+      "latitude": 48.843033,
+      "longitude": -64.264915,
       "wantToGo": true,
       "notes": "A short loop, 1 km with stairs and steep bits, through maple and cedar to a 17-m waterfall with a red chair at its foot. The lot is on Route 132 halfway between the North and South areas. No bikes; Le Pic-bois links it to Le Castor.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IB6B053E65BD6E28E"
     },
     {
       "id": "guide:forillon/le-castor",

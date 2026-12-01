@@ -28,11 +28,12 @@
       "address": "Trans-Canada Hwy, Glovertown, NL A0G 2L0",
       "locality": "Terra Nova National Park",
       "country": "Canada",
-      "latitude": 48.544,
-      "longitude": -53.972,
+      "latitude": 48.543607,
+      "longitude": -53.974232,
       "wantToGo": true,
       "notes": "The park's main campground, in the middle of the park: about 265 sites, many with power and some fully serviced, plus 20 oTENTiks. Open May 21 to October 11, 2027. The store runs only late June to Labour Day. Bookings open February 11, 2027.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I6A9715DC6713408"
     },
     {
       "id": "guide:terra-nova/malady-head-campground",
@@ -41,11 +42,12 @@
       "address": "Route 310, Glovertown, NL A0G 2L0",
       "locality": "Terra Nova National Park",
       "country": "Canada",
-      "latitude": 48.643,
-      "longitude": -53.93,
+      "latitude": 48.647311,
+      "longitude": -53.918983,
       "wantToGo": true,
       "notes": "The quieter, unserviced campground at the park's north end on Route 310, with 89 sites, each with its own fire pit, and 10 oTENTiks with woodstoves. Open June 24 to September 6, 2027. No Wi-Fi. The Malady Head Trail starts inside.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IE87093BB06273083"
     },
     {
       "id": "guide:terra-nova/happy-adventure-inn",
@@ -54,11 +56,12 @@
       "address": "8 Harbour View Rd, Happy Adventure, NL A0G 1Z0",
       "locality": "Happy Adventure",
       "country": "Canada",
-      "latitude": 48.635,
-      "longitude": -53.7536,
+      "latitude": 48.634997,
+      "longitude": -53.753573,
       "wantToGo": true,
       "notes": "Five rooms above Powell's Cove, the harbour of Happy Adventure on the Eastport Peninsula. Every room looks over the water and breakfast is included; Chucky's restaurant is downstairs and the owners run the park's boat tours. Ask for one of the four upstairs rooms, which have balconies.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I237490B2EDC4AF9D"
     },
     {
       "id": "guide:terra-nova/seaview-cottages",
@@ -80,11 +83,12 @@
       "address": "8 Harbour View Rd, Eastport, NL A0G 1Z0",
       "locality": "Happy Adventure",
       "country": "Canada",
-      "latitude": 48.635,
-      "longitude": -53.7536,
+      "latitude": 48.634999,
+      "longitude": -53.753633,
       "wantToGo": true,
       "notes": "The Happy Adventure Inn's dining room, looking over the harbour where much of its seafood comes ashore. Expect cod, snow crab, moose burgers and steaks, and the fish and chips from Chucky's old St. John's shop. Seats are few, so phone ahead to reserve.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IBEBC7357ADE88AFF"
     },
     {
       "id": "guide:terra-nova/terra-nova-visitor-centre",
@@ -93,11 +97,12 @@
       "address": "Salton's Brook, Newman Sound, Glovertown, NL A0G 2L0",
       "locality": "Terra Nova National Park",
       "country": "Canada",
-      "latitude": 48.58,
-      "longitude": -53.9475,
+      "latitude": 48.579304,
+      "longitude": -53.947645,
       "wantToGo": true,
       "notes": "Parks Canada's hub on Newman Sound at Salton's Brook, with a touch tank of sea creatures and a gift shop. In 2027: daily 9 to 5 from June 26 to September 6, and Thursday to Monday 10 to 4 from May 21 and until October 10. A red chair sits next door.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IE6765B007ED22337"
     },
     {
       "id": "guide:terra-nova/happy-adventure-tours",
@@ -145,11 +150,12 @@
       "address": "Visitor Centre, Salton's Brook, Glovertown, NL A0G 2L0",
       "locality": "Terra Nova National Park",
       "country": "Canada",
-      "latitude": 48.57955,
-      "longitude": -53.94686,
+      "latitude": 48.579544,
+      "longitude": -53.946861,
       "wantToGo": true,
       "notes": "An 8-km loop from just outside the Visitor Centre: along Newman Sound to the red chairs at Buckley's Cove, inland to Blue Hill Pond, then back by boardwalk. Moderate climbs, 2.5 to 3.5 hours, and wet in places, so wear boots.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IC04B6E15E40E55FE"
     },
     {
       "id": "guide:terra-nova/malady-head-trail",
@@ -171,8 +177,8 @@
       "address": "Route 310, Glovertown, NL A0G 2L0",
       "locality": "Terra Nova National Park",
       "country": "Canada",
-      "latitude": 48.64532,
-      "longitude": -53.96087,
+      "latitude": 48.645442,
+      "longitude": -53.960965,
       "wantToGo": true,
       "notes": "A 3.7-km loop off Route 310, opposite the Traytown road, through forest to stairs up the park's only granite hilltop and a wide view of Alexander Bay. Allow an hour or so; bikes are allowed too.",
       "section": "Hike"
@@ -197,11 +203,12 @@
       "address": "Sandy Pond Day Use Area, Trans-Canada Hwy, NL A0G 2L0",
       "locality": "Terra Nova National Park",
       "country": "Canada",
-      "latitude": 48.49257,
-      "longitude": -54.01983,
+      "latitude": 48.492572,
+      "longitude": -54.019825,
       "wantToGo": true,
       "notes": "An easy 3-km loop around Sandy Pond from the end of the boardwalk by the swimming beach. Bring a picnic and a canoe for the calm water, and stay late: Parks Canada rates this the darkest sky in the park.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IB3B33CBD34C8B349"
     },
     {
       "id": "guide:terra-nova/outport-trail",
@@ -210,11 +217,12 @@
       "address": "Newman Sound Campground, Trans-Canada Hwy, Glovertown, NL A0G 2L0",
       "locality": "Terra Nova National Park",
       "country": "Canada",
-      "latitude": 48.53779,
-      "longitude": -53.97899,
+      "latitude": 48.537791,
+      "longitude": -53.978986,
       "wantToGo": true,
       "notes": "The park's long hike: 35 km return from Newman Sound Campground over Big Brook to the old settlement at Minchins Cove, with a 1.2-km side climb up Mount Stamford. Book backcountry sites ahead. In moose season, to January 31, 2027, wear blaze orange.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I6E817B82E2A3103B"
     }
   ]
 }

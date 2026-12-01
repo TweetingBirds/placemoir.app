@@ -1,0 +1,84 @@
+{
+  "hell-bay-brewing": {
+    "address": "38 Legion St, Liverpool NS B0T 1K0, Canada",
+    "appleMapsID": "I482A2CC05B3D47ED",
+    "latitude": 44.038377,
+    "longitude": -64.717443,
+    "name": "Hell Bay Brewing Co"
+  },
+  "hemlocks-and-hardwoods-trail": {
+    "address": "Annapolis NS, Canada",
+    "appleMapsID": "IF31C7B045E07B5E8",
+    "latitude": 44.446959,
+    "longitude": -65.25689,
+    "name": "Hemlocks and Hardwoods"
+  },
+  "jakes-landing": {
+    "address": "Jakes Landing, Annapolis NS, Canada",
+    "latitude": 44.39919,
+    "longitude": -65.218269,
+    "name": "Jakes Landing"
+  },
+  "jeremys-bay-campground": {
+    "address": "Annapolis NS, Canada",
+    "appleMapsID": "I1B44E3EA61B50DE5",
+    "latitude": 44.403296,
+    "longitude": -65.24894,
+    "name": "Jeremy's Bay Campground"
+  },
+  "kejimkujik-visitor-centre": {
+    "address": "3005 Main Pky, Caledonia NS B0T 1B0, Canada",
+    "appleMapsID": "I2A94C6033655FC64",
+    "latitude": 44.438277,
+    "longitude": -65.20876,
+    "name": "Visitor Center"
+  },
+  "lanes-privateer-inn": {
+    "address": "27 Bristol Ave, Liverpool NS B0T 1K0, Canada",
+    "appleMapsID": "IECCD06B7FDE36E24",
+    "latitude": 44.041688,
+    "longitude": -64.718104,
+    "name": "Lane’s Privateer Inn"
+  },
+  "merrymakedge-beach": {
+    "address": "Queens NS, Canada",
+    "appleMapsID": "I87CA8A4DCBAC0CD8",
+    "latitude": 44.383824,
+    "longitude": -65.206797,
+    "name": "Merrymakedge Beach"
+  },
+  "mersey-river-chalets": {
+    "address": "315 Mersey River Chalets Rd, Maitland Bridge NS B0T 1B0, Canada",
+    "appleMapsID": "IA818D1ABD7C40C27",
+    "latitude": 44.484405,
+    "longitude": -65.218642,
+    "name": "Mersey River Chalets & Nature Retreat"
+  },
+  "mill-falls-trail": {
+    "address": "3005 Main Pky, Caledonia NS B0T 1B0, Canada",
+    "appleMapsID": "IB8FC673D1F2E033A",
+    "latitude": 44.43825,
+    "longitude": -65.209061,
+    "name": "Mill Falls Trail"
+  },
+  "thomas-raddall-provincial-park": {
+    "address": "529 Raddall Park Rd, Port Joli NS B0T 1S0, Canada",
+    "appleMapsID": "I3DB7F9F33D98FA21",
+    "latitude": 43.842451,
+    "longitude": -64.896069,
+    "name": "Thomas Raddall Provincial Park"
+  },
+  "ukmek-trail": {
+    "address": "3005 Main Pky, Caledonia NS B0T 1B0, Canada",
+    "latitude": 44.438358,
+    "longitude": -65.20877,
+    "name": "Ukme'k Trail"
+  },
+  "white-point-beach-resort": {
+    "address": "2-75 White Point Beach Resort Rd, Hunts Point NS B0T 1G0, Canada",
+    "appleMapsID": "I6D044A6D452C5E6B",
+    "latitude": 43.965721,
+    "longitude": -64.735772,
+    "name": "White Point Beach Resort"
+  }
+}

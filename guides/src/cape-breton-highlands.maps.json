@@ -1,0 +1,168 @@
+{
+  "beulach-ban-falls": {
+    "address": "Beulach Ban Falls Rd, Ingonish NS, Canada",
+    "latitude": 46.820917,
+    "longitude": -60.621587,
+    "name": "Beulach Ban Falls Rd"
+  },
+  "black-brook-beach": {
+    "address": "Neils Harbour NS, Canada",
+    "appleMapsID": "I35387874A32B9638",
+    "latitude": 46.776338,
+    "longitude": -60.332968,
+    "name": "Black Brook Beach"
+  },
+  "broad-cove-campground": {
+    "address": "35479 Cabot Trail, Ingonish NS B0C 1K0, Canada",
+    "appleMapsID": "I4F7325E60194180D",
+    "latitude": 46.711266,
+    "longitude": -60.359274,
+    "name": "Broad Cove Campground"
+  },
+  "cafe-les-suetes": {
+    "address": "12690 Cabot Trail, St. Joseph du Moine NS B0E1L0, Canada",
+    "appleMapsID": "I50E36E04E57BB68B",
+    "latitude": 46.532007,
+    "longitude": -61.058708,
+    "name": "Cafe Les Suetes"
+  },
+  "castle-rock-country-inn": {
+    "address": "39339 Cabot Trail, Ingonish NS B0C 1L0, Canada",
+    "appleMapsID": "I20ED5BC6F2544485",
+    "latitude": 46.627145,
+    "longitude": -60.378317,
+    "name": "Castle Rock Country Inn"
+  },
+  "cheticamp-campground": {
+    "address": "16719 Cabot Tr, Petit Étang NS B0E 2M0, Canada",
+    "appleMapsID": "ID9EEA8E32C700B1B",
+    "latitude": 46.652234,
+    "longitude": -60.953467,
+    "name": "Chéticamp Campground"
+  },
+  "cheticamp-visitor-centre": {
+    "address": "16648 Cabot Trail, Petit Étang NS B0E 2M0, Canada",
+    "appleMapsID": "IEDD92ACDB8FD2541",
+    "latitude": 46.646479,
+    "longitude": -60.950593,
+    "name": "Chéticamp Visitor Centre"
+  },
+  "coastal-restaurant-and-pub": {
+    "address": "36404 Cabot Trail, Ingonish NS B0C 1K0, Canada",
+    "appleMapsID": "I96E0E334CE0BB092",
+    "latitude": 46.690182,
+    "longitude": -60.392507,
+    "name": "Coastal Restaurant & Pub"
+  },
+  "fishing-cove-trail": {
+    "address": "21425 Cabot Trail, Pleasant Bay NS B0E 2P0, Canada",
+    "appleMapsID": "IB4B315B75B76CA34",
+    "latitude": 46.771497,
+    "longitude": -60.837485,
+    "name": "Fishing Cove Trail"
+  },
+  "franey-trail": {
+    "address": "49 Franey Rd, Ingonish Beach NS B0C 1L0, Canada",
+    "appleMapsID": "IB353982B225D11FA",
+    "latitude": 46.660938,
+    "longitude": -60.411269,
+    "name": "Franey Trailhead"
+  },
+  "highlands-links": {
+    "address": "275 Keltic in Rd, Ingonish Beach NS B0C 1L0, Canada",
+    "appleMapsID": "I32DB77471D0B8B9B",
+    "latitude": 46.656528,
+    "longitude": -60.400118,
+    "name": "Cape Breton Highlands Links"
+  },
+  "ingonish-beach": {
+    "address": "Ingonish Beach, Victoria NS, Canada",
+    "latitude": 46.638171,
+    "longitude": -60.402377,
+    "name": "Ingonish Beach"
+  },
+  "ingonish-beach-campground": {
+    "address": "37437 Cabot Trail, Ingonish Beach NS B0C 1L0, Canada",
+    "appleMapsID": "I7229930EAD5BFA01",
+    "latitude": 46.653741,
+    "longitude": -60.399281,
+    "name": "Ingonish Beach Campground"
+  },
+  "ingonish-visitor-centre": {
+    "address": "37637 Cabot Trail, Ingonish Beach NS B0C 1L0, Canada",
+    "appleMapsID": "ID4364671E17483D",
+    "latitude": 46.646176,
+    "longitude": -60.401684,
+    "name": "Ingonish Visitor Centre"
+  },
+  "les-trois-pignons": {
+    "address": "15584 Cabot Trail, Chéticamp NS B0E 1H0, Canada",
+    "appleMapsID": "I794A238748A0B884",
+    "latitude": 46.642869,
+    "longitude": -61.001178,
+    "name": "Les Trois Pignons"
+  },
+  "maison-fiset-house": {
+    "address": "15050 Cabot Trail, Chéticamp NS B0E 1H0, Canada",
+    "appleMapsID": "IE8B8298CCE7754C7",
+    "latitude": 46.618701,
+    "longitude": -61.021295,
+    "name": "Maison Fiset House"
+  },
+  "middle-head-trail": {
+    "address": "392 Keltic in Rd, Ingonish Beach NS B0C 1K0, Canada",
+    "appleMapsID": "I67F184681725F4E3",
+    "latitude": 46.655421,
+    "longitude": -60.372116,
+    "name": "Middle Head Trail"
+  },
+  "rusty-anchor": {
+    "address": "23197 Cabot Trail, Cape North NS B0C 1G0, Canada",
+    "appleMapsID": "I18D63F554DAED156",
+    "latitude": 46.824474,
+    "longitude": -60.819958,
+    "name": "The Rusty Anchor Restaurant"
+  },
+  "salty-roses": {
+    "address": "36056 Cabot Trail, Ingonish NS B0C 1K0, Canada",
+    "appleMapsID": "ICE7B72BEA130F9FB",
+    "latitude": 46.691584,
+    "longitude": -60.369728,
+    "name": "Salty Rose's and the Periwinkle Café"
+  },
+  "seascape-coastal-retreat": {
+    "address": "36086 Cabot Trail, Ingonish NS B0C 1K0, Canada",
+    "appleMapsID": "IA7BEBC4E76EDD785",
+    "latitude": 46.690807,
+    "longitude": -60.37159,
+    "name": "Seascape Coastal Retreat"
+  },
+  "skyline-trail": {
+    "address": "Petit Étang NS B0E 2M0, Canada",
+    "appleMapsID": "I19003A687BCA1D7",
+    "latitude": 46.737691,
+    "longitude": -60.880377,
+    "name": "Skyline"
+  },
+  "the-archie-and-isidore-hotel": {
+    "address": "10 Fiset Rd, Cheticamp NS B0E 1H0, Canada",
+    "appleMapsID": "ID8CE64F046ADD180",
+    "latitude": 46.626324,
+    "longitude": -61.01515,
+    "name": "The Archie & Isidore Hotel"
+  },
+  "the-keltic-resort": {
+    "address": "383 Keltic in Rd, Ingonish Beach NS B0C 1K0, Canada",
+    "appleMapsID": "I3CC2E9A03949C514",
+    "latitude": 46.656015,
+    "longitude": -60.375495,
+    "name": "The Keltic Resort"
+  },
+  "whale-interpretive-centre": {
+    "address": "104 Harbour Rd, Cape North NS B0C 1G0, Canada",
+    "appleMapsID": "I10DAA6151ECB5FED",
+    "latitude": 46.828296,
+    "longitude": -60.797783,
+    "name": "Whale Interpretive Centre"
+  }
+}

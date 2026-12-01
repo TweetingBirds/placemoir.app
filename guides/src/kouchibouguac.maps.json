@@ -1,0 +1,72 @@
+{
+  "bouctouche-farmers-market": {
+    "address": "9 Irving Blvd, Bouctouche NB E4S 3J3, Canada",
+    "appleMapsID": "I4A947D046F843B77",
+    "latitude": 46.47364,
+    "longitude": -64.719737,
+    "name": "Marché des fermiers de Bouctouche Farmers' Market"
+  },
+  "callanders-beach": {
+    "address": "186 Route 117, Kouchibouguac, NB E4X 1V2, Canada",
+    "appleMapsID": "I4A6768B9C2C1B337",
+    "latitude": 46.810232,
+    "longitude": -64.906086,
+    "name": "Callanders Beach"
+  },
+  "cote-a-fabien-campground": {
+    "address": "Kouchibouguac National Park, Carleton NB, Canada",
+    "appleMapsID": "I85F13B3E859987CC",
+    "latitude": 46.836549,
+    "longitude": -64.938984,
+    "name": "Côte-à-Fabien Campground"
+  },
+  "dune-view-inn": {
+    "address": "589 Route 475, Bouctouche NB E4S 4N9, Canada",
+    "appleMapsID": "IE66D3A960CBF303F",
+    "latitude": 46.485341,
+    "longitude": -64.689226,
+    "name": "Auberge Vue d'la Dune - Dune View Inn"
+  },
+  "dune-view-inn-restaurant": {
+    "address": "589 Route 475, Bouctouche NB E4S 4N9, Canada",
+    "appleMapsID": "IE66D3A960CBF303F",
+    "latitude": 46.485341,
+    "longitude": -64.689226,
+    "name": "Auberge Vue d'la Dune - Dune View Inn"
+  },
+  "irving-eco-centre": {
+    "address": "1932 Route 475, St-Édouard-de-Kent NB E4S 4W9, Canada",
+    "appleMapsID": "I24B12482CBEFBA58",
+    "latitude": 46.53141,
+    "longitude": -64.691191,
+    "name": "The Irving Eco-Centre"
+  },
+  "kellys-beach-boardwalk": {
+    "address": "Carleton NB, Canada",
+    "appleMapsID": "I588A1BED9CEF1B7D",
+    "latitude": 46.826875,
+    "longitude": -64.906776,
+    "name": "Kellys Beach Boardwalk"
+  },
+  "le-pays-de-la-sagouine": {
+    "address": "57 Acadie St, Bouctouche NB E4S 2T7, Canada",
+    "appleMapsID": "I21E183CA7E3F926B",
+    "latitude": 46.462553,
+    "longitude": -64.712884,
+    "name": "Le Pays de la Sagouine"
+  },
+  "osprey-trail": {
+    "address": "Carleton NB, Canada",
+    "appleMapsID": "IB7290F68AE6865D",
+    "latitude": 46.839705,
+    "longitude": -64.953725,
+    "name": "Osprey"
+  },
+  "south-kouchibouguac-campground": {
+    "address": "Kouchibouguac National Park, Carleton NB, Canada",
+    "appleMapsID": "I9E025F01DE98511A",
+    "latitude": 46.825553,
+    "longitude": -64.937224,
+    "name": "South Kouchibouguac Campground"
+  }
+}

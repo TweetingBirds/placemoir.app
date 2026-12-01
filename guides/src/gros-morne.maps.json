@@ -1,0 +1,120 @@
+{
+  "bakers-brook-falls-trail": {
+    "address": "Division No. 9, Subdivision A NL, Canada",
+    "appleMapsID": "I8D961991CD8BD57",
+    "latitude": 49.62473,
+    "longitude": -57.929771,
+    "name": "Baker’s Brook Falls Trail"
+  },
+  "berry-hill-campground": {
+    "address": "Division No. 9, Subdivision A NL, Canada",
+    "appleMapsID": "IE921517E59FB2CC1",
+    "latitude": 49.622715,
+    "longitude": -57.92475,
+    "name": "Berry Hill Campground"
+  },
+  "fishermans-landing-inn": {
+    "address": "21-29 West Link, Rocky Harbour NL A0K 4N0, Canada",
+    "appleMapsID": "IEC1AA2068E635E19",
+    "latitude": 49.583534,
+    "longitude": -57.908292,
+    "name": "Fisherman's Landing Inn"
+  },
+  "green-point-campground": {
+    "address": "Division No. 9, Subdivision A NL, Canada",
+    "appleMapsID": "I773D9C028670B047",
+    "latitude": 49.6803,
+    "longitude": -57.955832,
+    "name": "Green Point Campground"
+  },
+  "green-point-geological-site": {
+    "address": "Division No. 9, Subdivision A NL, Canada",
+    "appleMapsID": "IC93B2BCDA98D28ED",
+    "latitude": 49.683152,
+    "longitude": -57.962923,
+    "name": "Green Point Geological Site"
+  },
+  "java-jacks": {
+    "address": "88 Main St N, Rocky Harbour NL A0K 4N0, Canada",
+    "appleMapsID": "IDD1B5B01EE5DE046",
+    "latitude": 49.594203,
+    "longitude": -57.917524,
+    "name": "Java Jack’s Restaurant & Gallery"
+  },
+  "lobster-cove-head-lighthouse": {
+    "address": "Rocky Harbour NL, Canada",
+    "appleMapsID": "IF99118E7A0B6219E",
+    "latitude": 49.60294,
+    "longitude": -57.955713,
+    "name": "Lobster Cove Head Lighthouse"
+  },
+  "lookout-trail": {
+    "address": "Woody Point, Woody Point, Bonne Bay NL, Canada",
+    "latitude": 49.50281,
+    "longitude": -57.916332,
+    "name": "Woody Point"
+  },
+  "neddies-harbour-inn": {
+    "address": "7 Beach Rd, Neddies Harbour NL A0K 3V0, Canada",
+    "appleMapsID": "IA26AC43AB3D350DE",
+    "latitude": 49.52482,
+    "longitude": -57.860689,
+    "name": "Neddies Harbour Inn"
+  },
+  "ocean-view-hotel": {
+    "address": "38-42 Main Street, Rocky Harbour NL A0K 4N0, Canada",
+    "appleMapsID": "I33C8DB48D13D472E",
+    "latitude": 49.590421,
+    "longitude": -57.916173,
+    "name": "Ocean View Hotel"
+  },
+  "old-loft": {
+    "address": "8 Water St, Bonne Bay NL A0K 1P0, Canada",
+    "appleMapsID": "I19C8C26187CD12D8",
+    "latitude": 49.50057,
+    "longitude": -57.91357,
+    "name": "The Old Loft Restaurant"
+  },
+  "seaside-restaurant": {
+    "address": "263 Main St, Trout River NL A0K 5P0, Canada",
+    "appleMapsID": "ID9E566A31D1151DC",
+    "latitude": 49.481743,
+    "longitude": -58.125175,
+    "name": "Seaside Restaurant"
+  },
+  "shallow-bay-campground": {
+    "address": "Cow Head NL, Canada",
+    "appleMapsID": "ID54765080AC2D38D",
+    "latitude": 49.937736,
+    "longitude": -57.761049,
+    "name": "Shallow Bay Campground"
+  },
+  "sugar-hill-inn": {
+    "address": "115 Main St, Norris Point NL A0K 3V0, Canada",
+    "appleMapsID": "I36DC555E3B29C719",
+    "latitude": 49.536845,
+    "longitude": -57.878253,
+    "name": "Sugar Hill"
+  },
+  "treasure-box": {
+    "address": "72 Main St, Rocky Harbour NL A0K 4N0, Canada",
+    "appleMapsID": "IF83F02314CB0A994",
+    "latitude": 49.592795,
+    "longitude": -57.917613,
+    "name": "Treasure Box"
+  },
+  "trout-river-campground": {
+    "address": "Gros Morne National Park, Trout River NL, Canada",
+    "appleMapsID": "IF450EE2E60D2753D",
+    "latitude": 49.448028,
+    "longitude": -58.120711,
+    "name": "Trout River Campground"
+  },
+  "western-brook-pond-trail": {
+    "address": "Rocky Harbour NL, Canada",
+    "appleMapsID": "ICFF7ACD938D1FBE",
+    "latitude": 49.787318,
+    "longitude": -57.874324,
+    "name": "Western Brook Pond"
+  }
+}

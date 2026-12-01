@@ -28,11 +28,12 @@
       "address": "1223 Jeremys Bay Campground Rd, Caledonia, NS B0T 1B0",
       "locality": "Jeremy's Bay",
       "country": "Canada",
-      "latitude": 44.40571,
-      "longitude": -65.24142,
+      "latitude": 44.403296,
+      "longitude": -65.24894,
       "wantToGo": true,
       "notes": "The park's main campground, on Kejimkujik Lake, open Victoria Day weekend to the end of October. Tent and RV sites sit in three loops, with heated oTENTiks, Ôasis pods and rustic cabins at Jim Charles Point. Bookings for 2027 open February 11 at 8 am, first come, first served.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I1B44E3EA61B50DE5"
     },
     {
       "id": "guide:kejimkujik/mersey-river-chalets",
@@ -41,11 +42,12 @@
       "address": "315 Mersey River Chalets Rd, Maitland Bridge, NS B0T 1B0",
       "locality": "Maitland Bridge",
       "country": "Canada",
-      "latitude": 44.47822,
-      "longitude": -65.22206,
+      "latitude": 44.484405,
+      "longitude": -65.218642,
       "wantToGo": true,
       "notes": "Seven chalets with wood stoves, kitchens and barbecues on the Mersey River, about 5 km from the park, plus four lodge rooms and campsites. All chalets are wheelchair accessible, and the nature trails and boardwalks suit mobility devices. Cook in on the nights you stay up for the stars.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IA818D1ABD7C40C27"
     },
     {
       "id": "guide:kejimkujik/thomas-raddall-provincial-park",
@@ -54,11 +56,12 @@
       "address": "529 Raddall Park Rd, Port Joli, NS B0T 1S0",
       "locality": "Port Joli",
       "country": "Canada",
-      "latitude": 43.84478,
-      "longitude": -64.91969,
+      "latitude": 43.842451,
+      "longitude": -64.896069,
       "wantToGo": true,
       "notes": "A provincial campground on Port Joli Harbour near Kejimkujik Seaside, with wooded sites, walk-in tent pads near the beach and short birding trails. Its 2026 season ran May 15 to October 12. Book through Nova Scotia Parks, and keep to the shore line to spare the plover nests.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I3DB7F9F33D98FA21"
     },
     {
       "id": "guide:kejimkujik/white-point-beach-resort",
@@ -67,11 +70,12 @@
       "address": "2-75 White Point Beach Resort Rd, Hunts Point, NS B0T 1G0",
       "locality": "White Point",
       "country": "Canada",
-      "latitude": 43.9657,
-      "longitude": -64.7358,
+      "latitude": 43.965721,
+      "longitude": -64.735772,
       "wantToGo": true,
       "notes": "A big, busy, year-round resort on its own beach outside Liverpool, with rooms, oceanfront cottages, treehouses and lakeside glomes, pools, a 1929 Donald Ross nine-hole course and live music in the lounge most nights. Kids love the resident bunnies. Weekends usually need a two-night stay.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I6D044A6D452C5E6B"
     },
     {
       "id": "guide:kejimkujik/quarterdeck-beachside-villas",
@@ -93,11 +97,12 @@
       "address": "27 Bristol Ave, Liverpool, NS B0T 1K0",
       "locality": "Liverpool",
       "country": "Canada",
-      "latitude": 44.04172,
-      "longitude": -64.71793,
+      "latitude": 44.041688,
+      "longitude": -64.718104,
       "wantToGo": true,
       "notes": "Liverpool's long-running inn on the Mersey River, with a pub and dining room serving chowder, seafood and steaks, a two-level patio over the river and local beer on tap. It also has rooms and a small bookstore café. Handy on the drive between the inland park and the coast.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IECCD06B7FDE36E24"
     },
     {
       "id": "guide:kejimkujik/main-and-mersey",
@@ -119,11 +124,12 @@
       "address": "38 Legion St, Liverpool, NS B0T 1K0",
       "locality": "Liverpool",
       "country": "Canada",
-      "latitude": 44.0383,
-      "longitude": -64.71746,
+      "latitude": 44.038377,
+      "longitude": -64.717443,
       "wantToGo": true,
       "notes": "A small brewery that started in a South Shore barn in 2011 and now brews in downtown Liverpool. Its ales are unfiltered, with a long fermentation that lets the sediment settle on its own. Stop in on the way back from the coast, and check opening hours before you go.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I482A2CC05B3D47ED"
     },
     {
       "id": "guide:kejimkujik/kejimkujik-visitor-centre",
@@ -132,11 +138,12 @@
       "address": "3005 Main Pkwy, Maitland Bridge, NS B0T 1B0",
       "locality": "Maitland Bridge",
       "country": "Canada",
-      "latitude": 44.43829,
-      "longitude": -65.2086,
+      "latitude": 44.438277,
+      "longitude": -65.20876,
       "wantToGo": true,
       "notes": "Start here for exhibits, maps, the gift shop and program sign-ups. It is open May 21 to October 31, 2027, 8:30 am to 4:30 pm, and rents dark-sky kits from June to October. From November to mid-May most services close and no fees are charged, but the EV chargers work all year.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I2A94C6033655FC64"
     },
     {
       "id": "guide:kejimkujik/jakes-landing",
@@ -145,8 +152,8 @@
       "address": "Kejimkujik Main Pkwy, Maitland Bridge, NS B0T 1B0",
       "locality": "Maitland Bridge",
       "country": "Canada",
-      "latitude": 44.4011,
-      "longitude": -65.21991,
+      "latitude": 44.39919,
+      "longitude": -65.218269,
       "wantToGo": true,
       "notes": "The paddling hub where the Mersey River meets Kejimkujik Lake. Whynot Adventure rents canoes, kayaks, boards and bikes here from May 21 to October 11, 2027; book a day ahead. Paddle upriver under red maples, or out to the lake's islands. Go early or late, as the wind on the lake peaks at midday.",
       "section": "See"
@@ -158,11 +165,12 @@
       "address": "Kejimkujik Main Pkwy, Maitland Bridge, NS B0T 1B0",
       "locality": "Maitland Bridge",
       "country": "Canada",
-      "latitude": 44.38395,
-      "longitude": -65.2069,
+      "latitude": 44.383824,
+      "longitude": -65.206797,
       "wantToGo": true,
       "notes": "The park's day-use beach on Kejimkujik Lake, with a paved path, a mobility mat from June 21 to mid-September and a pet area for dogs on leash. Lakeview Café & Eatery at the P4 lot sells fish and chips and soft serve. No lifeguards; don't dive, as rocks hide in the dark water.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I87CA8A4DCBAC0CD8"
     },
     {
       "id": "guide:kejimkujik/petroglyph-tours",
@@ -210,11 +218,12 @@
       "address": "3005 Main Pkwy, Maitland Bridge, NS B0T 1B0",
       "locality": "Maitland Bridge",
       "country": "Canada",
-      "latitude": 44.43917,
-      "longitude": -65.21556,
+      "latitude": 44.43825,
+      "longitude": -65.209061,
       "wantToGo": true,
       "notes": "An easy 2 km return walk from behind the Visitor Centre down the Mersey to Mill Falls, loudest in spring. The picnic shelter by the falls is open all year. Watch for bikes: the path is shared and leads on to Ukme'k.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IB8FC673D1F2E033A"
     },
     {
       "id": "guide:kejimkujik/ukmek-trail",
@@ -223,8 +232,8 @@
       "address": "Mill Falls Rd, Maitland Bridge, NS B0T 1B0",
       "locality": "Maitland Bridge",
       "country": "Canada",
-      "latitude": 44.43798,
-      "longitude": -65.21622,
+      "latitude": 44.438358,
+      "longitude": -65.20877,
       "wantToGo": true,
       "notes": "The park's newest trail, 6.3 km one way, twisting beside the Mersey from the Mill Falls trailhead. Hikers get a quiet river walk; mountain bikers get optional technical features. A free bike repair stand sits at the trailhead.",
       "section": "Hike"
@@ -236,11 +245,12 @@
       "address": "Big Dam Rd, Maitland Bridge, NS B0T 1B0",
       "locality": "Maitland Bridge",
       "country": "Canada",
-      "latitude": 44.44212,
-      "longitude": -65.25327,
+      "latitude": 44.446959,
+      "longitude": -65.25689,
       "wantToGo": true,
       "notes": "An easy 5 km loop from the Big Dam lot to a stand of 300-year-old hemlocks, among Nova Scotia's oldest trees, crossed on a boardwalk that spares their roots. Panels along the way explain the forest. Seasonal road gates lock from early November to spring, which adds walking.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IF31C7B045E07B5E8"
     },
     {
       "id": "guide:kejimkujik/harbour-rocks-trail",
