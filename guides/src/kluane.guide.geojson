@@ -489,7 +489,7 @@
         "locality": "Haines Road",
         "countryCode": "CA",
         "match": {
-          "query": "St. Elias Lake Trailhead"
+          "skip": "Lake; Apple lists only the lake, 4 km from the trailhead"
         },
         "sources": [
           "parks-canada"
