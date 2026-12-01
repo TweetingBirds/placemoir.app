@@ -1,0 +1,576 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "pinnacles",
+    "status": "draft",
+    "kind": "park",
+    "name": "Pinnacles from Bear Gulch to the Balconies",
+    "description": "California's small park of volcanic spires and talus caves, with two sides that no road connects: the east side from Hollister with the campground, Bear Gulch and the High Peaks, and the quiet west side from Soledad with the Balconies. Add Cienega Valley wine on the way in.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "California",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "yosemite",
+      "sequoia-kings-canyon"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/pinn/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "see-monterey",
+        "name": "See Monterey (Monterey County Convention & Visitors Bureau)",
+        "url": "https://www.seemonterey.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "sunset",
+        "name": "Sunset Magazine",
+        "url": "https://www.sunset.com"
+      },
+      {
+        "id": "gilroy-dispatch",
+        "name": "Gilroy Dispatch",
+        "url": "https://gilroydispatch.com"
+      },
+      {
+        "id": "edible-mb",
+        "name": "Edible Monterey Bay",
+        "url": "https://www.ediblemontereybay.com"
+      },
+      {
+        "id": "mc-weekly",
+        "name": "Monterey County Weekly",
+        "url": "https://www.montereycountynow.com"
+      },
+      {
+        "id": "michelin",
+        "name": "MICHELIN Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "benitolink",
+        "name": "BenitoLink (San Benito County news)",
+        "url": "https://benitolink.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pinnacles-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1472,
+          36.4918
+        ]
+      },
+      "properties": {
+        "name": "Pinnacles Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only place to sleep, on the east side under valley oaks: tent, RV and group sites plus canvas tent cabins for up to four, open all year. There's a pool from about mid-April to September. Book on Recreation.gov up to six months out.",
+        "address": "2400 Hwy 146 Pinnacles Area, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "sources": [
+          "nps",
+          "concessioner"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inn-at-the-pinnacles",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.24455,
+          36.45843
+        ]
+      },
+      "properties": {
+        "name": "Inn at the Pinnacles",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Six rooms in a Mediterranean-style house on the Brosseau vineyard, about five minutes below the west entrance, with a saltwater pool and big dark skies. Continental breakfast is included; there's a two-night minimum. There's no restaurant, so buy dinner supplies in Soledad, 10 miles down Hwy 146.",
+        "address": "32025 Stonewall Canyon Rd, Soledad, CA 93960",
+        "locality": "Chalone",
+        "sources": [
+          "fodors",
+          "see-monterey",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inn-at-tres-pinos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.31704,
+          36.78796
+        ]
+      },
+      "properties": {
+        "name": "Inn at Tres Pinos",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-run dinner house since 1991 in an 1880 building on Highway 25, now a county historical landmark, serving pastas, steaks and seafood. Dinner runs Wednesday to Sunday from 4 pm, an easy stop on the drive home from the east entrance; book ahead.",
+        "address": "6991 Airline Hwy, Tres Pinos, CA 95075",
+        "locality": "Tres Pinos",
+        "sources": [
+          "sunset",
+          "gilroy-dispatch",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "windmill-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.32225,
+          36.41934
+        ]
+      },
+      "properties": {
+        "name": "Windmill Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Soledad's diner by Highway 101, with country breakfasts, burgers, steaks and big salads across all three meals. Fill up here before the west gate opens at 7:30 am, or come back for a big dinner after the hike.",
+        "address": "1167 Front St, Soledad, CA 93960",
+        "locality": "Soledad",
+        "sources": [
+          "edible-mb",
+          "mc-weekly"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cocuyos-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.32639,
+          36.42647
+        ]
+      },
+      "properties": {
+        "name": "Cocuyo's Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-run Mexican kitchen in a small converted house in Soledad, known for huaraches, tortas, quesabirria and whole roasted fish. Order lunch to go: the park's west side sells no food.",
+        "address": "185 Kidder St, Soledad, CA 93960",
+        "locality": "Soledad",
+        "sources": [
+          "edible-mb",
+          "mc-weekly"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "calera-wine-company",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.36969,
+          36.73791
+        ]
+      },
+      "properties": {
+        "name": "Calera Wine Company",
+        "category": "winery",
+        "section": "eat",
+        "notes": "The Cienega Valley winery that put Mount Harlan Pinot Noir on the map, with its first wine in 1975 and a gravity-flow winery built in tiers down the hillside. Reservations are recommended; check current tasting days before you drive out.",
+        "address": "11300 Cienega Rd, Hollister, CA 95023",
+        "locality": "Cienega Valley",
+        "sources": [
+          "sunset",
+          "edible-mb",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eden-rift-vineyards",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.386,
+          36.75048
+        ]
+      },
+      "properties": {
+        "name": "Eden Rift Vineyards",
+        "category": "winery",
+        "section": "eat",
+        "notes": "A historic estate on the San Andreas Fault, under vine since 1849, pouring Pinot Noir and Chardonnay at the old Dickinson House and on its lawn. Open Thursday to Sunday, noon to 5; book a tasting, and leave dogs at home.",
+        "address": "10034 Cienega Rd, Hollister, CA 95023",
+        "locality": "Cienega Valley",
+        "sources": [
+          "michelin",
+          "edible-mb",
+          "benitolink",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pinnacles-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1464,
+          36.4938
+        ]
+      },
+      "properties": {
+        "name": "Pinnacles Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "East-side check-in at the campground, with the park store and the campground store. Map apps often send you to the wrong side; set your GPS to the park's east entrance coordinates. Phones may not work in the park, so plan meetups ahead.",
+        "address": "5000 Highway 146, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "peaks-view",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.16179,
+          36.48239
+        ]
+      },
+      "properties": {
+        "name": "Peaks View",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A picnic stop midway up the east road, with spotting scopes by a bench, picnic tables, water and an accessible vault restroom. Part of the Bench Trail here is accessible too.",
+        "address": "E Entrance Rd, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "match": {
+          "query": "Peaks View Parking Area"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bear-gulch-nature-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.18114,
+          36.48145
+        ]
+      },
+      "properties": {
+        "name": "Bear Gulch Nature Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Exhibits on wildlife, geology and history at the main east-side trailhead lot. It opens only some days, and the roughly 65 spaces fill early; on busy days arrive before 8 am. The shuttle runs only on late-winter and spring weekends and holidays.",
+        "address": "Bear Gulch Day Use Area, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bear-gulch-reservoir",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.18752,
+          36.47288
+        ]
+      },
+      "properties": {
+        "name": "Bear Gulch Reservoir",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A small lake held by a 1935 Civilian Conservation Corps dam, ringed by rock spires: the classic spot for lunch or sunset, a mile up from Moses Spring. Threatened red-legged frogs live here, so stay out of the water.",
+        "address": "Moses Spring Trail, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west-pinnacles-visitor-contact-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.22614,
+          36.4777
+        ]
+      },
+      "properties": {
+        "name": "West Pinnacles Visitor Contact Station",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The west side's ranger desk, open 9 to 3. The west side is day-use only and the gate is open 7:30 am to 8 pm, so arrive in those hours. The last stretch of Highway 146 from Soledad is one lane; take it slowly.",
+        "address": "CA-146, Soledad, CA 93960",
+        "locality": "West Pinnacles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mission-soledad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.356,
+          36.4046
+        ]
+      },
+      "properties": {
+        "name": "Mission Soledad",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The 13th California mission, founded in 1791, set among Santa Lucia Highlands vineyards. Volunteers run the grounds and gift shop, where you pick up a self-guided tour. Open 10 to 4, Tuesday to Sunday.",
+        "address": "36641 Fort Romie Rd, Soledad, CA 93960",
+        "locality": "Soledad",
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moses-spring-rim-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.1835,
+          36.47857
+        ]
+      },
+      "properties": {
+        "name": "Moses Spring to Rim Trail Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.2-mile loop through Bear Gulch Cave to the reservoir and back on the Rim Trail. The lower cave is usually open except mid-May to mid-July, when bats raise young; the upper cave rarely opens. Check cave status and bring a headlamp.",
+        "address": "Moses Spring Parking Area, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "match": {
+          "query": "Moses Spring Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "condor-gulch-high-peaks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.18114,
+          36.48145
+        ]
+      },
+      "properties": {
+        "name": "Condor Gulch to High Peaks Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A strenuous 5.3-mile loop, about 1,300 feet up, to the spires and the Steep and Narrow, an old hiker route of shallow steps carved into the rock. Watch for condors overhead. Carry a liter of water per hour; there's none on the trail.",
+        "address": "Bear Gulch Day Use Area, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "match": {
+          "query": "Condor Gulch Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chalone-peak-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.18752,
+          36.47288
+        ]
+      },
+      "properties": {
+        "name": "Chalone Peak Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Nine miles round trip and about 2,000 feet of climbing from Bear Gulch to North Chalone Peak, with a fire lookout first built by the CCC in 1935. Go on a cool day and start early.",
+        "address": "Bear Gulch Reservoir, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "match": {
+          "skip": "Trail continues past Bear Gulch Reservoir; no single trailhead listing, and the summit is far from the start"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-pinnacles-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.17282,
+          36.49475
+        ]
+      },
+      "properties": {
+        "name": "Old Pinnacles Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The flat way to Balconies Cave from the east side: 5.3 miles round trip along Chalone Creek under Machete Ridge. The gravel lot has only about 21 spaces. Winter rain can flood the cave, so check its status first.",
+        "address": "Old Pinnacles Parking Area, Chalone Creek Rd, Paicines, CA 95043",
+        "locality": "East Pinnacles",
+        "match": {
+          "query": "Old Pinnacles Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "balconies-cliffs-cave-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.20966,
+          36.49181
+        ]
+      },
+      "properties": {
+        "name": "Balconies Cliffs–Cave Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.4-mile loop from the west side: scramble through the boulder-roofed Balconies Cave, then return on the cliffs trail above it. A headlamp is a must. The Chaparral lot holds about 43 cars; Jawbone lot below has a connector trail.",
+        "address": "Chaparral Parking Area, Soledad, CA 93960",
+        "locality": "West Pinnacles",
+        "match": {
+          "query": "Balconies Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "juniper-canyon-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.20966,
+          36.49181
+        ]
+      },
+      "properties": {
+        "name": "Juniper Canyon Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The shortest climb into the High Peaks: 4.3 miles round trip and about 1,200 feet of switchbacks from Chaparral, then the Steep and Narrow. It's steep and exposed, so start early outside winter.",
+        "address": "Chaparral Parking Area, Soledad, CA 93960",
+        "locality": "West Pinnacles",
+        "match": {
+          "query": "Juniper Canyon Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prewett-point-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.22627,
+          36.47834
+        ]
+      },
+      "properties": {
+        "name": "Prewett Point Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 0.9-mile walk from the west contact station with wide views of the Pinnacles and the Hain Wilderness. There's little shade, so go early or late in the day, and be back at your car before the gate's 8 pm closing.",
+        "address": "West Visitor Contact Station Parking, Soledad, CA 93960",
+        "locality": "West Pinnacles",
+        "match": {
+          "query": "Prewett Point Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

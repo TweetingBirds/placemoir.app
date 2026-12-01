@@ -1,0 +1,81 @@
+{
+  "andrias-seafood": {
+    "address": "1449 Spinnaker Dr, Ventura, CA 93001, United States",
+    "appleMapsID": "IBFA3D8C0E7DAE78B",
+    "latitude": 34.240454,
+    "longitude": -119.263146,
+    "name": "Andria's Seafood Restaurant & Market"
+  },
+  "cafe-zack": {
+    "address": "1095 E Thompson Blvd, Ventura, CA 93001, United States",
+    "appleMapsID": "IE98EEB5F2927B21",
+    "latitude": 34.27764,
+    "longitude": -119.284186,
+    "name": "Cafe Zack"
+  },
+  "cavern-point-loop": {
+    "address": "Cavern Point Trail, CA, United States",
+    "latitude": 34.052819,
+    "longitude": -119.565851,
+    "name": "Cavern Point Trail"
+  },
+  "cherry-canyon": {
+    "address": "Cherry Canyon Trail, CA, United States",
+    "latitude": 33.995662,
+    "longitude": -120.057118,
+    "name": "Cherry Canyon Trail"
+  },
+  "four-points-ventura-harbor": {
+    "address": "1050 Schooner Dr, Ventura, CA 93001, United States",
+    "appleMapsID": "IADBC7B701CE1632C",
+    "latitude": 34.247803,
+    "longitude": -119.25922,
+    "name": "Four Points by Sheraton Ventura Harbor Resort"
+  },
+  "inspiration-point-anacapa": {
+    "address": "Inspiration Point, CA, United States",
+    "latitude": 34.013954,
+    "longitude": -119.373404,
+    "name": "Inspiration Point"
+  },
+  "island-packers": {
+    "address": "1691 Spinnaker Dr, Unit 105B, Ventura, CA 93001, United States",
+    "appleMapsID": "I58CB0A3F8AA932E1",
+    "latitude": 34.244209,
+    "longitude": -119.265384,
+    "name": "Island Packers Cruises"
+  },
+  "lagomarsino-visitor-center": {
+    "address": "1901 Spinnaker Dr, Ventura, CA 93001, United States",
+    "appleMapsID": "IFEA203C3609F3447",
+    "latitude": 34.248257,
+    "longitude": -119.266543,
+    "name": "The Robert J. Lagomarsino Visitor Center at Channel Islands National Park"
+  },
+  "lure-fish-house-ventura": {
+    "address": "60 S California St, Ventura, CA 93001, United States",
+    "appleMapsID": "I6E8C12CF4934B9EB",
+    "latitude": 34.28009,
+    "longitude": -119.292914,
+    "name": "Lure Fish House"
+  },
+  "potato-harbor-overlook": {
+    "address": "Potato Harbor Trail, CA, United States",
+    "latitude": 34.048587,
+    "longitude": -119.587669,
+    "name": "Potato Harbor Trail"
+  },
+  "scorpion-canyon-loop": {
+    "address": "Scorpion Loop, CA, United States",
+    "latitude": 34.03948,
+    "longitude": -119.569239,
+    "name": "Scorpion Loop"
+  },
+  "zachari-dunes": {
+    "address": "2101 Mandalay Beach Rd, Oxnard, CA 93035, United States",
+    "appleMapsID": "I8C59E0CA1BBE973A",
+    "latitude": 34.178887,
+    "longitude": -119.235637,
+    "name": "Zachari Dunes On Mandalay Beach, Curio Collection By Hilton"
+  }
+}

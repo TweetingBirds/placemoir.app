@@ -1,0 +1,157 @@
+{
+  "annaberg-sugar-plantation": {
+    "address": "Leinster Bay Trail, St. John, United States Virgin Islands 00830, United States",
+    "appleMapsID": "I5096016AF69296B4",
+    "latitude": 18.363003,
+    "longitude": -64.729477,
+    "name": "Annaberg Sugar Plantation Ruins"
+  },
+  "caneel-hill-trail": {
+    "address": "Lind Point-Caneel Hill Trail, St. John, United States Virgin Islands 00830, United States",
+    "latitude": 18.335017,
+    "longitude": -64.791381,
+    "name": "Lind Point-Caneel Hill Trail"
+  },
+  "cinnamon-bay-beach": {
+    "address": "1 Great Cinnamon Bay, Virgin Islands National Park, VI 00830, United States",
+    "appleMapsID": "I43142B2CDF4A0B4",
+    "latitude": 18.3547,
+    "longitude": -64.753677,
+    "name": "Cinnamon Bay Beach"
+  },
+  "cinnamon-bay-campground": {
+    "address": "Saint John, St. John, United States Virgin Islands, United States",
+    "appleMapsID": "I6A912320C7ADF12D",
+    "latitude": 18.35231,
+    "longitude": -64.754081,
+    "name": "Cinnamon Bay Beach and Campground"
+  },
+  "cruz-bay-visitor-center": {
+    "address": "1300 Cruz Bay Creek, St. John, United States Virgin Islands 00830, United States",
+    "appleMapsID": "I1AAACA68A81E52F0",
+    "latitude": 18.332728,
+    "longitude": -64.79382,
+    "name": "Virgin Islands National Park Visitors Center"
+  },
+  "estate-lindholm": {
+    "address": "6B Estate Caneel Bay Cruz Bay, St John, VI 00831, United States",
+    "appleMapsID": "ICF2B5DCECC91FABB",
+    "latitude": 18.335671,
+    "longitude": -64.793898,
+    "name": "Estate Lindholm"
+  },
+  "francis-bay": {
+    "address": "Francis Bay Trail, United States Virgin Islands, United States",
+    "appleMapsID": "I9E37915099BC0913",
+    "latitude": 18.364712,
+    "longitude": -64.743483,
+    "name": "Francis Bay Beach"
+  },
+  "francis-bay-trail": {
+    "address": "Francis Bay Trail, St. John, United States Virgin Islands 00830, United States",
+    "latitude": 18.365678,
+    "longitude": -64.742192,
+    "name": "Francis Bay Trail"
+  },
+  "gallows-point-resort": {
+    "address": "3 AAA Gallows Point Road, St. John, VI 00831, United States",
+    "appleMapsID": "I47B8165D1D337487",
+    "latitude": 18.330044,
+    "longitude": -64.798661,
+    "name": "Gallows Point Resort"
+  },
+  "hawksnest-beach": {
+    "address": "North Shore Rd, St. John, United States Virgin Islands 00830, United States",
+    "appleMapsID": "IE0E41F28BE6DD745",
+    "latitude": 18.346122,
+    "longitude": -64.780629,
+    "name": "Hawksnest Beach"
+  },
+  "johnny-horn-trail": {
+    "address": "Annaberg-Johnny Horn Trail, St. John, United States Virgin Islands 00830, United States",
+    "latitude": 18.365435,
+    "longitude": -64.71927,
+    "name": "Annaberg-Johnny Horn Trail"
+  },
+  "la-tapa-plage": {
+    "address": "4 Strande Gade, St. John, United States Virgin Islands 00830, United States",
+    "appleMapsID": "I5FEF9D4EF5A7B04C",
+    "latitude": 18.330765,
+    "longitude": -64.795526,
+    "name": "La Tapa"
+  },
+  "lesperance-trail": {
+    "address": "L'Esperance Trail, St. John, United States Virgin Islands 00830, United States",
+    "latitude": 18.337579,
+    "longitude": -64.760198,
+    "name": "L'Esperance Trail"
+  },
+  "lind-point-trail": {
+    "address": "Lind Point Trail, St. John, United States Virgin Islands 00830, United States",
+    "latitude": 18.336707,
+    "longitude": -64.79322,
+    "name": "Lind Point Trail"
+  },
+  "maho-bay": {
+    "address": "North Shore Rd, Virgin Islands, VA 00830, United States",
+    "appleMapsID": "I8B7447CFC7016065",
+    "latitude": 18.356833,
+    "longitude": -64.745304,
+    "name": "Maho Beach"
+  },
+  "morgans-mango": {
+    "address": "Cruz Bay, St John, VI 00830, United States",
+    "appleMapsID": "I409639518CE8E4F2",
+    "latitude": 18.332297,
+    "longitude": -64.79282,
+    "name": "Morgan's Mango Restaurant"
+  },
+  "ram-head-trail": {
+    "address": "Ram Head Trail, St. John, United States Virgin Islands 00830, United States",
+    "latitude": 18.305223,
+    "longitude": -64.705891,
+    "name": "Ram Head Trail"
+  },
+  "reef-bay-trail": {
+    "address": "Reef Bay Trail, St. John, United States Virgin Islands 00830, United States",
+    "appleMapsID": "I78884492922FB7E9",
+    "latitude": 18.34752,
+    "longitude": -64.74262,
+    "name": "Reef Bay Trail"
+  },
+  "salt-pond-bay": {
+    "address": "Saltpond Bay Trail, St. John, United States Virgin Islands 00830, United States",
+    "appleMapsID": "I73D6C4F82EFCCE2A",
+    "latitude": 18.308566,
+    "longitude": -64.705135,
+    "name": "Salt Pond Beach"
+  },
+  "skinny-legs": {
+    "address": "9901 Estate Emmaus Coral Bay, St. John, Virgin Islands 00830, United States",
+    "appleMapsID": "I699896044E38CB94",
+    "latitude": 18.347444,
+    "longitude": -64.711198,
+    "name": "Skinny Legs"
+  },
+  "st-john-brewers-tap-room": {
+    "address": "Mongoose Junction, Floor 2, St John, VI 00830, United States",
+    "appleMapsID": "IFE89FC21335A691B",
+    "latitude": 18.332488,
+    "longitude": -64.79216,
+    "name": "St. John Brewers"
+  },
+  "trunk-bay": {
+    "address": "Trunk Bay Beach Access, United States Virgin Islands, United States",
+    "appleMapsID": "I323C707F30CD7F46",
+    "latitude": 18.352885,
+    "longitude": -64.768129,
+    "name": "Trunk Bay Beach"
+  },
+  "westin-st-john": {
+    "address": "300B Chocolate Hole, St. John, United States Virgin Islands 00830, United States",
+    "appleMapsID": "I365191601EA58AA9",
+    "latitude": 18.324262,
+    "longitude": -64.785494,
+    "name": "The Westin St. John Resort Villas"
+  }
+}

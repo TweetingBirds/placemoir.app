@@ -1,0 +1,798 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "hawaii-volcanoes",
+    "status": "draft",
+    "kind": "park",
+    "name": "Hawaiʻi Volcanoes from Kīlauea to Kahuku",
+    "description": "Three days on the Big Island's volcanoes: eruption views from the rim of Kīlauea caldera, a walk through Nāhuku lava tube, the drive down Chain of Craters Road to the sea, ranch trails at Kahuku, and nights in the rainforest at Volcano Village.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Hawaiʻi",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "haleakala"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/havo/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "hawaii-magazine",
+        "name": "HAWAIʻI Magazine",
+        "url": "https://www.hawaiimagazine.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "tribune-herald",
+        "name": "Hawaii Tribune-Herald",
+        "url": "https://www.hawaiitribune-herald.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "volcano-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.25836,
+          19.42864
+        ]
+      },
+      "properties": {
+        "name": "Volcano House",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The only hotel in the park, on the caldera rim with views toward Halemaʻumaʻu. A hotel has stood here in some form since 1846; today there are 33 rooms, The Rim restaurant and a lounge. Book well ahead for busy months.",
+        "address": "1 Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "sources": [
+          "nps",
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "namakanipaio-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.29588,
+          19.42537
+        ]
+      },
+      "properties": {
+        "name": "Nāmakanipaio Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A grassy campground under tall eucalyptus at 4,000 feet off Highway 11, with ten camper cabins and 16 tent sites run by Volcano House. There's water and flush toilets; fires are allowed only in the barbecue pits, and Volcano House sells firewood.",
+        "address": "HI-11, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "sources": [
+          "nps",
+          "concessioner"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kulanaokuaiki-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.27407,
+          19.34367
+        ]
+      },
+      "properties": {
+        "name": "Kulanaokuaiki Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Nine walk-in sites off Hilina Pali Road, first come, first served, with a vault toilet but no water and no campfires. Bring a camp stove. It closes when fire danger is high, and pets are not allowed.",
+        "address": "Hilina Pali Rd, Hawaii National Park, HI 96718",
+        "locality": "Hilina Pali",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilauea-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.23085,
+          19.43046
+        ]
+      },
+      "properties": {
+        "name": "Kīlauea Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A small inn in Volcano Village, about a mile from the park entrance, built as a YMCA camp in 1938. Rooms and a cottage sit among rainforest gardens with a covered hot tub, and the lodge restaurant is right on site.",
+        "address": "19-3948 Old Volcano Rd, Volcano, HI 96785",
+        "locality": "Volcano Village",
+        "sources": [
+          "frommers",
+          "fodors",
+          "hawaii-magazine",
+          "official"
+        ],
+        "match": {
+          "query": "Kilauea Lodge"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "volcano-village-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.24343,
+          19.43953
+        ]
+      },
+      "properties": {
+        "name": "Volcano Village Lodge",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A handful of private suites hidden in tree ferns about five minutes from the park entrance. Fireplaces take the chill off, and breakfast is left in your room, so you can leave early for sunrise at the crater.",
+        "address": "19-4183 Kawailehua Rd, Volcano, HI 96785",
+        "locality": "Volcano Village",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-naniloa-hotel-hilo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.06519,
+          19.72841
+        ]
+      },
+      "properties": {
+        "name": "Grand Naniloa Hotel Hilo",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "An oceanfront hotel on Banyan Drive with views over Hilo Bay, now a DoubleTree by Hilton. It's about 45 minutes to the park, so it works if you want Hilo's restaurants and a full-service hotel.",
+        "address": "93 Banyan Dr, Hilo, HI 96720",
+        "locality": "Hilo",
+        "match": {
+          "query": "Grand Naniloa Hotel Hilo - a DoubleTree by Hilton"
+        },
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-rim",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.25836,
+          19.42864
+        ]
+      },
+      "properties": {
+        "name": "The Rim at Volcano House",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dining room at Volcano House looks straight across the caldera. Breakfast buffet, lunch and dinner use island fish and beef; dinner needs a reservation. Uncle George's Lounge next door serves lighter food until 9 pm.",
+        "address": "1 Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "query": "The Rim Volcano House"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilauea-lodge-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.23085,
+          19.43046
+        ]
+      },
+      "properties": {
+        "name": "Kīlauea Lodge Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Volcano Village's sit-down dinner, in a wood-lined room around its Fireplace of Friendship. Dinner is nightly from 5 to 8 pm, breakfast on weekdays and brunch with live music on weekends. Book ahead on busy nights.",
+        "address": "19-3948 Old Volcano Rd, Volcano, HI 96785",
+        "locality": "Volcano Village",
+        "match": {
+          "query": "Kilauea Lodge Restaurant"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "hawaii-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hilo-bay-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.07012,
+          19.72477
+        ]
+      },
+      "properties": {
+        "name": "Hilo Bay Café",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Hilo's waterfront dinner spot since 2003, cooking with local ingredients and looking out over the bay toward Mauna Kea. Open Tuesday to Saturday for lunch and dinner; reservations are recommended.",
+        "address": "123 Lihiwai St, Hilo, HI 96720",
+        "locality": "Hilo",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kens-house-of-pancakes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.06484,
+          19.72253
+        ]
+      },
+      "properties": {
+        "name": "Ken's House of Pancakes",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A Hilo institution for big breakfasts, saimin and loco moco, open 6 am to 9 pm every day. Call ahead to order and take it with you on the drive to the park.",
+        "address": "1730 Kamehameha Ave, Hilo, HI 96720",
+        "locality": "Hilo",
+        "sources": [
+          "fodors",
+          "afar",
+          "hawaii-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cafe-100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.0771,
+          19.7144
+        ]
+      },
+      "properties": {
+        "name": "Café 100",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An old Hilo plate-lunch counter that traces its history to 1946 and lists more than 30 kinds of loco moco. Cheap, filling and fast; grab a plate before the drive up to the volcano.",
+        "address": "969 Kīlauea Ave, Hilo, HI 96720",
+        "locality": "Hilo",
+        "sources": [
+          "hawaii-magazine",
+          "tribune-herald",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilauea-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.2572,
+          19.4296
+        ]
+      },
+      "properties": {
+        "name": "Kīlauea Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main visitor center, renovated with a new outdoor hālau and due to reopen in early December 2026, daily 9 am to 5 pm. Until then rangers work from the temporary Welcome Center at Kilauea Military Camp, 9 am to 4:45 pm. Stop first for eruption news.",
+        "address": "99-150 Crater Rim Dr, HI 96778",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "query": "Kilauea Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "uekahuna",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.2889,
+          19.42012
+        ]
+      },
+      "properties": {
+        "name": "Uēkahuna",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The highest point on the caldera rim, a sacred site, and one of the best places to watch an eruption in Halemaʻumaʻu. The deck is 200 feet from the lot. Vehicles over 25 feet can't drive past Kilauea Military Camp.",
+        "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilauea-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.28435,
+          19.4236
+        ]
+      },
+      "properties": {
+        "name": "Kīlauea Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A short walk from its lot to a clear view down into Halemaʻumaʻu, which collapsed in 2018. During eruptions traffic peaks from 5 to 9 pm; come before sunrise instead, with a flashlight and a warm jacket.",
+        "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wahinekapu-steaming-bluff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.26721,
+          19.42991
+        ]
+      },
+      "properties": {
+        "name": "Wahinekapu (Steaming Bluff)",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Steam pours out of the ground at the caldera edge, about 500 feet from the Steam Vents lot. As the first overlook on the drive it gets congested in eruptions; if the lot is full, Kīlauea Overlook and Uēkahuna usually have more space.",
+        "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "query": "Steam Vents"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crater-rim-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.25453,
+          19.42865
+        ]
+      },
+      "properties": {
+        "name": "Crater Rim Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The summit road past the steam vents, overlooks, Kīlauea Iki and Nāhuku. Parking at popular stops can fill by 10 am, especially in December, January, June and July. Watch for nēnē on the road and never feed them.",
+        "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "skip": "A road, not a single place; pinned at the entrance station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chain-of-craters-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.19186,
+          19.32739
+        ]
+      },
+      "properties": {
+        "name": "Chain of Craters Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "An 18.8-mile drive from the summit past pit craters and the 1969–74 Maunaulu flows down to the coast. There is no food, water or fuel along it, and only vault toilets at Maunaulu and the end, so fill up first.",
+        "address": "Chain of Craters Rd, Hawaii National Park, HI 96718",
+        "locality": "Chain of Craters Road",
+        "match": {
+          "skip": "A road, not a single place; pinned at the Muliwai a Pele pullout"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pauahi-crater",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.2227,
+          19.37109
+        ]
+      },
+      "properties": {
+        "name": "Pauahi Crater",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A triple pit crater about 360 feet deep that erupted three times in the 1970s, with a thin floor of 1979 lava. Offerings left here are sacred to many Hawaiians; leave them where they are.",
+        "address": "Chain of Craters Rd, Hawaii National Park, HI 96718",
+        "locality": "Chain of Craters Road",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alanui-kahiko",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.15294,
+          19.30337
+        ]
+      },
+      "properties": {
+        "name": "Alanui Kahiko",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A pullout below the lava-covered Hōlei Pali where a piece of the old road, buried in 1972, sticks out of the flow; compare smooth pāhoehoe with rough ʻaʻā. Hōlei Sea Arch at the road's end collapsed in September 2026.",
+        "address": "Chain of Craters Rd, Hawaii National Park, HI 96718",
+        "locality": "Chain of Craters Road",
+        "match": {
+          "skip": "A roadside pullout with no Apple listing expected"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mauna-loa-lookout",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.38821,
+          19.49591
+        ]
+      },
+      "properties": {
+        "name": "Mauna Loa Lookout",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The end of narrow, one-lane Mauna Loa Road at 6,662 feet, with a 1937 CCC shelter, a short path to a silversword exclosure and views over Kīlauea. Kīpukapuaulu Trail on the way up is closed for hazard trees.",
+        "address": "Mauna Loa Rd, Hawaii National Park, HI 96718",
+        "locality": "Mauna Loa Road",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kahuku-unit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.67782,
+          19.06441
+        ]
+      },
+      "properties": {
+        "name": "Kahuku Unit",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A former cattle ranch on Mauna Loa's slopes, an hour southwest of the summit near mile marker 70.5 on Highway 11. Open Thursday to Sunday, 8 am to 4 pm; there's no drinking water, and the upper road is closed past the boot-cleaning station.",
+        "address": "92-7400 Mamalahoa Hwy, Ocean View, HI 96737",
+        "locality": "Kahuku",
+        "match": {
+          "query": "Kahuku Visitor Contact Station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nahuku-lava-tube",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.23863,
+          19.4138
+        ]
+      },
+      "properties": {
+        "name": "Nāhuku (Thurston Lava Tube)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short loop through rainforest into a 500-year-old lava tube. It's lit from 8 am to 8 pm; bring a flashlight outside those hours. The lot is tiny, so come before 9 am or late in the day, or walk from Kīlauea Iki Overlook.",
+        "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "query": "Thurston Lava Tube"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kilauea-iki-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.24293,
+          19.41646
+        ]
+      },
+      "properties": {
+        "name": "Kīlauea Iki Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.3-mile loop that drops 400 feet through rainforest and crosses the hardened 1959 lava lake. Plan 2 to 3 hours. The overlook lot fills early; starting from Devastation Trailhead makes a 6-mile day that adds Nāhuku.",
+        "address": "Kīlauea Iki Overlook, Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "query": "Kilauea Iki Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "devastation-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.25293,
+          19.40645
+        ]
+      },
+      "properties": {
+        "name": "Devastation Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved, one-mile round trip through cinder fields left by the 1959 Kīlauea Iki fountains to the Puʻupuaʻi overlook. Stay on the pavement and watch for nēnē in the parking lot.",
+        "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "query": "Devastation Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haakulamanu-sulphur-banks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.26743,
+          19.43229
+        ]
+      },
+      "properties": {
+        "name": "Haʻakulamanu (Sulphur Banks)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.2-mile round trip on boardwalk past steaming ground and yellow sulfur crystals, from the Steam Vents lot. The Sulphur Banks bridge is closed, so start from this end. Skip it if you have heart or breathing problems.",
+        "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "query": "Sulphur Banks Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kupinai-pali",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.2569,
+          19.42312
+        ]
+      },
+      "properties": {
+        "name": "Kūpinaʻi Pali (Waldron Ledge)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat, paved stretch of Crater Rim Trail on an old road broken by the 1983 earthquake, about a mile round trip to a wide caldera view. Good for strollers and wheelchairs, and a quiet place to watch an eruption.",
+        "address": "Crater Rim Dr, Hawaii National Park, HI 96718",
+        "locality": "Kīlauea Summit",
+        "match": {
+          "skip": "Overlook; Apple has no listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "puuloa-petroglyphs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.12993,
+          19.28889
+        ]
+      },
+      "properties": {
+        "name": "Puʻuloa Petroglyphs",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.4-mile round trip across old lava to a boardwalk over a sacred field of about 23,000 petroglyphs. The carvings are fragile: stay on the boardwalk. Bring water, a hat and sunscreen for the open lava.",
+        "address": "Chain of Craters Rd, Hawaii National Park, HI 96718",
+        "locality": "Chain of Craters Road",
+        "match": {
+          "query": "Pu'u Loa Petroglyphs Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "puuhuluhulu-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.20445,
+          19.37119
+        ]
+      },
+      "properties": {
+        "name": "Maunaulu and Puʻuhuluhulu",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.5-mile round trip over the 1969–74 Maunaulu flows, past lava tree molds and up a steep forested cone to a deck looking at the lava shield. Follow the rock cairns and don't add new ones. Restroom at the lot.",
+        "address": "Chain of Craters Rd, Hawaii National Park, HI 96718",
+        "locality": "Chain of Craters Road",
+        "match": {
+          "skip": "Apple has no listing for the Mauna Ulu trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "palm-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.68387,
+          19.0861
+        ]
+      },
+      "properties": {
+        "name": "Palm Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.6-mile loop through Kahuku's ranch pastures and along the 1868 Mauna Loa fissure, with some of the unit's widest views. Kahuku Road above the Lower Palm Trailhead is rutted; a 4WD is recommended.",
+        "address": "Kahuku Rd, Ocean View, HI 96737",
+        "locality": "Kahuku",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

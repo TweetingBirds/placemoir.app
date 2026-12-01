@@ -1,0 +1,541 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "american-samoa",
+    "status": "draft",
+    "kind": "park",
+    "name": "American Samoa from Pago Pago Harbor to the Ofu Lagoon",
+    "description": "Rainforest and reef on three South Pacific islands: ridge trails above Vatia and Pago Pago Harbor on Tutuila, a morning snorkel in Ofu's lagoon, and the old road to Saua on Taʻū, with harbor hotels and a beach bar on Tutuila for beds and meals.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "American Samoa",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "nzherald",
+        "name": "The New Zealand Herald",
+        "url": "https://www.nzherald.co.nz"
+      },
+      {
+        "id": "asvb",
+        "name": "American Samoa Visitors Bureau",
+        "url": "https://www.visitamericansamoa.org"
+      },
+      {
+        "id": "latimes",
+        "name": "Los Angeles Times",
+        "url": "https://www.latimes.com"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/npsa/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tradewinds-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.73,
+          -14.3354
+        ]
+      },
+      "properties": {
+        "name": "Tradewinds Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The territory's biggest hotel, in palm gardens near the airport in Tafuna, with a pool and its own bar and restaurant. Handy before an early flight to Manuʻa. Pago Pago Harbor is about half an hour's drive; aiga buses stop around 5 pm on weekdays and few run on weekends.",
+        "address": "Ottoville Rd, Tafuna, AS 96799",
+        "locality": "Tafuna",
+        "sources": [
+          "fodors",
+          "nzherald",
+          "asvb",
+          "latimes"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sadies-by-the-sea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.68194,
+          -14.27819
+        ]
+      },
+      "properties": {
+        "name": "Sadie's by the Sea",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Forty rooms on a small private beach in Utulei, on the harbor road about 2 km from the park visitor center. The hotel has a pool and rents kayaks, and its restaurant tables sit just above the sand. The dock and town offices are a walk or short taxi ride away.",
+        "address": "Route 001, Utulei, AS 96799",
+        "locality": "Utulei",
+        "sources": [
+          "fodors",
+          "asvb"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sadie-thompson-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.69306,
+          -14.27639
+        ]
+      },
+      "properties": {
+        "name": "Sadie Thompson Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A small two-story inn on Pago Pago Harbor, on the site of the building where Somerset Maugham set his story \"Rain\", with Sadie's Restaurant and an air-conditioned bar. Rooms are booked by email. The park visitor center is about half a kilometer away.",
+        "address": "Route 001, Fagatogo, AS 96799",
+        "locality": "Fagatogo",
+        "sources": [
+          "fodors",
+          "asvb"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "le-falepule",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6845,
+          -14.294
+        ]
+      },
+      "properties": {
+        "name": "Le Falepule",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A small bed-and-breakfast in Fagaʻalu, just south of Pago Pago Harbor, where each room has its own bathroom and breakfast is part of the stay. There's no online booking: email or phone the owners well before your trip.",
+        "address": "Fagaalu, AS 96799",
+        "locality": "Fagaʻalu",
+        "sources": [
+          "frommers",
+          "asvb"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vaoto-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.6685,
+          -14.1835
+        ]
+      },
+      "properties": {
+        "name": "Vaoto Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The only lodge on Ofu, a family-run place beside the airstrip with ensuite rooms, a shared kitchen, and bikes and snorkel gear to rent. Ofu has no restaurants, so pack dried or easy meals from Tutuila. The park's beach is a 15- to 20-minute walk.",
+        "address": "Ofu, AS 96799",
+        "locality": "Ofu",
+        "sources": [
+          "asvb",
+          "latimes",
+          "official"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "equator-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.73,
+          -14.3354
+        ]
+      },
+      "properties": {
+        "name": "Equator Bar & Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Tradewinds Hotel's restaurant and bar, known for generous plates of mostly American food alongside some Samoan dishes. It's the easy dinner if you sleep near the airport, a few minutes' drive from the terminal; come hungry.",
+        "address": "Ottoville Rd, Tafuna, AS 96799",
+        "locality": "Tafuna",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "fodors",
+          "nzherald",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tisas-barefoot-bar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6393,
+          -14.2814
+        ]
+      },
+      "properties": {
+        "name": "Tisa's Barefoot Bar",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A beach bar on Alega Beach, about 10 km east of Pago Pago on the coast road, cobbled together from driftwood and scrap, with Samoan umu feasts, food from its own garden and beach fales to sleep in. Call ahead to book dinner; swim and snorkel at high tide.",
+        "address": "Route 001, Alega, AS 96799",
+        "locality": "Alega",
+        "sources": [
+          "frommers",
+          "fodors",
+          "asvb",
+          "latimes"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "npsa-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.69695,
+          -14.27441
+        ]
+      },
+      "properties": {
+        "name": "National Park of American Samoa Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start here, across from the Pago Way service station: exhibits in Samoan and English, passport stamps, and rangers who know which trails are open. Open weekdays 8 am to 3 pm; closed weekends and federal holidays. The park charges no entrance fee.",
+        "address": "MHJ Building, Pago Pago, AS 96799",
+        "locality": "Pago Pago",
+        "match": {
+          "query": "National Park of American Samoa Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rainmaker-mountain",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.65306,
+          -14.27639
+        ]
+      },
+      "properties": {
+        "name": "Rainmaker Mountain",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A National Natural Landmark: one of the great masses of volcanic rock that built Tutuila, across the harbor from Matafao Peak. You can see it from the west side of Pago Pago Harbor; for a closer look, drive up from Aua to Afono Pass.",
+        "address": "Route 006, Aua, AS 96799",
+        "locality": "Tutuila",
+        "match": {
+          "skip": "A mountain, pinned at its center; viewed from the harbor road and Afono Pass"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ofu-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.65,
+          -14.17889
+        ]
+      },
+      "properties": {
+        "name": "Ofu Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "Ofu's south shore beach fronts a shallow, protected reef with some of the park's richest coral and fish; watch for turtles and octopus. Snorkel in the morning light, with a partner, and learn where the avas (rip currents) run first. Bring your own gear.",
+        "address": "Ofu, AS 96799",
+        "locality": "Ofu",
+        "match": {
+          "skip": "A long beach with no single address on Apple Maps"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saua-site",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.42265,
+          -14.23776
+        ]
+      },
+      "properties": {
+        "name": "Saua",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A coastal site on Taʻū tied to the legends of how Polynesian culture began, reached on the Siʻu Point Trail beyond Fitiʻuta. Manuʻa has no public transport, so arrange a ride or a local guide ahead, and carry water and food.",
+        "address": "Fitiuta, AS 96799",
+        "locality": "Taʻū",
+        "match": {
+          "skip": "A cultural site on a trail, with no Apple Maps listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-alava-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.7105,
+          -14.2795
+        ]
+      },
+      "properties": {
+        "name": "Mount ʻAlava Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 7-mile round trip from Fagasā Pass through rainforest with fruit bats to a summit view over Pago Pago Harbor. As of March 2026 the trail from the pass to the summit is closed for trail work; the park suggests the steeper Old Vatia route. Ask at the visitor center first.",
+        "address": "Fagasa Pass, Fagasa Rd, Pago Pago, AS 96799",
+        "locality": "Tutuila",
+        "match": {
+          "skip": "Apple pins the trail 3 km from Fagasa Pass"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pola-island-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6655,
+          -14.2455
+        ]
+      },
+      "properties": {
+        "name": "Pola Island Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.1-mile walk to a rocky beach facing Pola Island, where seabirds nest. The park says to drive past the last house at the end of Vatia's paved road, because of unfriendly dogs, then follow the rough road to the exhibits and trailhead. Morning light is best.",
+        "address": "Vatia Rd, Vatia, AS 96799",
+        "locality": "Vatia",
+        "match": {
+          "query": "Pola Island Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lower-sauma-ridge-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.66,
+          -14.2555
+        ]
+      },
+      "properties": {
+        "name": "Lower Sauma Ridge Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the park's fale pullout on the road to Vatia, 4.1 miles past Aua, a 0.4-mile round trip climbs gently to an ancient star mound, with exhibits and views of Vaiʻava Strait and Pola Island. It's the park's one overlook usable with assistance.",
+        "address": "Vatia Rd, Afono, AS 96799",
+        "locality": "Tutuila",
+        "match": {
+          "query": "Lower Sauma Ridge Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tuafanua-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.6745,
+          -14.2515
+        ]
+      },
+      "properties": {
+        "name": "Tuafanua Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Switchbacks from Vatia, starting just before Mount ʻAlava Elementary School, climb through rainforest, then ladders and ropes drop to a rocky beach facing Pola Island: 2.2 miles round trip. Closed on Sundays. The surf there is dangerous, so stay out of the water.",
+        "address": "Vatia Rd, Vatia, AS 96799",
+        "locality": "Vatia",
+        "match": {
+          "query": "Tuafanua Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "siu-point-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.422,
+          -14.229
+        ]
+      },
+      "properties": {
+        "name": "Siʻu Point Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 5.7-mile round trip on an old road through coastal forest, past the Saua site to the southeast tip of Taʻū. Start where the main road in Fitiʻuta turns to dirt past the last houses. Carry plenty of water; local park guides are often available if you contact the park ahead.",
+        "address": "Fitiuta, AS 96799",
+        "locality": "Taʻū",
+        "match": {
+          "skip": "Trailhead is the end of a village road, with no Apple Maps listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tumu-mountain-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.677,
+          -14.1745
+        ]
+      },
+      "properties": {
+        "name": "Tumu Mountain Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Outside the park and not kept up by the NPS, an old road climbs from near Ofu Harbor to the island's 1,621-foot top, then 0.25 mile on to a Leolo Ridge outcrop over the lagoons. 5.5 miles round trip; ask at Vaoto Lodge about conditions and wear long pants.",
+        "address": "Ofu, AS 96799",
+        "locality": "Ofu",
+        "match": {
+          "skip": "Trailhead is an unnamed old road near Ofu Harbor"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oge-beach-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -169.614,
+          -14.1785
+        ]
+      },
+      "properties": {
+        "name": "Oge Beach Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Outside the park and not kept up by the NPS, this 2.7-mile round trip crosses between Mataʻala Ridge and Maga Point, where boobies and frigatebirds fly, to a coral rubble beach facing Taʻū. Start by the landfill at the end of Olosega's road; ask the village first and expect a small fee.",
+        "address": "Olosega, AS 96799",
+        "locality": "Olosega",
+        "match": {
+          "skip": "Trailhead is the end of a village road, with no Apple Maps listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

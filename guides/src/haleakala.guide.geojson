@@ -1,0 +1,688 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "haleakala",
+    "status": "draft",
+    "kind": "park",
+    "name": "Haleakalā from the Summit Sunrise to the Pools of ʻOheʻo",
+    "description": "Two very different sides of Maui's volcano: a reserved sunrise above the clouds and a hike down Sliding Sands at the summit, then the long Road to Hāna to the waterfalls and bamboo of Kīpahulu, with upcountry Kula, Makawao, Pāʻia and Hāna for beds and meals.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Hawaiʻi",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/hale/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "nyt",
+        "name": "The New York Times (T Magazine)",
+        "url": "https://www.nytimes.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "tpg",
+        "name": "The Points Guy",
+        "url": "https://thepointsguy.com"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "hosmer-grove-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.23759,
+          20.76816
+        ]
+      },
+      "properties": {
+        "name": "Hosmer Grove Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A small drive-up campground just inside the summit entrance, near 7,000 feet in the cloud belt, so come ready for rain and cold. Reserve ahead on Recreation.gov. The water is shut off for now after a line break; fill up at Headquarters Visitor Center a mile up the road.",
+        "address": "Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "match": {
+          "query": "Hosmer Grove Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kipahulu-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.04449,
+          20.65971
+        ]
+      },
+      "properties": {
+        "name": "Kīpahulu Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Tent sites on the ocean cliffs a short walk south of the Kīpahulu Visitor Center and ʻOheʻo Gulch. All sites are reserved on Recreation.gov in a rolling 30-day window. There's no water in the campground; fill bottles at the water station by the visitor center.",
+        "address": "Hana Hwy, Hana, HI 96713",
+        "locality": "Kīpahulu District",
+        "match": {
+          "query": "Kipahulu Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wilderness-cabins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.14204,
+          20.71792
+        ]
+      },
+      "properties": {
+        "name": "Haleakalā Wilderness Cabins",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Three historic cabins, Hōlua, Kapalaoa and Palikū, on the crater floor, reached only on foot: at least 3.7 miles each way. Book on Recreation.gov, up to six months ahead. Water nearby must be treated, and in dry summers packed in. Pack for cold, wet nights.",
+        "address": "Haleakalā crater, Kula, HI 96790",
+        "locality": "Wilderness",
+        "match": {
+          "skip": "Three cabins spread across the crater, reached only by trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kula-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.30762,
+          20.77784
+        ]
+      },
+      "properties": {
+        "name": "Kula Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Chalets on Route 377, the road up the mountain, each with a private lanai and an electric fireplace. The restaurant is closed indefinitely after a fire, but the food truck and marketplace on site are open 7 am to 7 pm, handy for an early start.",
+        "address": "15200 Haleakala Hwy, Kula, HI 96790",
+        "locality": "Kula",
+        "sources": [
+          "fodors",
+          "nyt",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paia-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.38261,
+          20.91558
+        ]
+      },
+      "properties": {
+        "name": "Paia Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A boutique hotel in Pāʻia town, steps from the beach, at the start of the Road to Hāna. Fill the tank in town before leaving: the park says Pāʻia is the last gas on the Hāna Highway before Hāna.",
+        "address": "93 Hana Hwy, Paia, HI 96779",
+        "locality": "Pāʻia",
+        "sources": [
+          "frommers",
+          "fodors",
+          "nyt"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hana-maui-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.9871,
+          20.7539
+        ]
+      },
+      "properties": {
+        "name": "Hāna-Maui Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A Hyatt resort above Hāna Bay with no TVs or clocks in the rooms and two restaurants on site. Staying in Hāna turns Kīpahulu, about 12 miles on, into an easy morning trip instead of the end of a very long day.",
+        "address": "5031 Hana Hwy, Hana, HI 96713",
+        "locality": "Hāna",
+        "sources": [
+          "frommers",
+          "fodors",
+          "tpg"
+        ],
+        "match": {
+          "query": "Hana-Maui Resort, a Destination by Hyatt Hotel"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hana-kai-maui",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.98779,
+          20.75926
+        ]
+      },
+      "properties": {
+        "name": "Hāna Kai Maui",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Vacation condos on Hāna Bay, from studios to two bedrooms, with full kitchens, private lanais and a beachside barbecue. Stock up on groceries before the drive in and cook your own dinners.",
+        "address": "4865 Uakea Rd, Hana, HI 96713",
+        "locality": "Hāna",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kula-bistro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.32736,
+          20.75901
+        ]
+      },
+      "properties": {
+        "name": "Kula Bistro",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A casual upcountry bistro on Lower Kula Road. Lunch and dinner run daily from 11 am to 8 pm, with breakfast every day but Monday and Tuesday. Walk-ins only, so expect to wait at peak times.",
+        "address": "4566 Lower Kula Rd, Kula, HI 96790",
+        "locality": "Kula",
+        "sources": [
+          "frommers",
+          "fodors",
+          "nyt"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grandmas-coffee-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.356,
+          20.707
+        ]
+      },
+      "properties": {
+        "name": "Grandma's Coffee House",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A family coffee house in Kēōkea, with coffee the family has roasted on Maui since 1918, plus homemade food and baked goods. Open 7 am to 2 pm daily. It's a scenic detour south along Kula Highway, best for breakfast or lunch.",
+        "address": "9232 Kula Hwy, Kula, HI 96790",
+        "locality": "Kēōkea",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haliimaile-general-store",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.33968,
+          20.86841
+        ]
+      },
+      "properties": {
+        "name": "Haliʻimaile General Store",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A restaurant in a century-old building near Makawao, cooking with local produce, fish and meat since 1988. Open daily: lunch 11 am to 2:30 pm, dinner 4:30 to 8 pm. It's on the way to and from the park; book dinner after a summit day.",
+        "address": "900 Haliimaile Rd, Makawao, HI 96768",
+        "locality": "Haliʻimaile",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "casanova-makawao",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.31047,
+          20.85366
+        ]
+      },
+      "properties": {
+        "name": "Casanova Italian Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Italian in Makawao, with pastas, seafood and pizza from a wood-burning oven. Dinner runs 5 to 9 pm nightly, and the café serves breakfast from 8 am, so it works before or after the mountain.",
+        "address": "1188 Makawao Ave, Makawao, HI 96768",
+        "locality": "Makawao",
+        "match": {
+          "query": "Casanova Makawao"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "komoda-store-bakery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.31102,
+          20.8547
+        ]
+      },
+      "properties": {
+        "name": "T. Komoda Store & Bakery",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "A long-running bakery and store on Baldwin Avenue in Makawao. The pastry trays empty early, so come in the morning, ideally on the drive down after sunrise. Hours are limited; check before you make the detour.",
+        "address": "3674 Baldwin Ave, Makawao, HI 96768",
+        "locality": "Makawao",
+        "match": {
+          "query": "Komoda Store and Bakery"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "afar"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mamas-fish-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.36737,
+          20.92862
+        ]
+      },
+      "properties": {
+        "name": "Mama's Fish House",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Maui's famous seafood restaurant on the North Shore just east of Pāʻia, serving lunch and dinner from fish caught by local fishermen. Book up to 18 months ahead, by phone or on its own site; reservations sold on third-party sites aren't honored.",
+        "address": "799 Poho Pl, Paia, HI 96779",
+        "locality": "Pāʻia",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hana-ranch-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.9874,
+          20.7504
+        ]
+      },
+      "properties": {
+        "name": "Hāna Ranch Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Hāna-Maui Resort's casual restaurant, open 11 am to 9 pm with happy hour from 4 to 6. The menu leans on local farms, ranches and fish. Swimsuits must be covered. Reservations are taken; book dinner on a Kīpahulu day.",
+        "address": "5031 Hana Hwy, Hana, HI 96713",
+        "locality": "Hāna",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "headquarters-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.24678,
+          20.75948
+        ]
+      },
+      "properties": {
+        "name": "Headquarters Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The first stop, a mile past the summit entrance: rangers, exhibits and a park store, open 8:30 am to 4:30 pm daily (closed Feb 17-27, 2027). Water and restrooms are available around the clock. No food or gas is sold in the park, so fill up in Pukalani on the way.",
+        "address": "30000 Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haleakala-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.24986,
+          20.71512
+        ]
+      },
+      "properties": {
+        "name": "Haleakalā Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "On the crater rim, 30 minutes above headquarters, open sunrise to noon but closed Feb 19 to May 20, 2027 for building work. It's the easiest spot for sunrise, which needs a $1 vehicle reservation on Recreation.gov for entry from 3 to 7 am. Bring winter layers: it's often below freezing at dawn.",
+        "address": "Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "puuulaula-summit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.25255,
+          20.70988
+        ]
+      },
+      "properties": {
+        "name": "Puʻuʻulaʻula (Summit)",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Maui's highest point at 10,023 feet, with a glass-walled shelter out of the wind and 360-degree views. Look for ʻāhinahina (silversword) but keep your distance; footsteps hurt their roots. The observatories on the next hill aren't part of the park.",
+        "address": "Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "match": {
+          "skip": "Summit; Apple lists only the road and summit-area trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kalahaku-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.23399,
+          20.73671
+        ]
+      },
+      "properties": {
+        "name": "Kalahaku Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A 0.1-mile walk to a shelter on the cliff edge, with a different angle on the crater and its cinder cones and a chance to see silverswords. The park suggests it, and Leleiwi, for a quieter sunrise.",
+        "address": "Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "leleiwi-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.23008,
+          20.7441
+        ]
+      },
+      "properties": {
+        "name": "Leleiwi Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Cross the park road with care, then climb 100 feet on a rocky 0.3-mile round-trip path through native shrubs to the rim. On a clear day you see into the crater and down the Koʻolau Gap to the north shore.",
+        "address": "Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "match": {
+          "query": "Leleiwi Overlook"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kipahulu-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.04454,
+          20.66166
+        ]
+      },
+      "properties": {
+        "name": "Kīpahulu Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The coastal district's hub, about 12 miles past Hāna, with rangers and exhibits on Hawaiian culture, open 9 am to 5 pm. It's about four hours' drive from Kahului, so start early. The park is cashless: pay the entrance fee by card.",
+        "address": "Hana Hwy, Hana, HI 96713",
+        "locality": "Kīpahulu District",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "keoneheehee-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.25069,
+          20.71453
+        ]
+      },
+      "properties": {
+        "name": "Keoneheʻeheʻe (Sliding Sands) Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The cinder trail drops from the visitor center lot into the crater. The first overlook is a 0.5-mile round trip; the floor is 3.9 miles down and almost 2,500 feet lower. Allow twice as long coming back up in the thin air.",
+        "address": "Haleakalā Visitor Center, Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "match": {
+          "query": "Sliding Sands Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "halemauu-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.22851,
+          20.75238
+        ]
+      },
+      "properties": {
+        "name": "Halemauʻu Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Walk 1.1 miles through native shrubland to a ridge with the crater on one side and the Koʻolau Gap on the other: a 2.2-mile round trip. Doing the 11-mile crossing from Sliding Sands? The park suggests leaving your car here.",
+        "address": "Halemauu Trailhead, Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "match": {
+          "query": "Halemauʻu Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hosmer-grove-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.23747,
+          20.7685
+        ]
+      },
+      "properties": {
+        "name": "Hosmer Grove Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.54-mile loop by the picnic shelter, comparing trees planted before the park existed with native shrubland. Go early to look for Hawaiian honeycreepers, birds found nowhere else on earth.",
+        "address": "Hosmer Grove, Haleakala Hwy, Kula, HI 96790",
+        "locality": "Summit District",
+        "match": {
+          "query": "Hosmer Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pipiwai-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.0446,
+          20.66244
+        ]
+      },
+      "properties": {
+        "name": "Pīpīwai Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Climb 800 feet over 2 miles, past Makahiku Falls at half a mile and through a creaking bamboo forest at one mile, to 400-foot Waimoku Falls. It's slippery after rain. Stay on the trail and obey closures: rockfall and flash floods are real.",
+        "address": "Kīpahulu Visitor Center, Hana Hwy, Hana, HI 96713",
+        "locality": "Kīpahulu District",
+        "match": {
+          "query": "Pipiwai Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kuloa-point-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.04453,
+          20.66194
+        ]
+      },
+      "properties": {
+        "name": "Kūloa Point Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A half-mile loop from the visitor center past a traditional hale to the mouth of ʻOheʻo Gulch, with ocean views. Look at the Pools of ʻOheʻo from here: they're closed to swimming because of flash floods and falling rock.",
+        "address": "Kīpahulu Visitor Center, Hana Hwy, Hana, HI 96713",
+        "locality": "Kīpahulu District",
+        "match": {
+          "query": "Kuloa Pt Loop Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
