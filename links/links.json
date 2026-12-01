@@ -1,0 +1,12 @@
+{
+  "about": "Source for placemoir.app/links/, the Instagram bio link. One entry per social week (Monday date, Field Guide city, guide slug, Place of the week as the place's id in that guide, and release when it's a release week). The Monday social review adds each new week. Run `python3 tools/links.py build` after editing.",
+  "weeks": [
+    {"week": "2026-11-30", "city": "New York", "guide": "new-york", "place": "staten-island-ferry", "release": "1.1"},
+    {"week": "2026-12-07", "city": "Chicago", "guide": "chicago", "place": "the-drake"},
+    {"week": "2026-12-14", "city": "Washington, DC", "guide": "washington-dc", "place": "bens-chili-bowl"},
+    {"week": "2026-12-21", "city": "Orlando", "guide": "orlando", "place": "wekiwa-springs"},
+    {"week": "2026-12-28", "city": "Nashville", "guide": "nashville", "place": "bluebird-cafe"},
+    {"week": "2027-01-04", "city": "Austin", "guide": "austin", "place": "broken-spoke"},
+    {"week": "2027-01-11", "city": "San Francisco", "guide": "san-francisco", "place": "lands-end"}
+  ]
+}
