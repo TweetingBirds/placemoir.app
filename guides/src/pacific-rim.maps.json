@@ -1,0 +1,165 @@
+{
+  "black-rock-oceanfront-resort": {
+    "address": "596 Marine Dr, Ucluelet BC V0R 3A0, Canada",
+    "appleMapsID": "I78EAD3F8ACDB867C",
+    "latitude": 48.936996,
+    "longitude": -125.556337,
+    "name": "Black Rock Oceanfront Resort"
+  },
+  "combers-beach": {
+    "address": "Alberni-Clayoquot BC, Canada",
+    "appleMapsID": "ICAD75F1CA884A972",
+    "latitude": 49.047362,
+    "longitude": -125.715566,
+    "name": "Combers Beach"
+  },
+  "florencia-bay": {
+    "address": "Florencia Bay, Canada",
+    "latitude": 48.98858,
+    "longitude": -125.639328,
+    "name": "Florencia Bay"
+  },
+  "green-point-campground": {
+    "address": "2040 Pacific Rim Hwy, Tofino BC V0R 3A0, Canada",
+    "appleMapsID": "I369C158457BBED70",
+    "latitude": 49.056264,
+    "longitude": -125.721874,
+    "name": "Green Point Campground"
+  },
+  "kwisitis-visitor-centre": {
+    "address": "485 Wick Rd, Ucluelet BC V0R 3A0, Canada",
+    "appleMapsID": "I2B16C59EA7C0EEAA",
+    "latitude": 49.013175,
+    "longitude": -125.674464,
+    "name": "kwisitis visitor centre"
+  },
+  "long-beach-lodge-resort": {
+    "address": "1441 Pacific Rim Hwy, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "I76B1BDB34A8A174E",
+    "latitude": 49.104788,
+    "longitude": -125.872507,
+    "name": "Long Beach Lodge Resort"
+  },
+  "nuu-chah-nulth-trail": {
+    "address": "401–403 Wick Rd, Ucluelet BC, Canada",
+    "latitude": 49.013714,
+    "longitude": -125.651409,
+    "name": "Nuu-Chah-Nulth Trail"
+  },
+  "pacific-rim-visitor-centre": {
+    "address": "2791 Pacific Rim Hwy, Ucluelet BC V0R 3A0, Canada",
+    "appleMapsID": "I282993718832D519",
+    "latitude": 48.992634,
+    "longitude": -125.587919,
+    "name": "Pacific Rim Visitor Centre"
+  },
+  "pacific-sands-beach-resort": {
+    "address": "1421 Pacific Rim Hwy, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "I38792E8FD2CE252",
+    "latitude": 49.106517,
+    "longitude": -125.872487,
+    "name": "Pacific Sands Beach Resort"
+  },
+  "pluvio": {
+    "address": "1714 Peninsula Rd, Ucluelet BC V0R 3A0, Canada",
+    "appleMapsID": "I8E991EEDD576743D",
+    "latitude": 48.942614,
+    "longitude": -125.54912,
+    "name": "Pluvio restaurant + rooms"
+  },
+  "radar-hill": {
+    "address": "Radar Hill Rd, Tofino BC, Canada",
+    "latitude": 49.087768,
+    "longitude": -125.838991,
+    "name": "Radar Hill Rd"
+  },
+  "rainforest-trail": {
+    "address": "Ucluelet BC V0R 3A0, Canada",
+    "appleMapsID": "IAF3A4FD47D63D3BB",
+    "latitude": 49.04134,
+    "longitude": -125.68119,
+    "name": "Rainforest Trail B"
+  },
+  "shelter-restaurant": {
+    "address": "634 Campbell St, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "I800C9FB893A3FCE",
+    "latitude": 49.150891,
+    "longitude": -125.895039,
+    "name": "Shelter Restaurant"
+  },
+  "shorepine-bog-trail": {
+    "address": "419–445 Wick Rd, Ucluelet BC, Canada",
+    "appleMapsID": "IF4478DA8403A7314",
+    "latitude": 49.013537,
+    "longitude": -125.655414,
+    "name": "Bog Trail"
+  },
+  "south-beach-trail": {
+    "address": "485 Wick Rd, Ucluelet BC V0R 3A0, Canada",
+    "appleMapsID": "I363794682E01F91C",
+    "latitude": 49.015551,
+    "longitude": -125.670081,
+    "name": "South Beach Trail"
+  },
+  "tacofino": {
+    "address": "1184 Pacific Rim Hwy, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "IB20D6B30FF8CA38",
+    "latitude": 49.126636,
+    "longitude": -125.89238,
+    "name": "Tacofino Original Truck"
+  },
+  "the-great-room": {
+    "address": "1441 Pacific Rim Hwy, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "I76B1BDB34A8A174E",
+    "latitude": 49.104788,
+    "longitude": -125.872507,
+    "name": "Long Beach Lodge Resort"
+  },
+  "the-pointe-restaurant": {
+    "address": "500 Osprey Ln, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "I4460375099D56AC9",
+    "latitude": 49.122938,
+    "longitude": -125.901389,
+    "name": "The Pointe Restaurant"
+  },
+  "west-coast-trail": {
+    "address": "Alberni-Clayoquot BC, Canada",
+    "latitude": 48.793024,
+    "longitude": -125.115244,
+    "name": "West Coast Trail - Pachena Bay Trailhead"
+  },
+  "wickaninnish-beach": {
+    "address": "485 Wick Rd, Ucluelet BC V0R 3A0, Canada",
+    "appleMapsID": "I873DB98F7CBDE4BB",
+    "latitude": 49.013196,
+    "longitude": -125.67441,
+    "name": "Wickaninnish Beach"
+  },
+  "wickaninnish-inn": {
+    "address": "500 Osprey Ln, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "I61145C4CC5E10EE5",
+    "latitude": 49.122954,
+    "longitude": -125.901584,
+    "name": "The Wickaninnish Inn"
+  },
+  "wildside-grill": {
+    "address": "1180 Pacific Rim Hwy, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "IDF175858D1968680",
+    "latitude": 49.126982,
+    "longitude": -125.893815,
+    "name": "Wildside Grill"
+  },
+  "willowbrae-halfmoon-bay": {
+    "address": "Willowbrae Tr, Ucluelet BC, Canada",
+    "latitude": 48.978537,
+    "longitude": -125.60245,
+    "name": "Willowbrae Tr"
+  },
+  "wolf-in-the-fog": {
+    "address": "150 Fourth St, Tofino BC V0R 2Z0, Canada",
+    "appleMapsID": "I20BB58D0008461C5",
+    "latitude": 49.152176,
+    "longitude": -125.902534,
+    "name": "Wolf in the Fog"
+  }
+}

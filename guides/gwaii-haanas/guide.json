@@ -28,11 +28,12 @@
       "address": "3105 Oceanview Dr, Daajing Giids, BC V0T 1S0",
       "locality": "Daajing Giids",
       "country": "Canada",
-      "latitude": 53.2548,
-      "longitude": -132.0755,
+      "latitude": 53.254797,
+      "longitude": -132.075479,
       "wantToGo": true,
       "notes": "A 1910 hotel on the Daajing Giids waterfront, the oldest on the islands. Every room has its own bathroom; some have kitchens and the oceanview suites look over the inlet. The harbour is a short walk away, handy if your boat or tour leaves from there.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I8885D80FA0E7C129"
     },
     {
       "id": "guide:gwaii-haanas/skidegate-inlet-retreat",
@@ -41,11 +42,12 @@
       "address": "3105 2 Ave, Daajing Giids, BC V0T 1S0",
       "locality": "Daajing Giids",
       "country": "Canada",
-      "latitude": 53.2557,
-      "longitude": -132.0751,
+      "latitude": 53.255742,
+      "longitude": -132.075134,
       "wantToGo": true,
       "notes": "Two Haida-owned suites on the hillside above Daajing Giids, each with two bedrooms with their own bathrooms, a full kitchen and a covered deck. Each sleeps four, so it suits a small group cooking for itself before or after a trip south.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IDF75A0F4517A175D"
     },
     {
       "id": "guide:gwaii-haanas/haida-house-at-tllaal",
@@ -54,11 +56,12 @@
       "address": "2087 Beitush Rd, Tlell, BC V0T 1Y0",
       "locality": "Tllaal Tlell",
       "country": "Canada",
-      "latitude": 53.59955,
-      "longitude": -131.9362,
+      "latitude": 53.598838,
+      "longitude": -131.936351,
       "wantToGo": true,
       "notes": "A Haida-owned lodge on the Tlell River, north of Skidegate on Graham Island's east coast, with Haida-guided outings. The lodge rooms reopen in spring 2027; the twelve two-bedroom oceanside cabins book by the night now. No pets, and no bank machine in Tlell.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I2BF4CA7A5B04545F"
     },
     {
       "id": "guide:gwaii-haanas/moresby-camp",
@@ -67,8 +70,8 @@
       "address": "Moresby Camp, Cumshewa Inlet, Moresby Island, BC",
       "locality": "K’il Kun Sandspit",
       "country": "Canada",
-      "latitude": 53.04971,
-      "longitude": -132.03502,
+      "latitude": 53.053494,
+      "longitude": -132.033721,
       "wantToGo": true,
       "notes": "A provincial recreation site with campsites, a shelter and the launch closest to Gwaii Haanas. Independent paddlers and boaters need a reservation and the online orientation first. The road in is an active logging road: headlights on, and get directions at a visitor centre.",
       "section": "Stay"
@@ -93,11 +96,12 @@
       "address": "100 Hwy 16, Skidegate, BC V0T 1S1",
       "locality": "HlG̱aagilda Skidegate",
       "country": "Canada",
-      "latitude": 53.24775,
-      "longitude": -132.00166,
+      "latitude": 53.255639,
+      "longitude": -131.991208,
       "wantToGo": true,
       "notes": "A family-run oceanfront coffee shop and guest house in Skidegate, about a mile from the ferry and a short walk to the Heritage Centre. All-day breakfast, espresso and baking, 8 to 2 Monday to Friday only; it's closed weekends and public holidays.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDA2DE445AE902CB7"
     },
     {
       "id": "guide:gwaii-haanas/haida-heritage-centre",
@@ -106,11 +110,12 @@
       "address": "2-2 Beach Rd, Skidegate, BC V0T 1S1",
       "locality": "HlG̱aagilda Skidegate",
       "country": "Canada",
-      "latitude": 53.2483,
-      "longitude": -131.9975,
+      "latitude": 53.248323,
+      "longitude": -131.997458,
       "wantToGo": true,
       "notes": "The Haida Nation's cultural centre on the old village site of Ḵay Llnagaay, Sea-Lion Town, with the Gwaii Haanas office in the complex. Open 10 to 5, Tuesday to Saturday from September to April and Monday to Saturday from May to August; daily cultural tours run June to August.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IC0337C2E420EE91F"
     },
     {
       "id": "guide:gwaii-haanas/haida-gwaii-museum",
@@ -119,11 +124,12 @@
       "address": "2 Second Beach Rd, Skidegate, BC V0T 1S1",
       "locality": "HlG̱aagilda Skidegate",
       "country": "Canada",
-      "latitude": 53.2484,
-      "longitude": -131.9993,
+      "latitude": 53.24899,
+      "longitude": -131.997763,
       "wantToGo": true,
       "notes": "The museum inside the Heritage Centre complex, a good first stop before the village sites. Open 10 to 5, Tuesday to Saturday from September to April and Monday to Saturday from May to August. Closed statutory holidays and from December 25, 2026 to January 12, 2027.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I46105CB63789440C"
     },
     {
       "id": "guide:gwaii-haanas/daajing-giids-visitor-centre",
@@ -132,11 +138,12 @@
       "address": "3220 Wharf St, Daajing Giids, BC V0T 1S0",
       "locality": "Daajing Giids",
       "country": "Canada",
-      "latitude": 53.2538,
-      "longitude": -132.06995,
+      "latitude": 53.253688,
+      "longitude": -132.069559,
       "wantToGo": true,
       "notes": "The village visitor centre near the harbour, for trail conditions, logging-road advice and local services. It's closed November to March, opens part-week in spring and fall, and runs daily 10 to 4 in July and August; call 250-559-8316 off season.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I659AA3743E1AE8A6"
     },
     {
       "id": "guide:gwaii-haanas/sandspit-visitor-centre",
@@ -145,11 +152,12 @@
       "address": "1 Airport Rd, Sandspit, BC V0T 1T0",
       "locality": "K’il Kun Sandspit",
       "country": "Canada",
-      "latitude": 53.254,
-      "longitude": -131.8135,
+      "latitude": 53.253317,
+      "longitude": -131.817701,
       "wantToGo": true,
       "notes": "A desk with a gift shop and trail maps inside the Sandspit airport terminal, where the Vancouver flights land. Hours change with the season, so call 250-637-5362 first. Ask here about the logging roads to Moresby Camp; a 20-minute ferry links Moresby and Graham islands.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I2F3A03317D502006"
     },
     {
       "id": "guide:gwaii-haanas/kuuna-llnagaay",

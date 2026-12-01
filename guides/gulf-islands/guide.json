@@ -28,11 +28,12 @@
       "address": "9801 Spalding Rd, Pender Island, BC",
       "locality": "South Pender",
       "country": "Canada",
-      "latitude": 48.74566,
-      "longitude": -123.22755,
+      "latitude": 48.746756,
+      "longitude": -123.226926,
       "wantToGo": true,
       "notes": "A waterfront resort on Bedwell Harbour, South Pender: 22 lodge rooms, 15 cottages and 9 villas, with a marina, a spa and three places to eat. The Mount Norman trails start a short drive away. Off-season, ask which restaurants are open before you count on dinner.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I88EFAD488467B105"
     },
     {
       "id": "guide:gulf-islands/woods-on-pender",
@@ -41,11 +42,12 @@
       "address": "4709 Canal Rd, Pender Island, BC",
       "locality": "North Pender",
       "country": "Canada",
-      "latitude": 48.7682,
-      "longitude": -123.27569,
+      "latitude": 48.767925,
+      "longitude": -123.274637,
       "wantToGo": true,
       "notes": "Refitted Airstream trailers, rustic cabins and a small motel among the trees of North Pender, a short drive from the Otter Bay ferry. Its own restaurant, Coffee + Kitchen, is on site; book a dinner table when you book the bed.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IA6A17C17D22F407F"
     },
     {
       "id": "guide:gulf-islands/mayne-island-resort",
@@ -54,11 +56,12 @@
       "address": "494 Arbutus Dr, Mayne Island, BC",
       "locality": "Mayne Island",
       "country": "Canada",
-      "latitude": 48.8448,
-      "longitude": -123.25193,
+      "latitude": 48.844823,
+      "longitude": -123.252083,
       "wantToGo": true,
       "notes": "Oceanfront cottages and villas, plus rooms in the 1912 Mayne Inn on the bluff over Bennett Bay, with an indoor pool and the new Arbutus Grill. The park's Campbell Point trail is close by. Walk-on guests can arrange a ferry pickup for a small fee.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I64D989D43190840E"
     },
     {
       "id": "guide:gulf-islands/saturna-lodge",
@@ -67,11 +70,12 @@
       "address": "130 Payne Rd, Saturna Island, BC",
       "locality": "Saturna Island",
       "country": "Canada",
-      "latitude": 48.78689,
-      "longitude": -123.19908,
+      "latitude": 48.786907,
+      "longitude": -123.199135,
       "wantToGo": true,
       "notes": "A small inn overlooking Boot Cove, a few minutes from the Lyall Harbour ferry landing. Saturna has only a handful of places to stay, so book early for summer, and phone ahead to ask whether the lodge is serving dinner before you count on it.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I6F1F53A4426B5A31"
     },
     {
       "id": "guide:gulf-islands/sidney-pier-hotel",
@@ -80,11 +84,12 @@
       "address": "9805 Seaport Pl, Sidney, BC V8L 4X3",
       "locality": "Sidney",
       "country": "Canada",
-      "latitude": 48.64945,
-      "longitude": -123.39479,
+      "latitude": 48.649377,
+      "longitude": -123.394821,
       "wantToGo": true,
       "notes": "A waterfront hotel on Sidney's seafront with ocean-view rooms, suites with kitchens, a spa and 10 Acres at The Pier for dinner. A handy base the night before the Sidney Spit ferry or an early sailing from Swartz Bay.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I557B2C87B4D369DA"
     },
     {
       "id": "guide:gulf-islands/prior-centennial-campground",
@@ -93,11 +98,12 @@
       "address": "5714 Canal Rd, Pender Island, BC V0N 2M1",
       "locality": "North Pender",
       "country": "Canada",
-      "latitude": 48.76692,
-      "longitude": -123.27293,
+      "latitude": 48.766084,
+      "longitude": -123.276205,
       "wantToGo": true,
       "notes": "Seventeen sites in a shady forest of cedar, fir and maple, a few minutes from the Otter Bay ferry, with potable water, pit toilets and fire pits. Open May 15 to September 30; sites fill in summer, so reserve with Parks Canada.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF70804ABB16CF681"
     },
     {
       "id": "guide:gulf-islands/smonecten-campground",
@@ -106,11 +112,12 @@
       "address": "10740 McDonald Park Rd, North Saanich, BC V8L 5S5",
       "locality": "Sidney",
       "country": "Canada",
-      "latitude": 48.67316,
-      "longitude": -123.42545,
+      "latitude": 48.673889,
+      "longitude": -123.427277,
       "wantToGo": true,
       "notes": "Forty-nine RV, tent and walk-in sites under tall cedars, a few minutes from Swartz Bay ferry terminal and right by the Lochside cycling trail to Victoria. Open May 15 to September 30 and not staffed; expect some highway noise. Reservations recommended.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I28ED6F95435DA2C4"
     },
     {
       "id": "guide:gulf-islands/saturna-lighthouse-pub",
@@ -119,11 +126,12 @@
       "address": "104 E Point Rd, Saturna, BC V0N 2Y0",
       "locality": "Saturna Island",
       "country": "Canada",
-      "latitude": 48.7976,
-      "longitude": -123.2015,
+      "latitude": 48.797624,
+      "longitude": -123.201504,
       "wantToGo": true,
       "notes": "The pub beside the ferry and public dock at Lyall Harbour, with local lamb and seafood on the menu and a patio for sunsets. It takes no reservations in summer; if you have a sailing to catch, phone in a takeout order.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF356992466C91AC5"
     },
     {
       "id": "guide:gulf-islands/coffee-kitchen",
@@ -145,11 +153,12 @@
       "address": "472 Village Bay Rd, Mayne Island, BC",
       "locality": "Mayne Island",
       "country": "Canada",
-      "latitude": 48.85053,
-      "longitude": -123.29858,
+      "latitude": 48.850456,
+      "longitude": -123.298622,
       "wantToGo": true,
       "notes": "A family-run bakery and café for breakfast, lunch, baked goods and ice cream. Fill a bag here before heading out to Georgina Point or Bennett Bay, since the park has no food or drinking water at its day-use areas.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I3E51E1F49D9695F5"
     },
     {
       "id": "guide:gulf-islands/mayne-island-brewing",
@@ -158,11 +167,12 @@
       "address": "490 Fernhill Rd, Mayne Island, BC V0N 2J2",
       "locality": "Mayne Island",
       "country": "Canada",
-      "latitude": 48.84863,
-      "longitude": -123.28879,
+      "latitude": 48.848608,
+      "longitude": -123.28947,
       "wantToGo": true,
       "notes": "A family brewery on the owners' wooded lot, pouring small-batch, bottle-conditioned ales and lagers in an outdoor tasting room, with charcuterie boards. It has no picnic licence, so leave outside food behind; groups of 12 or more call a week ahead.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF74BDE0A060FC8E0"
     },
     {
       "id": "guide:gulf-islands/sidney-spit",
@@ -184,11 +194,12 @@
       "address": "East Point Rd, Saturna Island, BC",
       "locality": "Saturna Island",
       "country": "Canada",
-      "latitude": 48.78444,
-      "longitude": -123.04472,
+      "latitude": 48.783057,
+      "longitude": -123.046113,
       "wantToGo": true,
       "notes": "Saturna's eastern tip, famed for watching orcas, porpoises, seals and sea lions from land; Steller sea lions gather here in fall and winter. Volunteers run the Saturna Heritage Centre in the old fog alarm building. Bring binoculars.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I20B89D7F3A85C939"
     },
     {
       "id": "guide:gulf-islands/mount-warburton-pike",
@@ -211,10 +222,11 @@
       "locality": "North Pender",
       "country": "Canada",
       "latitude": 48.79417,
-      "longitude": -123.30944,
+      "longitude": -123.308898,
       "wantToGo": true,
       "notes": "A cottage resort from the early 1900s, now park land. The 1908 Roe House holds the Pender Islands Museum, open by donation on weekends in spring and fall and Thursday to Sunday in summer. A 750-m trail leads to a viewpoint on Roe Islet, reachable only at low tide.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I6EBF38B9AEE051CB"
     },
     {
       "id": "guide:gulf-islands/georgina-point",
@@ -301,8 +313,8 @@
       "address": "Narvaez Bay Rd, Saturna Island, BC",
       "locality": "Saturna Island",
       "country": "Canada",
-      "latitude": 48.7765,
-      "longitude": -123.11,
+      "latitude": 48.776538,
+      "longitude": -123.099437,
       "wantToGo": true,
       "notes": "An old road drops 1.3 km from the lot at the end of Narvaez Bay Road to a quiet bay with seven walk-in campsites; at the headland, turn right for Echo Bay. The Monarch Head loop branches off and climbs 100 m to a view over Boundary Pass.",
       "section": "Hike"

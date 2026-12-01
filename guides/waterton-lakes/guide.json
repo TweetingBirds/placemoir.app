@@ -28,11 +28,12 @@
       "address": "AB-5, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.0589,
-      "longitude": -113.904,
+      "latitude": 49.058398,
+      "longitude": -113.904076,
       "wantToGo": true,
       "notes": "The Great Northern Railway's 1927 hotel on a windy bluff over Upper Waterton Lake, now a National Historic Site. Open May to October only. Even if you sleep in town, walk up for the view from the lobby's tall lake windows.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I412713C5721C8DAC"
     },
     {
       "id": "guide:waterton-lakes/bayshore-inn",
@@ -41,11 +42,12 @@
       "address": "111 Waterton Ave, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.05266,
-      "longitude": -113.90615,
+      "latitude": 49.052242,
+      "longitude": -113.906239,
       "wantToGo": true,
       "notes": "A family-run hotel and the only one in town right on the shore of Upper Waterton Lake, with its own spa and several restaurants under one roof. Open early May to mid-October; ask for a lakefront room with a balcony.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I26A39354D1D8E541"
     },
     {
       "id": "guide:waterton-lakes/waterton-glacier-suites",
@@ -54,11 +56,12 @@
       "address": "51-107 Windflower Ave, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.053,
-      "longitude": -113.91,
+      "latitude": 49.052999,
+      "longitude": -113.909997,
       "wantToGo": true,
       "notes": "An all-suite hotel in the middle of the village, each suite with a fireplace. It stays open all year, which makes it one of the few winter bases in Waterton when most of the townsite shuts down.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I2971A227D0783E90"
     },
     {
       "id": "guide:waterton-lakes/northland-lodge",
@@ -67,11 +70,12 @@
       "address": "408 Evergreen Ave, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.0501,
-      "longitude": -113.91649,
+      "latitude": 49.050098,
+      "longitude": -113.916428,
       "wantToGo": true,
       "notes": "A nine-room lodge at the quiet west edge of the village, close enough to Cameron Falls to hear it at night. Breakfast is coffee and homemade muffins with Saskatoon berry jam, best taken on the deck.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I24A2FA07436CF3B5"
     },
     {
       "id": "guide:waterton-lakes/crandell-mountain-lodge",
@@ -80,11 +84,12 @@
       "address": "102 Mount View Rd, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.05522,
-      "longitude": -113.91148,
+      "latitude": 49.055269,
+      "longitude": -113.911555,
       "wantToGo": true,
       "notes": "A country-style lodge from 1940 at the edge of the village, with fireplaces in the rooms but no TVs or air conditioning. Guests get passes to the pool and hot tub at Waterton Lakes Lodge, a short walk away.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I6FD836CFF8ADA3B8"
     },
     {
       "id": "guide:waterton-lakes/townsite-campground",
@@ -93,11 +98,12 @@
       "address": "4 Windflower Ave, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.0486,
-      "longitude": -113.9095,
+      "latitude": 49.048559,
+      "longitude": -113.909456,
       "wantToGo": true,
       "notes": "246 sites at the south end of the village, from full hookups to walk-in tent sites, a few minutes on foot from the lake and Cameron Falls. Open May 1 to October 11, 2027. Bookings open January 20, 2027 at 8 am; July and August fill fast.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IB90A1D4B41289247"
     },
     {
       "id": "guide:waterton-lakes/belly-river-campground",
@@ -106,11 +112,12 @@
       "address": "AB-6, Waterton Park, AB T0K 2M0",
       "locality": "Chief Mountain Highway",
       "country": "Canada",
-      "latitude": 49.035,
-      "longitude": -113.685,
+      "latitude": 49.024348,
+      "longitude": -113.687038,
       "wantToGo": true,
       "notes": "24 primitive first-come, first-served sites in aspen forest on the Chief Mountain Highway, 26 km from town and 5 km from the border crossing. There is no drinking water, so bring your own. Late May to early September; RVs up to 21 feet.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IB782781EBE0ED5AE"
     },
     {
       "id": "guide:waterton-lakes/royal-stewart-dining-room",
@@ -119,11 +126,12 @@
       "address": "AB-5, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.0589,
-      "longitude": -113.904,
+      "latitude": 49.058422,
+      "longitude": -113.904008,
       "wantToGo": true,
       "notes": "The Prince of Wales Hotel's dining room serves breakfast and dinner with a view down the lake. For a cheaper taste of the place, book afternoon tea by the lobby windows. Seasonal, like the hotel.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I9ACC2C5155BCC87C"
     },
     {
       "id": "guide:waterton-lakes/lakeside-chophouse",
@@ -132,11 +140,12 @@
       "address": "101-111 Waterton Ave, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.052,
-      "longitude": -113.9066,
+      "latitude": 49.051989,
+      "longitude": -113.906598,
       "wantToGo": true,
       "notes": "The Bayshore Inn's restaurant, with a lakefront dining room and patio a few steps from the water. It serves breakfast, lunch and dinner while the hotel is open, early May to mid-October. On a calm evening, take the patio.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "ID4D7CE0B238F9E38"
     },
     {
       "id": "guide:waterton-lakes/thirsty-bear",
@@ -145,11 +154,12 @@
       "address": "111 Waterton Ave, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.05266,
-      "longitude": -113.90615,
+      "latitude": 49.051588,
+      "longitude": -113.90654,
       "wantToGo": true,
       "notes": "Waterton's only pub, at the Bayshore and marking 100 years in 2026, with Alberta craft beer on tap, pool tables and live music. It's 18 and over only, so families should eat elsewhere.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I158D889E2060E5AA"
     },
     {
       "id": "guide:waterton-lakes/wieners-of-waterton",
@@ -158,11 +168,12 @@
       "address": "301 Windflower Ave, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.05203,
-      "longitude": -113.90782,
+      "latitude": 49.052014,
+      "longitude": -113.907881,
       "wantToGo": true,
       "notes": "A hot dog counter on Windflower Avenue with fresh-baked buns, locally made sausages, a falafel 'anti-dog', poutine and sweet potato fries. In winter it opens only Friday to Sunday, so check before you go.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IEA4CE1E45B6FC44D"
     },
     {
       "id": "guide:waterton-lakes/zums-eatery",
@@ -171,11 +182,12 @@
       "address": "116 Waterton Ave, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.05114,
-      "longitude": -113.90714,
+      "latitude": 49.051036,
+      "longitude": -113.907258,
       "wantToGo": true,
       "notes": "A long-running family diner on Waterton Avenue known for its fried chicken, with breakfast until 11:30, burgers and a kids' menu. Open daily from early May to early October; the owners are away the rest of the year.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IA5EF9528ACB04E97"
     },
     {
       "id": "guide:waterton-lakes/waterton-lakes-visitor-centre",
@@ -197,11 +209,12 @@
       "address": "Cameron Falls Dr, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.05113,
-      "longitude": -113.91604,
+      "latitude": 49.050997,
+      "longitude": -113.916575,
       "wantToGo": true,
       "notes": "A waterfall at the west edge of the village, a few steps from the parking. Stand on the footbridge for the spray, or take the paths on either side up to views over Cameron Creek. In winter, don't go up Evergreen Avenue South past the falls: avalanche danger.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "IECF699CB22875E1"
     },
     {
       "id": "guide:waterton-lakes/waterton-shoreline-cruise",
@@ -210,11 +223,12 @@
       "address": "Waterton Marina, Mount View Rd, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.05384,
-      "longitude": -113.90712,
+      "latitude": 49.05399,
+      "longitude": -113.907417,
       "wantToGo": true,
       "notes": "Boats from the marina run down Upper Waterton Lake to Goat Haunt in Montana, with a 30-minute stop (no passport needed if you stay by the dock), or just to the border. Tickets are sold in person only, up to three days ahead. Cards only, no cash.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I32D7073BEAB416AE"
     },
     {
       "id": "guide:waterton-lakes/entrance-parkway",
@@ -275,11 +289,12 @@
       "address": "Akamina Pkwy, Waterton Park, AB T0K 2M0",
       "locality": "Akamina Parkway",
       "country": "Canada",
-      "latitude": 49.01965,
-      "longitude": -114.045,
+      "latitude": 49.019791,
+      "longitude": -114.044968,
       "wantToGo": true,
       "notes": "A subalpine lake at the end of the Akamina Parkway, under a headwall across the line in Glacier National Park. A 1.6-km trail runs along the west shore, and boats can be rented in summer. Boats from outside the park can't launch.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I872A31802D84F169"
     },
     {
       "id": "guide:waterton-lakes/bison-paddock",
@@ -301,11 +316,12 @@
       "address": "Entrance Rd, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.0573,
-      "longitude": -113.9095,
+      "latitude": 49.0609,
+      "longitude": -113.90794,
       "wantToGo": true,
       "notes": "A short, very steep climb, 2.8 km return with 225 m of gain, to a ledge over the village, the lakes and the mountains of Glacier. The trailhead is opposite the Prince of Wales Hotel turnoff. Its lot fills in summer, so walk up from town.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I50EEC91B1AB18164"
     },
     {
       "id": "guide:waterton-lakes/bertha-trail",
@@ -340,11 +356,12 @@
       "address": "Red Rock Pkwy, Waterton Park, AB T0K 2M0",
       "locality": "Red Rock Parkway",
       "country": "Canada",
-      "latitude": 49.12879,
-      "longitude": -114.02658,
+      "latitude": 49.129723,
+      "longitude": -114.027572,
       "wantToGo": true,
       "notes": "An easy 2-km return walk from the lower Red Rock Canyon lot to viewpoints over a waterfall. Cross both bridges past the kitchen shelter and turn right. Pair it with the canyon loop.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I34766338B79ECFA4"
     },
     {
       "id": "guide:waterton-lakes/carthew-alderson-trail",
@@ -353,8 +370,8 @@
       "address": "Cameron Lake, Akamina Pkwy, Waterton Park, AB T0K 2M0",
       "locality": "Akamina Parkway",
       "country": "Canada",
-      "latitude": 49.0195,
-      "longitude": -114.044,
+      "latitude": 49.019438,
+      "longitude": -114.043633,
       "wantToGo": true,
       "notes": "A one-way traverse of 20.1 km, about 8 hours, from Cameron Lake over the Summit past the Carthew Lakes and down to Cameron Falls in the village. Leave a car in town or arrange a ride to the start, and set off early.",
       "section": "Hike"
@@ -366,11 +383,12 @@
       "address": "Linnet Lake Day Use Area, AB-5, Waterton Park, AB T0K 2M0",
       "locality": "Waterton Park",
       "country": "Canada",
-      "latitude": 49.06335,
-      "longitude": -113.90367,
+      "latitude": 49.058953,
+      "longitude": -113.903833,
       "wantToGo": true,
       "notes": "An easy 2-km loop around the hill below the Prince of Wales Hotel, with views of Upper and Middle Waterton lakes. Start at Linnet Lake, Emerald Bay or the hotel. Bears close it now and then, so check the bulletins first.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IBBCC030B761C9914"
     }
   ]
 }

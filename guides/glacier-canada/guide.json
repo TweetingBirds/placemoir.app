@@ -28,11 +28,12 @@
       "address": "Illecillewaet Valley Trailhead, Glacier National Park, BC V0E 2S0",
       "locality": "Illecillewaet Valley",
       "country": "Canada",
-      "latitude": 51.26946,
-      "longitude": -117.50057,
+      "latitude": 51.265446,
+      "longitude": -117.495378,
       "wantToGo": true,
       "notes": "Sixty unserviced sites 3 km west of the summit, at the foot of the park's main trail network, with flush toilets and food lockers. Open June 18 to October 11 in 2027. Half the sites can be booked once reservations open January 13, 2027; the rest are first come.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IB79C09A0DC31FEB"
     },
     {
       "id": "guide:glacier-canada/loop-brook-campground",
@@ -41,11 +42,12 @@
       "address": "Trans-Canada Hwy, Rogers Pass, BC V0E 2S0",
       "locality": "Rogers Pass",
       "country": "Canada",
-      "latitude": 51.25675,
-      "longitude": -117.53871,
+      "latitude": 51.256933,
+      "longitude": -117.538605,
       "wantToGo": true,
       "notes": "A smaller campground of 20 reservable, unserviced sites, entered past stone pillars that once carried the railway. Open June 25 to September 19 in 2027. Parts of the Loop Brook and 1885 trails nearby are closed after avalanche damage, so check the bulletins.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IAA5C44E8226E775"
     },
     {
       "id": "guide:glacier-canada/courthouse-inn-revelstoke",
@@ -54,11 +56,12 @@
       "address": "312 Kootenay St, Revelstoke, BC V0E 2S0",
       "locality": "Revelstoke",
       "country": "Canada",
-      "latitude": 51.004,
-      "longitude": -118.20693,
+      "latitude": 51.00398,
+      "longitude": -118.206893,
       "wantToGo": true,
       "notes": "A renovated bed and breakfast in the old heart of Revelstoke, furnished with Canadian antiques and handcrafted beds. A three-course breakfast is included, a solid start before the 72-km drive east to Rogers Pass. Check-in runs 3 to 8 pm.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF27CBB2ACFAB88D6"
     },
     {
       "id": "guide:glacier-canada/cedar-house-chalets",
@@ -67,11 +70,12 @@
       "address": "735 Hefti Rd, Golden, BC V0A 1H2",
       "locality": "Golden",
       "country": "Canada",
-      "latitude": 51.26282,
-      "longitude": -116.91259,
+      "latitude": 51.261928,
+      "longitude": -116.913317,
       "wantToGo": true,
       "notes": "Private chalets in the trees a few minutes' drive south of Golden, each with its own hot tub, a fireplace and mountain views. The on-site restaurant is closed until further notice, so plan dinner in town.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ICC8762C2C7105D49"
     },
     {
       "id": "guide:glacier-canada/quartermaster-eatery",
@@ -80,11 +84,12 @@
       "address": "111 First St W, Revelstoke, BC V0E 2S0",
       "locality": "Revelstoke",
       "country": "Canada",
-      "latitude": 50.999,
-      "longitude": -118.196,
+      "latitude": 50.998995,
+      "longitude": -118.195975,
       "wantToGo": true,
       "notes": "A three-floor restaurant inside Eleven Revelstoke Lodge downtown, with a seasonal menu built on BC farm produce and sustainably caught fish. It shuts for the shoulder seasons (this winter it reopens December 4, 2026), so check hours and book ahead.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I151482767B891131"
     },
     {
       "id": "guide:glacier-canada/old-school-eatery",
@@ -93,11 +98,12 @@
       "address": "616 Third St W, Revelstoke, BC V0E 2S0",
       "locality": "Revelstoke",
       "country": "Canada",
-      "latitude": 51.0013,
-      "longitude": -118.2024,
+      "latitude": 51.001252,
+      "longitude": -118.202376,
       "wantToGo": true,
       "notes": "Comfort food with flavours from around the world, served in Revelstoke's century-old Mountain View School. Dinner only, Tuesday to Saturday, 5 to 9 pm; book on OpenTable or by phone.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I40495DC11F26750B"
     },
     {
       "id": "guide:glacier-canada/la-baguette-revelstoke",
@@ -106,11 +112,12 @@
       "address": "103-607 Victoria Road, Revelstoke, BC V0E 2S0",
       "locality": "Revelstoke",
       "country": "Canada",
-      "latitude": 51.0023,
-      "longitude": -118.1998,
+      "latitude": 51.002346,
+      "longitude": -118.199834,
       "wantToGo": true,
       "notes": "A French and Québécois-style bakery café with fresh bread, pastries, coffee, sandwiches and gelato. Stock up here for a picnic at the pass, and fill the tank in town: there is no fuel at Rogers Pass.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I348E31AA943E29C4"
     },
     {
       "id": "guide:glacier-canada/island-restaurant-golden",
@@ -119,11 +126,12 @@
       "address": "101 10th Avenue, Golden, BC V0A 1H0",
       "locality": "Golden",
       "country": "Canada",
-      "latitude": 51.2985,
-      "longitude": -116.9646,
+      "latitude": 51.298497,
+      "longitude": -116.964574,
       "wantToGo": true,
       "notes": "Mountain comfort food on a little island in the Kicking Horse River in downtown Golden, open daily from breakfast through dinner. Ask for the riverside patio in summer; gluten-free diners have plenty of choice.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I5104331A8F76DB1D"
     },
     {
       "id": "guide:glacier-canada/ethos-cafe",
@@ -136,7 +144,8 @@
       "longitude": -116.9711,
       "wantToGo": true,
       "notes": "An espresso bar in Golden with food made from local ingredients. Get coffee and something for the road here, and fill the tank in town: Rogers Pass is 80 km west and has no fuel.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IF0F7524D096E064"
     },
     {
       "id": "guide:glacier-canada/summit-station",
@@ -145,11 +154,12 @@
       "address": "9520 Trans-Canada Hwy, Rogers Pass, BC V0E 2S0",
       "locality": "Rogers Pass",
       "country": "Canada",
-      "latitude": 51.30126,
+      "latitude": 51.300663,
       "longitude": -117.52116,
       "wantToGo": true,
       "notes": "The temporary visitor hub beside the Rogers Pass Centre, whose exhibits and theatre are closed during a two-year rebuild. Stop for park passes and permits, maps and washrooms. From December 3 to May 12 it's open 7:30 am to 4:30 pm; closed December 25.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ID52CAC705DF43A00"
     },
     {
       "id": "guide:glacier-canada/rogers-pass-summit",
@@ -171,8 +181,8 @@
       "address": "Illecillewaet Valley Trailhead, Glacier National Park, BC V0E 2S0",
       "locality": "Illecillewaet Valley",
       "country": "Canada",
-      "latitude": 51.2645,
-      "longitude": -117.4938,
+      "latitude": 51.260633,
+      "longitude": -117.492817,
       "wantToGo": true,
       "notes": "Stone foundations of Glacier House, the railway's hotel and western Canada's first mountain resort. Its Swiss guides, hired from 1899, helped lay out the trails that still start here. Parks Canada interpreters lead summer walks through the ruins.",
       "section": "See"
@@ -184,11 +194,12 @@
       "address": "Hemlock Grove Day Use Area, Trans-Canada Hwy, Glacier National Park, BC V0E 2S0",
       "locality": "West Glacier",
       "country": "Canada",
-      "latitude": 51.24162,
-      "longitude": -117.6489,
+      "latitude": 51.241515,
+      "longitude": -117.649107,
       "wantToGo": true,
       "notes": "A 350-m ramped, barrier-free loop through old cedars and hemlocks, with Parks Canada red chairs halfway round. The trailhead closes for winter, usually from mid-October to June; the pavement to the boardwalk is rough with roots.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I3E922D780BC1D6AA"
     },
     {
       "id": "guide:glacier-canada/bear-creek-falls",
@@ -197,11 +208,12 @@
       "address": "Bear Creek Falls Picnic Area, Trans-Canada Hwy, Glacier National Park, BC V0E 2S0",
       "locality": "East Glacier",
       "country": "Canada",
-      "latitude": 51.35341,
-      "longitude": -117.43522,
+      "latitude": 51.353571,
+      "longitude": -117.435303,
       "wantToGo": true,
       "notes": "A steep 1-km round trip that drops 95 m to a waterfall on Connaught Creek, 9 km east of the Rogers Pass Centre. Approach heading east: from Golden there's no left turn, so turn around at the Hermit trailhead. Closed in winter.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I68257ECD0DF7EBA9"
     },
     {
       "id": "guide:glacier-canada/great-glacier-trail",
@@ -262,11 +274,12 @@
       "address": "Rogers Pass Centre, 9520 Trans-Canada Hwy, Rogers Pass, BC V0E 2S0",
       "locality": "Rogers Pass",
       "country": "Canada",
-      "latitude": 51.2995,
-      "longitude": -117.5195,
+      "latitude": 51.301428,
+      "longitude": -117.520406,
       "wantToGo": true,
       "notes": "A flat 2.4-km round trip on the original 1885 rail grade between the Rogers Pass Centre and the summit monument, past the site of the 1910 avalanche. Trails are snowbound from about mid-October; from mid-November a Winter Permit is needed to go past the parking lots.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I71AE1141F5B2B7D9"
     }
   ]
 }

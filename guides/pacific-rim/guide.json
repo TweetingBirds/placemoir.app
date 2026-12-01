@@ -28,11 +28,12 @@
       "address": "2040 Pacific Rim Hwy, Tofino, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.0563,
-      "longitude": -125.7219,
+      "latitude": 49.056264,
+      "longitude": -125.721874,
       "wantToGo": true,
       "notes": "The only campground in the Long Beach Unit, on a bluff above the sand, 12 km north of the Tofino-Ucluelet junction. Drive-in sites with power, 20 walk-in tent sites and one oTENTik, with showers. Open May to mid-October; book ahead, stays are capped at 7 nights.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I369C158457BBED70"
     },
     {
       "id": "guide:pacific-rim/wickaninnish-inn",
@@ -41,11 +42,12 @@
       "address": "500 Osprey Ln, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.1232,
-      "longitude": -125.899,
+      "latitude": 49.122954,
+      "longitude": -125.901584,
       "wantToGo": true,
       "notes": "The inn on the rocks at the end of Chesterman Beach, built with storm watching in mind and home to The Pointe restaurant. The whole property shuts for its annual break from January 2 to February 12, 2027, so plan a winter stay around those dates.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I61145C4CC5E10EE5"
     },
     {
       "id": "guide:pacific-rim/long-beach-lodge-resort",
@@ -54,11 +56,12 @@
       "address": "1441 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.105,
-      "longitude": -125.874,
+      "latitude": 49.104788,
+      "longitude": -125.872507,
       "wantToGo": true,
       "notes": "Rooms, suites and cottages right on Cox Bay, the surf beach just north of the park, with the Great Room for meals by the fire. It takes a short winter break and reopens December 17; the Surf Club has a hot pool and cedar sauna for after the beach.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I76B1BDB34A8A174E"
     },
     {
       "id": "guide:pacific-rim/pacific-sands-beach-resort",
@@ -67,11 +70,12 @@
       "address": "1421 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.10641,
-      "longitude": -125.87265,
+      "latitude": 49.106517,
+      "longitude": -125.872487,
       "wantToGo": true,
       "notes": "Beachfront suites on Cox Bay, every one with a full kitchen, which makes it an easy pick for families and groups who want to cook. A short drive north of the park's Radar Hill and Long Beach stops.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I38792E8FD2CE252"
     },
     {
       "id": "guide:pacific-rim/black-rock-oceanfront-resort",
@@ -80,11 +84,12 @@
       "address": "596 Marine Dr, Ucluelet, BC V0R 3A0",
       "locality": "Ucluelet",
       "country": "Canada",
-      "latitude": 48.937,
-      "longitude": -125.546,
+      "latitude": 48.936996,
+      "longitude": -125.556337,
       "wantToGo": true,
       "notes": "Ucluelet's modern oceanfront resort, set on the rocks at the edge of town. A quieter base than Tofino for the southern half of the Long Beach Unit: Kwisitis, Florencia Bay and the Willowbrae trails are the closest park stops.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I78EAD3F8ACDB867C"
     },
     {
       "id": "guide:pacific-rim/the-pointe-restaurant",
@@ -93,11 +98,12 @@
       "address": "500 Osprey Ln, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.1232,
-      "longitude": -125.899,
+      "latitude": 49.122938,
+      "longitude": -125.901389,
       "wantToGo": true,
       "notes": "The Wickaninnish Inn's dining room, with windows on three sides over the surf, and the special-occasion dinner of the coast. Book ahead, and note it closes with the inn from January 2 to February 12, 2027.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I4460375099D56AC9"
     },
     {
       "id": "guide:pacific-rim/shelter-restaurant",
@@ -106,11 +112,12 @@
       "address": "634 Campbell St, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.14981,
-      "longitude": -125.89813,
+      "latitude": 49.150891,
+      "longitude": -125.895039,
       "wantToGo": true,
       "notes": "A long-running Tofino favourite, now on the waterfront at Tofino Resort + Marina looking over the inlet. Open daily from 7:30 am to 11 pm, so it works for breakfast before a park day or a late meal after one.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I800C9FB893A3FCE"
     },
     {
       "id": "guide:pacific-rim/wolf-in-the-fog",
@@ -119,11 +126,12 @@
       "address": "150 Fourth St, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.1532,
-      "longitude": -125.9058,
+      "latitude": 49.152176,
+      "longitude": -125.902534,
       "wantToGo": true,
       "notes": "Tofino's best-known dinner room, built on local fish and foraged ingredients, on Fourth Street in the middle of town. Open daily from 5 pm but closed January 1 to 28, 2027; reserve in summer and on storm-season weekends.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I20BB58D0008461C5"
     },
     {
       "id": "guide:pacific-rim/tacofino",
@@ -132,11 +140,12 @@
       "address": "1184 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.129,
-      "longitude": -125.8885,
+      "latitude": 49.126636,
+      "longitude": -125.89238,
       "wantToGo": true,
       "notes": "The original Tacofino truck, parked behind the surf shops south of town, where the chain began. It is takeout only, so grab fish tacos or a burrito for the beach and expect a line at lunch.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IB20D6B30FF8CA38"
     },
     {
       "id": "guide:pacific-rim/wildside-grill",
@@ -145,11 +154,12 @@
       "address": "1180 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.1289,
-      "longitude": -125.8887,
+      "latitude": 49.126982,
+      "longitude": -125.893815,
       "wantToGo": true,
       "notes": "A small seafood takeout with a few outdoor tables, next to Tacofino in the same cluster of shops. A good stop for fish and chips on the drive back from the park.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "IDF175858D1968680"
     },
     {
       "id": "guide:pacific-rim/the-great-room",
@@ -158,11 +168,12 @@
       "address": "1441 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
       "locality": "Tofino",
       "country": "Canada",
-      "latitude": 49.105,
-      "longitude": -125.874,
+      "latitude": 49.104788,
+      "longitude": -125.872507,
       "wantToGo": true,
       "notes": "Long Beach Lodge's dining room, with a big fireplace and tall windows over Cox Bay. Breakfast with a view of the surfers is the time to come; the lodge reopens after its winter break on December 17.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I76B1BDB34A8A174E"
     },
     {
       "id": "guide:pacific-rim/pluvio",
@@ -171,11 +182,12 @@
       "address": "1714 Peninsula Rd, Ucluelet, BC V0R 3A0",
       "locality": "Ucluelet",
       "country": "Canada",
-      "latitude": 48.94251,
-      "longitude": -125.54922,
+      "latitude": 48.942614,
+      "longitude": -125.54912,
       "wantToGo": true,
       "notes": "A small fine-dining restaurant with a handful of guest rooms on Ucluelet's main street, opened in 2019 by a former Wickaninnish Inn chef and his partner. Dinner 5 to 9 pm; closed Sundays and Mondays December 1 to 21, and January 1 to February 10, 2027. Book ahead.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I8E991EEDD576743D"
     },
     {
       "id": "guide:pacific-rim/kwisitis-visitor-centre",
@@ -184,11 +196,12 @@
       "address": "485 Wick Rd, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.0115,
-      "longitude": -125.6725,
+      "latitude": 49.013175,
+      "longitude": -125.674464,
       "wantToGo": true,
       "notes": "The park's main visitor centre, at the south end of Wickaninnish Beach; its name means 'the other end of the beach' in Nuu-chah-nulth. Exhibits on the land and First Nations, and a deck for whales and storms. Winter hours to Feb 1: 9:30 to 4:30, Thursday to Monday.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I2B16C59EA7C0EEAA"
     },
     {
       "id": "guide:pacific-rim/pacific-rim-visitor-centre",
@@ -197,11 +210,12 @@
       "address": "2791 Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
       "locality": "Ucluelet",
       "country": "Canada",
-      "latitude": 48.9935,
-      "longitude": -125.59,
+      "latitude": 48.992634,
+      "longitude": -125.587919,
       "wantToGo": true,
       "notes": "The information centre at the Tofino-Ucluelet junction, run all year by Tourism Ucluelet with Parks Canada staff in season. Stop here first for a park pass, which must be displayed whenever you park in the Long Beach Unit.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I282993718832D519"
     },
     {
       "id": "guide:pacific-rim/wickaninnish-beach",
@@ -210,11 +224,12 @@
       "address": "Wick Rd, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.0246,
-      "longitude": -125.686,
+      "latitude": 49.013196,
+      "longitude": -125.67441,
       "wantToGo": true,
       "notes": "The long beach in front of Kwisitis, with washrooms and change rooms at the day-use area. November to March is storm season; watch from the Kwisitis deck or the shore south toward Lismer Beach, never from drift logs. Dogs are banned here and the dunes are closed.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I873DB98F7CBDE4BB"
     },
     {
       "id": "guide:pacific-rim/long-beach",
@@ -249,11 +264,12 @@
       "address": "Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.0482,
-      "longitude": -125.7147,
+      "latitude": 49.047362,
+      "longitude": -125.715566,
       "wantToGo": true,
       "notes": "A wide beach shorebirds like, reached by a 500-m trail and boardwalk from a big lot 3 km south of Green Point. Sandhill Creek can run deep, so cross near the ocean; in winter the bottom of the trail can be a steep bank of driftwood. No dogs.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "ICAD75F1CA884A972"
     },
     {
       "id": "guide:pacific-rim/florencia-bay",
@@ -262,8 +278,8 @@
       "address": "Wick Rd, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 48.9948,
-      "longitude": -125.6269,
+      "latitude": 48.98858,
+      "longitude": -125.639328,
       "wantToGo": true,
       "notes": "A sheltered crescent of sand south of Kwisitis, and one of the park's safe storm-watching lookouts. The Florencia Bay North lot is small and fills; if it's full, park at Kwisitis and walk the Nuu-chah-nulth Trail rather than on the narrow road.",
       "section": "See"
@@ -275,8 +291,8 @@
       "address": "Radar Hill Rd, Tofino, BC V0R 2Z0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.085,
-      "longitude": -125.8412,
+      "latitude": 49.087768,
+      "longitude": -125.838991,
       "wantToGo": true,
       "notes": "A wartime radar site at the park's north edge, now the highest lookout in the Long Beach Unit. A short, very steep paved path climbs past the 1998 cairn for the Korean War battle of Kapyong to a viewing deck; the turnoff is on Highway 4 at the park's north boundary.",
       "section": "See"
@@ -301,11 +317,12 @@
       "address": "Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.04,
-      "longitude": -125.696,
+      "latitude": 49.04134,
+      "longitude": -125.68119,
       "wantToGo": true,
       "notes": "Two 1-km boardwalk loops through giant cedar and hemlock, Trail A across the highway (use the push-button crosswalk) and Trail B behind the lot. Lots of stairs. The lot is tiny and closed to RVs: park at Combers and walk 2 km on the pathway.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IAF3A4FD47D63D3BB"
     },
     {
       "id": "guide:pacific-rim/shorepine-bog-trail",
@@ -314,11 +331,12 @@
       "address": "Wick Rd, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.0177,
-      "longitude": -125.6698,
+      "latitude": 49.013537,
+      "longitude": -125.655414,
       "wantToGo": true,
       "notes": "An 800-m boardwalk loop with no stairs through a bog of stunted, centuries-old pines. Access was limited by trail work in late 2026, so check trail conditions first. No dogs, no RV parking, no washroom.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IF4478DA8403A7314"
     },
     {
       "id": "guide:pacific-rim/nuu-chah-nulth-trail",
@@ -327,8 +345,8 @@
       "address": "485 Wick Rd, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.011,
-      "longitude": -125.6715,
+      "latitude": 49.013714,
+      "longitude": -125.651409,
       "wantToGo": true,
       "notes": "A 2.5-km trail from behind Kwisitis to Florencia Bay North, with signs on Nuu-chah-nulth ways of living with this coast, including hishuk ish ts'awalk, 'everything is one'. Expect mud, stairs and a steep ramp; some sections are in poor shape.",
       "section": "Hike"
@@ -340,11 +358,12 @@
       "address": "485 Wick Rd, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 49.0108,
-      "longitude": -125.672,
+      "latitude": 49.015551,
+      "longitude": -125.670081,
       "wantToGo": true,
       "notes": "An 800-m walk from behind Kwisitis to a pebble beach where big waves and strong currents break close to shore. Come to watch and listen to the stones roll, not to swim.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I363794682E01F91C"
     },
     {
       "id": "guide:pacific-rim/willowbrae-halfmoon-bay",
@@ -353,8 +372,8 @@
       "address": "Willowbrae Rd, Ucluelet, BC V0R 3A0",
       "locality": "Long Beach Unit",
       "country": "Canada",
-      "latitude": 48.982,
-      "longitude": -125.596,
+      "latitude": 48.978537,
+      "longitude": -125.60245,
       "wantToGo": true,
       "notes": "The old Ucluelet-Tofino footpath through old-growth forest, with a branch down long stairs to quiet Halfmoon Bay, 1.8 km one way. The turn onto Willowbrae Road, 2 km south of the junction, is unsigned; park only on the right. In late 2026 access was limited, with some rough sections.",
       "section": "Hike"
@@ -379,8 +398,8 @@
       "address": "Pachena Bay, Bamfield, BC V0R 1B0",
       "locality": "West Coast Trail Unit",
       "country": "Canada",
-      "latitude": 48.792,
-      "longitude": -125.118,
+      "latitude": 48.793024,
+      "longitude": -125.115244,
       "wantToGo": true,
       "notes": "75 km of ladders, mud and river crossings from Pachena Bay to Gordon River, 6 to 8 days. Open May 1 to Sept 30 by reservation only, with a briefing at Pachena Bay, Gordon River or Balaats'adt (Nitinaht Village) first. From Oct 7 to Apr 30 only Pachena Bay to km 8 is open, for day use.",
       "section": "Hike"

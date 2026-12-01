@@ -28,11 +28,12 @@
       "address": "Redstreak Rd, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.6215,
-      "longitude": -116.057,
+      "latitude": 50.624719,
+      "longitude": -116.058583,
       "wantToGo": true,
       "notes": "The park's big campground on a sunny bench 2.5 km above the village: 242 sites, from full hookups to unserviced, plus 10 oTENTiks, with hot showers and cell service. Trails drop to the village and the hot pools. Open May to mid-October; every site is reservable, so book early.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IB5380B8CB895464B"
     },
     {
       "id": "guide:kootenay/marble-canyon-campground",
@@ -41,11 +42,12 @@
       "address": "BC-93, Kootenay National Park, BC",
       "locality": "Vermilion River",
       "country": "Canada",
-      "latitude": 51.1842,
-      "longitude": -116.1263,
+      "latitude": 51.18605,
+      "longitude": -116.12297,
       "wantToGo": true,
       "notes": "Sixty unserviced sites in subalpine spruce at the north end of the park, a short walk from Marble Canyon and the Paint Pots. Reservation only, mid-June to early September; no cell coverage, and trailers must be under 15 ft.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I2C32B68AD52C2F43"
     },
     {
       "id": "guide:kootenay/mcleod-meadows-campground",
@@ -54,11 +56,12 @@
       "address": "BC-93, Kootenay National Park, BC",
       "locality": "Kootenay River",
       "country": "Canada",
-      "latitude": 50.7667,
-      "longitude": -115.9521,
+      "latitude": 50.767028,
+      "longitude": -115.945877,
       "wantToGo": true,
       "notes": "A quiet wooded campground on the Kootenay River, 30 km north of Radium, with 88 unserviced sites and flush toilets. Open June to mid-September, reservation only. The Dog Lake trail from here is closed while its damaged suspension bridge is out.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "ICD6150AC8B7878C7"
     },
     {
       "id": "guide:kootenay/bighorn-meadows-resort",
@@ -67,11 +70,12 @@
       "address": "10 Bighorn Blvd, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.61529,
-      "longitude": -116.08094,
+      "latitude": 50.615392,
+      "longitude": -116.081117,
       "wantToGo": true,
       "notes": "Condo suites and townhouses on the Springs golf course, from guest rooms up to three bedrooms, most with kitchens and in-suite laundry. Two outdoor hot tubs and a seasonal heated pool; good for families who want to cook. Watch for the village's bighorn sheep herd.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I5236A0BE111EC50E"
     },
     {
       "id": "guide:kootenay/prestige-radium",
@@ -80,11 +84,12 @@
       "address": "7493 Main St W, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.62187,
-      "longitude": -116.0725,
+      "latitude": 50.621908,
+      "longitude": -116.072992,
       "wantToGo": true,
       "notes": "A full-service hotel in the middle of the village, with an indoor pool and hot tub, a day spa, and Conrad Kain's Kitchen & Grill plus a lounge under one roof. Dogs are welcome. The hot pools are 3 km up the highway in Sinclair Canyon.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC50580423D0EC1DE"
     },
     {
       "id": "guide:kootenay/gateway-motel",
@@ -93,11 +98,12 @@
       "address": "4992 Highway 93, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.6251,
-      "longitude": -116.0676,
+      "latitude": 50.625073,
+      "longitude": -116.067553,
       "wantToGo": true,
       "notes": "A small, family-run motel with an alpine look on Highway 93, about five minutes below the park gate. Some units have kitchenettes, and a light breakfast with home baking is set out each morning; good value for a night or two around the hot pools.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IF57E4A3D9247E53"
     },
     {
       "id": "guide:kootenay/nipika-mountain-resort",
@@ -106,11 +112,12 @@
       "address": "9200 Settlers Rd, Kootenay National Park, BC",
       "locality": "Settlers Road",
       "country": "Canada",
-      "latitude": 50.61663,
-      "longitude": -115.79306,
+      "latitude": 50.615417,
+      "longitude": -115.793555,
       "wantToGo": true,
       "notes": "Nine solar-powered log cabins with full kitchens, 14 km down Settlers Road from Highway 93 and about 30 minutes from Radium, with trails for skiing, fat biking and hiking. Wi-Fi is limited and there's no TV. Settlers Road is an active resource road: yield to industrial trucks.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "IC3042898A79AA48"
     },
     {
       "id": "guide:kootenay/helnas-stube",
@@ -119,11 +126,12 @@
       "address": "7547 Main St W, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.6208,
-      "longitude": -116.0725,
+      "latitude": 50.61954,
+      "longitude": -116.071134,
       "wantToGo": true,
       "notes": "An Austrian dinner house on Main Street West at St. Mary's Street, with a patio and apple strudel worth saving room for. In early winter it opens Wednesday to Saturday from 5 pm, closes December 24 to 26 and opens daily over New Year's; book ahead.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I3CD184D150C74CDB"
     },
     {
       "id": "guide:kootenay/old-salzburg",
@@ -132,11 +140,12 @@
       "address": "4943 Highway 93, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.6237,
-      "longitude": -116.0704,
+      "latitude": 50.623741,
+      "longitude": -116.070402,
       "wantToGo": true,
       "notes": "A chalet-style Austrian restaurant on the highway up to the park gate, cooking schnitzel and spaetzle since 1993. Open daily from 5 pm; order a schnitzel with house spaetzle, and in summer take a table on the covered patio.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I97DADFC1E17CD576"
     },
     {
       "id": "guide:kootenay/big-horn-cafe",
@@ -145,11 +154,12 @@
       "address": "7527 Main St W, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.6213,
-      "longitude": -116.0725,
+      "latitude": 50.620363,
+      "longitude": -116.071694,
       "wantToGo": true,
       "notes": "A daytime café on Main Street West pouring 49th Parallel coffee, with breakfast burritos, soup, sandwiches and home baking. There's no food for sale inside the park, so stock up on lunch here before the drive north.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I326764ACF2E9C41A"
     },
     {
       "id": "guide:kootenay/horsethief-creek-pub",
@@ -158,11 +168,12 @@
       "address": "7538 Main St E, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.6207,
-      "longitude": -116.0712,
+      "latitude": 50.620267,
+      "longitude": -116.069814,
       "wantToGo": true,
       "notes": "Radium's lively pub, with a long menu that runs from pub classics to curries and stir-fries, and live music every Sunday evening. After 9 pm the kitchen switches to a shorter late-night menu, so order early if you want the full list.",
-      "section": "Eat"
+      "section": "Eat",
+      "appleMapsID": "I624219AE6B4A0F8B"
     },
     {
       "id": "guide:kootenay/kootenay-visitor-centre",
@@ -171,11 +182,12 @@
       "address": "7556 Main St E, Radium Hot Springs, BC V0A 1M0",
       "locality": "Radium Hot Springs",
       "country": "Canada",
-      "latitude": 50.6197,
-      "longitude": -116.07,
+      "latitude": 50.619616,
+      "longitude": -116.069452,
       "wantToGo": true,
       "notes": "A visitor centre in the village, shared by Parks Canada and Tourism Radium and open daily 9 to 5. Parks Canada staff are there May to mid-October; Tourism Radium covers the rest of the year. Closed December 25 and 26 and January 1. The Valleyview trail starts out back.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I3871EA895DDCE00D"
     },
     {
       "id": "guide:kootenay/radium-hot-springs-pools",
@@ -210,8 +222,8 @@
       "address": "BC-93, Kootenay National Park, BC",
       "locality": "Sinclair Pass",
       "country": "Canada",
-      "latitude": 50.67389,
-      "longitude": -115.935,
+      "latitude": 50.673808,
+      "longitude": -115.935309,
       "wantToGo": true,
       "notes": "A small green lake at the top of Sinclair Pass, 12 km from Radium, with a 0.3-km fully accessible boardwalk and picnic tables. The lot is closed for winter; in spring, check the trail report, as bears sometimes close it.",
       "section": "See"
@@ -223,11 +235,12 @@
       "address": "Numa Falls Day-use Area, BC-93, Kootenay National Park, BC",
       "locality": "Vermilion River",
       "country": "Canada",
-      "latitude": 51.13236,
-      "longitude": -116.13197,
+      "latitude": 51.132783,
+      "longitude": -116.132878,
       "wantToGo": true,
       "notes": "A picnic stop where the Vermilion River pours over Numa Falls, 80 km north of Radium. The Numa Creek trail beyond the bridge is closed after a washout, so treat this as a leg-stretch, not a trailhead.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I95D5A750165F46A1"
     },
     {
       "id": "guide:kootenay/continental-divide",
@@ -249,11 +262,12 @@
       "address": "Marble Canyon Day-use Area, BC-93, Kootenay National Park, BC",
       "locality": "Vermilion River",
       "country": "Canada",
-      "latitude": 51.18667,
-      "longitude": -116.12528,
+      "latitude": 51.185904,
+      "longitude": -116.122867,
       "wantToGo": true,
       "notes": "A short walk, 0.9 km each way, along the rim of a deep, narrow gorge cut by Tokumm Creek, crossing it on bridge after bridge to red chairs at the end. Look for fireweed in the fire-scarred forest around it. In winter it isn't maintained and is icy; bring traction.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I50A0F024580816D2"
     },
     {
       "id": "guide:kootenay/paint-pots-trail",
@@ -262,11 +276,12 @@
       "address": "Paint Pots Day-use Area, BC-93, Kootenay National Park, BC",
       "locality": "Vermilion River",
       "country": "Canada",
-      "latitude": 51.17,
-      "longitude": -116.1485,
+      "latitude": 51.170532,
+      "longitude": -116.158709,
       "wantToGo": true,
       "notes": "An easy 1-km walk over the Vermilion River to three iron-rich springs and beds of orange ochre, long gathered by Indigenous peoples and later mined for paint. Stay on the trail; old mining relics are still beside it. Link to Marble Canyon on the 2.9-km Vermilion River trail.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "I313AFA1D80CEB9AB"
     },
     {
       "id": "guide:kootenay/stanley-glacier-trail",
@@ -275,11 +290,12 @@
       "address": "Stanley Glacier Parking Lot, BC-93, Kootenay National Park, BC",
       "locality": "Vermilion River",
       "country": "Canada",
-      "latitude": 51.202,
-      "longitude": -116.085,
+      "latitude": 51.205438,
+      "longitude": -116.080802,
       "wantToGo": true,
       "notes": "A busy climb through fire-swept forest to an alpine basin under Stanley Glacier, 4.9 km each way and about 400 m up; allow three hours or more. For the half-billion-year-old fossils, book a guided Burgess Shale hike with Parks Canada. Snow lingers up high into summer.",
-      "section": "Hike"
+      "section": "Hike",
+      "appleMapsID": "IDDE99A4F5FD8A3B7"
     },
     {
       "id": "guide:kootenay/floe-lake-trail",
@@ -288,8 +304,8 @@
       "address": "Floe Lake Parking Lot, BC-93, Kootenay National Park, BC",
       "locality": "Vermilion River",
       "country": "Canada",
-      "latitude": 51.0845,
-      "longitude": -116.0548,
+      "latitude": 51.081405,
+      "longitude": -116.054417,
       "wantToGo": true,
       "notes": "The park's classic day hike: 10.8 km each way and over 1,100 m up a steep, sunny trail to a lake below the limestone cliffs of the Rockwall, whose route starts here. High trails can stay snowbound until late June or later; July and August are the prime months.",
       "section": "Hike"

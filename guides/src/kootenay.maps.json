@@ -1,0 +1,126 @@
+{
+  "big-horn-cafe": {
+    "address": "7527 Main St W, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "I326764ACF2E9C41A",
+    "latitude": 50.620363,
+    "longitude": -116.071694,
+    "name": "Big Horn Café"
+  },
+  "bighorn-meadows-resort": {
+    "address": "10 Bighorn Blvd, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "I5236A0BE111EC50E",
+    "latitude": 50.615392,
+    "longitude": -116.081117,
+    "name": "Bighorn Meadows Resort"
+  },
+  "floe-lake-trail": {
+    "address": "Highway 93, Harrogate BC, Canada",
+    "latitude": 51.081405,
+    "longitude": -116.054417,
+    "name": "Floe Lake Trailhead"
+  },
+  "gateway-motel": {
+    "address": "4992 Highway 93, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "IF57E4A3D9247E53",
+    "latitude": 50.625073,
+    "longitude": -116.067553,
+    "name": "The Gateway"
+  },
+  "helnas-stube": {
+    "address": "7547 Main St W, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "I3CD184D150C74CDB",
+    "latitude": 50.61954,
+    "longitude": -116.071134,
+    "name": "Helna's Stube Restaurant"
+  },
+  "horsethief-creek-pub": {
+    "address": "7538 Main St E, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "I624219AE6B4A0F8B",
+    "latitude": 50.620267,
+    "longitude": -116.069814,
+    "name": "Horsethief Creek Pub & Eatery"
+  },
+  "kootenay-visitor-centre": {
+    "address": "7556 Main St E, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "I3871EA895DDCE00D",
+    "latitude": 50.619616,
+    "longitude": -116.069452,
+    "name": "Kootenay National Park Visitor Centre"
+  },
+  "marble-canyon-campground": {
+    "address": "Kootenay Highway 93, Kootenay National Park BC V0A 1M0, Canada",
+    "appleMapsID": "I2C32B68AD52C2F43",
+    "latitude": 51.18605,
+    "longitude": -116.12297,
+    "name": "Marble Canyon"
+  },
+  "marble-canyon-trail": {
+    "address": "703–709 Highway 93, Harrogate BC, Canada",
+    "appleMapsID": "I50A0F024580816D2",
+    "latitude": 51.185904,
+    "longitude": -116.122867,
+    "name": "Marble Canyon Trail"
+  },
+  "mcleod-meadows-campground": {
+    "address": "East Kootenay BC, Canada",
+    "appleMapsID": "ICD6150AC8B7878C7",
+    "latitude": 50.767028,
+    "longitude": -115.945877,
+    "name": "McLeod Meadows Campground"
+  },
+  "nipika-mountain-resort": {
+    "address": "9200 Settlers Road, Radium Hot Springs BC V0A 1K3, Canada",
+    "appleMapsID": "IC3042898A79AA48",
+    "latitude": 50.615417,
+    "longitude": -115.793555,
+    "name": "Nipika Mountain Resort"
+  },
+  "numa-falls": {
+    "address": "Highway 93, Harrogate BC, Canada",
+    "appleMapsID": "I95D5A750165F46A1",
+    "latitude": 51.132783,
+    "longitude": -116.132878,
+    "name": "Numa Falls"
+  },
+  "old-salzburg": {
+    "address": "4943 Highway 93, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "I97DADFC1E17CD576",
+    "latitude": 50.623741,
+    "longitude": -116.070402,
+    "name": "Old Salzburg Restaurant"
+  },
+  "olive-lake": {
+    "address": "Olive Lake, East Kootenay BC, Canada",
+    "latitude": 50.673808,
+    "longitude": -115.935309,
+    "name": "Olive Lake"
+  },
+  "paint-pots-trail": {
+    "address": "East Kootenay BC, Canada",
+    "appleMapsID": "I313AFA1D80CEB9AB",
+    "latitude": 51.170532,
+    "longitude": -116.158709,
+    "name": "Paint Pots"
+  },
+  "prestige-radium": {
+    "address": "7493 Main St W, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "IC50580423D0EC1DE",
+    "latitude": 50.621908,
+    "longitude": -116.072992,
+    "name": "Prestige Radium Hot Springs Resort"
+  },
+  "redstreak-campground": {
+    "address": "5016 Highway 93, Radium Hot Springs BC V0A 1M0, Canada",
+    "appleMapsID": "IB5380B8CB895464B",
+    "latitude": 50.624719,
+    "longitude": -116.058583,
+    "name": "Redstreak Campground"
+  },
+  "stanley-glacier-trail": {
+    "address": "318 Highway 93, Brisco BC, Canada",
+    "appleMapsID": "IDDE99A4F5FD8A3B7",
+    "latitude": 51.205438,
+    "longitude": -116.080802,
+    "name": "Stanley Glacier Trail"
+  }
+}

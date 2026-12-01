@@ -1,0 +1,134 @@
+{
+  "bayshore-inn": {
+    "address": "111 Waterton Ave, Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "I26A39354D1D8E541",
+    "latitude": 49.052242,
+    "longitude": -113.906239,
+    "name": "Bayshore Inn Resort & Spa"
+  },
+  "bears-hump": {
+    "address": "Highway 5, Waterton Park AB, Canada",
+    "appleMapsID": "I50EEC91B1AB18164",
+    "latitude": 49.0609,
+    "longitude": -113.90794,
+    "name": "Bear's Hump"
+  },
+  "belly-river-campground": {
+    "address": "Mountain View AB, Canada",
+    "appleMapsID": "IB782781EBE0ED5AE",
+    "latitude": 49.024348,
+    "longitude": -113.687038,
+    "name": "Belly River Campground"
+  },
+  "blakiston-falls": {
+    "address": "Range Rd 11A, Waterton Park AB, Canada",
+    "appleMapsID": "I34766338B79ECFA4",
+    "latitude": 49.129723,
+    "longitude": -114.027572,
+    "name": "Blakiston Falls Trail"
+  },
+  "cameron-falls": {
+    "address": "Evergreen Ave, Waterton Park AB, Canada",
+    "appleMapsID": "IECF699CB22875E1",
+    "latitude": 49.050997,
+    "longitude": -113.916575,
+    "name": "Cameron Falls"
+  },
+  "cameron-lake": {
+    "address": "Improvement District No. 4 Waterton AB, Canada",
+    "appleMapsID": "I872A31802D84F169",
+    "latitude": 49.019791,
+    "longitude": -114.044968,
+    "name": "Cameron Lake Day Use Area"
+  },
+  "carthew-alderson-trail": {
+    "address": "Improvement District No. 4 Waterton AB, Canada",
+    "latitude": 49.019438,
+    "longitude": -114.043633,
+    "name": "Summit / Carthew-Alderson Trailhead"
+  },
+  "crandell-mountain-lodge": {
+    "address": "102 Mount View Rd, Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "I6FD836CFF8ADA3B8",
+    "latitude": 49.055269,
+    "longitude": -113.911555,
+    "name": "Crandell Mountain Lodge"
+  },
+  "lakeside-chophouse": {
+    "address": "101-111 Waterton Ave, Waterton Park AB T2E 6T1, Canada",
+    "appleMapsID": "ID4D7CE0B238F9E38",
+    "latitude": 49.051989,
+    "longitude": -113.906598,
+    "name": "Lakeside Chophouse"
+  },
+  "northland-lodge": {
+    "address": "408 Evergreen Avenue, Waterton, AB T0K 2M0, Canada",
+    "appleMapsID": "I24A2FA07436CF3B5",
+    "latitude": 49.050098,
+    "longitude": -113.916428,
+    "name": "Northland Lodge"
+  },
+  "prince-of-wales-hotel": {
+    "address": "Alberta 5, Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "I412713C5721C8DAC",
+    "latitude": 49.058398,
+    "longitude": -113.904076,
+    "name": "Prince of Wales Hotel"
+  },
+  "prince-of-wales-loop": {
+    "address": "Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "IBBCC030B761C9914",
+    "latitude": 49.058953,
+    "longitude": -113.903833,
+    "name": "Prince Of Wales Hill Trail"
+  },
+  "royal-stewart-dining-room": {
+    "address": "Improvement District No. 4 Waterton AB, Canada",
+    "appleMapsID": "I9ACC2C5155BCC87C",
+    "latitude": 49.058422,
+    "longitude": -113.904008,
+    "name": "Royal Stewart Dining Room"
+  },
+  "thirsty-bear": {
+    "address": "111 Waterton Ave, Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "I158D889E2060E5AA",
+    "latitude": 49.051588,
+    "longitude": -113.90654,
+    "name": "Thirsty Bear Waterton"
+  },
+  "townsite-campground": {
+    "address": "4 Windflower Ave, Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "IB90A1D4B41289247",
+    "latitude": 49.048559,
+    "longitude": -113.909456,
+    "name": "Townsite Campground"
+  },
+  "waterton-glacier-suites": {
+    "address": "51-107 Windflower Ave, Waterton Lake National Park AB T0K 2M0, Canada",
+    "appleMapsID": "I2971A227D0783E90",
+    "latitude": 49.052999,
+    "longitude": -113.909997,
+    "name": "Waterton Glacier Suites"
+  },
+  "waterton-shoreline-cruise": {
+    "address": "Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "I32D7073BEAB416AE",
+    "latitude": 49.05399,
+    "longitude": -113.907417,
+    "name": "Waterton Shoreline Cruise Co."
+  },
+  "wieners-of-waterton": {
+    "address": "301 Windflower Ave, Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "IEA4CE1E45B6FC44D",
+    "latitude": 49.052014,
+    "longitude": -113.907881,
+    "name": "Wieners of Waterton"
+  },
+  "zums-eatery": {
+    "address": "116 Waterton Ave, Waterton Park AB T0K 2M0, Canada",
+    "appleMapsID": "IA5EF9528ACB04E97",
+    "latitude": 49.051036,
+    "longitude": -113.907258,
+    "name": "Zum's Eatery & Mercantile"
+  }
+}
