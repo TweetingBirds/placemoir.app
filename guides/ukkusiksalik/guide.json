@@ -39,11 +39,12 @@
       "address": "Naujaat, NU X0C 0H0",
       "locality": "Naujaat",
       "country": "Canada",
-      "latitude": 66.523,
-      "longitude": -86.237,
+      "latitude": 66.524397,
+      "longitude": -86.234975,
       "wantToGo": true,
       "notes": "The hamlet's co-op store; the Northern Store is the other main shop. Fires are banned in the park and stove fuel flies only as dangerous goods, so buy white gas in Naujaat; phone 867-462-9943 to check stock. Bear spray can't go on scheduled flights, so ask here or borrow from Parks Canada.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I4421BB15FEE24071"
     },
     {
       "id": "guide:ukkusiksalik/ford-lake",

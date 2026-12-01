@@ -28,11 +28,12 @@
       "address": "29 Mackenzie Dr, Norman Wells, NT X0E 0V0",
       "locality": "Norman Wells",
       "country": "Canada",
-      "latitude": 65.2779,
-      "longitude": -126.8132,
+      "latitude": 65.277919,
+      "longitude": -126.813215,
       "wantToGo": true,
       "notes": "A 29-room hotel on the Mackenzie River, looking across to the Mackenzie Mountains, with a restaurant and bar and a small golf course next door. Book by phone (867-587-5000) and plan a spare night here in case weather holds your floatplane.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I1B137386B040A056"
     },
     {
       "id": "guide:naatsihchoh/mackinnon-territorial-park",
@@ -41,11 +42,12 @@
       "address": "Mackenzie Dr, Norman Wells, NT X0E 0V0",
       "locality": "Norman Wells",
       "country": "Canada",
-      "latitude": 65.26245,
-      "longitude": -126.72862,
+      "latitude": 65.262242,
+      "longitude": -126.72744,
       "wantToGo": true,
       "notes": "Seven non-powered sites on the Mackenzie riverbank, about 6 km from the town centre, open mid-May to mid-September. Each site has a fire pit with firewood supplied. Bears do wander in, so keep food in a hard-sided vehicle or bear-proof canister.",
-      "section": "Stay"
+      "section": "Stay",
+      "appleMapsID": "I38B038F6A5A3B3FA"
     },
     {
       "id": "guide:naatsihchoh/ventures-dining-room",
@@ -80,11 +82,12 @@
       "address": "23 Mackenzie Dr, Norman Wells, NT X0E 0V0",
       "locality": "Norman Wells",
       "country": "Canada",
-      "latitude": 65.2811,
-      "longitude": -126.831,
+      "latitude": 65.278387,
+      "longitude": -126.817492,
       "wantToGo": true,
       "notes": "The town museum, in a wartime Quonset hut, on the oil field, the Canol pipeline, local fossils and Dene traditions, with a gift shop of Sahtu crafts. Open year-round, closed Sundays. Ask the staff about the Canol Heritage Trail and the rivers before you head out.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I788D80F937C6C6A3"
     },
     {
       "id": "guide:naatsihchoh/north-wright-airways",
@@ -106,11 +109,12 @@
       "address": "9 Beaver Ln, Norman Wells, NT X0E 0V0",
       "locality": "Norman Wells",
       "country": "Canada",
-      "latitude": 65.2565,
-      "longitude": -126.687,
+      "latitude": 65.257176,
+      "longitude": -126.690751,
       "wantToGo": true,
       "notes": "A licensed outfitter for the park that guides Broken Skull and South Nahanni trips. From mid-May to mid-September it runs a lodge B&B and outfitting centre overlooking DOT Lake, with meals and airport shuttle included. Call 519-941-6654.",
-      "section": "See"
+      "section": "See",
+      "appleMapsID": "I6587ADD23AA014B0"
     },
     {
       "id": "guide:naatsihchoh/mount-naatsihchoh",

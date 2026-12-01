@@ -1,0 +1,30 @@
+{
+  "canoe-north-adventures": {
+    "address": "9 Beaver Ln, Norman Wells NT, Canada",
+    "appleMapsID": "I6587ADD23AA014B0",
+    "latitude": 65.257176,
+    "longitude": -126.690751,
+    "name": "Canoe North Adventures"
+  },
+  "heritage-hotel": {
+    "address": "29 Mackenzie Dr, Norman Wells NT X0E 0V0, Canada",
+    "appleMapsID": "I1B137386B040A056",
+    "latitude": 65.277919,
+    "longitude": -126.813215,
+    "name": "Heritage Hotel"
+  },
+  "mackinnon-territorial-park": {
+    "address": "399 Mackenzie Dr, Norman Wells NT, Canada",
+    "appleMapsID": "I38B038F6A5A3B3FA",
+    "latitude": 65.262242,
+    "longitude": -126.72744,
+    "name": "MacKinnon Territorial Park"
+  },
+  "norman-wells-historical-centre": {
+    "address": "23 Mackenzie Dr, Norman Wells NT X0E 0V0, Canada",
+    "appleMapsID": "I788D80F937C6C6A3",
+    "latitude": 65.278387,
+    "longitude": -126.817492,
+    "name": "Norman Wells Historical Centre"
+  }
+}
