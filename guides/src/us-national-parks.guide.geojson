@@ -353,7 +353,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple's search returns the park only on some runs"
+          "query": "Joshua Tree National Park"
         }
       }
     },
@@ -447,7 +447,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple's search returns the park only on some runs"
+          "query": "North Cascades National Park"
         }
       }
     },
@@ -685,7 +685,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple's search returns only Chisos Mountains Lodge"
+          "query": "Big Bend National Park"
         }
       }
     },
@@ -823,7 +823,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple returns no results for the park"
+          "query": "Grand Canyon National Park"
         }
       }
     },
@@ -848,7 +848,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple's search returns only other national parks"
+          "query": "Great Basin National Park"
         }
       }
     },
@@ -873,7 +873,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple's search returns only the Guadalupe Peak Trail"
+          "query": "Guadalupe Mountains National Park"
         }
       }
     },
@@ -920,7 +920,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple's search returns the park only on some runs"
+          "query": "Petrified Forest National Park"
         }
       }
     },
@@ -1143,8 +1143,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -102.5482,
-          43.7127
+          -101.94164,
+          43.74909
         ]
       },
       "properties": {
@@ -1152,13 +1152,13 @@
         "category": "national-park",
         "section": "plains-midwest",
         "notes": "Striped buttes and spires eroded out of the South Dakota prairie, with fossil beds, bison and prairie dogs. Drive the Badlands Loop Road at sunrise or sunset.",
-        "address": "18062–18116 SD-44, Scenic, SD 57780",
+        "address": "20695 SD-240, Interior, SD 57750",
         "locality": "Interior",
         "sources": [
           "nps"
         ],
         "match": {
-          "query": "Badlands National Park"
+          "query": "Ben Reifel Visitor Center"
         }
       }
     },
@@ -1553,7 +1553,7 @@
           "nps"
         ],
         "match": {
-          "skip": "Apple's search returns only a tour company 73 km away"
+          "query": "Everglades National Park"
         }
       }
     },
