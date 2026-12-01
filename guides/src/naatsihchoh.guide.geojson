@@ -78,8 +78,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -126.831,
-          65.2811
+          -126.8132,
+          65.2779
         ]
       },
       "properties": {
@@ -87,7 +87,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A 29-room hotel on the Mackenzie River, looking across to the Mackenzie Mountains, with a restaurant and bar and a small golf course next door. Book by phone (867-587-5000) and plan a spare night here in case weather holds your floatplane.",
-        "address": "27 Mackenzie Dr, Norman Wells, NT X0E 0V0",
+        "address": "29 Mackenzie Dr, Norman Wells, NT X0E 0V0",
         "locality": "Norman Wells",
         "countryCode": "CA",
         "sources": [
@@ -145,7 +145,7 @@
         "locality": "Norman Wells",
         "countryCode": "CA",
         "match": {
-          "query": "Heritage Hotel"
+          "skip": "Apple lists only the hotel, not its dining room"
         },
         "sources": [
           "nwt-tourism",
@@ -172,7 +172,7 @@
         "locality": "Tulita",
         "countryCode": "CA",
         "match": {
-          "query": "Nááts'įhch'oh National Park Reserve Office"
+          "skip": "Apple lists only the park itself, 283 km away"
         },
         "sources": [
           "parks-canada"
@@ -225,7 +225,7 @@
         "locality": "Norman Wells",
         "countryCode": "CA",
         "match": {
-          "query": "North-Wright Airways"
+          "skip": "Apple lists only the Canol Dr office, 6 km from the float base"
         },
         "sources": [
           "parks-canada",
