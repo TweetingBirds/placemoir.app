@@ -69,8 +69,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -105.99,
-          53.893
+          -105.9891,
+          53.8956
         ]
       },
       "properties": {
@@ -78,7 +78,7 @@
         "category": "hotel",
         "section": "stay",
         "notes": "A four-season resort just outside the park's east gate, about 8 km before Waskesiu on Highway 264. Lodge rooms, cabins, cottages and townhouses, 27 holes of golf in the forest and a saltwater pool. Handy when the townsite is quiet in winter.",
-        "address": "231 Arne Petersen Way, Elk Ridge, SK S0J 0N0",
+        "address": "1 Elk Ridge Road, Waskesiu Lake, SK S0J 2Y0",
         "locality": "Waskesiu Lake",
         "countryCode": "CA",
         "match": {
@@ -162,7 +162,7 @@
         "locality": "The Narrows",
         "countryCode": "CA",
         "match": {
-          "query": "Narrows Campground Prince Albert National Park"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -188,7 +188,7 @@
         "locality": "Waskesiu Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Prince Albert National Park Visitor Centre"
+          "skip": "Apple's listing is 4.6 km from our pin"
         },
         "sources": [
           "parks-canada"
@@ -240,7 +240,7 @@
         "locality": "Waskesiu Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Prince Albert National Park Nature Centre"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -424,7 +424,7 @@
         "locality": "Kingsmere",
         "countryCode": "CA",
         "match": {
-          "query": "Grey Owl Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -477,7 +477,7 @@
         "locality": "West Side",
         "countryCode": "CA",
         "match": {
-          "query": "Valleyview Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

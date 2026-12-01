@@ -138,7 +138,10 @@
           "northern-ontario-travel",
           "explore-bruce",
           "rto7"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -234,7 +237,7 @@
         "locality": "Tobermory",
         "countryCode": "CA",
         "match": {
-          "query": "Pharos Restaurant"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "explore-bruce",
@@ -469,7 +472,7 @@
         "locality": "Dorcas Bay",
         "countryCode": "CA",
         "match": {
-          "query": "Wild Garden Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -521,7 +524,7 @@
         "locality": "Tobermory",
         "countryCode": "CA",
         "match": {
-          "query": "Burnt Point Loop Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

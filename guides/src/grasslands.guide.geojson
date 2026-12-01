@@ -101,7 +101,7 @@
         "locality": "East Block",
         "countryCode": "CA",
         "match": {
-          "query": "Rock Creek Campground Grasslands National Park"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -114,8 +114,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -107.7319,
-          49.24206
+          -107.7321,
+          49.2421
         ]
       },
       "properties": {
@@ -127,7 +127,7 @@
         "locality": "Val Marie",
         "countryCode": "CA",
         "match": {
-          "query": "The Convent Inn Val Marie"
+          "query": "The Convent Country Inn"
         },
         "sources": [
           "afar",
@@ -181,7 +181,7 @@
         "locality": "Val Marie",
         "countryCode": "CA",
         "match": {
-          "query": "Prairie Wind & Silver Sage"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada",
@@ -366,7 +366,7 @@
         "locality": "West Block",
         "countryCode": "CA",
         "match": {
-          "query": "Two Trees Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -418,7 +418,7 @@
         "locality": "West Block",
         "countryCode": "CA",
         "match": {
-          "query": "Larson Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -470,7 +470,7 @@
         "locality": "East Block",
         "countryCode": "CA",
         "match": {
-          "query": "Valley of 1000 Devils Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -496,7 +496,7 @@
         "locality": "East Block",
         "countryCode": "CA",
         "match": {
-          "query": "Creek to Peak Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

@@ -265,7 +265,7 @@
         "locality": "Wasagaming",
         "countryCode": "CA",
         "match": {
-          "query": "T.R. McKoy's"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "travel-manitoba",
@@ -371,7 +371,7 @@
         "locality": "Wasagaming",
         "countryCode": "CA",
         "match": {
-          "query": "Riding Mountain National Park Visitor Centre"
+          "skip": "Apple lists only the park itself at this address"
         },
         "sources": [
           "parks-canada"
@@ -397,7 +397,7 @@
         "locality": "Wasagaming",
         "countryCode": "CA",
         "match": {
-          "query": "Wasagaming Main Beach"
+          "skip": "Natural feature, not in Apple Maps"
         },
         "sources": [
           "parks-canada"
@@ -504,7 +504,7 @@
         "locality": "Wasagaming",
         "countryCode": "CA",
         "match": {
-          "query": "Lakeshore Trail Wasagaming"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -530,7 +530,7 @@
         "locality": "Highway 19",
         "countryCode": "CA",
         "match": {
-          "query": "Brule Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -556,7 +556,7 @@
         "locality": "Highway 19",
         "countryCode": "CA",
         "match": {
-          "query": "Grey Owl Trailhead"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -582,7 +582,7 @@
         "locality": "Highway 19",
         "countryCode": "CA",
         "match": {
-          "query": "Gorge Creek Trailhead"
+          "skip": "Apple lists only the creek, 5 km away"
         },
         "sources": [
           "parks-canada"

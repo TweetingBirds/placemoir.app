@@ -377,7 +377,7 @@
         "locality": "Beausoleil Island",
         "countryCode": "CA",
         "match": {
-          "query": "Fairy Trail Beausoleil Island"
+          "skip": "Apple lists only Beausoleil Island itself"
         },
         "sources": [
           "parks-canada"
@@ -403,7 +403,7 @@
         "locality": "Beausoleil Island",
         "countryCode": "CA",
         "match": {
-          "query": "Cambrian Trail Beausoleil Island"
+          "skip": "Apple lists only Beausoleil Island itself"
         },
         "sources": [
           "parks-canada"
@@ -429,7 +429,7 @@
         "locality": "Beausoleil Island",
         "countryCode": "CA",
         "match": {
-          "query": "Massasauga Trail Beausoleil Island"
+          "skip": "Apple lists only Beausoleil Island itself"
         },
         "sources": [
           "parks-canada"
@@ -455,7 +455,7 @@
         "locality": "Beausoleil Island",
         "countryCode": "CA",
         "match": {
-          "query": "Lookout Trail Beausoleil Island"
+          "skip": "Apple lists only Beausoleil Island itself"
         },
         "sources": [
           "parks-canada"
@@ -481,7 +481,7 @@
         "locality": "Beausoleil Island",
         "countryCode": "CA",
         "match": {
-          "query": "Huron Trail Beausoleil Island"
+          "skip": "Apple lists only Beausoleil Island itself"
         },
         "sources": [
           "parks-canada"

@@ -164,7 +164,10 @@
           "edify",
           "strathcona-tourism",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
       }
     },
     {
@@ -197,8 +200,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -113.26612,
-          53.5424
+          -113.2664,
+          53.5425
         ]
       },
       "properties": {
@@ -206,7 +209,7 @@
         "category": "restaurant",
         "section": "eat",
         "notes": "A family-run Italian restaurant on Baseline Road, the closest of these Sherwood Park picks to the park. Come for a plate of pasta after a day on the trails.",
-        "address": "590 Baseline Rd #280, Sherwood Park, AB T8H 1Y4",
+        "address": "280-590 Baseline Rd, Sherwood Park, AB T8H 1Y4",
         "locality": "Sherwood Park",
         "countryCode": "CA",
         "sources": [
@@ -248,8 +251,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.83832,
-          53.57879
+          -112.8382,
+          53.5788
         ]
       },
       "properties": {
@@ -257,11 +260,11 @@
         "category": "visitor-center",
         "section": "see",
         "notes": "Parks Canada's centre just inside the south gate off Highway 16, open all year (currently 9:30 to 4:30 daily). Pick up firewood and maps, rent snowshoes, and ask which trails are open; several close in winter or high water.",
-        "address": "Elk Island Pkwy, Fort Saskatchewan, AB T8L 0V3",
+        "address": "1-54401 Range Road 203, Fort Saskatchewan, AB T8L 0V3",
         "locality": "South Gate",
         "countryCode": "CA",
         "match": {
-          "query": "Elk Island National Park Visitor Information Centre"
+          "query": "Elk Island National Park - Visitor Centre"
         },
         "sources": [
           "parks-canada"
@@ -352,8 +355,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.79559,
-          53.56845
+          -112.7955,
+          53.5686
         ]
       },
       "properties": {
@@ -361,7 +364,7 @@
         "category": "museum",
         "section": "see",
         "notes": "An open-air museum 3 km east of the park on Highway 16, where costumed interpreters tell the stories of early Ukrainian settlers in east central Alberta. Closed for the season now, through May 21, 2027.",
-        "address": "195041 Hwy 16, Lamont County, AB",
+        "address": "195041 Highway 16 East, Lamont County, AB T0B 4J5",
         "locality": "Lamont County",
         "countryCode": "CA",
         "sources": [
@@ -467,7 +470,7 @@
         "locality": "Astotin Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Lakeview Trail Elk Island"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -493,7 +496,7 @@
         "locality": "Astotin Lake",
         "countryCode": "CA",
         "match": {
-          "query": "Shoreline Trail Elk Island"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

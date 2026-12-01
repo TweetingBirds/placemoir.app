@@ -151,7 +151,10 @@
           "destination-ontario",
           "ontarios-southwest",
           "official"
-        ]
+        ],
+        "match": {
+          "skip": "Apple's listing is the Main St office, 600 m from this inn"
+        }
       }
     },
     {
@@ -238,8 +241,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.73063,
-          42.03464
+          -82.728,
+          42.035
         ]
       },
       "properties": {
@@ -247,7 +250,7 @@
         "category": "brewery",
         "section": "eat",
         "notes": "A big brewery and taproom on Wigle Avenue pouring its own award-winning beers and Pelee-themed hard seltzers, with a farm-to-table menu that includes Lake Erie perch tacos. Breakfast on Saturdays and Sundays makes it a good start before the drive to the park.",
-        "address": "86 Wigle Ave, Kingsville, ON",
+        "address": "1-86 Wigle Ave, Kingsville, ON N9Y 2J8",
         "locality": "Kingsville",
         "countryCode": "CA",
         "sources": [
@@ -329,7 +332,7 @@
         "locality": "Point Pelee",
         "countryCode": "CA",
         "match": {
-          "query": "Point Pelee Tip"
+          "skip": "Natural feature; Apple lists only Point Pelee Dr"
         },
         "sources": [
           "parks-canada"
@@ -355,7 +358,7 @@
         "locality": "Point Pelee",
         "countryCode": "CA",
         "match": {
-          "query": "Point Pelee Marsh Boardwalk"
+          "skip": "Apple lists only Point Pelee Dr"
         },
         "sources": [
           "parks-canada"
@@ -381,7 +384,7 @@
         "locality": "Point Pelee",
         "countryCode": "CA",
         "match": {
-          "query": "DeLaurier Homestead and Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"
@@ -433,7 +436,7 @@
         "locality": "Leamington",
         "countryCode": "CA",
         "match": {
-          "query": "Pelee Island Ferry Leamington"
+          "skip": "Apple lists only the ferry ramp on Pelee Island, 30 km away"
         },
         "sources": [
           "ostc",
@@ -512,7 +515,7 @@
         "locality": "Point Pelee",
         "countryCode": "CA",
         "match": {
-          "query": "Chinquapin Oak Trail"
+          "skip": "Apple has no listing"
         },
         "sources": [
           "parks-canada"

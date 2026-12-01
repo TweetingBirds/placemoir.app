@@ -437,8 +437,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.68052,
-          44.58714
+          -75.6812,
+          44.5876
         ]
       },
       "properties": {
@@ -446,7 +446,7 @@
         "category": "landmark",
         "section": "see",
         "notes": "Cruises from Brockville's Blockhouse Island: a 1.5-hour loop through the islands, a 2.5-hour trip to Singer Castle and dinner cruises. Covered decks mean they sail rain or shine. Reserve ahead; free parking by the ticket office is limited, with a city lot at the causeway entrance.",
-        "address": "30 Blockhouse Island Pkwy, Brockville, ON K6V 5Y6",
+        "address": "30 Block House Island Pky, Brockville, ON K6V 4S9",
         "locality": "Brockville",
         "countryCode": "CA",
         "sources": [
@@ -527,7 +527,7 @@
         "locality": "Lansdowne",
         "countryCode": "CA",
         "match": {
-          "query": "Donevan Trail Landon Bay"
+          "skip": "Apple lists only Landons Bay"
         },
         "sources": [
           "parks-canada"
