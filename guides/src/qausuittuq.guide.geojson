@@ -1,0 +1,269 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "qausuittuq",
+    "status": "draft",
+    "kind": "park",
+    "name": "Qausuittuq on northern Bathurst Island",
+    "description": "A charter flight from Resolute to the polar desert of northern Bathurst Island, where Peary caribou calve and muskoxen graze: base yourself at the public shelter at Dome Camp or the cabin at Dundee Bight, then walk the tundra, raised beaches and low plateaus between May Inlet, Young Inlet and the Franklin-search cairn on Helena Island.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Nunavut",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "sirmilik",
+      "auyuittuq"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nu/qausuittuq",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "cgndb",
+        "name": "Canadian Geographical Names Database",
+        "url": "https://geonames.nrcan.gc.ca",
+        "license": "Open Government Licence – Canada"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "dome-camp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.08333,
+          76.03333
+        ]
+      },
+      "properties": {
+        "name": "Dome Camp",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A Parks Canada work camp on Erskine Inlet, on Bathurst's west side: two hard-sided domes, one of them open to visitors as a base or a pickup point, plus a toilet room with a honey bucket and WAG bags. Authorized planes can land here, and emergency supplies are kept on site.",
+        "address": "Erskine Inlet, Qausuittuq National Park, NU",
+        "locality": "Qausuittuq National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Fly-in park camp with no address; pinned on Erskine Inlet from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada",
+          "cgndb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dundee-bight-cabin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.16667,
+          76.06667
+        ]
+      },
+      "properties": {
+        "name": "Dundee Bight Cabin",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Two hard-sided cabins, a storage shed, a toilet room and an outdoor shower used for park monitoring work. One cabin is open to visitors and for emergencies. Elsewhere you can camp anywhere except on archaeological sites, so bring a stove and white gas: fires are banned.",
+        "address": "Dundee Bight, Qausuittuq National Park, NU",
+        "locality": "Qausuittuq National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Fly-in park camp with no address; pinned at Dundee Bight from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada",
+          "cgndb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "helena-island-cairn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.06667,
+          76.65
+        ]
+      },
+      "properties": {
+        "name": "Helena Island Cairn",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A big stone cairn put up in 1853 by one of the British naval parties searching for Franklin's lost ships, on a small island off Bathurst's north coast. Look but don't touch: never disturb a cairn, tent ring or cache, and don't build cairns or markers of your own.",
+        "address": "Helena Island, Qausuittuq National Park, NU",
+        "locality": "Qausuittuq National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A cairn on a roadless island; pinned at the island centre from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada",
+          "cgndb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bracebridge-inlet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.33333,
+          75.58333
+        ]
+      },
+      "properties": {
+        "name": "Bracebridge Inlet",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The inlet where the park's Late Dorset sites lie, camps used around 500 to 1200 AD. Such sites are hard to spot, so watch your feet: any ring of stones may be a tent ring or a fox trap. If you find an artefact, leave it in place and report it to the nearest Parks Canada office.",
+        "address": "Bracebridge Inlet, Bathurst Island, NU",
+        "locality": "Qausuittuq National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An inlet with no single spot; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada",
+          "cgndb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "may-inlet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.75,
+          76.25
+        ]
+      },
+      "properties": {
+        "name": "May Inlet",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Parks Canada's park map notes that the marine waters of May Inlet and Young Inlet lie inside the park. Ringed and bearded seals are among its marine species and polar bears roam here: consider a bear guard, and ask about recent sightings at your orientation.",
+        "address": "May Inlet, Qausuittuq National Park, NU",
+        "locality": "Qausuittuq National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A sea inlet, listed at its centre; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada",
+          "cgndb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "young-inlet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.25,
+          76.55
+        ]
+      },
+      "properties": {
+        "name": "Young Inlet",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The park's other marine inlet, on the northeast coast. Snowy owls, king eiders, jaegers and snow geese are among the park's birds. Many Arctic birds nest right on the ground, so watch where you step and keep away from nests, chicks and known nesting areas.",
+        "address": "Young Inlet, Qausuittuq National Park, NU",
+        "locality": "Qausuittuq National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A sea inlet, listed at its centre; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada",
+          "cgndb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dundee-bight-tundra-hiking",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.16667,
+          76.06667
+        ]
+      },
+      "properties": {
+        "name": "Tundra Hiking from Dundee Bight",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "No designated campsites and few facilities: you plan your own route over tundra, wetlands and low plateaus that top out near 411 m. Peary caribou and muskoxen roam here; keep well back and avoid calving areas. Walk on rock or gravel where you can, and pack out everything, toilet paper included.",
+        "address": "Dundee Bight, Qausuittuq National Park, NU",
+        "locality": "Qausuittuq National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Off-trail hiking with no trailhead; pinned at the Dundee Bight cabins"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bathurst-island-ski-touring",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.08333,
+          76.03333
+        ]
+      },
+      "properties": {
+        "name": "Spring Ski Touring from Dome Camp",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Parks Canada names mid-April to mid-May as the best window for winter trips like ski touring, and late June to early August for summer. A return Twin Otter charter from Resolute costs about $10,000, and weather often holds flights a day or two, so pack spare food and medication.",
+        "address": "Erskine Inlet, Qausuittuq National Park, NU",
+        "locality": "Qausuittuq National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Off-trail ski touring with no trailhead; pinned at Dome Camp"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

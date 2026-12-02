@@ -1,0 +1,399 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "naatsihchoh",
+    "status": "draft",
+    "kind": "park",
+    "name": "Nááts'įhch'oh from Norman Wells to the Moose Ponds",
+    "description": "A fly-in trip to the headwaters of the South Nahanni: start in Norman Wells and Tulita, learn the Canol story at the town museum, then take a licensed floatplane over the Mackenzie Mountains to the Moose Ponds under Mount Nááts'įhch'oh, or to Divide Lake for the Broken Skull River.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Northwest Territories",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "nahanni"
+    ],
+    "sources": [
+      {
+        "id": "nwt-tourism",
+        "name": "NWT Tourism (Spectacular NWT)",
+        "url": "https://spectacularnwt.com"
+      },
+      {
+        "id": "up-here",
+        "name": "Up Here",
+        "url": "https://uphere.ca"
+      },
+      {
+        "id": "nwt-parks",
+        "name": "NWT Parks",
+        "url": "https://www.nwtparks.ca"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nt/naatsihchoh",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "lonely-planet",
+        "name": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "heritage-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126.8132,
+          65.2779
+        ]
+      },
+      "properties": {
+        "name": "Heritage Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 29-room hotel on the Mackenzie River, looking across to the Mackenzie Mountains, with a restaurant and bar and a small golf course next door. Book by phone (867-587-5000) and plan a spare night here in case weather holds your floatplane.",
+        "address": "29 Mackenzie Dr, Norman Wells, NT X0E 0V0",
+        "locality": "Norman Wells",
+        "countryCode": "CA",
+        "sources": [
+          "nwt-tourism",
+          "up-here"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mackinnon-territorial-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126.72862,
+          65.26245
+        ]
+      },
+      "properties": {
+        "name": "MacKinnon Territorial Park",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Seven non-powered sites on the Mackenzie riverbank, about 6 km from the town centre, open mid-May to mid-September. Each site has a fire pit with firewood supplied. Bears do wander in, so keep food in a hard-sided vehicle or bear-proof canister.",
+        "address": "Mackenzie Dr, Norman Wells, NT X0E 0V0",
+        "locality": "Norman Wells",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q30016724"
+        },
+        "match": {
+          "query": "MacKinnon Territorial Park"
+        },
+        "sources": [
+          "nwt-parks",
+          "nwt-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ventures-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126.831,
+          65.2811
+        ]
+      },
+      "properties": {
+        "name": "Ventures Dining Room & Canol Lounge",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The licensed dining room and bar in the Heritage Hotel, open seven days a week, with one menu in both rooms. It's the sit-down dinner in town; there is nothing to buy in the park, so shop for trail food in Norman Wells before you fly.",
+        "address": "27 Mackenzie Dr, Norman Wells, NT X0E 0V0",
+        "locality": "Norman Wells",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the hotel, not its dining room"
+        },
+        "sources": [
+          "nwt-tourism",
+          "up-here"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "naatsihchoh-park-office-tulita",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.58691,
+          64.90257
+        ]
+      },
+      "properties": {
+        "name": "Nááts'įhch'oh National Park Reserve Office",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's office, in Tulita on the Mackenzie. Open weekdays 9 to noon and 1 to 5, closed on statutory holidays; call 867-588-4884. You can get your trip orientation here or by phone. Only a winter ice road from Wrigley reaches town, so fly in or paddle.",
+        "address": "38 Bear Rock Dr, Tulita, NT X0E 0K0",
+        "locality": "Tulita",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the park itself, 283 km away"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "norman-wells-historical-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126.831,
+          65.2811
+        ]
+      },
+      "properties": {
+        "name": "Norman Wells Historical Centre",
+        "category": "museum",
+        "section": "see",
+        "notes": "The town museum, in a wartime Quonset hut, on the oil field, the Canol pipeline, local fossils and Dene traditions, with a gift shop of Sahtu crafts. Open year-round, closed Sundays. Ask the staff about the Canol Heritage Trail and the rivers before you head out.",
+        "address": "23 Mackenzie Dr, Norman Wells, NT X0E 0V0",
+        "locality": "Norman Wells",
+        "countryCode": "CA",
+        "match": {
+          "query": "Norman Wells Historical Centre"
+        },
+        "sources": [
+          "nwt-tourism",
+          "lonely-planet"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-wright-airways",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126.68528,
+          65.25722
+        ]
+      },
+      "properties": {
+        "name": "North-Wright Airways",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A Norman Wells airline on Parks Canada's list of licensed charters for the park, flying wheels, floats or skis, plus scheduled flights to Tulita. Call 867-587-2288. A charter does not replace your trip reservation with Parks Canada.",
+        "address": "DOT Lake Float Base, Norman Wells, NT X0E 0V0",
+        "locality": "Norman Wells",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the Canol Dr office, 6 km from the float base"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "canoe-north-adventures",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -126.687,
+          65.2565
+        ]
+      },
+      "properties": {
+        "name": "Canoe North Adventures",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A licensed outfitter for the park that guides Broken Skull and South Nahanni trips. From mid-May to mid-September it runs a lodge B&B and outfitting centre overlooking DOT Lake, with meals and airport shuttle included. Call 519-941-6654.",
+        "address": "9 Beaver Ln, Norman Wells, NT X0E 0V0",
+        "locality": "Norman Wells",
+        "countryCode": "CA",
+        "match": {
+          "query": "Canoe North Adventures"
+        },
+        "sources": [
+          "parks-canada",
+          "nwt-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-naatsihchoh",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -129.70185,
+          62.88323
+        ]
+      },
+      "properties": {
+        "name": "Mount Nááts'įhch'oh (Mount Wilson)",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The sharp, quill-shaped peak the park is named for, a place of spiritual power for the Shúhtaot'ine. It is a Zone 1 special preservation area and culturally sensitive, so entry is prohibited: admire it from the Moose Ponds below.",
+        "address": "Mount Nááts'įhch'oh, Nááts'įhch'oh National Park Reserve, NT",
+        "locality": "Nááts'įhch'oh National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A closed sacred summit; pinned from the Canadian Geographical Names point for Mount Wilson"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moose-ponds",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -129.70185,
+          62.91656
+        ]
+      },
+      "properties": {
+        "name": "Nááts'įhch'oh Tué (Moose Ponds)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Turquoise ponds about two hours by floatplane, where the South Nahanni trip starts with 50 km of class II-IV Rock Gardens. Most take 18 to 23 days to Nahanni Butte. Go mid-June through July; after August 1 low water can mean lining. Book and register.",
+        "address": "Nááts'įhch'oh Tué (Moose Ponds), Nááts'įhch'oh National Park Reserve, NT",
+        "locality": "Nááts'įhch'oh National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in put-in with no road; pinned from the Canadian Geographical Names point for The Moose Ponds"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "divide-lake-broken-skull",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -128.17777,
+          63.02095
+        ]
+      },
+      "properties": {
+        "name": "Ǫtaa Tué Fehto (Divide Lake)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The floatplane put-in for Pı̨́ı̨́p'enéh łéetǫ́ǫ́ Deé (Broken Skull River): 150 km of mostly class I-II water to Rabbitkettle Lake in 6 to 10 days, best mid-June to mid-August. Camping within 1 km of the Broken Skull hot spring is banned.",
+        "address": "Ǫtaa Tué Fehto (Divide Lake), Nááts'įhch'oh National Park Reserve, NT",
+        "locality": "Nááts'įhch'oh National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in lake with no road; pinned from the Canadian Geographical Names point for Divide Lake"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grizzly-bear-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -127.81933,
+          62.68657
+        ]
+      },
+      "properties": {
+        "name": "Nı́onep'eneɂ Tué (Grizzly Bear Lake)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A turquoise lake where hikers land to explore a park with no built trails. You set your own route, so bring maps, bear spray and real backcountry skills. Fires are banned within 100 m of any lake in the park, so carry a stove.",
+        "address": "Nı́onep'eneɂ Tué (Grizzly Bear Lake), Nááts'įhch'oh National Park Reserve, NT",
+        "locality": "Nááts'įhch'oh National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in lake with no road; pinned from the Canadian Geographical Names point for Grizzly Bear Lake"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "canol-heritage-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -127.10186,
+          65.23339
+        ]
+      },
+      "properties": {
+        "name": "Canol Heritage Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The 371-km route along a wartime pipeline, starting across the Mackenzie from Norman Wells. It has no services, four river crossings that need a packraft, and old buildings you must not enter. Carry a satellite device; there is no cell service.",
+        "address": "Camp Canol, Canol Heritage Trail, NT",
+        "locality": "Norman Wells",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q116482421"
+        },
+        "match": {
+          "skip": "A long trail across the river with no road access; pinned at Camp Canol from Wikidata"
+        },
+        "sources": [
+          "nwt-parks",
+          "nwt-tourism"
+        ]
+      }
+    }
+  ]
+}

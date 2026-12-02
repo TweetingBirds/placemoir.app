@@ -1,0 +1,141 @@
+{
+  "format": "placemoir-library",
+  "formatVersion": 1,
+  "exportedAt": "2026-11-29",
+  "generator": "Placemoir Field Guides",
+  "guide": {
+    "slug": "tuktut-nogait",
+    "title": "Tuktut Nogait from Paulatuk to the Hornaday River",
+    "author": "friends of Placemoir",
+    "language": "en",
+    "summary": "A fly-in trip to the tundra hills east of Paulatuk: the interpretation centre in the hamlet, a floatplane to the upper Hornaday River for eight to twelve days of paddling to Uyarsivik Lake, the red canyons of the Brock, and the Bluenose West caribou coming in to calve in June.",
+    "sections": [
+      "Stay",
+      "See",
+      "Hike"
+    ],
+    "updatedAt": "2026-11-29",
+    "url": "https://placemoir.app/guides/tuktut-nogait/",
+    "kind": "park",
+    "region": "Northwest Territories"
+  },
+  "places": [
+    {
+      "id": "guide:tuktut-nogait/tuktut-nogait-backcountry-camping",
+      "name": "Tuktut Nogait Backcountry Camping",
+      "category": "hotel",
+      "address": "Tuktut Nogait National Park, NT",
+      "locality": "Tuktut Nogait National Park",
+      "country": "Canada",
+      "latitude": 69.25028,
+      "longitude": -122.00221,
+      "wantToGo": true,
+      "notes": "No campgrounds or facilities: pitch on gravel, rock or sand anywhere but on tent rings and old caches. Campfires are banned, so bring a stove. Scheduled flights won't carry fuel, but charters often will if asked, and Paulatuk stocks some. The permit runs $37 a night or $259 a year per person.",
+      "section": "Stay"
+    },
+    {
+      "id": "guide:tuktut-nogait/paulatuk-parks-canada-office",
+      "name": "Parks Canada Office and Tuktut Nogait Interpretation Centre",
+      "category": "attraction",
+      "address": "Paulatuk, NT X0E 1N0",
+      "locality": "Paulatuk",
+      "country": "Canada",
+      "latitude": 69.35025,
+      "longitude": -124.069,
+      "wantToGo": true,
+      "notes": "The park's office in Paulatuk, with exhibits, maps and local carvings, in the same building as the hotel and Northern Store. It sells fishing permits, but registration and the hour-long orientation are booked with the Inuvik office. Aklak Air flies in Tuesday, Wednesday and Friday.",
+      "section": "See"
+    },
+    {
+      "id": "guide:tuktut-nogait/uyarsivik-lake",
+      "name": "Uyarsivik (Cache) Lake",
+      "category": "attraction",
+      "address": "Uyarsivik Lake, Tuktut Nogait National Park, NT",
+      "locality": "Tuktut Nogait National Park",
+      "country": "Canada",
+      "latitude": 68.89161,
+      "longitude": -122.83728,
+      "wantToGo": true,
+      "notes": "The lake where most Hornaday trips end, with a park cabin and a set of red chairs. There are no airstrips in the park, only lake landings, so charter a floatplane with a park business licence; your free landing permit comes with registration. Plan two spare days for weather.",
+      "section": "See"
+    },
+    {
+      "id": "guide:tuktut-nogait/hornaday-river",
+      "name": "Hornaday River",
+      "category": "attraction",
+      "address": "Hornaday River, Tuktut Nogait National Park, NT",
+      "locality": "Tuktut Nogait National Park",
+      "country": "Canada",
+      "latitude": 68.89,
+      "longitude": -122.845,
+      "wantToGo": true,
+      "notes": "The park's big trip: 145 km on the main river, or 185 km from Hornaday Lake down the Little Hornaday's Class III water, eight to twelve days to Uyarsivik Lake. July is best. Parks Canada urges two boats per party and requires a satellite messenger; ask Inuvik for its river guide.",
+      "section": "See"
+    },
+    {
+      "id": "guide:tuktut-nogait/la-ronciere-falls",
+      "name": "La Roncière Falls",
+      "category": "park",
+      "address": "Hornaday River, Tuktut Nogait National Park, NT",
+      "locality": "Tuktut Nogait National Park",
+      "country": "Canada",
+      "latitude": 69.13359,
+      "longitude": -122.88559,
+      "wantToGo": true,
+      "notes": "A 21-m drop in the last of the Hornaday's three canyon sections, but out of reach for now: Parks Canada bans paddling and hiking in the canyons below Uyarsivik Lake, falls included. All water below the falls is closed to fishing too.",
+      "section": "See"
+    },
+    {
+      "id": "guide:tuktut-nogait/bluenose-west-calving-grounds",
+      "name": "Bluenose West Caribou Calving Grounds",
+      "category": "attraction",
+      "address": "Tuktut Nogait National Park, NT",
+      "locality": "Tuktut Nogait National Park",
+      "country": "Canada",
+      "latitude": 69.25028,
+      "longitude": -122.00221,
+      "wantToGo": true,
+      "notes": "The park takes its name from young caribou: the Bluenose West herd, about 20,000 strong, comes here to calve each June. Come late June for the herd and the wildflowers together. Pilots are asked to steer clear of calving grounds, and drones are banned, with fines up to $25,000.",
+      "section": "See"
+    },
+    {
+      "id": "guide:tuktut-nogait/darnley-bay",
+      "name": "Darnley Bay",
+      "category": "attraction",
+      "address": "Darnley Bay, Amundsen Gulf, NT",
+      "locality": "Paulatuk",
+      "country": "Canada",
+      "latitude": 69.5836,
+      "longitude": -123.66902,
+      "wantToGo": true,
+      "notes": "The bay off Paulatuk, where the Brock and Hornaday deltas make a sea-level start for hikes into the park. Local operators sometimes run boat shuttles along the coast; call the Paulatuk Hunters and Trappers Committee at 867-580-3004, who also handle permission to fish on Inuvialuit land.",
+      "section": "See"
+    },
+    {
+      "id": "guide:tuktut-nogait/brock-river-canyons",
+      "name": "Brock River Canyons",
+      "category": "park",
+      "address": "Brock River delta, Darnley Bay, NT",
+      "locality": "Paulatuk",
+      "country": "Canada",
+      "latitude": 69.45026,
+      "longitude": -123.40232,
+      "wantToGo": true,
+      "notes": "A multi-day backpack to red and amber canyons up to 170 m deep, raptors nesting in the walls. Start at the Brock delta on Darnley Bay or fly to the headwater lakes. No trails, only landmarks like creeks and eskers: get route notes in Inuvik and carry 1:50,000 maps. Mid-June to mid-August.",
+      "section": "Hike"
+    },
+    {
+      "id": "guide:tuktut-nogait/hornaday-west-bank-route",
+      "name": "Hornaday West Bank Route from Paulatuk",
+      "category": "park",
+      "address": "Paulatuk, NT X0E 1N0",
+      "locality": "Paulatuk",
+      "country": "Canada",
+      "latitude": 69.35025,
+      "longitude": -124.069,
+      "wantToGo": true,
+      "notes": "No trail reaches the park, but you can walk 15 km to the Hornaday delta, then follow the west bank about 40 km to the boundary. It crosses Inuvialuit land, so contact the Inuvialuit Land Administration first. It reaches the park at the closed canyons below Uyarsivik Lake: plan it at orientation.",
+      "section": "Hike"
+    }
+  ]
+}
