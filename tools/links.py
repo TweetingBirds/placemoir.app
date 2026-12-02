@@ -7,7 +7,8 @@ the App Store, Suggest a place and all Field Guides, plus any extra cards a week
 
 links/links.json lists the social weeks, each with its Monday date, the Field Guide city, the
 guide's slug, the Place of the week as the place's id in that guide (its anchor on the guide
-page) and optional links: extra cards for that week's posts that say "link in bio" (a
+page), optional parks (the 2027 US National Park of the week: one or two published park guide
+slugs, shown as their own card under the city guide) and optional links: extra cards for that week's posts that say "link in bio" (a
 release's What's new, say), each with title, text, href (a root-relative site path such as
 /whats-new.html#v1-1, no query string), an optional label (the eyebrow) and an optional from
 (US Eastern, "2026-12-03T09:00", usually the post's time) so it appears when the post goes out.
@@ -16,7 +17,8 @@ next week goes live; the last week stays seven days.
 
 The week, from and links fields, the timing rules and js/links.js are shared with
 quipsapp.com/links/ (scripts/build-links.mjs there), so both apps run one system. Each site
-adds its own feature on top: here the Field Guide and Place of the week (city, guide, place),
+adds its own feature on top: here the Field Guide, Place of the week and Park of the week
+(city, guide, place, parks),
 there the newest Quote Unquote issue. The Monday social review adds each new week, six
 weeks ahead, so the page needs no weekly upkeep. Every week is built into the page, hidden,
 with its start and end as UTC timestamps; js/links.js shows the one whose window holds the
@@ -43,9 +45,9 @@ SITE = guides.SITE
 SOURCE = SITE / "links" / "links.json"
 OUTPUT = SITE / "links" / "index.html"
 STORE = "https://apps.apple.com/app/placemoir/id6829224969?pt=121730518&amp;ct=bio&amp;mt=8"
-SCRIPT = ('    <link rel="stylesheet" href="../css/links.css?v=20261201.1">\n'
+SCRIPT = ('    <link rel="stylesheet" href="../css/links.css?v=20261202.1">\n'
           '    <script src="../js/links.js?v=20261201.3" defer></script>\n</head>')
-WEEK_FIELDS = {"week", "from", "city", "guide", "place", "links"}
+WEEK_FIELDS = {"week", "from", "city", "guide", "place", "parks", "links"}
 LINK_FIELDS = {"label", "title", "text", "href", "from"}
 # Times in links.json are US Eastern, like the social calendar.
 ZONE = zoneinfo.ZoneInfo("America/New_York")
@@ -89,6 +91,20 @@ def load():
         if not place:
             problems.append(f"{where}.place: “{week['place']}” isn't a place in {week['guide']}")
             continue
+        parks = []
+        slugs = week.get("parks", [])
+        if "parks" in week and not (isinstance(slugs, list) and 1 <= len(slugs) <= 2
+                                    and all(isinstance(x, str) for x in slugs)):
+            problems.append(f"{where}.parks: list one or two park guide slugs")
+            slugs = []
+        for slug in slugs:
+            park = published.get(slug)
+            if not park:
+                problems.append(f"{where}.parks: “{slug}” isn't a published Field Guide")
+            elif park.get("kind") != "park":
+                problems.append(f"{where}.parks: “{slug}” is a {park.get('kind')} guide, not a park")
+            else:
+                parks.append(park)
         start = datetime.datetime.combine(monday, datetime.time(), ZONE)
         start, ok = moment(week, "from", start, where, problems)
         if not ok:
@@ -108,7 +124,7 @@ def load():
             if ok:
                 links.append({**link, "at": at})
         weeks.append({"monday": monday, "from": start, "city": week["city"], "guide": guide,
-                      "place": place, "links": links})
+                      "place": place, "parks": parks, "links": links})
     # Each week shows until the next one starts; the last one for seven days.
     for week, after in zip(weeks, weeks[1:] + [None]):
         week["until"] = after["from"] if after else week["from"] + datetime.timedelta(days=7)
@@ -167,6 +183,20 @@ def week_block(week):
     url = f"../guides/{guide['slug']}/"
     kind = guides.CATEGORIES[place["category"]]
     where = f" · {e(place['locality'])}" if place.get("locality") else ""
+    park = ""
+    if week["parks"]:
+        names = " and ".join(p["title"].split(" from ")[0] for p in week["parks"])
+        summaries = " ".join(e(p["summary"]) for p in week["parks"])
+        buttons = "\n".join(
+            f'                    <a class="btn btn-moss" href="../guides/{e(p["slug"])}/">Open the {e(p["title"].split(" from ")[0])} Field Guide</a>'
+            for p in week["parks"])
+        park = f'''
+                <div class="contact-card card links-park">
+                    <p class="eyebrow moss">National Park of the week</p>
+                    <h2>{e(names)}</h2>
+                    <p>{summaries}</p>
+{buttons}
+                </div>'''
     extra = ""
     for link in week["links"]:
         when = f' data-from="{stamp(link["at"])}" hidden' if link["at"] else ""
@@ -182,7 +212,7 @@ def week_block(week):
                     <h2 id="week-{start.isoformat()}">{e(guide['title'])}</h2>
                     <p>{e(guide['summary'])}</p>
                     <a class="btn btn-moss" href="{url}">Open the {e(city)} Field Guide</a>
-                </div>
+                </div>{park}
                 <div class="prompt-grid links-grid">
                 <article class="prompt-card card">
                     <p class="eyebrow plum">Place of the week</p>
