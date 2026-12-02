@@ -1,0 +1,64 @@
+{
+  "chuckys-seafood": {
+    "address": "8 Harbour View Rd, Eastport NL A0G 1Z0, Canada",
+    "appleMapsID": "IBEBC7357ADE88AFF",
+    "latitude": 48.634999,
+    "longitude": -53.753633,
+    "name": "Chucky's Restaurant"
+  },
+  "goowiddy-path": {
+    "address": "Division No. 7, Subdivision D NL, Canada",
+    "appleMapsID": "IC04B6E15E40E55FE",
+    "latitude": 48.579544,
+    "longitude": -53.946861,
+    "name": "Goowiddy Path"
+  },
+  "happy-adventure-inn": {
+    "address": "8 Harbour View Rd, Sandy Cove NL A0K 5C0, Canada",
+    "appleMapsID": "I237490B2EDC4AF9D",
+    "latitude": 48.634997,
+    "longitude": -53.753573,
+    "name": "Happy Adventure Inn"
+  },
+  "louil-hill-trail": {
+    "address": "Highway 310, Cannings Cove NL, Canada",
+    "latitude": 48.645442,
+    "longitude": -53.960965,
+    "name": "Louil Hill Trail"
+  },
+  "malady-head-campground": {
+    "address": "Terra Nova National Park, Traytown NL A0G 4K0, Canada",
+    "appleMapsID": "IE87093BB06273083",
+    "latitude": 48.647311,
+    "longitude": -53.918983,
+    "name": "Malady Head Campground"
+  },
+  "newman-sound-campground": {
+    "address": "Terra Nova National Park, Charlottetown NL, Canada",
+    "appleMapsID": "I6A9715DC6713408",
+    "latitude": 48.543607,
+    "longitude": -53.974232,
+    "name": "Newman Sound Campground"
+  },
+  "outport-trail": {
+    "address": "Division No. 7, Subdivision D NL, Canada",
+    "appleMapsID": "I6E817B82E2A3103B",
+    "latitude": 48.537791,
+    "longitude": -53.978986,
+    "name": "Outport Trail"
+  },
+  "sandy-pond-trail": {
+    "address": "Terra Nova National Park, Charlottetown NL, Canada",
+    "appleMapsID": "IB3B33CBD34C8B349",
+    "latitude": 48.492572,
+    "longitude": -54.019825,
+    "name": "Sandy Pond Trail"
+  },
+  "terra-nova-visitor-centre": {
+    "address": "Division No. 7, Subdivision D NL, Canada",
+    "appleMapsID": "IE6765B007ED22337",
+    "latitude": 48.579304,
+    "longitude": -53.947645,
+    "name": "Terra Nova National Park Visitor Centre"
+  }
+}

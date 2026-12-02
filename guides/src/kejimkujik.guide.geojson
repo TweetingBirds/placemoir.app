@@ -1,0 +1,581 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "kejimkujik",
+    "status": "draft",
+    "kind": "park",
+    "name": "Kejimkujik from the Mersey River to Port Joli",
+    "description": "Two or three days in the park that is also a national historic site: a canoe up the Mersey from Jakes Landing, a guided walk to the Mi'kmaw petroglyphs, Mill Falls and the Ukme'k Trail, a night under the dark-sky preserve's stars, and a drive to the coast for the seals at Harbour Rocks.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Nova Scotia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "cape-breton-highlands",
+      "fundy"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/ns/kejimkujik",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "ns-tourism",
+        "name": "Tourism Nova Scotia",
+        "url": "https://novascotia.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "ns-parks",
+        "name": "Nova Scotia Provincial Parks",
+        "url": "https://parks.novascotia.ca"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "globe-mail",
+        "name": "The Globe and Mail",
+        "url": "https://www.theglobeandmail.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "jeremys-bay-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.24142,
+          44.40571
+        ]
+      },
+      "properties": {
+        "name": "Jeremy's Bay Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's main campground, on Kejimkujik Lake, open Victoria Day weekend to the end of October. Tent and RV sites sit in three loops, with heated oTENTiks, Ôasis pods and rustic cabins at Jim Charles Point. Bookings for 2027 open February 11 at 8 am, first come, first served.",
+        "address": "1223 Jeremys Bay Campground Rd, Caledonia, NS B0T 1B0",
+        "locality": "Jeremy's Bay",
+        "countryCode": "CA",
+        "match": {
+          "query": "Jeremy's Bay Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mersey-river-chalets",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.22206,
+          44.47822
+        ]
+      },
+      "properties": {
+        "name": "Mersey River Chalets",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Seven chalets with wood stoves, kitchens and barbecues on the Mersey River, about 5 km from the park, plus four lodge rooms and campsites. All chalets are wheelchair accessible, and the nature trails and boardwalks suit mobility devices. Cook in on the nights you stay up for the stars.",
+        "address": "315 Mersey River Chalets Rd, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "ns-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thomas-raddall-provincial-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.91969,
+          43.84478
+        ]
+      },
+      "properties": {
+        "name": "Thomas Raddall Provincial Park",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A provincial campground on Port Joli Harbour near Kejimkujik Seaside, with wooded sites, walk-in tent pads near the beach and short birding trails. Its 2026 season ran May 15 to October 12. Book through Nova Scotia Parks, and keep to the shore line to spare the plover nests.",
+        "address": "529 Raddall Park Rd, Port Joli, NS B0T 1S0",
+        "locality": "Port Joli",
+        "countryCode": "CA",
+        "match": {
+          "query": "Thomas Raddall Provincial Park"
+        },
+        "sources": [
+          "ns-parks",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "white-point-beach-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7358,
+          43.9657
+        ]
+      },
+      "properties": {
+        "name": "White Point Beach Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A big, busy, year-round resort on its own beach outside Liverpool, with rooms, oceanfront cottages, treehouses and lakeside glomes, pools, a 1929 Donald Ross nine-hole course and live music in the lounge most nights. Kids love the resident bunnies. Weekends usually need a two-night stay.",
+        "address": "2-75 White Point Beach Resort Rd, Hunts Point, NS B0T 1G0",
+        "locality": "White Point",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "ns-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "quarterdeck-beachside-villas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.81272,
+          43.95417
+        ]
+      },
+      "properties": {
+        "name": "Quarterdeck Beachside Villas & Grill",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Beachfront villas, lofts and studios on mile-long Summerville Beach, with a grill whose dining room and deck look over the sand and indoor and outdoor pools open all year. A quieter base than White Point and a short drive from Kejimkujik Seaside. Ask about weekly and off-season rates.",
+        "address": "7499 Hwy 3, Summerville Centre, NS B0T 1N0",
+        "locality": "Summerville Beach",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lanes-privateer-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.71793,
+          44.04172
+        ]
+      },
+      "properties": {
+        "name": "Lane's Privateer Inn",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Liverpool's long-running inn on the Mersey River, with a pub and dining room serving chowder, seafood and steaks, a two-level patio over the river and local beer on tap. It also has rooms and a small bookstore café. Handy on the drive between the inland park and the coast.",
+        "address": "27 Bristol Ave, Liverpool, NS B0T 1K0",
+        "locality": "Liverpool",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "main-and-mersey",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.71612,
+          44.03872
+        ]
+      },
+      "properties": {
+        "name": "Main & Mersey Dining Room & Coffee Bar",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A Swedish and Canadian couple's Japanese-fusion dining room and coffee bar on Liverpool's Main Street. Order a few plates to share, such as the karaage, or stop in the morning for espresso and pastries baked in house. Dinner hours change by season, so check before you go.",
+        "address": "267 Main St, Liverpool, NS B0T 1K0",
+        "locality": "Liverpool",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "fodors",
+          "globe-mail",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hell-bay-brewing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.71746,
+          44.0383
+        ]
+      },
+      "properties": {
+        "name": "Hell Bay Brewing Co.",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A small brewery that started in a South Shore barn in 2011 and now brews in downtown Liverpool. Its ales are unfiltered, with a long fermentation that lets the sediment settle on its own. Stop in on the way back from the coast, and check opening hours before you go.",
+        "address": "38 Legion St, Liverpool, NS B0T 1K0",
+        "locality": "Liverpool",
+        "countryCode": "CA",
+        "match": {
+          "query": "Hell Bay Brewing"
+        },
+        "sources": [
+          "frommers",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kejimkujik-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2086,
+          44.43829
+        ]
+      },
+      "properties": {
+        "name": "Kejimkujik Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start here for exhibits, maps, the gift shop and program sign-ups. It is open May 21 to October 31, 2027, 8:30 am to 4:30 pm, and rents dark-sky kits from June to October. From November to mid-May most services close and no fees are charged, but the EV chargers work all year.",
+        "address": "3005 Main Pkwy, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "match": {
+          "query": "Kejimkujik Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jakes-landing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.21991,
+          44.4011
+        ]
+      },
+      "properties": {
+        "name": "Jakes Landing",
+        "category": "attraction",
+        "section": "see",
+        "notes": "The paddling hub where the Mersey River meets Kejimkujik Lake. Whynot Adventure rents canoes, kayaks, boards and bikes here from May 21 to October 11, 2027; book a day ahead. Paddle upriver under red maples, or out to the lake's islands. Go early or late, as the wind on the lake peaks at midday.",
+        "address": "Kejimkujik Main Pkwy, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "match": {
+          "query": "Jakes Landing Kejimkujik"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "merrymakedge-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2069,
+          44.38395
+        ]
+      },
+      "properties": {
+        "name": "Merrymakedge Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The park's day-use beach on Kejimkujik Lake, with a paved path, a mobility mat from June 21 to mid-September and a pet area for dogs on leash. Lakeview Café & Eatery at the P4 lot sells fish and chips and soft serve. No lifeguards; don't dive, as rocks hide in the dark water.",
+        "address": "Kejimkujik Main Pkwy, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "match": {
+          "query": "Merrymakedge Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "petroglyph-tours",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.21409,
+          44.38801
+        ]
+      },
+      "properties": {
+        "name": "Mi'kmaw Petroglyph Tours",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Mi'kmaw carvings on the lakeshore rock can be seen only on a Parks Canada tour: a guided walk from the Cultural Landscape Monument at Merrymakedge P1, or a paid petroglyph paddle, from July into early fall. Space is limited: register by phone or at the Visitor Centre.",
+        "address": "Merrymakedge P1, Kejimkujik Main Pkwy, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A guided tour to a restricted site; pinned at the Merrymakedge P1 meeting point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sky-circle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.237,
+          44.408
+        ]
+      },
+      "properties": {
+        "name": "Sky Circle",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The stargazing spot by the campground road in Nova Scotia's only dark-sky preserve, open all year when the weather allows. Bring only a red light; your eyes need 20 to 30 minutes to adjust. In winter, walk or bike in, or watch from the Visitor Centre lot when the roads are icy.",
+        "address": "Jeremys Bay Campground Rd, Caledonia, NS B0T 1B0",
+        "locality": "Jeremy's Bay",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Small stargazing site in the campground with no Apple Maps listing; pinned by the campground road"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "st-catherines-river-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.82633,
+          43.84466
+        ]
+      },
+      "properties": {
+        "name": "St. Catherines River Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The white quartz sand beach on Kejimkujik Seaside, which squeaks underfoot. A platform on the Harbour Rocks Trail looks down on it. It is closed to all entry while piping plovers nest (from late April in 2026), so admire it from above then, and don't swim: currents and undertows are strong.",
+        "address": "St Catherines River Rd, Port Joli, NS B0T 1S0",
+        "locality": "Kejimkujik Seaside",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A beach listed by Apple at its center; reached only on foot from the Seaside trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mill-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.21556,
+          44.43917
+        ]
+      },
+      "properties": {
+        "name": "Mill Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2 km return walk from behind the Visitor Centre down the Mersey to Mill Falls, loudest in spring. The picnic shelter by the falls is open all year. Watch for bikes: the path is shared and leads on to Ukme'k.",
+        "address": "3005 Main Pkwy, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "match": {
+          "query": "Mill Falls Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukmek-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.21622,
+          44.43798
+        ]
+      },
+      "properties": {
+        "name": "Ukme'k Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's newest trail, 6.3 km one way, twisting beside the Mersey from the Mill Falls trailhead. Hikers get a quiet river walk; mountain bikers get optional technical features. A free bike repair stand sits at the trailhead.",
+        "address": "Mill Falls Rd, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "match": {
+          "query": "Ukme'k Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hemlocks-and-hardwoods-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.25327,
+          44.44212
+        ]
+      },
+      "properties": {
+        "name": "Hemlocks and Hardwoods Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 5 km loop from the Big Dam lot to a stand of 300-year-old hemlocks, among Nova Scotia's oldest trees, crossed on a boardwalk that spares their roots. Panels along the way explain the forest. Seasonal road gates lock from early November to spring, which adds walking.",
+        "address": "Big Dam Rd, Maitland Bridge, NS B0T 1B0",
+        "locality": "Maitland Bridge",
+        "countryCode": "CA",
+        "match": {
+          "query": "Hemlocks and Hardwoods Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "harbour-rocks-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.85619,
+          43.8379
+        ]
+      },
+      "properties": {
+        "name": "Harbour Rocks Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The main Seaside walk: 2.8 km one way past bogs and barrens to the shore, where a scope helps you watch harbour and grey seals on the rocks. Keep your distance from seals on the beach. In winter the road and lot aren't plowed, and trails aren't patrolled from November to mid-May.",
+        "address": "1188 St Catherines River Rd, Port Joli, NS B0T 1S0",
+        "locality": "Kejimkujik Seaside",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "ns-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "port-joli-head-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.85654,
+          43.83831
+        ]
+      },
+      "properties": {
+        "name": "Port Joli Head Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A harder 4.4 km loop that leaves the Harbour Rocks Trail, crosses a bog to a Boyds Cove lookout and follows the open coast to Port Joli Head. Rogue waves wash over the headland ledges, so stay well back from the water.",
+        "address": "1188 St Catherines River Rd, Port Joli, NS B0T 1S0",
+        "locality": "Kejimkujik Seaside",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the village of Port Joli, 3 km away"
+        },
+        "sources": [
+          "parks-canada",
+          "ns-tourism"
+        ]
+      }
+    }
+  ]
+}

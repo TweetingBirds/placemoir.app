@@ -1,0 +1,90 @@
+{
+  "anse-blanchette": {
+    "address": "International Appalachian Trail, Gaspé QC, Canada",
+    "appleMapsID": "IFC89F1FC6A986AD",
+    "latitude": 48.786905,
+    "longitude": -64.21799,
+    "name": "Xavier Blanchette House"
+  },
+  "brise-bise": {
+    "address": "135 Rue de la Reine, Gaspé QC G4X 1T5, Canada",
+    "appleMapsID": "I7331D129936A9A54",
+    "latitude": 48.829399,
+    "longitude": -64.483885,
+    "name": "Bistro-Bar le Brise-Bise"
+  },
+  "cafe-des-artistes": {
+    "address": "101 Rue de la Reine, Gaspé QC G4X 1T5, Canada",
+    "appleMapsID": "I4E690BB6C1D4FCDF",
+    "latitude": 48.830066,
+    "longitude": -64.48267,
+    "name": "Café des Artistes"
+  },
+  "cap-bon-ami": {
+    "address": "Cap-Bon-Ami, Gaspé QC, Canada",
+    "latitude": 48.81378,
+    "longitude": -64.222991,
+    "name": "Cap-Bon-Ami"
+  },
+  "des-rosiers-campground": {
+    "address": "122 Boul de Gaspé, Gaspé QC G4X 1A9, Canada",
+    "appleMapsID": "I748A654ABC3B455",
+    "latitude": 48.829106,
+    "longitude": -64.224579,
+    "name": "Des-Rosiers Campground"
+  },
+  "grande-grave": {
+    "address": "2448 Grande-Greve Blvd, Gaspé QC G4X 6L7, Canada",
+    "appleMapsID": "I18091A55EAC82D27",
+    "latitude": 48.791367,
+    "longitude": -64.222861,
+    "name": "Hyman & Sons General Store"
+  },
+  "hotel-plante": {
+    "address": "137 Rue Jacques-Cartier, Gaspé QC G4X 1M8, Canada",
+    "appleMapsID": "I92E582867B10763F",
+    "latitude": 48.831028,
+    "longitude": -64.485146,
+    "name": "Hôtel Plante"
+  },
+  "la-chute": {
+    "address": "Route 132, Gaspé QC, Canada",
+    "appleMapsID": "IB6B053E65BD6E28E",
+    "latitude": 48.843033,
+    "longitude": -64.264915,
+    "name": "Sentier De La Chute"
+  },
+  "motel-du-haut-phare": {
+    "address": "1334 Boulevard de Cap-Des-Rosiers, Gaspé QC G4X 6H3, Canada",
+    "appleMapsID": "I768F55861B1255EA",
+    "latitude": 48.856113,
+    "longitude": -64.203713,
+    "name": "Motel du Haut Phare"
+  },
+  "penouille": {
+    "address": "Penouille, Gaspé QC, Canada",
+    "latitude": 48.858967,
+    "longitude": -64.424773,
+    "name": "Penouille"
+  },
+  "petit-gaspe-campground": {
+    "address": "Petit-Gaspé, Gaspé QC, Canada",
+    "latitude": 48.807224,
+    "longitude": -64.251311,
+    "name": "Petit-Gaspé"
+  },
+  "visitor-discovery-centre": {
+    "address": "1438 Chemin du Cap-Bon-Ami, Gaspé QC G4X 6G7, Canada",
+    "appleMapsID": "I1FCB4D8FA6B055BB",
+    "latitude": 48.83852,
+    "longitude": -64.214337,
+    "name": "Visitor Information And Discovery Centre"
+  },
+  "whale-watching-grande-grave": {
+    "address": "2448 Grande-Greve Blvd, Gaspé QC G4X 6L7, Canada",
+    "appleMapsID": "IB19A7CF1F2F55F1D",
+    "latitude": 48.79208,
+    "longitude": -64.224568,
+    "name": "Croisières Baie de Gaspé"
+  }
+}

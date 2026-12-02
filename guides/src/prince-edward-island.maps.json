@@ -1,0 +1,148 @@
+{
+  "balsam-hollow-trail": {
+    "address": "Resort Mun. Stan.B.-Hope R.-Bayv.-Cavend.-N.Rust. PE, Canada",
+    "appleMapsID": "IF59E742ED18F7714",
+    "latitude": 46.48626,
+    "longitude": -63.381495,
+    "name": "Balsam Hollow Trail"
+  },
+  "barachois-inn": {
+    "address": "2193 Church Rd, North Rustico PE C0A 1X0, Canada",
+    "appleMapsID": "I6DAA88D543156166",
+    "latitude": 46.423241,
+    "longitude": -63.284769,
+    "name": "Barachois Inn"
+  },
+  "blue-mussel-cafe": {
+    "address": "5033 Rustico Rd, Rustico PE C0A 1N0, Canada",
+    "appleMapsID": "I2AD33443CBF2C422",
+    "latitude": 46.402317,
+    "longitude": -63.255506,
+    "name": "Blue Mussel Cafe"
+  },
+  "brackley-beach": {
+    "address": "Charlottetown PE, Canada",
+    "appleMapsID": "I37D2726A3386513A",
+    "latitude": 46.431291,
+    "longitude": -63.211556,
+    "name": "Brackley Beach"
+  },
+  "cavendish-beach": {
+    "address": "7591 Cawnpore Ln, Rustico PE C0A 1N0, Canada",
+    "appleMapsID": "I3BFF8D2282C26A4",
+    "latitude": 46.499692,
+    "longitude": -63.393259,
+    "name": "Cavendish Beach"
+  },
+  "cavendish-campground": {
+    "address": "357 Graham's Ln, New Glasgow PE C0A 1N0, Canada",
+    "appleMapsID": "I67A25D3CBE274B99",
+    "latitude": 46.496383,
+    "longitude": -63.407722,
+    "name": "Cavendish Campground"
+  },
+  "cavendish-dunelands-trail": {
+    "address": "357 Graham's Ln, Rustico PE C0A 1N0, Canada",
+    "appleMapsID": "IFAD5F24FC2A43196",
+    "latitude": 46.498022,
+    "longitude": -63.406867,
+    "name": "Cavendish Dunelands Trail"
+  },
+  "covehead-lighthouse": {
+    "address": "1430-1530 Gulf Shore Pky E, York PE C0A 1P0, Canada",
+    "appleMapsID": "I696672ACAFCA6161",
+    "latitude": 46.430089,
+    "longitude": -63.143223,
+    "name": "Covehead Harbour Lighthouse"
+  },
+  "dalvay-by-the-sea": {
+    "address": "16 Cottage Cres, Dalvay PE C0A 1P0, Canada",
+    "appleMapsID": "I49D3D43F6C80776D",
+    "latitude": 46.414713,
+    "longitude": -63.07332,
+    "name": "Dalvay By The Sea"
+  },
+  "fishermans-wharf-lobster-suppers": {
+    "address": "7230 Rustico Rd, North Rustico PE C0A 1X0, Canada",
+    "appleMapsID": "IB98AA5504C62122D",
+    "latitude": 46.458016,
+    "longitude": -63.312632,
+    "name": "Fisherman's Wharf Lobster Suppers"
+  },
+  "green-gables-heritage-place": {
+    "address": "8619 Cavendish Rd, Cavendish PE C0A 1N0, Canada",
+    "appleMapsID": "IB6BF89C7B3922AFB",
+    "latitude": 46.48873,
+    "longitude": -63.382034,
+    "name": "Green Gables Heritage Place"
+  },
+  "greenwich-dunes-trail": {
+    "address": "Greenwich Dunes Tr, West St. Peters PE, Canada",
+    "latitude": 46.443553,
+    "longitude": -62.705073,
+    "name": "Greenwich Dunes Tr"
+  },
+  "greenwich-interpretation-centre": {
+    "address": "59 Wild Rose Rd, Greenwich PE C0A 2A0, Canada",
+    "appleMapsID": "IE698A04460B78F95",
+    "latitude": 46.444673,
+    "longitude": -62.681701,
+    "name": "Greenwich Interpretation Centre"
+  },
+  "kindred-spirits": {
+    "address": "46 Memory LN, Cavendish PE C0A 1N0, Canada",
+    "appleMapsID": "I589292DE45879D2",
+    "latitude": 46.487763,
+    "longitude": -63.38436,
+    "name": "Kindred Spirits Inn & Cottages"
+  },
+  "new-glasgow-lobster-suppers": {
+    "address": "604 Route 258, New Glasgow PE C0A 1N0, Canada",
+    "appleMapsID": "IB2E3B640B9A55ADD",
+    "latitude": 46.410123,
+    "longitude": -63.345809,
+    "name": "New Glasgow Lobster Suppers"
+  },
+  "north-rustico-beach": {
+    "address": "North Rustico Beach, Hunter River PE, Canada",
+    "appleMapsID": "I9BD318451F8ADB6F",
+    "latitude": 46.460732,
+    "longitude": -63.295392,
+    "name": "North Rustico Beach"
+  },
+  "richards-fresh-seafood": {
+    "address": "9 Wharf Rd, Covehead PE C0A 1P0, Canada",
+    "appleMapsID": "IE240CF6464253087",
+    "latitude": 46.428787,
+    "longitude": -63.145382,
+    "name": "Richard's Fresh Seafood"
+  },
+  "shaws-hotel": {
+    "address": "99 Apple Tree Rd, Brackley Beach, PE C1E 0Z4, Canada",
+    "appleMapsID": "I8C3A865164EC4D9C",
+    "latitude": 46.424044,
+    "longitude": -63.191637,
+    "name": "Shaw's Hotel"
+  },
+  "stanhope-beach": {
+    "address": "850–904 Gulf Shore Pky, York PE, Canada",
+    "appleMapsID": "ICA80335A9CA6E57C",
+    "latitude": 46.421678,
+    "longitude": -63.103625,
+    "name": "Stanhope Beach"
+  },
+  "stanhope-campground": {
+    "address": "983 Gulf Shore Pky, Stanhope PE C0A 1P0, Canada",
+    "appleMapsID": "I365E0E1E73916E9B",
+    "latitude": 46.422422,
+    "longitude": -63.110251,
+    "name": "Stanhope Campground"
+  },
+  "the-dunes-cafe": {
+    "address": "15-3622 Brackley Point Rd, Brackley Beach, PE C1E 2P2, Canada",
+    "appleMapsID": "IE2290DEAA01A5023",
+    "latitude": 46.412531,
+    "longitude": -63.197554,
+    "name": "The Dunes Studio Gallery & Café"
+  }
+}

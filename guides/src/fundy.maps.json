@@ -1,0 +1,130 @@
+{
+  "alma-beach": {
+    "address": "Fundy National Park, Alma NB, Canada",
+    "latitude": 45.596639,
+    "longitude": -64.954757,
+    "name": "Fundy National Park"
+  },
+  "alma-lobster-shop": {
+    "address": "36 Shore Ln, Alma NB E4H 1L1, Canada",
+    "appleMapsID": "IF8322C109DE78374",
+    "latitude": 45.60109,
+    "longitude": -64.941773,
+    "name": "Alma Lobster Shop"
+  },
+  "coastal-trail": {
+    "address": "Fundy National Park, Fundy National Park NB, Canada",
+    "latitude": 45.592711,
+    "longitude": -64.956144,
+    "name": "Fundy National Park"
+  },
+  "dickson-falls-trail": {
+    "address": "Alma NB E4H 4X6, Canada",
+    "appleMapsID": "I2E5F5FDF88AB4B30",
+    "latitude": 45.58669,
+    "longitude": -64.97444,
+    "name": "Dickson Falls Trail"
+  },
+  "fundy-highlands-chalets": {
+    "address": "8714 Route 114, Fundy National Park NB E4H 4V3, Canada",
+    "appleMapsID": "I953FCFD4DA84A3D9",
+    "latitude": 45.598133,
+    "longitude": -64.959948,
+    "name": "Fundy Highlands Motel & Chalets"
+  },
+  "headquarters-campground": {
+    "address": "8 Route 114, Fundy National Park NB E4H 4X6, Canada",
+    "appleMapsID": "I7E0A6387F63FBD13",
+    "latitude": 45.596365,
+    "longitude": -64.951939,
+    "name": "Headquarters Campground"
+  },
+  "headquarters-visitor-centre": {
+    "address": "Fundy National Park, Alma NB, Canada",
+    "latitude": 45.596639,
+    "longitude": -64.954757,
+    "name": "Fundy National Park"
+  },
+  "herring-cove-beach-trail": {
+    "address": "Fundy National Park, Fundy National Park NB, Canada",
+    "appleMapsID": "I5C26A8993BAB1760",
+    "latitude": 45.574899,
+    "longitude": -64.967919,
+    "name": "Herring Cove Beach"
+  },
+  "holy-whale-brewery": {
+    "address": "8576 Main St, Alma NB E4H 1N4, Canada",
+    "appleMapsID": "IC47B7E2DF118E20A",
+    "latitude": 45.602348,
+    "longitude": -64.94283,
+    "name": "Holy Whale Brewery"
+  },
+  "hopewell-rocks": {
+    "address": "131 Discovery Rd, Hopewell Cape NB E4H 4Z5, Canada",
+    "appleMapsID": "I9A1C32B00F8A0CCD",
+    "latitude": 45.821742,
+    "longitude": -64.575577,
+    "name": "Hopewell Rocks Provincial Park"
+  },
+  "kellys-bake-shop": {
+    "address": "8587 Main St, Alma NB E4H 1N6, Canada",
+    "appleMapsID": "IBE3E05A0B20CFC60",
+    "latitude": 45.601612,
+    "longitude": -64.943694,
+    "name": "Kelly's Bake Shop"
+  },
+  "parkland-village-inn": {
+    "address": "8601 Main St, Alma NB E4H 1N6, Canada",
+    "appleMapsID": "I5629DB2CD0B8CC02",
+    "latitude": 45.600959,
+    "longitude": -64.944925,
+    "name": "Parkland Village Inn"
+  },
+  "point-wolfe-campground": {
+    "address": "810 Point Wolfe Road, Fundy National Park NB E4H 4T7, Canada",
+    "appleMapsID": "I66F5192FA0E135E2",
+    "latitude": 45.552799,
+    "longitude": -65.016532,
+    "name": "Point Wolfe Campground"
+  },
+  "point-wolfe-covered-bridge": {
+    "address": "Fundy Crct, Alma NB, Canada",
+    "appleMapsID": "I2A92A98C55342567",
+    "latitude": 45.550621,
+    "longitude": -65.013045,
+    "name": "Point Wolfe Bridge"
+  },
+  "saltwater-pool": {
+    "address": "Fundy National Park, Alma NB, Canada",
+    "latitude": 45.586189,
+    "longitude": -64.975981,
+    "name": "Fundy National Park"
+  },
+  "shiphaven-trail": {
+    "address": "Fundy National Park, Alma NB E4H 4X6, Canada",
+    "appleMapsID": "IE9CA0D4C1CAEEA98",
+    "latitude": 45.546214,
+    "longitude": -65.019064,
+    "name": "Shiphaven Trail"
+  },
+  "third-vault-falls-trail": {
+    "address": "Fundy Circt, Alma NB, Canada",
+    "appleMapsID": "IF37B89C328E06E1C",
+    "latitude": 45.62479,
+    "longitude": -65.026005,
+    "name": "Third Vault Falls Trail"
+  },
+  "vista-ridge-cottages": {
+    "address": "4-41 Foster Rd, Alma NB E4H 1G9, Canada",
+    "appleMapsID": "I4E94A90B596CFAAE",
+    "latitude": 45.602205,
+    "longitude": -64.939778,
+    "name": "Vista Ridge"
+  },
+  "wolfe-lake-visitor-centre": {
+    "address": "Wolfe Lake, Waterford NB, Canada",
+    "latitude": 45.65687,
+    "longitude": -65.139666,
+    "name": "Wolfe Lake"
+  }
+}

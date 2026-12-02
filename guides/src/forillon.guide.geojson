@@ -1,0 +1,686 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "forillon",
+    "status": "draft",
+    "kind": "park",
+    "name": "Forillon from Cap-Gaspé to Penouille",
+    "description": "Two or three days at the tip of the Gaspé Peninsula: the walk out to the lighthouse at Cap-Gaspé, the cod-fishing village of Grande-Grave, the tower on Mont Saint-Alban, a whale-watching boat out of Grande-Grave harbour, and the warm sand of Penouille, with seafood in Gaspé afterwards.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Québec",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "bonjour-quebec",
+        "name": "Bonjour Québec (Tourisme Québec)",
+        "url": "https://www.bonjourquebec.com"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/qc/forillon",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "tl",
+        "name": "Travel + Leisure",
+        "url": "https://www.travelandleisure.com"
+      },
+      {
+        "id": "tastet",
+        "name": "Tastet",
+        "url": "https://tastet.ca"
+      },
+      {
+        "id": "tourisme-gaspesie",
+        "name": "Tourisme Gaspésie",
+        "url": "https://www.tourisme-gaspesie.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "hotel-plante",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.48512,
+          48.83125
+        ]
+      },
+      "properties": {
+        "name": "Hôtel Plante",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A downtown Gaspé hotel open all year, with an indoor pool, a spa, a terrace and a view of the bay. Some rooms and studios have kitchenettes, handy for packing picnic lunches before a day in the park.",
+        "address": "137 Rue Jacques-Cartier, Gaspé, QC G4X 1M8",
+        "locality": "Gaspé",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q111392674"
+        },
+        "sources": [
+          "fodors",
+          "bonjour-quebec"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "motel-du-haut-phare",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.20445,
+          48.85578
+        ]
+      },
+      "properties": {
+        "name": "Motel du Haut Phare",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A small seafront motel facing the Cap-des-Rosiers lighthouse, just outside the park's North Area, with motel rooms and a few cottages; many units have kitchenettes, and there is a barbecue on site. It opens for the summer season only, and dates are set each year, so check before you book.",
+        "address": "1334 Boulevard de Cap-des-Rosiers, Gaspé, QC G4X 6H3",
+        "locality": "Cap-des-Rosiers",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "bonjour-quebec"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oasis-des-rosiers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.222,
+          48.8288
+        ]
+      },
+      "properties": {
+        "name": "Ôasis at Des-Rosiers",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Five raised, drop-shaped shelters at Des-Rosiers campground looking out to sea, each sleeping two adults and up to two children. Bring sleeping bags, a stove and your own food; cooking happens outside. Reservations for 2027 open February 4 at 8 a.m. ET.",
+        "address": "Des-Rosiers Campground, Chemin du Cap-Bon-Ami, Gaspé, QC",
+        "locality": "North Area",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Accommodation units inside a park campground, not a separate Apple Maps place"
+        },
+        "sources": [
+          "parks-canada",
+          "tl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "petit-gaspe-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.25833,
+          48.81
+        ]
+      },
+      "properties": {
+        "name": "Petit-Gaspé Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The wooded campground in the South Area, with paved loops, sites with and without power, and the recreation centre's heated pool and laundry close by. Every site can be booked. Tap water is sometimes not drinkable, so bring a supply.",
+        "address": "Boulevard de Grande-Grève, Gaspé, QC",
+        "locality": "South Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q113261247"
+        },
+        "match": {
+          "query": "Camping Petit-Gaspé"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "des-rosiers-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.2246,
+          48.8291
+        ]
+      },
+      "properties": {
+        "name": "Des-Rosiers Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A semi-wooded campground near the sea in the North Area, next to the visitor and discovery centre and a playground. About 40 sites have power. If you arrive after hours, look for your name and site number posted at the entrance kiosk, then register by 10:30 the next morning.",
+        "address": "122 Boul de Gaspé, Gaspé, QC G4X 1A9",
+        "locality": "North Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q113261257"
+        },
+        "match": {
+          "query": "Des-Rosiers Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brise-bise",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.4829,
+          48.8301
+        ]
+      },
+      "properties": {
+        "name": "Brise-Bise",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A downtown Gaspé bistro-bar that has staged live shows since the 1980s, with seafood at the heart of the menu. It opens daily from 11 a.m.; call 418-368-1456 to reserve. Café des Artistes is a short walk along Rue de la Reine.",
+        "address": "135 Rue de la Reine, Gaspé, QC G4X 1T5",
+        "locality": "Gaspé",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "tastet",
+          "tourisme-gaspesie"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cafe-des-artistes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.4837,
+          48.8306
+        ]
+      },
+      "properties": {
+        "name": "Café des Artistes",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A family-run café and coffee roastery in the centre of Gaspé, with a terrace and a view. Breakfast is served until 11, and supper from 4 p.m. Come early for coffee and pick up a bag of beans roasted on site.",
+        "address": "101 Rue de la Reine, Gaspé, QC",
+        "locality": "Gaspé",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "tastet"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "visitor-discovery-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.21482,
+          48.8383
+        ]
+      },
+      "properties": {
+        "name": "Visitor Information and Discovery Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main centre in the North Area, with camper registration, an exhibit on Forillon's rocks and wildlife, a space for the Mi'gmaq of Gespeg, a shop and EV chargers. The Prélude-à-Forillon boardwalk starts outside. Closed in the off-season.",
+        "address": "1438 Chemin du Cap-Bon-Ami, Gaspé, QC",
+        "locality": "North Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q139862238"
+        },
+        "match": {
+          "query": "Forillon Visitor Information and Discovery Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "penouille",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.4325,
+          48.84972
+        ]
+      },
+      "properties": {
+        "name": "Penouille",
+        "category": "beach",
+        "section": "see",
+        "notes": "A sand spit inside Gaspé Bay, where the sheltered water gets warm enough for a swim; there are no lifeguards. A small visitor centre at the entrance has a beach wheelchair and an adapted electric cart. Stay out of the salt marsh on the north side.",
+        "address": "1238 Boulevard de Forillon, Gaspé, QC",
+        "locality": "Penouille",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q113244583"
+        },
+        "match": {
+          "query": "Plage de Penouille"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fort-peninsule",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.39703,
+          48.8534
+        ]
+      },
+      "properties": {
+        "name": "Fort Péninsule",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Underground Second World War gun battery built to guard Gaspé Bay from submarines, the only one in Québec kept whole and open to visitors. There are picnic tables and a toilet. It sits on Route 132 near Penouille; pair the two.",
+        "address": "Route 132, Gaspé, QC",
+        "locality": "Penouille",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q139862108"
+        },
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grande-grave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.22301,
+          48.79138
+        ]
+      },
+      "properties": {
+        "name": "Grande-Grave Heritage Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The old cod-fishing settlement in the South Area: the Hyman & Sons general store, still stocked as in its company-store days, a warehouse exhibit on the cod trade and the Dolbel-Roberts house. Open in summer. The Gavey-Bartlett houses area is closed.",
+        "address": "Boulevard de Grande-Grève, Gaspé, QC",
+        "locality": "South Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q40157057"
+        },
+        "match": {
+          "query": "Hyman & Sons General Store"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "anse-blanchette",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.218,
+          48.7869
+        ]
+      },
+      "properties": {
+        "name": "L'Anse-Blanchette",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The Blanchette family's fisher-farmer homestead in a cove south of Grande-Grave: house, barn, fish shed and cod-drying racks, with costumed interpreters in summer. Leave time for the short film shown in the barn.",
+        "address": "Les Graves Trail, Gaspé, QC",
+        "locality": "South Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q112871211"
+        },
+        "match": {
+          "query": "Xavier Blanchette House"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cap-bon-ami",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.21944,
+          48.80694
+        ]
+      },
+      "properties": {
+        "name": "Cap-Bon-Ami",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A pebble beach and lookout under the cliffs at the end of Chemin du Cap-Bon-Ami, good for watching the seabirds that nest and feed here. The steep Mont-Saint-Alban trail starts here too, and a tents-only campground sits nearby.",
+        "address": "Chemin du Cap-Bon-Ami, Gaspé, QC",
+        "locality": "North Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q113244595"
+        },
+        "match": {
+          "query": "Cap-Bon-Ami"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "whale-watching-grande-grave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.2246,
+          48.7921
+        ]
+      },
+      "properties": {
+        "name": "Whale-Watching Cruise, Grande-Grave Harbour",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Croisières Baie de Gaspé runs 2.5-hour trips daily from early June to late October, on a 47-seat boat or two 12-seat Zodiacs, looking for humpback and blue whales and white-sided dolphins. Suits are provided but bring warm layers. Park entry fees apply in season.",
+        "address": "2448 Grande-Greve Blvd, Gaspé, QC G4X 6L7",
+        "locality": "South Area",
+        "countryCode": "CA",
+        "match": {
+          "query": "Croisières Baie de Gaspé"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "croisiere-forillon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.21222,
+          48.83972
+        ]
+      },
+      "properties": {
+        "name": "Croisière Forillon, Cap-des-Rosiers Harbour",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A two-hour boat trip along the north-shore cliffs to Cap-Bon-Ami, with harbour seals, seabirds and a try at mackerel fishing, run by Griffon Aventure from mid-June to early September. Booking is essential; bring rain gear and a warm layer.",
+        "address": "Cap-des-Rosiers Harbour, Gaspé, QC",
+        "locality": "North Area",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "les-graves-cap-gaspe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.19472,
+          48.76861
+        ]
+      },
+      "properties": {
+        "name": "Les Graves Trail to Cap-Gaspé",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Coves and old fields to the lighthouse at Cap-Gaspé, 95 m above the sea, and down to Land's End below it. From L'Anse-aux-Amérindiens it is 8 km return on the trail or 6.4 km on the gravel road, the only part open to bikes; 15.2 km from Grande-Grave.",
+        "address": "L'Anse-aux-Amérindiens, Gaspé, QC",
+        "locality": "South Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q115064873"
+        },
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mont-saint-alban",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.245,
+          48.805
+        ]
+      },
+      "properties": {
+        "name": "Mont-Saint-Alban Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A climb through forest to the observation tower at 285 m, with sea and cliffs all around: 5.3 km there and back from Petit-Gaspé beach, or a 7.2-km loop. The Cap-Bon-Ami side is shorter but its first kilometre is very steep. Picnic on the beach after.",
+        "address": "Petit-Gaspé Beach, Gaspé, QC",
+        "locality": "South Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q115064916"
+        },
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-chute",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.26511,
+          48.84296
+        ]
+      },
+      "properties": {
+        "name": "La Chute Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short loop, 1 km with stairs and steep bits, through maple and cedar to a 17-m waterfall with a red chair at its foot. The lot is on Route 132 halfway between the North and South areas. No bikes; Le Pic-bois links it to Le Castor.",
+        "address": "Route 132, Gaspé, QC",
+        "locality": "Route 132",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q139862201"
+        },
+        "match": {
+          "query": "Sentier La Chute"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "le-castor",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.23442,
+          48.83988
+        ]
+      },
+      "properties": {
+        "name": "Le Castor Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2.9-km return on stone dust past beaver ponds to a viewing platform; bring patience for a chance of beavers at work. Bikes share the trail, so walk on the left. Le Ruisseau branches off for a quiet forest loop.",
+        "address": "Route 132, Gaspé, QC",
+        "locality": "North Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q139862217"
+        },
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "du-banc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.21083,
+          48.85056
+        ]
+      },
+      "properties": {
+        "name": "Du Banc Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 4-km return along the shore between the Cap-des-Rosiers lot and the discovery centre, with views of the cliffs and the lighthouse. Stop at the Irish Memorial to the Carricks wreck of 1847, and climb the lookout tower.",
+        "address": "Boulevard du Cap-des-Rosiers, Gaspé, QC",
+        "locality": "North Area",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-taiga",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.43685,
+          48.85139
+        ]
+      },
+      "properties": {
+        "name": "La Taïga Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3-km return through the low, lichen-floored taiga forest on the Penouille spit, rare this close to sea level, to a bird blind on the salt marsh. The start is 1 km from the Penouille lot. Stay on the path, and bring binoculars.",
+        "address": "Penouille, Gaspé, QC",
+        "locality": "Penouille",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q139862093"
+        },
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prelude-a-forillon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.21639,
+          48.83917
+        ]
+      },
+      "properties": {
+        "name": "Prélude-à-Forillon Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.5-km boardwalk loop from the discovery centre through hardwoods to a pebble beach, built for wheelchairs, with multi-sensory exhibits. An all-terrain wheelchair bike can be borrowed free for it or Du Banc; call 418-368-5505 to book.",
+        "address": "1438 Chemin du Cap-Bon-Ami, Gaspé, QC",
+        "locality": "North Area",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q115064929"
+        },
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

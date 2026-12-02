@@ -1,0 +1,536 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "kouchibouguac",
+    "status": "draft",
+    "kind": "park",
+    "name": "Kouchibouguac from Kellys Beach to Bouctouche",
+    "description": "Two or three days on New Brunswick's Acadian coast: the boardwalk over the lagoon to Kellys Beach, warm water at Callanders, the bog tower at dawn, 60 km of gravel bike paths, and Acadian stories and seafood down the shore in Bouctouche.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "New Brunswick",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "fundy",
+      "cape-breton-highlands"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nb/kouchibouguac",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "tnb",
+        "name": "Tourism New Brunswick",
+        "url": "https://tourismnewbrunswick.ca"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "cbc",
+        "name": "CBC News New Brunswick",
+        "url": "https://www.cbc.ca/news/canada/new-brunswick"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "south-kouchibouguac-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.93566,
+          46.82002
+        ]
+      },
+      "properties": {
+        "name": "South Kouchibouguac Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's main campground on the Kouchibouguac River: 311 bookable sites, from unserviced to full hookups and including 25 oTENTiks, showers and kitchen shelters. The bike paths link right in. In 2026 it ran May 20 to October 12; reserve through Parks Canada.",
+        "address": "South Kouchibouguac Campground, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "South Kouchibouguac Campground"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cote-a-fabien-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.93858,
+          46.83241
+        ]
+      },
+      "properties": {
+        "name": "Côte-à-Fabien Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A quiet 34-site tent campground on the lagoon by Loggiecroft wharf, with pit toilets and hand pumps but no showers. 14 sites are walk-in, up to 200 m from the car. The well is under a boil-water advisory, so bring drinking water. Open late June to early September.",
+        "address": "Loggiecroft Rd, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Côte-à-Fabien Campground"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dune-view-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.6892,
+          46.4847
+        ]
+      },
+      "properties": {
+        "name": "Auberge Vue d'la Dune / Dune View Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A small family-run inn and restaurant on the shore road to the Bouctouche dune, with a private beach. Its three rooms each have a soaker tub, and summer stays include breakfast. Rooms booked July 1 to September 10 are non-refundable, so be sure of your dates.",
+        "address": "589 Route 475, Bouctouche, NB",
+        "locality": "Bouctouche",
+        "countryCode": "CA",
+        "match": {
+          "query": "Auberge Vue d'la Dune"
+        },
+        "sources": [
+          "frommers",
+          "tnb",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kellys-beach-canteen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.916,
+          46.8205
+        ]
+      },
+      "properties": {
+        "name": "Kellys Beach Canteen",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A snack counter by the Kellys Beach parking area, at the start of the boardwalk. It usually runs from mid-June to early September, so outside those weeks bring a picnic for the beach. Buy lunch before you set off down the boardwalk.",
+        "address": "Kellys Beach, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Seasonal beach canteen with no listing of its own; pinned at the Kellys Beach lot"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dune-view-inn-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.6892,
+          46.4847
+        ]
+      },
+      "properties": {
+        "name": "Restaurant at Auberge Vue d'la Dune",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Chef Carson cooks local seafood here, with produce from the inn's own farm when it can, in a dining room that looks out over the water. It's open all year with hours that change by season, and much of the menu is gluten-friendly. Call before you drive over in winter.",
+        "address": "589 Route 475, Bouctouche, NB",
+        "locality": "Bouctouche",
+        "countryCode": "CA",
+        "match": {
+          "query": "Auberge Vue d'la Dune"
+        },
+        "sources": [
+          "frommers",
+          "tnb",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bouctouche-farmers-market",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.71931,
+          46.47334
+        ]
+      },
+      "properties": {
+        "name": "Bouctouche Farmers' Market",
+        "category": "market",
+        "section": "eat",
+        "notes": "A big market hall in Bouctouche, opened in 2018 after a 2015 fire destroyed the old one, where local farmers, bakers, food makers and artisans sell their goods. Check the market's calendar for opening days before you go, then stock up for camping.",
+        "address": "9 Irving Blvd, Bouctouche, NB",
+        "locality": "Bouctouche",
+        "countryCode": "CA",
+        "match": {
+          "query": "Bouctouche Farmers Market"
+        },
+        "sources": [
+          "cbc",
+          "tnb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kouchibouguac-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.00541,
+          46.773
+        ]
+      },
+      "properties": {
+        "name": "Kouchibouguac Visitor Reception Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start here for maps and advice, plus two exhibits: one on the park's coast and one on the 228 households expropriated to create it. It was closed for the season as of late November 2026. In winter, the Pijeboogwek shelter across the road handles rentals.",
+        "address": "186 Route 117, Kouchibouguac, NB E4X 2P1",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the park itself, 7.6 km away"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kellys-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.9055,
+          46.824
+        ]
+      },
+      "properties": {
+        "name": "Kellys Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The park's main beach, on a barrier island of dunes facing the Northumberland Strait, where lifeguards watch over the water in summer. Dogs are banned on the boardwalk and barrier islands. Stay behind the fences that protect piping plover nests.",
+        "address": "Kellys Beach, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Natural feature, not in Apple Maps"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "callanders-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.90627,
+          46.81026
+        ]
+      },
+      "properties": {
+        "name": "Callanders Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "A shallow lagoon beach 5 km from the main campground, with a big field for picnics and kites. There's no lifeguard, but leashed dogs are welcome. It's a top spot for soft-shell clam digging, which needs a permit.",
+        "address": "Callanders Beach, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Callanders Beach"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "le-pays-de-la-sagouine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.7129,
+          46.4626
+        ]
+      },
+      "properties": {
+        "name": "Le Pays de la Sagouine",
+        "category": "attraction",
+        "section": "see",
+        "notes": "An Acadian village of theatre, stories and song on a small island in Bouctouche Bay, opened in 1992 around the characters of Antonine Maillet's La Sagouine. Spring shows run April to June. The 2027 summer dates and prices weren't out in December 2026, so check before you plan around them.",
+        "address": "57 Acadie St, Bouctouche, NB E4S 2T7",
+        "locality": "Bouctouche",
+        "countryCode": "CA",
+        "match": {
+          "query": "Le Pays de la Sagouine"
+        },
+        "sources": [
+          "official",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irving-eco-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.6912,
+          46.5314
+        ]
+      },
+      "properties": {
+        "name": "Irving Eco-Centre: La Dune de Bouctouche",
+        "category": "park",
+        "section": "see",
+        "notes": "A free park on a 12 km sand spit across Bouctouche Bay. An 800 m boardwalk runs over the salt marsh and dune, with ramps and stairs down to the beach. Dogs can't go on the dune, but staff run a free kennel while you walk.",
+        "address": "1932 Route 475, St-Édouard-de-Kent, NB E4S 4W9",
+        "locality": "Saint-Édouard-de-Kent",
+        "countryCode": "CA",
+        "match": {
+          "query": "Irving Eco-Centre La Dune de Bouctouche"
+        },
+        "sources": [
+          "official",
+          "frommers",
+          "tnb"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kellys-beach-boardwalk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.916,
+          46.8205
+        ]
+      },
+      "properties": {
+        "name": "Kellys Beach Boardwalk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's most-walked trail: 1.2 km one way, 30 to 45 minutes, over salt marsh and lagoon to the beach, with signs about how the dunes form. It's easy but closed to bikes and dogs, so lock up at the lot and leave the dog at home.",
+        "address": "Kellys Beach, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Kellys Beach Boardwalk"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bog-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.95042,
+          46.81356
+        ]
+      },
+      "properties": {
+        "name": "Bog Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.9 km one-way walk, 1 to 1.5 hours, through forest to the edge of a big peat bog. Climb the six-metre spiral tower for the view, then follow the boardwalk out past carnivorous plants. Come early in the morning, when moose are sometimes out.",
+        "address": "Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "migmaq-cedar-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.90627,
+          46.81026
+        ]
+      },
+      "properties": {
+        "name": "Mi'gmaq Cedar Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.9 km loop, about 30 minutes, from the edge of the Callanders Beach field. Boardwalks carry you through a damp white-cedar swamp, with panels on how the Mi'gmaq use the tree, and out to a lagoon view. Pair it with an afternoon at the beach.",
+        "address": "Callanders Beach, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "osprey-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.937,
+          46.833
+        ]
+      },
+      "properties": {
+        "name": "Osprey Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 5.1 km loop, 1.5 to 2 hours, from the group-camping lot at the end of Loggiecroft Road, along Rankin Brook to a fine view at the tip of the Black River peninsula. Few people come here. Watch for ospreys and bald eagles fishing.",
+        "address": "Loggiecroft Rd, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Osprey Trail Kouchibouguac"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kouchibouguac-river-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.93566,
+          46.82002
+        ]
+      },
+      "properties": {
+        "name": "Kouchibouguac River Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's longest trail: 11.3 km one way, 4.5 to 5 hours, along the south bank of the river from Patterson to the main campground. You pass sandstone ledges and the famous leaning pine. Plan a car shuttle, or walk just a section from the campground.",
+        "address": "South Kouchibouguac Campground, Kouchibouguac National Park, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A long trail with no single trailhead; pinned at its campground end"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kouchibouguac-bike-paths",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.00541,
+          46.773
+        ]
+      },
+      "properties": {
+        "name": "Kouchibouguac Bike Paths",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "60 km of gravel paths run past fields, bogs, lagoons and Acadian forest, with rest shelters and plenty of signs; the Major Kollock trail is the rougher ride. In winter, fat bikes use groomed trails. No rentals were offered at Ryans in 2026, so bring your own bike.",
+        "address": "Pijeboogwek, Route 117, Kouchibouguac, NB",
+        "locality": "Kouchibouguac National Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A trail network, not a single place; pinned at the Pijeboogwek hub across from the visitor centre"
+        },
+        "sources": [
+          "parks-canada",
+          "frommers"
+        ]
+      }
+    }
+  ]
+}
