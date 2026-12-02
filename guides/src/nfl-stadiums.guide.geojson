@@ -3,7 +3,7 @@
   "placemoirGuide": "0.3",
   "guide": {
     "id": "nfl-stadiums",
-    "status": "draft",
+    "status": "published",
     "kind": "checklist",
     "name": "NFL stadiums from Lambeau Field to SoFi",
     "description": "All 30 stadiums where the NFL's 32 teams play at home in 2026, from Lambeau Field and Arrowhead to the Bills' new Highmark Stadium.",
@@ -67,7 +67,8 @@
         "locality": "Orchard Park",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -89,7 +90,8 @@
         "locality": "Foxborough",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -111,7 +113,8 @@
         "locality": "East Rutherford",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -133,7 +136,8 @@
         "locality": "South Philadelphia",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -155,7 +159,8 @@
         "locality": "North Shore",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -177,7 +182,8 @@
         "locality": "Downtown Baltimore",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -199,7 +205,8 @@
         "locality": "Landover",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -221,7 +228,8 @@
         "locality": "Downtown Cleveland",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -243,7 +251,8 @@
         "locality": "Downtown Cincinnati",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -265,7 +274,8 @@
         "locality": "Downtown Indianapolis",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -287,7 +297,8 @@
         "locality": "Museum Campus",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -309,7 +320,8 @@
         "locality": "Downtown Detroit",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -331,7 +343,8 @@
         "locality": "Green Bay",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -353,7 +366,8 @@
         "locality": "Downtown East",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -375,7 +389,8 @@
         "locality": "Kansas City",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -397,7 +412,8 @@
         "locality": "Miami Gardens",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -419,7 +435,8 @@
         "locality": "Tampa",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -441,7 +458,8 @@
         "locality": "Jacksonville",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -463,7 +481,8 @@
         "locality": "Downtown Atlanta",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -485,7 +504,8 @@
         "locality": "Uptown Charlotte",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -507,7 +527,8 @@
         "locality": "East Bank",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -529,7 +550,8 @@
         "locality": "Central Business District",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -554,7 +576,8 @@
         ],
         "match": {
           "query": "Reliant Stadium"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -576,7 +599,8 @@
         "locality": "Arlington",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -598,7 +622,8 @@
         "locality": "Glendale",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -620,7 +645,8 @@
         "locality": "Sun Valley",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -642,7 +668,8 @@
         "locality": "Las Vegas",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -664,7 +691,8 @@
         "locality": "Inglewood",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -686,7 +714,8 @@
         "locality": "Santa Clara",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -708,7 +737,8 @@
         "locality": "SoDo",
         "sources": [
           "nfl"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     }
   ]

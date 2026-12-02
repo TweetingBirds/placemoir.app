@@ -1,7 +1,7 @@
 {
   "format": "placemoir-guides",
   "formatVersion": 1,
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-01",
   "guides": [
     {
       "slug": "atlanta",
@@ -89,6 +89,32 @@
       "url": "https://placemoir.app/guides/boston/",
       "guideURL": "https://placemoir.app/guides/boston/guide.json",
       "archiveURL": "https://placemoir.app/guides/boston/boston.placemoirarchive"
+    },
+    {
+      "slug": "canada-national-parks",
+      "title": "Every national park in Canada, all 48",
+      "summary": "All 37 national parks and 11 national park reserves in Canada, from Gros Morne to Gwaii Haanas, to add to Want to go and tick off one by one. Some are a drive from a city; many in the North take a charter flight.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "Canada",
+      "kind": "checklist",
+      "region": "Canada",
+      "sections": [
+        "Atlantic Canada",
+        "Quebec",
+        "Ontario",
+        "Prairies",
+        "Rockies and Columbia Mountains",
+        "Pacific Coast",
+        "The North"
+      ],
+      "placeCount": 48,
+      "latitude": 54.7355,
+      "longitude": -94.7491,
+      "updatedAt": "2026-12-01",
+      "url": "https://placemoir.app/guides/canada-national-parks/",
+      "guideURL": "https://placemoir.app/guides/canada-national-parks/guide.json",
+      "archiveURL": "https://placemoir.app/guides/canada-national-parks/canada-national-parks.placemoirarchive"
     },
     {
       "slug": "chicago",
@@ -208,6 +234,30 @@
       "archiveURL": "https://placemoir.app/guides/kansas-city/kansas-city.placemoirarchive"
     },
     {
+      "slug": "mlb-ballparks",
+      "title": "MLB ballparks from Fenway to Dodger Stadium",
+      "summary": "All 30 major league ballparks as of 2026, from Fenway and Wrigley to the Athletics' temporary home in West Sacramento.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "checklist",
+      "region": "United States and Canada",
+      "sections": [
+        "Northeast",
+        "Southeast",
+        "Midwest",
+        "Southwest",
+        "West"
+      ],
+      "placeCount": 30,
+      "latitude": 38.2051,
+      "longitude": -92.4623,
+      "updatedAt": "2026-11-29",
+      "url": "https://placemoir.app/guides/mlb-ballparks/",
+      "guideURL": "https://placemoir.app/guides/mlb-ballparks/guide.json",
+      "archiveURL": "https://placemoir.app/guides/mlb-ballparks/mlb-ballparks.placemoirarchive"
+    },
+    {
       "slug": "nashville",
       "title": "Nashville beyond Broadway",
       "summary": "Seven days of hot chicken and meat-and-threes, honky-tonks and the Opry, songwriter nights, and green trails just outside town.",
@@ -229,6 +279,29 @@
       "archiveURL": "https://placemoir.app/guides/nashville/nashville.placemoirarchive"
     },
     {
+      "slug": "nba-arenas",
+      "title": "NBA arenas from the Garden to Chase Center",
+      "summary": "All 30 NBA arenas for the 2026-27 season, from Madison Square Garden to the Clippers' Intuit Dome. Many are shared with an NHL team, and each note says so.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "checklist",
+      "region": "United States and Canada",
+      "sections": [
+        "Northeast",
+        "Midwest",
+        "Southeast",
+        "West"
+      ],
+      "placeCount": 30,
+      "latitude": 37.3134,
+      "longitude": -93.2526,
+      "updatedAt": "2026-11-29",
+      "url": "https://placemoir.app/guides/nba-arenas/",
+      "guideURL": "https://placemoir.app/guides/nba-arenas/guide.json",
+      "archiveURL": "https://placemoir.app/guides/nba-arenas/nba-arenas.placemoirarchive"
+    },
+    {
       "slug": "new-york",
       "title": "New York by ferry and on foot",
       "summary": "Seven days of museums and delis, bridges and harbor ferries, Central Park and the High Line, across Manhattan and Brooklyn.",
@@ -248,6 +321,53 @@
       "url": "https://placemoir.app/guides/new-york/",
       "guideURL": "https://placemoir.app/guides/new-york/guide.json",
       "archiveURL": "https://placemoir.app/guides/new-york/new-york.placemoirarchive"
+    },
+    {
+      "slug": "nfl-stadiums",
+      "title": "NFL stadiums from Lambeau Field to SoFi",
+      "summary": "All 30 stadiums where the NFL's 32 teams play at home in 2026, from Lambeau Field and Arrowhead to the Bills' new Highmark Stadium.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "checklist",
+      "region": "United States",
+      "sections": [
+        "Northeast",
+        "Midwest",
+        "Southeast",
+        "West"
+      ],
+      "placeCount": 30,
+      "latitude": 37.58,
+      "longitude": -90.1914,
+      "updatedAt": "2026-11-29",
+      "url": "https://placemoir.app/guides/nfl-stadiums/",
+      "guideURL": "https://placemoir.app/guides/nfl-stadiums/guide.json",
+      "archiveURL": "https://placemoir.app/guides/nfl-stadiums/nfl-stadiums.placemoirarchive"
+    },
+    {
+      "slug": "nhl-arenas",
+      "title": "NHL arenas from the Bell Centre to Climate Pledge",
+      "summary": "All 32 NHL arenas for the 2026-27 season, from the Bell Centre in Montréal to Climate Pledge in Seattle, including the Saddledome's farewell season in Calgary.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "checklist",
+      "region": "United States and Canada",
+      "sections": [
+        "Canada",
+        "Northeast",
+        "Midwest",
+        "Southeast",
+        "West"
+      ],
+      "placeCount": 32,
+      "latitude": 40.6534,
+      "longitude": -92.3532,
+      "updatedAt": "2026-11-29",
+      "url": "https://placemoir.app/guides/nhl-arenas/",
+      "guideURL": "https://placemoir.app/guides/nhl-arenas/guide.json",
+      "archiveURL": "https://placemoir.app/guides/nhl-arenas/nhl-arenas.placemoirarchive"
     },
     {
       "slug": "orlando",
@@ -353,6 +473,33 @@
       "url": "https://placemoir.app/guides/seattle/",
       "guideURL": "https://placemoir.app/guides/seattle/guide.json",
       "archiveURL": "https://placemoir.app/guides/seattle/seattle.placemoirarchive"
+    },
+    {
+      "slug": "us-national-parks",
+      "title": "Every US national park, all 64",
+      "summary": "All 64 US national parks in one list, from Acadia to Zion and newest Chiricahua, to add to Want to go and tick off one by one. Each has a full guide of its own where we've made one.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "checklist",
+      "region": "United States",
+      "sections": [
+        "Alaska",
+        "California and the Pacific Northwest",
+        "Hawaiʻi and American Samoa",
+        "Southwest",
+        "Rocky Mountains",
+        "Great Plains and Midwest",
+        "East and South",
+        "Florida and the Caribbean"
+      ],
+      "placeCount": 64,
+      "latitude": 39.5875,
+      "longitude": -112.0507,
+      "updatedAt": "2026-11-30",
+      "url": "https://placemoir.app/guides/us-national-parks/",
+      "guideURL": "https://placemoir.app/guides/us-national-parks/guide.json",
+      "archiveURL": "https://placemoir.app/guides/us-national-parks/us-national-parks.placemoirarchive"
     },
     {
       "slug": "washington-dc",
