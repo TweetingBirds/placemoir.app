@@ -1,0 +1,902 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "glacier",
+    "status": "draft",
+    "kind": "park",
+    "name": "Glacier from Going-to-the-Sun Road to Many Glacier",
+    "description": "Four days in Montana's Crown of the Continent: Lake McDonald and the cedars at Avalanche Creek, a morning at Logan Pass, the Highline Trail, boats and trails out of Many Glacier, and huckleberry bear claws at the end of the North Fork road.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Montana",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "banff"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "hha",
+        "name": "Historic Hotels of America",
+        "url": "https://www.historichotels.org"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/glac/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "flathead-beacon",
+        "name": "Flathead Beacon",
+        "url": "https://flatheadbeacon.com"
+      },
+      {
+        "id": "visitmt",
+        "name": "Visit Montana (Montana Office of Tourism)",
+        "url": "https://www.visitmt.com"
+      },
+      {
+        "id": "whitefish-pilot",
+        "name": "Whitefish Pilot",
+        "url": "https://whitefishpilot.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lake-mcdonald-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.8791,
+          48.61742
+        ]
+      },
+      "properties": {
+        "name": "Lake McDonald Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A Swiss-chalet-style lodge on Lake McDonald, ten miles in from the west entrance, with lodge rooms, cabins and three places to eat. No air conditioning and most rooms have no TV. The 2027 season runs May 14 to September 30; book early for July and August.",
+        "address": "Going-to-the-Sun Rd, West Glacier, MT 59936",
+        "locality": "Lake McDonald",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors",
+          "hha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "many-glacier-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.6578,
+          48.7967
+        ]
+      },
+      "properties": {
+        "name": "Many Glacier Hotel",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The Great Northern Railway's 1914-15 hotel on Swiftcurrent Lake, the largest in the park, with boat tours and trailheads at the door. The 2027 season runs June 3 to September 20. Ask for a lakeside room.",
+        "address": "1147 Many Glacier Rd, Babb, MT 59411",
+        "locality": "Many Glacier",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors",
+          "hha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "village-inn-at-apgar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.9939,
+          48.52887
+        ]
+      },
+      "properties": {
+        "name": "Village Inn at Apgar",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A small 1956 motel on the shore of Lake McDonald in Apgar, two miles inside the west entrance. Some rooms have kitchens and family units sleep up to six. Open late May to early October.",
+        "address": "Apgar Village, West Glacier, MT 59936",
+        "locality": "Apgar",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "swiftcurrent-motor-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.6784,
+          48.7993
+        ]
+      },
+      "properties": {
+        "name": "Swiftcurrent Motor Inn & Cabins",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Rustic cabins and motel rooms a mile past Many Glacier Hotel, with the Iceberg Lake and Swiftcurrent Pass trails starting by the parking lot. Some historic cabins have no private bathroom. Open early June to mid-September.",
+        "address": "Many Glacier Rd, Babb, MT 59411",
+        "locality": "Many Glacier",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ],
+        "match": {
+          "query": "Swiftcurrent Cabins & Motel"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rising-sun-motor-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.51825,
+          48.69462
+        ]
+      },
+      "properties": {
+        "name": "Rising Sun Motor Inn & Cabins",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 1940 motor inn and cabins a quarter mile from St. Mary Lake on the east side of Going-to-the-Sun Road, with a restaurant and store. A handy base for the falls trails and an early run up to Logan Pass. Open mid-June to mid-September.",
+        "address": "Going-to-the-Sun Rd, St. Mary, MT 59417",
+        "locality": "St. Mary",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "granite-park-chalet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.77231,
+          48.77085
+        ]
+      },
+      "properties": {
+        "name": "Granite Park Chalet",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A historic backcountry chalet you can only reach on foot, most often 7.6 miles along the Highline Trail from Logan Pass. Rooms for 2027 go by lottery, open December 1 to 31, 2026; the season runs June 28 to September 11.",
+        "address": "Highline Trail, Glacier National Park, MT 59936",
+        "locality": "Logan Pass",
+        "match": {
+          "query": "Granite Park Chalet"
+        },
+        "sources": [
+          "concessioner",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "apgar-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.98186,
+          48.52608
+        ]
+      },
+      "properties": {
+        "name": "Apgar Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's largest campground, at the south end of Lake McDonald near Apgar Village and the visitor center. In summer every site is booked through Recreation.gov, so reserve from home; signal inside the park is patchy. From November a primitive loop stays open first-come, first-served.",
+        "address": "Apgar Loop Rd, West Glacier, MT 59936",
+        "locality": "Apgar",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "belton-chalet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.97556,
+          48.49667
+        ]
+      },
+      "properties": {
+        "name": "Belton Chalet",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A railroad chalet that has taken guests since 1910, across from the West Glacier train station near where Going-to-the-Sun Road leaves Highway 2. Open early May to October. Amtrak's Empire Builder stops here year-round.",
+        "address": "12575 US-2, West Glacier, MT 59936",
+        "locality": "West Glacier",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-park-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.2218,
+          48.4471
+        ]
+      },
+      "properties": {
+        "name": "Glacier Park Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The Great Northern Railway's 1913 lodge in East Glacier Park, across the street from the Amtrak station, with a nine-hole golf course and a dining room serving breakfast and dinner. Open May to September. Two Medicine Road is closed for rebuilding until late 2027 or later.",
+        "address": "1 Midvale St, East Glacier Park, MT 59434",
+        "locality": "East Glacier Park",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "garden-wall-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.33534,
+          48.40756
+        ]
+      },
+      "properties": {
+        "name": "Garden Wall Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A small chef-owned bed and breakfast in historic downtown Whitefish, about half an hour's drive from the park. Ask the owners for hike ideas and dinner reservations; they offer both.",
+        "address": "504 Spokane Ave, Whitefish, MT 59937",
+        "locality": "Whitefish",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "russells-fireside-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.8791,
+          48.61742
+        ]
+      },
+      "properties": {
+        "name": "Russell's Fireside Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Lake McDonald Lodge's main restaurant, all timber and trophies, with buffet breakfasts and a lunch and dinner menu leaning on Montana produce. For a beer with a lake view, try Lucke's Lounge in the same lodge.",
+        "address": "Going-to-the-Sun Rd, West Glacier, MT 59936",
+        "locality": "Lake McDonald",
+        "match": {
+          "query": "Russell's Fireside Dining Room"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors",
+          "hha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ptarmigan-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.6578,
+          48.797
+        ]
+      },
+      "properties": {
+        "name": "Ptarmigan Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dining room at Many Glacier Hotel, beside Swiftcurrent Lake, restored to its historic look in 2011. Breakfast, lunch and dinner while the hotel is open, June 3 to September 20 in 2027. Heidi's in the hotel does espresso and trail snacks.",
+        "address": "36 Many Glacier Rd, Babb, MT 59411",
+        "locality": "Many Glacier",
+        "match": {
+          "query": "Ptarmigan Dining Room Many Glacier Hotel"
+        },
+        "sources": [
+          "concessioner",
+          "fodors",
+          "hha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eddies-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.9941,
+          48.5275
+        ]
+      },
+      "properties": {
+        "name": "Eddie's Cafe & Mercantile",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A cafe, store and ice-cream window in Apgar Village that has fed park visitors for decades, with breakfast, lunch and dinner in summer. Take something to go and eat it on the Lake McDonald shore a short walk away. The cafe closes for winter.",
+        "address": "1 Fish Creek Rd, Polebridge, MT 59916",
+        "locality": "Apgar",
+        "sources": [
+          "official",
+          "flathead-beacon",
+          "fodors"
+        ],
+        "match": {
+          "query": "Eddie's Cafe and Gifts"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "belton-tap-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.97556,
+          48.49667
+        ]
+      },
+      "properties": {
+        "name": "Belton Tap Room & Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The bar and restaurant inside the historic Belton Chalet, a sit-down dinner just outside the west entrance, with a deck for summer evenings. You can book a table online. Open with the chalet, early May to October.",
+        "address": "12575 US-2, West Glacier, MT 59936",
+        "locality": "West Glacier",
+        "match": {
+          "query": "Belton Chalet"
+        },
+        "sources": [
+          "fodors",
+          "flathead-beacon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "serranos-mexican-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.21778,
+          48.44203
+        ]
+      },
+      "properties": {
+        "name": "Serrano's Mexican Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A Mexican cantina in a historic building in East Glacier Park, mixing traditional and newer dishes. It opens at 5 pm for dinner and takeout; come early in summer if you want a table without a wait.",
+        "address": "29 Dawson Ave, East Glacier Park, MT 59434",
+        "locality": "East Glacier Park",
+        "sources": [
+          "fodors",
+          "flathead-beacon",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "two-sisters-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.4124,
+          48.8089
+        ]
+      },
+      "properties": {
+        "name": "Two Sisters Cafe",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-run roadside cafe on Highway 89 near Babb, on the Blackfeet Reservation, handy between St. Mary and Many Glacier. Food is made from scratch, with bison from the Blackfeet tribal herd. Open June through September; check days before you go.",
+        "address": "3600 US Highway 89, Babb, MT 59411",
+        "locality": "Babb",
+        "sources": [
+          "frommers",
+          "flathead-beacon",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "polebridge-mercantile",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.28361,
+          48.76194
+        ]
+      },
+      "properties": {
+        "name": "Polebridge Mercantile & Bakery",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "A general store and bakery that has served the North Fork for over 100 years, a mile outside the park. Get a huckleberry bear claw and stock up before the rough road to Bowman or Kintla Lake. It's seasonal, so check it's open.",
+        "address": "265 Polebridge Loop, Polebridge, MT 59928",
+        "locality": "Polebridge",
+        "sources": [
+          "flathead-beacon",
+          "visitmt",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tupelo-grille",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.33667,
+          48.41232
+        ]
+      },
+      "properties": {
+        "name": "Tupelo Grille",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Southern-inspired cooking in downtown Whitefish since 1995, a good dinner after a day in the park. It takes reservations, and in summer you'll want one.",
+        "address": "17 Central Ave, Whitefish, MT 59937",
+        "locality": "Whitefish",
+        "sources": [
+          "frommers",
+          "whitefish-pilot",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "apgar-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.98848,
+          48.52311
+        ]
+      },
+      "properties": {
+        "name": "Apgar Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The first stop inside the west entrance, with an information desk, free Wi-Fi, a bookstore and, in 2026, a boarding point for the Logan Pass shuttle. In winter it opens on weekends only, and restrooms stay open all year.",
+        "address": "Apgar Loop Rd, West Glacier, MT 59936",
+        "locality": "Apgar",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-mcdonald",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.99348,
+          48.52828
+        ]
+      },
+      "properties": {
+        "name": "Lake McDonald",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The park's largest lake, with Apgar Village at its south end and Lake McDonald Lodge on the east shore. In summer you can rent small boats at both, or take a boat tour from the lodge dock.",
+        "address": "Apgar Village, West Glacier, MT 59936",
+        "locality": "Apgar",
+        "match": {
+          "skip": "Apple lists only the lake's center; pinned at Apgar on the shore"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "going-to-the-sun-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.80053,
+          48.7547
+        ]
+      },
+      "properties": {
+        "name": "Going-to-the-Sun Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Fifty miles over the Continental Divide, about two hours without stops. The alpine section is usually open by early July until about the third Monday of October; in winter the west side is open only to Avalanche Creek, then Lake McDonald Lodge. No vehicles over 21 ft past Avalanche Creek.",
+        "address": "Going-to-the-Sun Rd, Glacier National Park, MT",
+        "locality": "Going-to-the-Sun Road",
+        "match": {
+          "skip": "A 50-mile road, not a single place; pinned at The Loop"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "logan-pass-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.71793,
+          48.69528
+        ]
+      },
+      "properties": {
+        "name": "Logan Pass Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The top of Going-to-the-Sun Road at 6,646 ft, where mountain goats and bighorn sheep are often around. The lot fills by sunrise; in summer 2026 parking was limited to three hours, with a ticketed shuttle for longer hikes. Check the park's 2027 rules.",
+        "address": "Going-to-the-Sun Rd, Logan Pass, MT 59936",
+        "locality": "Logan Pass",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jackson-glacier-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.5711,
+          48.6837
+        ]
+      },
+      "properties": {
+        "name": "Jackson Glacier Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The best place to see a glacier from the road, a pullout on the east side between Logan Pass and St. Mary. Bring binoculars.",
+        "address": "Going-to-the-Sun Rd, St. Mary, MT 59417",
+        "locality": "St. Mary",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Jackson Glacier Overlook"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "st-mary-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.43909,
+          48.74748
+        ]
+      },
+      "properties": {
+        "name": "St. Mary Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The visitor center at the east end of Going-to-the-Sun Road, with exhibits and, in 2026, an east-side Logan Pass shuttle stop. Water-system work runs here through spring 2027. Grizzlies are often seen around Two Dog Flats on the drive west.",
+        "address": "Going-to-the-Sun Rd, St. Mary, MT 59417",
+        "locality": "St. Mary",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "swiftcurrent-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.65782,
+          48.79546
+        ]
+      },
+      "properties": {
+        "name": "Swiftcurrent Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The heart of Many Glacier, about 40 minutes from St. Mary, where four valleys meet. Boat tours leave from the hotel and cut the Grinnell Glacier hike from 5.3 to 3.6 miles each way; reserve them in summer.",
+        "address": "Many Glacier Rd, Babb, MT 59411",
+        "locality": "Many Glacier",
+        "match": {
+          "query": "Swiftcurrent Lake"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bowman-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.20208,
+          48.83103
+        ]
+      },
+      "properties": {
+        "name": "Bowman Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A remote lake at the end of a rough, dusty dirt road in the North Fork. There's no cell signal and no services past Polebridge, and vehicles over 21 ft and trailers aren't allowed. Allow a full day and pack lunch.",
+        "address": "Bowman Lake Rd, Polebridge, MT 59928",
+        "locality": "North Fork",
+        "match": {
+          "query": "Bowman Lake"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trail-of-the-cedars",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.81876,
+          48.68059
+        ]
+      },
+      "properties": {
+        "name": "Trail of the Cedars",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A wheelchair-accessible 0.7-mile trail through old cedar forest beside Avalanche Creek. It starts at the Avalanche Picnic Area; drive there, since the 2026 shuttle didn't serve it.",
+        "address": "Going-to-the-Sun Rd, West Glacier, MT 59936",
+        "locality": "Avalanche Creek",
+        "match": {
+          "query": "Trail of the Cedars Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "avalanche-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.81988,
+          48.67921
+        ]
+      },
+      "properties": {
+        "name": "Avalanche Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the Avalanche Picnic Area via the Trail of the Cedars, 2.3 miles each way and about 500 ft up to a mountain lake. Parking at Avalanche Creek fills early in summer, so start early.",
+        "address": "Going-to-the-Sun Rd, West Glacier, MT 59936",
+        "locality": "Avalanche Creek",
+        "match": {
+          "query": "Avalanche Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hidden-lake-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.71849,
+          48.6954
+        ]
+      },
+      "properties": {
+        "name": "Hidden Lake Overlook",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the Logan Pass Visitor Center, 1.4 miles each way and 460 ft up to a view over Hidden Lake. Going on to the lake adds 1.2 miles and 780 ft down, which you climb back up. High trails may hold snow until late July.",
+        "address": "Logan Pass Visitor Center, Going-to-the-Sun Rd, MT 59936",
+        "locality": "Logan Pass",
+        "match": {
+          "skip": "Trail from Logan Pass; Apple lists only Hidden Lake itself"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "highline-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.71815,
+          48.69671
+        ]
+      },
+      "properties": {
+        "name": "Highline Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The classic high traverse from Logan Pass: 7.6 miles to Granite Park Chalet, then 4.2 miles down to The Loop. Going one way needs a ride back to your car; in 2026 that was the ticketed shuttle. The Loop end climbs 2,200 ft if you go the other way.",
+        "address": "Logan Pass, Going-to-the-Sun Rd, MT 59936",
+        "locality": "Logan Pass",
+        "match": {
+          "skip": "Starts at Logan Pass; no Apple listing for the trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "st-mary-and-virginia-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.60444,
+          48.67512
+        ]
+      },
+      "properties": {
+        "name": "St. Mary and Virginia Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Down 260 ft to St. Mary Falls, 1.2 miles from the trailhead, then on to Virginia Falls, 1.8 miles each way in all. Remember the climb back out.",
+        "address": "Going-to-the-Sun Rd, St. Mary, MT 59417",
+        "locality": "St. Mary",
+        "match": {
+          "query": "St. Mary Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grinnell-glacier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.66842,
+          48.79704
+        ]
+      },
+      "properties": {
+        "name": "Grinnell Glacier",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The big Many Glacier day: 5.3 miles each way and 1,600 ft up to the glacier viewpoint, or 3.6 miles if you take the boat from the hotel. High trails may not be snow-free until late July, so check the trail status first.",
+        "address": "Many Glacier Rd, Babb, MT 59411",
+        "locality": "Many Glacier",
+        "match": {
+          "query": "Grinnell Glacier Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iceberg-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.6793,
+          48.79975
+        ]
+      },
+      "properties": {
+        "name": "Iceberg Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the Iceberg Ptarmigan Trailhead by Swiftcurrent, 4.8 miles each way and 1,200 ft up to a lake below the Continental Divide peaks. Carry bear spray, know how to use it, and hike in a group.",
+        "address": "Swiftcurrent Motor Inn, Many Glacier Rd, Babb, MT 59411",
+        "locality": "Many Glacier",
+        "match": {
+          "skip": "Trail from Swiftcurrent; no Apple listing for the lake trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

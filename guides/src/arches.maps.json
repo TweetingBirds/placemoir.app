@@ -1,0 +1,161 @@
+{
+  "antica-forma": {
+    "address": "267 N Main St, Moab, UT 84532, United States",
+    "appleMapsID": "IBE0E6987B9040F1C",
+    "latitude": 38.577296,
+    "longitude": -109.551265,
+    "name": "Antica Forma"
+  },
+  "arches-visitor-center": {
+    "address": "Moab, UT 84532, United States",
+    "appleMapsID": "IFCDDC8F15A3520A2",
+    "latitude": 38.616594,
+    "longitude": -109.619855,
+    "name": "Arches National Park Visitor Center"
+  },
+  "balanced-rock": {
+    "address": "Grand County, UT, United States",
+    "appleMapsID": "I68AFE6D2D423DDC9",
+    "latitude": 38.700246,
+    "longitude": -109.564306,
+    "name": "Balanced Rock"
+  },
+  "delicate-arch-trail": {
+    "address": "Delicate Arch Trail, Moab, UT 84532, United States",
+    "appleMapsID": "IF7C3E2AFE104808C",
+    "latitude": 38.735649,
+    "longitude": -109.520527,
+    "name": "Wolfe Ranch / Delicate Arch Trailhead"
+  },
+  "desert-bistro": {
+    "address": "36 S 100 W, Moab, UT 84532, United States",
+    "appleMapsID": "I87257DD3D8C1CC1C",
+    "latitude": 38.572681,
+    "longitude": -109.553009,
+    "name": "Desert Bistro"
+  },
+  "devils-garden-campground": {
+    "address": "Arches Entrance Rd, Moab, UT 84532, United States",
+    "appleMapsID": "I5A9DB66D5D2E2039",
+    "latitude": 38.780158,
+    "longitude": -109.590994,
+    "name": "Devils Garden Campground"
+  },
+  "devils-garden-trail": {
+    "address": "Devils Garden Trail, Moab, UT 84532, United States",
+    "appleMapsID": "I25E480B85B4C6B5E",
+    "latitude": 38.782857,
+    "longitude": -109.594949,
+    "name": "Devils Garden Trailhead"
+  },
+  "double-arch": {
+    "address": "Double Arch Trail, Moab, UT 84532, United States",
+    "appleMapsID": "IFDFA26DF58A3584F",
+    "latitude": 38.68833,
+    "longitude": -109.53835,
+    "name": "Double Arch Viewpoint and Trail"
+  },
+  "fiery-furnace": {
+    "address": "Fiery Furnace Viewpoint Trail, Moab, UT 84532, United States",
+    "latitude": 38.742461,
+    "longitude": -109.565352,
+    "name": "Fiery Furnace Viewpoint Trail"
+  },
+  "garden-of-eden-viewpoint": {
+    "address": "Grand County, UT, United States",
+    "appleMapsID": "I6955DE7CFEBD0656",
+    "latitude": 38.700374,
+    "longitude": -109.544117,
+    "name": "Garden of Eden"
+  },
+  "jailhouse-cafe": {
+    "address": "101 N Main St, Moab, UT 84532, United States",
+    "appleMapsID": "I6DFD4B4D8EFA833",
+    "latitude": 38.575032,
+    "longitude": -109.550985,
+    "name": "Jailhouse Cafe"
+  },
+  "la-sal-mountains-viewpoint": {
+    "address": "Moab, UT 84532, United States",
+    "appleMapsID": "I27E5B9D5313AFDE4",
+    "latitude": 38.626275,
+    "longitude": -109.591156,
+    "name": "La Sal Mountains Viewpoint"
+  },
+  "milts-stop-and-eat": {
+    "address": "356 Millcreek Dr, Moab, UT 84532, United States",
+    "appleMapsID": "I8E588D4D93AB4C6C",
+    "latitude": 38.567583,
+    "longitude": -109.542571,
+    "name": "Milt's Stop & Eat"
+  },
+  "moab-brewery": {
+    "address": "686 S Main St, Moab, UT 84532, United States",
+    "appleMapsID": "I4361EA65480B29E4",
+    "latitude": 38.56261,
+    "longitude": -109.549724,
+    "name": "The Moab Brewery"
+  },
+  "moab-diner": {
+    "address": "189 S Main St, Moab, UT 84532, United States",
+    "appleMapsID": "ID470FA65A8192593",
+    "latitude": 38.570484,
+    "longitude": -109.550396,
+    "name": "Moab Diner"
+  },
+  "panorama-point": {
+    "address": "Moab, UT 84532, United States",
+    "appleMapsID": "I9B7187D7C8685BA8",
+    "latitude": 38.719344,
+    "longitude": -109.553959,
+    "name": "Panorama Point"
+  },
+  "park-avenue-trail": {
+    "address": "Park Avenue Trail, Moab, UT 84532, United States",
+    "appleMapsID": "IAF05E58FAABF8816",
+    "latitude": 38.624435,
+    "longitude": -109.599481,
+    "name": "Park Avenue Trailhead"
+  },
+  "sand-dune-arch": {
+    "address": "Sand Dune Arch Trail, Moab, UT 84532, United States",
+    "appleMapsID": "I7E3B52D25CEBAC4B",
+    "latitude": 38.764411,
+    "longitude": -109.581134,
+    "name": "Sand Dune Arch"
+  },
+  "skyline-arch": {
+    "address": "Skyline Arch Trail, Moab, UT 84532, United States",
+    "latitude": 38.773479,
+    "longitude": -109.59057,
+    "name": "Skyline Arch Trail"
+  },
+  "sunset-grill": {
+    "address": "900 N Main St, Moab, UT 84532, United States",
+    "appleMapsID": "I8DF90209B4AD07DC",
+    "latitude": 38.587323,
+    "longitude": -109.556021,
+    "name": "Sunset Grill"
+  },
+  "ulum-moab": {
+    "address": "147 S Looking Glass Rd, La Sal, UT 84532, United States",
+    "appleMapsID": "I91AE0820C9FBBF0A",
+    "latitude": 38.275022,
+    "longitude": -109.396928,
+    "name": "ULUM Moab"
+  },
+  "windows-loop": {
+    "address": "Moab, UT 84532, United States",
+    "appleMapsID": "I1777C8F16AE2685",
+    "latitude": 38.68711,
+    "longitude": -109.53665,
+    "name": "Windows Loop Trail"
+  },
+  "wolfe-ranch": {
+    "address": "Delicate Arch Trail, Moab, UT 84532, United States",
+    "appleMapsID": "I37A30D629E619FA2",
+    "latitude": 38.736405,
+    "longitude": -109.519718,
+    "name": "Wolfe Ranch"
+  }
+}

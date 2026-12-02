@@ -1,0 +1,738 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "bryce-canyon",
+    "status": "draft",
+    "kind": "park",
+    "name": "Bryce Canyon from the Rim to the Hoodoos",
+    "description": "Two or three days on the edge of the Paunsaugunt Plateau: sunrise over the Bryce Amphitheater, a loop down among the hoodoos, the long drive south to Rainbow Point, and dinner by the fire at the 1920s lodge on the rim.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Utah",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "zion",
+      "capitol-reef"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/brca/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "deseret-news",
+        "name": "Deseret News",
+        "url": "https://www.deseret.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "sunset",
+        "name": "Sunset Magazine",
+        "url": "https://www.sunset.com"
+      },
+      {
+        "id": "visit-utah",
+        "name": "Visit Utah (Utah Office of Tourism)",
+        "url": "https://www.visitutah.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lodge-at-bryce-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.16801,
+          37.62698
+        ]
+      },
+      "properties": {
+        "name": "The Lodge at Bryce Canyon",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The only lodging inside the park: the historic lodge, motel rooms and cabins a short walk from the rim. It closes for winter after November and reopens in spring; there's no Wi-Fi or TV, and reservations are a good idea.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "query": "Bryce Canyon Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1669,
+          37.6352
+        ]
+      },
+      "properties": {
+        "name": "North Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's year-round campground, near the visitor center and the rim. Sites are reservation-only on Recreation.gov, and in summer the free shuttle stops close by, so you can leave the car parked.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "query": "North Campground Bryce Canyon"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunset-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.17347,
+          37.62207
+        ]
+      },
+      "properties": {
+        "name": "Sunset Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's second campground, a short walk from Sunset Point and the rim. It's open mid-April to October and closes for winter. Sites are reservation-only, booked up to 14 days ahead on Recreation.gov, and fill fast in summer.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "query": "Sunset Campground Bryce Canyon"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rubys-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1576,
+          37.6739
+        ]
+      },
+      "properties": {
+        "name": "Best Western Plus Ruby's Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The family-run inn that grew from Ruby Syrett's 1916 ranch into a big complex just outside the park, with restaurants, a store and a tour desk. The park shuttle stops here in season, a little over a mile from the entrance.",
+        "address": "26 S Main St, Bryce Canyon City, UT 84764",
+        "locality": "Bryce Canyon City",
+        "sources": [
+          "frommers",
+          "deseret-news",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bryce-canyon-grand-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1529,
+          37.6746
+        ]
+      },
+      "properties": {
+        "name": "Best Western Plus Bryce Canyon Grand Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A big two-tower hotel in Bryce Canyon City, a few minutes' drive from the park entrance, with breakfast included. In season the park shuttle stops right outside, and it's a comfortable base when the lodge is full or closed for winter.",
+        "address": "30 E 100 N, Tropic, UT 84764",
+        "locality": "Bryce Canyon City",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stone-canyon-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1071,
+          37.6224
+        ]
+      },
+      "properties": {
+        "name": "Stone Canyon Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Cabins, bungalows and tree houses scattered on a quiet hillside outside Tropic, below the park's eastern cliffs. It started as a B&B in 2000, and the Stone Hearth Grille is on the property.",
+        "address": "840 W 50 S, Tropic, UT 84776",
+        "locality": "Tropic",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodge-at-bryce-canyon-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.16801,
+          37.62698
+        ]
+      },
+      "properties": {
+        "name": "The Lodge at Bryce Canyon Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The park's one sit-down restaurant, a big dining room built around a stone fireplace in the historic lodge. Breakfast, lunch and dinner in season, first come, first served; it closes with the lodge for winter.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "query": "The Lodge at Bryce Canyon Restaurant"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors",
+          "sunset"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "general-store",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.16509,
+          37.63224
+        ]
+      },
+      "properties": {
+        "name": "General Store at Sunrise Point",
+        "category": "market",
+        "section": "eat",
+        "notes": "Pizza slices, sandwiches, salads, snacks and groceries near Sunrise Point, plus showers and laundry for campers. Handy for a trail lunch. Open spring to the start of December; cards only, no cash.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "query": "Bryce Canyon General Store"
+        },
+        "sources": [
+          "concessioner",
+          "sunset",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stone-hearth-grille",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.10716,
+          37.62225
+        ]
+      },
+      "properties": {
+        "name": "The Stone Hearth Grille",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The splurge dinner near Bryce: steaks, fish and from-scratch sauces at the Stone Canyon Inn, with views of the pink cliffs. Dinner only, mid-March to late October, closed in winter. Reserve ahead and time it for sunset.",
+        "address": "1380 W Stone Canyon Ln, Tropic, UT 84776",
+        "locality": "Tropic",
+        "sources": [
+          "fodors",
+          "visit-utah",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bryce-canyon-pines-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.2223,
+          37.71316
+        ]
+      },
+      "properties": {
+        "name": "Bryce Canyon Pines Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Homestyle cooking at a family-owned roadside lodge on Highway 12 that goes back to the 1930s. Known for homemade pie. About ten minutes from the park entrance; closed mid-January to mid-February.",
+        "address": "2476 W Highway 12, Bryce, UT 84764",
+        "locality": "Scenic Byway 12",
+        "sources": [
+          "fodors",
+          "visit-utah",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bryce-canyon-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.16961,
+          37.64038
+        ]
+      },
+      "properties": {
+        "name": "Bryce Canyon Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start here for trail conditions, ranger and astronomy program times and maps. It's open daily except Christmas. From April to mid-October the free park shuttle stops here; the shuttle station in Bryce Canyon City is an easier place to park.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunrise-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.16297,
+          37.62832
+        ]
+      },
+      "properties": {
+        "name": "Sunrise Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The northernmost of the amphitheater's four big overlooks, and the start of the Queen's Garden Trail. Come at first light, then walk the paved half mile of Rim Trail to Sunset Point.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunset-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.16603,
+          37.62276
+        ]
+      },
+      "properties": {
+        "name": "Sunset Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A view over some of the park's most famous hoodoos, and the top of the Navajo Loop down to Thor's Hammer. Leashed dogs are fine on the paved rim path from here to Sunrise Point.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inspiration-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.17047,
+          37.61498
+        ]
+      },
+      "properties": {
+        "name": "Inspiration Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Look straight down into the Bryce Amphitheater, the world's densest field of hoodoos. The shuttle stops here in season; in winter, expect ice on the paths and wear traction devices.",
+        "address": "Inspiration Point Rd, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bryce-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.15686,
+          37.60415
+        ]
+      },
+      "properties": {
+        "name": "Bryce Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Perhaps the most famous of the four amphitheater overlooks, at its southern end, looking north over the whole amphitheater. The shuttle stops here in season. The Rim Trail from here to Inspiration Point closes in winter.",
+        "address": "Bryce Point Rd, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fairyland-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.14742,
+          37.64943
+        ]
+      },
+      "properties": {
+        "name": "Fairyland Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The northernmost rim viewpoint, on a short spur road just inside the entrance. Quieter than the amphitheater overlooks, and the start of the Fairyland Loop. The spur road closes to cars all winter, once snow needs plowing.",
+        "address": "Fairyland Point Rd, Bryce Canyon National Park, UT 84764",
+        "locality": "Fairyland",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paria-view",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.16964,
+          37.59721
+        ]
+      },
+      "properties": {
+        "name": "Paria View",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A viewpoint on the quieter side of the park, looking into an amphitheater more than 500 feet deep. A good alternative when the main viewpoints are busy. The short spur road closes to cars all winter.",
+        "address": "Paria View Rd, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "farview-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.24694,
+          37.545
+        ]
+      },
+      "properties": {
+        "name": "Farview Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A long view off the plateau's edge on the Southern Scenic Drive; on most days you can pick out Navajo Mountain, about 90 miles away on the Arizona line.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Southern Scenic Drive",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "natural-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.25992,
+          37.53165
+        ]
+      },
+      "properties": {
+        "name": "Natural Bridge",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Despite the name, it's a natural arch: a window opened by ice working into cracks, not by a stream. One of the best-known stops on the Southern Scenic Drive.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Southern Scenic Drive",
+        "match": {
+          "query": "Natural Bridge Bryce Canyon"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rainbow-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.23686,
+          37.46998
+        ]
+      },
+      "properties": {
+        "name": "Rainbow and Yovimpa Points",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The end of the 18-mile road and the park's highest viewpoints, at over 9,100 feet. Drive all the way down first, then stop at the overlooks on the way back so they're on your side of the road.",
+        "address": "UT-63, Bryce Canyon National Park, UT 84764",
+        "locality": "Southern Scenic Drive",
+        "match": {
+          "query": "Rainbow Point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "queens-garden-navajo-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1672,
+          37.6234
+        ]
+      },
+      "properties": {
+        "name": "Queen's Garden and Navajo Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's most popular hike: down Queen's Garden from Sunrise Point and up the Navajo Loop to Sunset Point, about 3 miles. The Wall Street side closes all winter for rockfall danger, so then climb out by Two Bridges. Every hike here ends uphill.",
+        "address": "Sunrise Point, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "query": "Queens Garden Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "navajo-peekaboo-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.16603,
+          37.62276
+        ]
+      },
+      "properties": {
+        "name": "Navajo and Peekaboo Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep, spectacular figure-eight of about 5 miles from Sunset Point, past the Wall of Windows. Peekaboo must be hiked clockwise. The connector from Bryce Point is closed for now, so start at Sunset Point.",
+        "address": "Sunset Point, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "query": "Navajo Loop Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fairyland-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.147,
+          37.6492
+        ]
+      },
+      "properties": {
+        "name": "Fairyland Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 8-mile loop through tall hoodoos, past the Chinese Wall and Tower Bridge, with far fewer people than the amphitheater trails. Allow 4 to 5 hours and carry plenty of water. In winter Fairyland road is closed, so start north of Sunrise Point.",
+        "address": "Fairyland Point, Bryce Canyon National Park, UT 84764",
+        "locality": "Fairyland",
+        "match": {
+          "query": "Fairyland Loop Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tower-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1633,
+          37.6295
+        ]
+      },
+      "properties": {
+        "name": "Tower Bridge",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3-mile out-and-back from the rim north of Sunrise Point, past bristlecone pines and the Chinese Wall to a rock bridge. A shorter way to see the Fairyland side.",
+        "address": "Sunrise Point, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "skip": "Starts from the Rim Trail north of Sunrise Point; no separate trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rim-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1645,
+          37.6256
+        ]
+      },
+      "properties": {
+        "name": "Rim Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Walk the edge of the amphitheater anywhere from a mile to 11 miles between Bryce and Fairyland Points. In shuttle season, ride to one viewpoint and walk back to another. The stretch from Bryce to Inspiration Point closes in winter.",
+        "address": "Sunset Point, Bryce Canyon National Park, UT 84764",
+        "locality": "Bryce Amphitheater",
+        "match": {
+          "skip": "A long rim trail, not a single place; pinned between Sunset and Sunrise Points"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mossy-cave-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.109,
+          37.666
+        ]
+      },
+      "properties": {
+        "name": "Mossy Cave Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short streamside walk off Highway 12 to a dripping grotto and a small waterfall, with icicles in winter. It gets very crowded, so go before 10 a.m. or after 6 p.m., and park only in the lot.",
+        "address": "UT-12, Tropic, UT 84776",
+        "locality": "Mossy Cave",
+        "match": {
+          "query": "Mossy Cave Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bristlecone-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.24325,
+          37.47276
+        ]
+      },
+      "properties": {
+        "name": "Bristlecone Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile loop from Rainbow Point through spruce and fir to old bristlecone pines and wide views. At over 9,000 feet, take it slowly; deep snow can block it in midwinter.",
+        "address": "Rainbow Point, Bryce Canyon National Park, UT 84764",
+        "locality": "Southern Scenic Drive",
+        "match": {
+          "query": "Bristlecone Loop Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

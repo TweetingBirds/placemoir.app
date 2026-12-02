@@ -1,0 +1,918 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "olympic",
+    "status": "draft",
+    "kind": "park",
+    "name": "Olympic from Hurricane Ridge to the Rain Forest Coast",
+    "description": "Mountains, rain forest and wild Pacific beaches in one park: the views from Hurricane Ridge, moss-hung trails in the Hoh, a lodge on Lake Crescent, a soak at Sol Duc, sea stacks at Rialto and Ruby Beach, and the big trees around Lake Quinault.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Washington",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "mount-rainier"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/olym/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "optc",
+        "name": "Olympic Peninsula Tourism Commission",
+        "url": "https://olympicpeninsula.org"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "lake-crescent-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.80002,
+          48.05715
+        ]
+      },
+      "properties": {
+        "name": "Lake Crescent Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The park's historic lodge on the south shore of Lake Crescent, with lodge rooms, cottages and cabins on the lakeshore near the Marymere Falls trail. Rooms in the historic main lodge are for guests 18 and over. The lodge season ends Jan 3; only some cabins open on winter weekends until mid-April.",
+        "address": "416 Lake Crescent Rd, Port Angeles, WA 98363",
+        "locality": "Lake Crescent",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "log-cabin-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.78864,
+          48.09402
+        ]
+      },
+      "properties": {
+        "name": "Log Cabin Resort",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A more casual summer base on the quiet north shore of Lake Crescent, with cabins, chalets, lodge rooms, an RV park and boat rentals. It's open roughly mid-May to late September and is closed now until 2027.",
+        "address": "3183 E Beach Rd, Port Angeles, WA 98363",
+        "locality": "Lake Crescent",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sol-duc-hot-springs-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.86329,
+          47.96907
+        ]
+      },
+      "properties": {
+        "name": "Sol Duc Hot Springs Resort",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Cabins in the old-growth Sol Duc valley with mineral hot spring pools, a restaurant and a small store. It runs from late March to early November; the road and resort close for winter, so check dates before you plan a soak.",
+        "address": "12076 Sol Duc Hot Springs Rd, Port Angeles, WA 98363",
+        "locality": "Sol Duc Valley",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kalaloch-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.37146,
+          47.60581
+        ]
+      },
+      "properties": {
+        "name": "Kalaloch Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The park's only lodge on the ocean, open all year, with main lodge rooms and cabins on the bluff above Kalaloch Beach and a restaurant and store on site. The lodge's beach stairs are closed this winter; walk down by the nature trail at Kalaloch Campground instead.",
+        "address": "157151 US-101, Forks, WA 98331",
+        "locality": "Kalaloch",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-quinault-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.84804,
+          47.46686
+        ]
+      },
+      "properties": {
+        "name": "Lake Quinault Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A grand 1926 lodge on the south shore of Lake Quinault, just outside the park in Olympic National Forest. It has an indoor pool and sauna, game rooms and the Roosevelt Dining Room. A good base for the Quinault rain forest trails.",
+        "address": "345 S Shore Rd, Quinault, WA 98575",
+        "locality": "Quinault",
+        "sources": [
+          "frommers",
+          "fodors",
+          "concessioner"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "manitou-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.54805,
+          47.91774
+        ]
+      },
+      "properties": {
+        "name": "Manitou Lodge",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A wood-and-stone lodge on ten forested acres west of Forks, with lodge rooms, cabins, A-frames and tent sites. Rialto Beach is about three miles away, which makes it the easy pick for sunset on the coast.",
+        "address": "813 Kilmer Rd, Forks, WA 98331",
+        "locality": "Forks",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "heart-o-the-hills-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.42997,
+          48.03627
+        ]
+      },
+      "properties": {
+        "name": "Heart O' the Hills Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A year-round campground in old-growth forest on Hurricane Ridge Road, about five miles from Port Angeles and twelve below the ridge. Sites are first come, first served; in heavy snow it can become walk-in only.",
+        "address": "Hurricane Ridge Rd, Port Angeles, WA 98362",
+        "locality": "Hurricane Ridge",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hoh-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.93554,
+          47.85835
+        ]
+      },
+      "properties": {
+        "name": "Hoh Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Camp in the rain forest next to the Hoh visitor center and its trailheads, so you can walk the Hall of Mosses before the day crowds arrive. Summer sites are reserved on Recreation.gov; it can close for storms.",
+        "address": "Upper Hoh Rd, Forks, WA 98331",
+        "locality": "Hoh Rain Forest",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kalaloch-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.37507,
+          47.61271
+        ]
+      },
+      "properties": {
+        "name": "Kalaloch Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's biggest campground, on the coast just north of Kalaloch Lodge, with trails down to the beach. Reservations are required in the summer season, first come, first served the rest of the year.",
+        "address": "US-101, Forks, WA 98331",
+        "locality": "Kalaloch",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "singers-table",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.80002,
+          48.05715
+        ]
+      },
+      "properties": {
+        "name": "Singer's Table",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dining room at Lake Crescent Lodge, renamed from Singer's Tavern, with Pacific Northwest cooking and windows on the lake. It serves breakfast, lunch and dinner, and the lounge is the place to wait out a rain shower. Check hours after early January, when the lodge goes to weekends only.",
+        "address": "416 Lake Crescent Rd, Port Angeles, WA 98363",
+        "locality": "Lake Crescent",
+        "match": {
+          "query": "Lake Crescent Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "springs-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.86329,
+          47.96907
+        ]
+      },
+      "properties": {
+        "name": "Springs Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The restaurant at Sol Duc Hot Springs Resort, serving Northwest dishes after a soak or the walk to Sol Duc Falls. It keeps the resort's season, spring through fall.",
+        "address": "12076 Sol Duc Hot Springs Rd, Port Angeles, WA 98363",
+        "locality": "Sol Duc Valley",
+        "match": {
+          "query": "Sol Duc Hot Springs Resort"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creekside-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.37146,
+          47.60581
+        ]
+      },
+      "properties": {
+        "name": "Creekside Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Kalaloch Lodge's dining room, looking out over the Pacific, with a menu built on Washington farms and seafood. Reserve dinner ahead, especially in summer.",
+        "address": "157151 US-101, Forks, WA 98331",
+        "locality": "Kalaloch",
+        "match": {
+          "query": "Kalaloch Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roosevelt-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.84804,
+          47.46686
+        ]
+      },
+      "properties": {
+        "name": "Roosevelt Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The lake-view dining room at Lake Quinault Lodge, named for Franklin Roosevelt, who visited in 1937. It serves breakfast and dinner daily; the lobby bar has a short midday menu.",
+        "address": "345 S Shore Rd, Quinault, WA 98575",
+        "locality": "Quinault",
+        "match": {
+          "query": "Lake Quinault Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bella-italia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.43317,
+          48.11881
+        ]
+      },
+      "properties": {
+        "name": "Bella Italia",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A downtown Italian dining room that Twilight readers know from Bella and Edward's first date. Reserve for dinner in summer.",
+        "address": "118 E 1st St, Port Angeles, WA 98362",
+        "locality": "Port Angeles",
+        "sources": [
+          "frommers",
+          "optc"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "next-door-gastropub",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.43377,
+          48.11919
+        ]
+      },
+      "properties": {
+        "name": "Next Door Gastropub",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A downtown pub with burgers, big plates, a full bar and ten rotating taps. No reservations: call ahead to join the text waitlist.",
+        "address": "113 W 1st St, Port Angeles, WA 98362",
+        "locality": "Port Angeles",
+        "sources": [
+          "fodors",
+          "optc",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "olympic-national-park-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.42576,
+          48.09941
+        ]
+      },
+      "properties": {
+        "name": "Olympic National Park Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The main visitor center, at the foot of Hurricane Ridge Road in Port Angeles, with the Wilderness Information Center in the same building. Open daily 9 to 4 except Thanksgiving, Dec 24 and Christmas. Ask here about the Hurricane Ridge road before driving up.",
+        "address": "3002 Mount Angeles Rd, Port Angeles, WA 98362",
+        "locality": "Port Angeles",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hurricane-ridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.4966,
+          47.96969
+        ]
+      },
+      "properties": {
+        "name": "Hurricane Ridge",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The park's easy mountain view, 17 miles above Port Angeles. The day lodge burned in 2023; trailers now hold restrooms and a contact station, with no food or drinking water. In winter the road opens Fri-Sun if weather allows, and every car must carry chains.",
+        "address": "Hurricane Ridge Rd, Port Angeles, WA 98362",
+        "locality": "Hurricane Ridge",
+        "match": {
+          "query": "Hurricane Ridge Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-crescent",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.77314,
+          48.07349
+        ]
+      },
+      "properties": {
+        "name": "Lake Crescent",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A deep glacier-carved lake along Highway 101, with boat launches, picnic areas and trailheads around the shore. This roadside pullout gives the classic view; take care pulling on and off the highway.",
+        "address": "US-101, Port Angeles, WA 98363",
+        "locality": "Lake Crescent",
+        "match": {
+          "skip": "A lake, not a single place; pinned at the scenic pullout on US-101"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "madison-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.58923,
+          48.04215
+        ]
+      },
+      "properties": {
+        "name": "Madison Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "A short, accessible path to a waterfall at the entrance to the Elwha Valley. The road is closed to cars here because of a washout, but you can walk or bike on up the valley.",
+        "address": "Olympic Hot Springs Rd, Port Angeles, WA 98363",
+        "locality": "Elwha Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hoh-rain-forest-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.93479,
+          47.86086
+        ]
+      },
+      "properties": {
+        "name": "Hoh Rain Forest Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The hub of the Hoh, with exhibits and three trailheads outside the door. In summer the entrance line can run two hours; come before 8 am or after 5 pm. The center is closed in November and open Fri-Sun from December 4.",
+        "address": "Upper Hoh Rd, Forks, WA 98331",
+        "locality": "Hoh Rain Forest",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rialto-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.63822,
+          47.92156
+        ]
+      },
+      "properties": {
+        "name": "Rialto Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "A short path to a wide pebble beach with sea stacks, driftwood and good odds of seeing seals or eagles. Walk 1.5 miles north to Hole-in-the-Wall at low tide only, with a tide chart. Mora Road can close in storms.",
+        "address": "Mora Rd, Forks, WA 98331",
+        "locality": "Mora",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ruby-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.41345,
+          47.70962
+        ]
+      },
+      "properties": {
+        "name": "Ruby Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The northernmost Kalaloch beach, down a short trail from the highway to sea stacks and tide pools. Winter swells move the beach logs around, so watch your footing and the tide.",
+        "address": "US-101, Forks, WA 98331",
+        "locality": "Kalaloch",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beach-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.3879,
+          47.6507
+        ]
+      },
+      "properties": {
+        "name": "Beach 4",
+        "category": "beach",
+        "section": "see",
+        "notes": "A short, steep trail and a driftwood footbridge lead to a beach made for tide-pooling and watching for seals. Look for rock riddled with holes bored by piddock clams. Go at low tide.",
+        "address": "US-101, Forks, WA 98331",
+        "locality": "Kalaloch",
+        "match": {
+          "query": "Beach 4 Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "quinault-big-spruce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.82961,
+          47.47779
+        ]
+      },
+      "properties": {
+        "name": "Quinault Big Sitka Spruce Tree",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A giant Sitka spruce, billed as the world's largest, at the end of a short trail off South Shore Road just outside the park. An easy stop on the way to or from Lake Quinault Lodge.",
+        "address": "S Shore Rd, Quinault, WA 98575",
+        "locality": "Quinault",
+        "match": {
+          "skip": "Apple's Big Spruce listing is the Hoh trail, 41 km away"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hurricane-hill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.51779,
+          47.97651
+        ]
+      },
+      "properties": {
+        "name": "Hurricane Hill Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "About three miles round trip and 700 feet up to a summit with views all around on a clear day. The trailhead is 1.3 miles past the ridge parking area, and that stretch of road closes for winter.",
+        "address": "Hurricane Hill Rd, Port Angeles, WA 98362",
+        "locality": "Hurricane Ridge",
+        "match": {
+          "query": "Hurricane Hill Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hall-of-mosses",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.93421,
+          47.86126
+        ]
+      },
+      "properties": {
+        "name": "Hall of Mosses Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The classic rain forest walk: under a mile, looping through moss-draped maples and spruce from the Hoh visitor center. Look for young coho salmon in Taft Creek. Early morning is quietest.",
+        "address": "Upper Hoh Rd, Forks, WA 98331",
+        "locality": "Hoh Rain Forest",
+        "match": {
+          "query": "Hall of Mosses Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spruce-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.9293,
+          47.8609
+        ]
+      },
+      "properties": {
+        "name": "Spruce Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.2-mile loop past nurse logs, rows of trees grown from fallen ones, and the milky glacial Hoh River. Pair it with the Hall of Mosses for a half day.",
+        "address": "Upper Hoh Rd, Forks, WA 98331",
+        "locality": "Hoh Rain Forest",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Spruce Bottom Nature Trail"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marymere-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.7955,
+          48.0565
+        ]
+      },
+      "properties": {
+        "name": "Marymere Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Lake Crescent's favorite walk: under a mile each way through old-growth forest to a 90-foot waterfall. Start at the Storm King Ranger Station lot or walk over from Lake Crescent Lodge.",
+        "address": "US-101, Port Angeles, WA 98363",
+        "locality": "Lake Crescent",
+        "match": {
+          "query": "Marymere Falls Nature Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-storm-king",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.79009,
+          48.0537
+        ]
+      },
+      "properties": {
+        "name": "Mount Storm King Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A hard climb off the Marymere Falls trail, gaining 2,000 feet in 2.2 miles from the Lake Crescent shore. Bring plenty of water, and don't feed the jays at the top.",
+        "address": "US-101, Port Angeles, WA 98363",
+        "locality": "Lake Crescent",
+        "match": {
+          "skip": "Apple lists only the summit; trail starts at Storm King Ranger Station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spruce-railroad-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.8028,
+          48.09343
+        ]
+      },
+      "properties": {
+        "name": "Spruce Railroad Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Four miles along Lake Crescent's north shore on an old railroad grade, open to bikes and leashed dogs as part of the Olympic Discovery Trail. Start from East Beach Road or Camp David Jr. Road.",
+        "address": "E Beach Rd, Port Angeles, WA 98363",
+        "locality": "Lake Crescent",
+        "match": {
+          "query": "Spruce Railroad Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sol-duc-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.83461,
+          47.95516
+        ]
+      },
+      "properties": {
+        "name": "Sol Duc Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A nearly level 0.8-mile walk through old growth to cascading Sol Duc Falls. Stay behind the fences at the viewpoints. Sol Duc Road closes in winter.",
+        "address": "Sol Duc Hot Springs Rd, Port Angeles, WA 98363",
+        "locality": "Sol Duc Valley",
+        "match": {
+          "query": "Sol Duc Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "second-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.62416,
+          47.89816
+        ]
+      },
+      "properties": {
+        "name": "Second Beach Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.7-mile path through forest and down 200 feet to a sandy beach with sea stacks and tide pools. The trailhead is on the Quileute Reservation, so follow the tribe's posted rules.",
+        "address": "La Push Rd, La Push, WA 98350",
+        "locality": "La Push",
+        "match": {
+          "query": "Second Beach Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ozette-triangle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.6689,
+          48.1545
+        ]
+      },
+      "properties": {
+        "name": "Ozette Triangle",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 9-mile round-trip day hike from Lake Ozette through forest to the wild coast and back. Check a tide table first: some coastal stretches can't be passed at high tide. Overnight trips need a wilderness permit booked ahead.",
+        "address": "Hoko-Ozette Rd, Clallam Bay, WA 98326",
+        "locality": "Ozette",
+        "match": {
+          "query": "Ozette Triangle Coastal Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "maple-glade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.8239,
+          47.5056
+        ]
+      },
+      "properties": {
+        "name": "Maple Glade Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat half-mile loop through big-leaf maples hung with moss, starting at the Quinault Rain Forest Ranger Station. Keep going to the old Kestner Homestead for a longer walk.",
+        "address": "N Shore Rd, Amanda Park, WA 98526",
+        "locality": "Quinault",
+        "match": {
+          "query": "Maple Glade Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "graves-creek",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.57061,
+          47.57276
+        ]
+      },
+      "properties": {
+        "name": "Graves Creek Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A gateway for backpackers heading into the wilderness; a short day hike crosses a high bridge over Graves Creek into mossy old growth. No RVs or trailers on the road. In winter come by South Shore Road, and call the road line first: it closes in storms.",
+        "address": "Graves Creek Rd, Quinault, WA 98575",
+        "locality": "Quinault",
+        "match": {
+          "query": "Graves Creek Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

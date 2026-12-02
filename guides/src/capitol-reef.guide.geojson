@@ -1,0 +1,631 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "capitol-reef",
+    "status": "draft",
+    "kind": "park",
+    "name": "Capitol Reef from Fruita to Cathedral Valley",
+    "description": "Two or three days along the Waterpocket Fold: pie and orchards in the Fruita valley, a walk under Hickman Bridge, the Scenic Drive into Capitol Gorge, a high-clearance day in Cathedral Valley, and dinner back in Torrey.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Utah",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "bryce-canyon",
+      "arches"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/care/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "visit-utah",
+        "name": "Visit Utah (Utah Office of Tourism)",
+        "url": "https://www.visitutah.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "sltrib",
+        "name": "The Salt Lake Tribune",
+        "url": "https://www.sltrib.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fruita-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.2481,
+          38.28256
+        ]
+      },
+      "properties": {
+        "name": "Fruita Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's one developed campground, 71 sites beside the Fremont River and the orchards. Every site is reserved, up to six months ahead, and spring through fall it books up early. No hookups or showers.",
+        "address": "Scenic Dr, Torrey, UT 84775",
+        "locality": "Fruita",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cathedral-valley-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.3673,
+          38.4746
+        ]
+      },
+      "properties": {
+        "name": "Cathedral Valley Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Six free first-come sites at about 7,000 feet, halfway around the Cathedral Valley loop. There is a pit toilet but no water, and getting here usually takes a high-clearance 4WD.",
+        "address": "Cathedral Valley Loop, Torrey, UT 84775",
+        "locality": "Cathedral Valley",
+        "match": {
+          "query": "Primitive campsites at Cathedral Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capitol-reef-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.38525,
+          38.32085
+        ]
+      },
+      "properties": {
+        "name": "Capitol Reef Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A resort on the east side of Torrey, a short drive from the park. Beyond the regular rooms and cabins you can sleep in a teepee or a covered Conestoga wagon, and there's a heated pool and hot tub.",
+        "address": "2600 E Highway 24, Torrey, UT 84775",
+        "locality": "Torrey",
+        "sources": [
+          "visit-utah",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "torrey-schoolhouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.42319,
+          38.30134
+        ]
+      },
+      "properties": {
+        "name": "Torrey Schoolhouse B&B Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A bed and breakfast in Torrey's sandstone schoolhouse, built between 1914 and 1916, with breakfast included. It's seasonal, open April through October.",
+        "address": "150 N Center St, Torrey, UT 84775",
+        "locality": "Torrey",
+        "sources": [
+          "visit-utah",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hunt-and-gather",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.43701,
+          38.29862
+        ]
+      },
+      "properties": {
+        "name": "Hunt & Gather",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Torrey's special-night dinner, opened in 2020, with wild game and bison alongside vegetarian plates and heated patios. It closes for the winter, so check that it's open before you plan around it.",
+        "address": "599 W Main St, Torrey, UT 84775",
+        "locality": "Torrey",
+        "sources": [
+          "visit-utah",
+          "sltrib",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capitol-burger",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.4243,
+          38.29921
+        ]
+      },
+      "properties": {
+        "name": "Capitol Burger",
+        "category": "food-truck",
+        "section": "eat",
+        "notes": "A food truck grilling fresh-ground burgers in Torrey. Where it parks and when it's open shift with the season, so check its social media for the day's spot before you drive over.",
+        "address": "12 W Main St, Torrey, UT 84775",
+        "locality": "Torrey",
+        "match": {
+          "query": "Capitol Burger Torrey"
+        },
+        "sources": [
+          "visit-utah",
+          "sltrib",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rim-rock-patio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.3813,
+          38.3197
+        ]
+      },
+      "properties": {
+        "name": "The Rim Rock Patio",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The casual one of the Rim Rock Inn's two restaurants, on Highway 24 at the edge of the park, with indoor and outdoor tables and frequent live music. It closes from after Thanksgiving to Presidents' Day weekend.",
+        "address": "2523 SR-24, Teasdale, UT 84773",
+        "locality": "Torrey",
+        "sources": [
+          "visit-utah",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "etta-place-cidery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.43888,
+          38.2998
+        ]
+      },
+      "properties": {
+        "name": "Etta Place Cidery & Taproom",
+        "category": "bar",
+        "section": "eat",
+        "notes": "Cider and mead made from the owners' own Torrey orchards, poured in a taproom with a patio. A good stop after a day of hiking; everyone on the patio has to be 21 or older with ID.",
+        "address": "700 W Main St, Torrey, UT 84775",
+        "locality": "Torrey",
+        "sources": [
+          "visit-utah",
+          "sltrib",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capitol-reef-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.26204,
+          38.29147
+        ]
+      },
+      "properties": {
+        "name": "Capitol Reef Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start here for road conditions, trail advice and free backcountry permits. It's on Highway 24 where the Scenic Drive begins. Fill water bottles here, at the picnic area or at the campground before you hike.",
+        "address": "UT-24, Torrey, UT 84775",
+        "locality": "Fruita",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gifford-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.24739,
+          38.28376
+        ]
+      },
+      "properties": {
+        "name": "Gifford House",
+        "category": "museum",
+        "section": "see",
+        "notes": "A 1908 farmhouse in the middle of Fruita, now a small museum and shop known for its fruit pies. It opens on Pi Day, March 14, and runs into late November. The Fruita picnic area is a short walk away.",
+        "address": "Scenic Dr, Torrey, UT 84775",
+        "locality": "Fruita",
+        "sources": [
+          "nps",
+          "visit-utah"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fruita-orchards",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.24648,
+          38.28331
+        ]
+      },
+      "properties": {
+        "name": "Fruita Orchards",
+        "category": "garden",
+        "section": "see",
+        "notes": "About 1,900 heritage fruit trees planted by Fruita's pioneer families. You can wander through them all year. In harvest season, pick only where 'U-Pick Fruit' signs are posted, and pay at the self-pay station.",
+        "address": "Scenic Dr, Torrey, UT 84775",
+        "locality": "Fruita",
+        "match": {
+          "skip": "Orchards spread across the Fruita valley; pinned at the Fruita Rural Historic District"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "petroglyph-panel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.24225,
+          38.28873
+        ]
+      },
+      "properties": {
+        "name": "Petroglyph Panel",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Two boardwalks off Highway 24 lead past bighorn sheep and human figures carved by the Fremont Culture. Bring binoculars; the longer you look, the more figures you'll see.",
+        "address": "UT-24, Torrey, UT 84775",
+        "locality": "Fruita",
+        "match": {
+          "query": "Petroglyph Panel Capitol Reef"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "scenic-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.24967,
+          38.27786
+        ]
+      },
+      "properties": {
+        "name": "Scenic Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A paved, 7.9-mile dead-end road south from the visitor center along the face of the reef, with dirt spurs into Grand Wash and Capitol Gorge. Allow about an hour and a half; the vehicle fee is paid at the self-pay station past the campground.",
+        "address": "Scenic Dr, Torrey, UT 84775",
+        "locality": "Fruita",
+        "match": {
+          "skip": "A road, not a single place; pinned at the fee station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "panorama-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.29598,
+          38.30628
+        ]
+      },
+      "properties": {
+        "name": "Panorama Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A stop off Highway 24 with a wide view across the Waterpocket Fold, close to the Goosenecks and Sunset Point.",
+        "address": "UT-24, Torrey, UT 84775",
+        "locality": "Fruita",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "goosenecks-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.29814,
+          38.29888
+        ]
+      },
+      "properties": {
+        "name": "Goosenecks Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A two-minute walk to a dramatic view down into a deep, winding canyon. From the same lot, an easy trail heads to Sunset Point, a good spot for sunset.",
+        "address": "Goosenecks Rd, Torrey, UT 84775",
+        "locality": "Fruita",
+        "match": {
+          "query": "Goosenecks Overlook"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "temple-of-the-sun",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.19267,
+          38.45109
+        ]
+      },
+      "properties": {
+        "name": "Temples of the Sun and Moon",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Two huge sandstone monoliths rising from the desert floor along Cathedral Road. You need a high-clearance vehicle and a full day, plus a ford of the Fremont River if you come by Hartnet Road. Check road conditions first.",
+        "address": "Cathedral Rd, Torrey, UT 84775",
+        "locality": "Cathedral Valley",
+        "match": {
+          "query": "Temple of the Sun"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "burr-trail-switchbacks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.02513,
+          37.84913
+        ]
+      },
+      "properties": {
+        "name": "Burr Trail Switchbacks",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "In the park's quiet south, the Burr Trail climbs about 800 feet in half a mile up the Waterpocket Fold. It's a graded dirt road, and the switchbacks aren't suitable for RVs or trailers.",
+        "address": "Burr Trail Rd, Boulder, UT 84716",
+        "locality": "Waterpocket District",
+        "match": {
+          "skip": "A stretch of road; pinned at the switchbacks"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hickman-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.22756,
+          38.28874
+        ]
+      },
+      "properties": {
+        "name": "Hickman Bridge",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "About two miles round trip to a 133-foot natural bridge. Trailhead parking often fills by 9 am, so go early or late.",
+        "address": "UT-24, Torrey, UT 84775",
+        "locality": "Fruita",
+        "match": {
+          "query": "Hickman Bridge Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rim-overlook-navajo-knobs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.22756,
+          38.28874
+        ]
+      },
+      "properties": {
+        "name": "Rim Overlook and Navajo Knobs",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the Hickman Bridge trailhead, a long, steep climb to a cliff-top view straight down on Fruita, and on to a 360-degree summit at Navajo Knobs. Carry plenty of water.",
+        "address": "UT-24, Torrey, UT 84775",
+        "locality": "Fruita",
+        "match": {
+          "query": "Hickman Bridge Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cassidy-arch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.21566,
+          38.26377
+        ]
+      },
+      "properties": {
+        "name": "Cassidy Arch",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A strenuous climb out of Grand Wash over slickrock to an arch named for Butch Cassidy. It starts at the end of the dirt Grand Wash road, which can close after storms.",
+        "address": "Grand Wash Rd, Torrey, UT 84775",
+        "locality": "Grand Wash",
+        "match": {
+          "query": "Grand Wash Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-wash",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.2161,
+          38.2638
+        ]
+      },
+      "properties": {
+        "name": "Grand Wash",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy, mostly flat walk through a deep canyon with narrows, starting from Highway 24. Stay out of it when storms threaten; flash floods come fast.",
+        "address": "UT-24, Torrey, UT 84775",
+        "locality": "Grand Wash",
+        "match": {
+          "skip": "Apple's search for Grand Wash returns Arizona; trailhead pinned on UT-24"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "capitol-gorge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.16849,
+          38.20954
+        ]
+      },
+      "properties": {
+        "name": "Capitol Gorge",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy walk down the old pioneer road through the gorge, past the Pioneer Register and Fremont petroglyphs, with a short climb to the Tanks. The dirt road in closes after storms, so check conditions at the visitor center.",
+        "address": "Capitol Gorge Rd, Torrey, UT 84775",
+        "locality": "Capitol Gorge",
+        "match": {
+          "query": "Capitol Gorge Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chimney-rock-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.30398,
+          38.31572
+        ]
+      },
+      "properties": {
+        "name": "Chimney Rock Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 3.6-mile loop off Highway 24 with big views of the reef's cliffs. It's a good late-afternoon hike, timed to finish with the sunset.",
+        "address": "UT-24, Torrey, UT 84775",
+        "locality": "Fruita",
+        "match": {
+          "skip": "Apple's search returns Chimney Rock in Virginia; trailhead pinned on UT-24"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
