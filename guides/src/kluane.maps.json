@@ -1,0 +1,70 @@
+{
+  "da-ku-cultural-centre": {
+    "address": "280 Old Alaska Hwy, Marsh Lake YT Y0B 1L0, Canada",
+    "appleMapsID": "I586425D5E2C0A901",
+    "latitude": 60.762359,
+    "longitude": -137.514657,
+    "name": "Da Ku Cultural Centre"
+  },
+  "kathleen-lake-campground": {
+    "address": "Yukon, Unorganized YT, Canada",
+    "appleMapsID": "I814053727C1B8AF4",
+    "latitude": 60.576661,
+    "longitude": -137.210643,
+    "name": "Kathleen Lake Campground"
+  },
+  "kathleen-lake-day-use": {
+    "address": "Yukon, Unorganized YT, Canada",
+    "appleMapsID": "I1F4BEF67A820C333",
+    "latitude": 60.576086,
+    "longitude": -137.221146,
+    "name": "Kathleen Lake Day Use Area"
+  },
+  "kathleen-lake-otentik": {
+    "address": "Yukon, Unorganized YT, Canada",
+    "appleMapsID": "I814053727C1B8AF4",
+    "latitude": 60.576661,
+    "longitude": -137.210643,
+    "name": "Kathleen Lake Campground"
+  },
+  "kluane-glacier-air-tours": {
+    "address": "Tait Rd, Haines Junction YT, Canada",
+    "appleMapsID": "I56DB5656A7F662E4",
+    "latitude": 60.789141,
+    "longitude": -137.538958,
+    "name": "Kluane Glacier Air Tours"
+  },
+  "rock-glacier-trail": {
+    "address": "Haines Rd, Haines Junction YT, Canada",
+    "latitude": 60.45553,
+    "longitude": -137.059707,
+    "name": "Rock Glacier Trailhead"
+  },
+  "sheep-creek-trail": {
+    "address": "Sheep Creek, Yukon, Unorganized YT, Canada",
+    "latitude": 60.99559,
+    "longitude": -138.581518,
+    "name": "Sheep Creek"
+  },
+  "spruce-beetle-trail": {
+    "address": "Service Ln, Haines Junction YT, Canada",
+    "appleMapsID": "I95EEDB72D06924F7",
+    "latitude": 60.840953,
+    "longitude": -137.768513,
+    "name": "Spruce Beetle Trail"
+  },
+  "thechal-dhal-visitor-centre": {
+    "address": "Yukon, Unorganized YT, Canada",
+    "appleMapsID": "IA5E3FF459B008A12",
+    "latitude": 61.013773,
+    "longitude": -138.526966,
+    "name": "Thechàl Dhâl Visitor Centre"
+  },
+  "village-bakery": {
+    "address": "Kluane Street, Haines Junction YT Y0B 1L0, Canada",
+    "appleMapsID": "I100F74FF4170BF11",
+    "latitude": 60.753268,
+    "longitude": -137.515311,
+    "name": "Village Bakery"
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "nahanni",
+    "status": "draft",
+    "kind": "park",
+    "name": "Nahanni from Fort Simpson to Virginia Falls",
+    "description": "A fly-in trip to Nahʔą Dehé: register at the Parks Canada office in Fort Simpson, take a floatplane into the park to Náįlįcho (Virginia Falls), walk the boardwalk to the falls with a park interpreter, and, with a trip reservation, camp above the falls to climb Sunblood Mountain before paddling the canyons down to Nahanni Butte.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Northwest Territories",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "nwt-tourism",
+        "name": "NWT Tourism (Spectacular NWT)",
+        "url": "https://spectacularnwt.com"
+      },
+      {
+        "id": "cabin-radio",
+        "name": "Cabin Radio",
+        "url": "https://cabinradio.ca"
+      },
+      {
+        "id": "up-here",
+        "name": "Up Here",
+        "url": "https://uphere.ca"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nt/nahanni",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "nahanni-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.35553,
+          61.86418
+        ]
+      },
+      "properties": {
+        "name": "Nahanni Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The old two-storey hotel downtown, near where the Liard meets the Mackenzie, with a dining room, a lounge and a coffee shop under one roof. It's pet friendly. Call 867-695-2201 to book, and settle your room before you settle your charter dates.",
+        "address": "10001 Marc Andre Ave, Fort Simpson, NT X0E 0N0",
+        "locality": "Fort Simpson",
+        "countryCode": "CA",
+        "sources": [
+          "nwt-tourism",
+          "cabin-radio"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mackenzie-rest-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.3654,
+          61.8697
+        ]
+      },
+      "properties": {
+        "name": "Mackenzie Rest Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A six-room bed and breakfast in a 1952 building that began as the RCMP barracks and jail, with decks over the Mackenzie and the floatplane docks just below. A cooked breakfast comes with the room, handy before an early flight.",
+        "address": "10518 99th Street, Fort Simpson, NT X0E 0N0",
+        "locality": "Fort Simpson",
+        "countryCode": "CA",
+        "sources": [
+          "up-here",
+          "nwt-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "virginia-falls-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.74694,
+          61.605
+        ]
+      },
+      "properties": {
+        "name": "Náįlįcho (Virginia Falls) Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Rustic sites above the falls at the head of the portage, staffed by Parks Canada in peak season. Space is tight: you need a trip reservation, stays are capped at two nights, and only 24 people may arrive each day. A fire box is mandatory for any fire.",
+        "address": "Náįlįcho (Virginia Falls), Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in backcountry campground with no address; pinned at the Wikidata point for the Faille Portage it sits beside"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nahanni-inn-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.35553,
+          61.86418
+        ]
+      },
+      "properties": {
+        "name": "Nahanni Inn Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The licensed restaurant in the Nahanni Inn, open for breakfast, lunch and dinner with daily specials. Choices are few in Fort Simpson, so this is the reliable sit-down meal; stock up on trail food in town before you fly.",
+        "address": "10001 Marc Andre Ave, Fort Simpson, NT X0E 0N0",
+        "locality": "Fort Simpson",
+        "countryCode": "CA",
+        "match": {
+          "query": "Nahanni Inn"
+        },
+        "sources": [
+          "nwt-tourism",
+          "cabin-radio"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nahanni-park-office-fort-simpson",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.3567,
+          61.86488
+        ]
+      },
+      "properties": {
+        "name": "Nahanni National Park Reserve Office",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main office, where you pay the $37 daily backcountry fee and register within 24 hours of entering the park. From September through June it opens weekdays only, 8:30 to 5 with a break at noon, and it closes Dec 21 to Jan 1. Phone 867-695-6558.",
+        "address": "10005 100 St, Fort Simpson, NT X0E 0N0",
+        "locality": "Fort Simpson",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "virginia-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.73501,
+          61.59995
+        ]
+      },
+      "properties": {
+        "name": "Náįlįcho (Virginia Falls)",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "The South Nahanni drops twice the height of Niagara Falls here. It's one of two day-use landings in the park, with Glacier Lake: fly in from June to September, and an interpreter walks you to a viewpoint above the Sluicebox Rapids. You can pay the user fee on arrival.",
+        "address": "Náįlįcho (Virginia Falls), Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q38604"
+        },
+        "match": {
+          "skip": "A fly-in waterfall with no road access; pinned from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "simpson-air",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.36273,
+          61.86511
+        ]
+      },
+      "properties": {
+        "name": "Simpson Air",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A licensed Nahanni air charter based in Fort Simpson, now locally and Indigenous owned. Its Cessna 185 and Beaver fly on floats June to September, for river drop-offs and flightseeing that lands at Virginia Falls. Call 867-695-2505 and leave a weather day spare.",
+        "address": "10101 Antoine Dr, Fort Simpson, NT X0E 0N0",
+        "locality": "Fort Simpson",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-nahanni-airways",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.3665,
+          61.869
+        ]
+      },
+      "properties": {
+        "name": "South Nahanni Airways",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Another Fort Simpson floatplane operator on the park's licensed list, known for its Twin Otter. It flies day trips to Virginia Falls and drops paddlers at Rabbitkettle Lake. The office answers 867-695-2263 on weekdays. Booking a flight does not replace a park trip reservation.",
+        "address": "10565 Antoine Dr, Fort Simpson, NT X0E 0N0",
+        "locality": "Fort Simpson",
+        "countryCode": "CA",
+        "match": {
+          "query": "South Nahanni Airways"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nahanni-butte",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.381,
+          61.0339
+        ]
+      },
+      "properties": {
+        "name": "Nahanni Butte",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A small Dene village on the South Nahanni, about a mile above where it meets the Liard. From June to September local guides lead walks through the community. Parks Canada keeps a summer weekday office here; the band office (867-602-2900) can find you a river taxi to Blackstone.",
+        "address": "Nahanni Butte, NT X0E 0N0",
+        "locality": "Nahanni Butte",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q1963651"
+        },
+        "match": {
+          "skip": "A community, not a single place; pinned at the Wikidata point for the village"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kraus-hotsprings",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.05159,
+          61.25006
+        ]
+      },
+      "properties": {
+        "name": "Kraus Hotsprings",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Warm springs on the lower South Nahanni, one rising in a side channel behind the meadow and one on the riverbank; the sulphur smell gives them away. Mary and Gus Kraus lived here from 1940 to 1971; a small cabin and garden plants remain. Camping here closes each year from August 1.",
+        "address": "Kraus Hotsprings, Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A riverside hot spring with no address; pinned from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "deadmen-valley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.58492,
+          61.31669
+        ]
+      },
+      "properties": {
+        "name": "Deadmen Valley",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The broad, calm stretch between Second and First Canyons, under the Tł'ogotsho Plateau, where a big gravel fan draws nesting shorebirds. Dall's sheep come to mineral licks here. The licks are a closed preservation zone and stopping at them is banned, so watch from the river.",
+        "address": "Deadmen Valley, Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A river valley, not a single place; pinned from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "virginia-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.738,
+          61.605
+        ]
+      },
+      "properties": {
+        "name": "Náįlįcho (Virginia Falls) Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The one hike open to day-flight visitors: 2.5 to 3 km, mostly boardwalk, to the viewpoint, the base of the falls or both, with a park interpreter. The ground gets rough near the top and bottom. Paddlers use the steep, narrow portage alongside.",
+        "address": "Náįlįcho (Virginia Falls), Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fly-in trail with no Apple listing expected; pinned between the campground and the falls"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunblood-mountain",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.737,
+          61.6072
+        ]
+      },
+      "properties": {
+        "name": "Sunblood Mountain Route",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An unmaintained 4-km route that gains 990 m, starting across the river from the Virginia Falls campground and following the ridge you see from camp to the summit. Paddle well upstream before ferrying across, tie the canoe up, and carry plenty of water; the scree is loose.",
+        "address": "Náįlįcho (Virginia Falls), Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22576494"
+        },
+        "match": {
+          "skip": "An unmarked route; pinned near the falls on the Sunblood side, close to its start across from the campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "last-chance-harbour",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.737,
+          61.6072
+        ]
+      },
+      "properties": {
+        "name": "Last Chance Harbour Route",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short 1.5-km walk from the Sunblood trailhead along the riverbank, keeping right, then a steep scramble down to a cove right beside the force of the falls. It's unmaintained but far easier than Sunblood.",
+        "address": "Náįlįcho (Virginia Falls), Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked route; pinned near the falls on the Sunblood side, close to its start across from the campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marengo-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.80239,
+          61.59405
+        ]
+      },
+      "properties": {
+        "name": "Marengo Falls Route",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A loosely flagged 5-km route from behind the Virginia Falls staff cabin, through muskeg and spruce to Marengo Creek, then upstream to a 30-m cascade over limestone ledges. Expect several stream crossings, so wear shoes that can get wet.",
+        "address": "Marengo Creek, Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked route; pinned at Marengo Falls from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-gate-pulpit-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.93794,
+          61.40759
+        ]
+      },
+      "properties": {
+        "name": "Tthetaehtłų́ah (The Gate) and Pulpit Rock Route",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, steep 650-m climb of 200 m from The Gate campground in Third Canyon to the canyon rim above Pulpit Rock. The streambed is slick and the cliff edges crumble; keep to the main path. Camping at The Gate means packing out human waste in a toilet kit.",
+        "address": "Tthetaehtłų́ah (The Gate), Nahanni National Park Reserve, NT",
+        "locality": "Nahanni National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked canyon route; pinned at Pulpit Rock from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

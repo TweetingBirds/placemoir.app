@@ -1,0 +1,673 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "la-mauricie",
+    "status": "draft",
+    "kind": "park",
+    "name": "La Mauricie from Lac Wapizagonke to the Rivière à la Pêche",
+    "description": "Two or three days in the lake country between Montréal and Québec City: the Promenade across the park, a swim at Les Cascades, a canoe down Lac Wapizagonke to Waber Falls, a night by a lake under canvas, and dinner at a Michelin-starred inn in Saint-Mathieu-du-Parc.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Québec",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/qc/mauricie",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "michelin",
+        "name": "MICHELIN Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "tastet",
+        "name": "Tastet",
+        "url": "https://tastet.ca"
+      },
+      {
+        "id": "bonjour-quebec",
+        "name": "Bonjour Québec (Tourisme Québec)",
+        "url": "https://www.bonjourquebec.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "riviere-a-la-peche-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.8092,
+          46.7552
+        ]
+      },
+      "properties": {
+        "name": "Rivière à la Pêche Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The big campground 6 km from the Saint-Jean-des-Piles entrance: 222 sites, 98 with power, plus a loop of four-season oTENTiks you can book for winter too. Serviced sites run mid-May to early October. The trail network starts at the service centre next door.",
+        "address": "La Promenade, Shawinigan, QC G0X 2V0",
+        "locality": "Rivière à la Pêche",
+        "countryCode": "CA",
+        "match": {
+          "query": "Camping de la Riviere-a-la-Peche"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mistagance-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9947,
+          46.6653
+        ]
+      },
+      "properties": {
+        "name": "Mistagance Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A smaller campground 3 km inside the Saint-Mathieu entrance, with 91 sites and a loop of oTENTiks, open late May to early October. Les Cascades and the Shewenegan beach are within a kilometre, so it's the pick for families who want to swim.",
+        "address": "La Promenade, Shawinigan, QC G0X 1N0",
+        "locality": "Saint-Mathieu-du-Parc",
+        "countryCode": "CA",
+        "match": {
+          "query": "Camping Mistagance"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wapizagonke-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.045,
+          46.7395
+        ]
+      },
+      "properties": {
+        "name": "Wapizagonke Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Summer-only camping (mid-June to Labour Day) on the upper half of Lac Wapizagonke, 25 km from the Saint-Mathieu entrance, with a walk-in loop of 29 sites. Boat rental is a short drive away, handy for an early start toward Waber Falls.",
+        "address": "La Promenade, Shawinigan, QC G0X 1N0",
+        "locality": "Lac Wapizagonke",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saint-jean-des-piles-cabins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.769,
+          46.7278
+        ]
+      },
+      "properties": {
+        "name": "Saint-Jean-des-Piles Cabins",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Two modern, wheelchair-accessible cabins by the Saint-Jean-des-Piles entrance, each sleeping up to 10, with a full kitchen and an EV charger. Open summer and winter; book through Parks Canada and bring bedding (rentable in summer). No pets.",
+        "address": "La Promenade, Shawinigan, QC G0X 2V0",
+        "locality": "Saint-Jean-des-Piles",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Park-run cabins with no separate Apple Maps listing; pinned near the Saint-Jean-des-Piles entrance"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "canoe-camping-wapizagonke",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.03825,
+          46.72629
+        ]
+      },
+      "properties": {
+        "name": "Canoe camping on Lac Wapizagonke",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Paddle-in sites on 12 lakes, Wapizagonke among them. Each site has a dry toilet and a bear-proof food hanger. Two people per tent except at family sites, and buy firewood in the park before you push off. In summer you must leave for Wapizagonke sites by 6 pm.",
+        "address": "Lac Wapizagonke, Shawinigan, QC G0X 1N0",
+        "locality": "Lac Wapizagonke",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Backcountry sites spread along a 16-km lake; pinned at the lake centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "auberge-saint-mathieu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9278,
+          46.5782
+        ]
+      },
+      "properties": {
+        "name": "Auberge Saint-Mathieu",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A country inn on Lac Bellemare, ten minutes from the Saint-Mathieu entrance, where chef Samy Benabed cooks from nearby farms; Michelin gave it a Star and a Green Star. About ten rooms upstairs mean you can skip the drive after dinner. Call well ahead.",
+        "address": "2081 Principal, St-Mathieu-du-Parc, QC G0X 1N0",
+        "locality": "Saint-Mathieu-du-Parc",
+        "countryCode": "CA",
+        "sources": [
+          "michelin",
+          "tastet",
+          "bonjour-quebec"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trou-du-diable",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7533,
+          46.5403
+        ]
+      },
+      "properties": {
+        "name": "Le Trou du Diable Broue Pub & Restaurant",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "The brewpub of Shawinigan's well-known co-op brewery, with a chalkboard of house taps, a seasonal bistro menu and a big terrace. The pub opens Tuesday to Saturday from 3 pm, but the kitchen only serves Wednesday to Saturday, 5 to 9 pm.",
+        "address": "412 Av Willow, Shawinigan, QC G9N 1X2",
+        "locality": "Shawinigan",
+        "countryCode": "CA",
+        "match": {
+          "query": "Le Trou du Diable Broue Pub"
+        },
+        "sources": [
+          "tastet",
+          "bonjour-quebec",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zele",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7359,
+          46.6155
+        ]
+      },
+      "properties": {
+        "name": "Zélé",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A candlelit bistro in the village of Sainte-Flore, on the Shawinigan side of the park, with a chalkboard menu that follows local producers and a lively wine list. Order the black garlic fries. Expect loud music; it's a date-night place more than a quiet one.",
+        "address": "3230 Ch.Ste-Flore, Shawinigan, QC G9T 1A3",
+        "locality": "Shawinigan",
+        "countryCode": "CA",
+        "match": {
+          "query": "Restaurant Zélé"
+        },
+        "sources": [
+          "tastet",
+          "bonjour-quebec"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saint-jean-des-piles-entrance",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.76752,
+          46.72688
+        ]
+      },
+      "properties": {
+        "name": "Saint-Jean-des-Piles Entrance",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The year-round entrance, off Highway 55 at exit 226. Pay at the kiosk or the automated terminal. Off season only the first 6 km of the Promenade are open, as far as the Rivière à la Pêche sector; the full road runs late May to mid-October.",
+        "address": "Chemin du Parc-National, Shawinigan, QC G0X 2V0",
+        "locality": "Saint-Jean-des-Piles",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the park itself, 18 km away"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riviere-a-la-peche-service-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.807,
+          46.754
+        ]
+      },
+      "properties": {
+        "name": "Rivière à la Pêche Service Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main hub, 6 km in from Saint-Jean-des-Piles, open in the summer and winter seasons, with washrooms, showers, a lounge with a fireplace and gear rental. In winter (from mid-December to late March) it opens 8:30 am to 4 pm and rents skis and snowshoes. Several trails leave from behind it.",
+        "address": "La Promenade, Shawinigan, QC G0X 2V0",
+        "locality": "Rivière à la Pêche",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saint-mathieu-entrance",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.96586,
+          46.64844
+        ]
+      },
+      "properties": {
+        "name": "Saint-Mathieu Entrance",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The western gate, reached from Highway 55 at exit 217 through Saint-Mathieu-du-Parc. It opens only for the summer season, May 28 to October 11 in 2027. Come in this way for Shewenegan, Les Cascades and Lac Wapizagonke.",
+        "address": "La Promenade, Saint-Mathieu-du-Parc, QC G0X 1N0",
+        "locality": "Saint-Mathieu-du-Parc",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the park itself, 18 km away"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-promenade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.772,
+          46.73
+        ]
+      },
+      "properties": {
+        "name": "La Promenade (the Parkway)",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The 64-km road across the park between its two main entrances, past lakes, lookouts and picnic areas, and a hilly ride for road cyclists. It's fully open from late May to mid-October. Going round the outside between entrances is only 41 km, so pick your entrance first.",
+        "address": "La Promenade, Shawinigan, QC G0X 2V0",
+        "locality": "Parkway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A park road, not a single place; pinned near km 0 at Saint-Jean-des-Piles"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ile-aux-pins-lookout",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.00971,
+          46.68594
+        ]
+      },
+      "properties": {
+        "name": "Île-aux-Pins Lookout",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A 400-m path with stairs drops from the Promenade to a view along Lac Wapizagonke, the park's longest lake at 16 km, narrow and winding like a river. Remember the climb back up.",
+        "address": "La Promenade, Shawinigan, QC G0X 1N0",
+        "locality": "Lac Wapizagonke",
+        "countryCode": "CA",
+        "match": {
+          "query": "Belvédère de l'Île-aux-Pins"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vide-bouteille-lookout",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.0275,
+          46.71444
+        ]
+      },
+      "properties": {
+        "name": "Vide-Bouteille Lookout",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "An easy boardwalk lookout over Lac Wapizagonke with a giant red chair. Use it instead of Le Passage, the park's best-known lookout, which is closed for rebuilding until spring 2027.",
+        "address": "La Promenade, Shawinigan, QC G0X 1N0",
+        "locality": "Lac Wapizagonke",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Overlook; Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shewenegan-picnic-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.001,
+          46.668
+        ]
+      },
+      "properties": {
+        "name": "Shewenegan Picnic Area",
+        "category": "beach",
+        "section": "see",
+        "notes": "Beach, boat rental and the start of Les Cascades at the south end of Lac Wapizagonke. In summer the Auberge Saint-Mathieu team runs a wood-oven pizzeria here. The \"M\" bridge is closed; in summer 2026 a floating footbridge led to the falls instead.",
+        "address": "La Promenade, Shawinigan, QC G0X 1N0",
+        "locality": "Lac Wapizagonke",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lac-edouard-picnic-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.92,
+          46.758
+        ]
+      },
+      "properties": {
+        "name": "Lac-Édouard Picnic Area",
+        "category": "beach",
+        "section": "see",
+        "notes": "A big sandy beach halfway between the entrances, with a playground, a volleyball court and canoe rental. There's no food service, and the water isn't tested and has no lifeguards, so pack lunch and watch the kids. No dogs on the beach.",
+        "address": "La Promenade, Shawinigan, QC G0X 2V0",
+        "locality": "Lac Édouard",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wabenaki-andrew-lodges",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.8643,
+          46.6762
+        ]
+      },
+      "properties": {
+        "name": "W8banaki and Andrew Lodges",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Two old lodges of the Laurentian Club, a hunting and fishing club the Kennedys visited, on lac à la Pêche. Reach them on a 3.7-km multi-use trail from the Saint-Gérard entrance, on foot, by bike or on skis. Rooms and whole lodges are booked through Aventure Éco-Parc Mauricie.",
+        "address": "Secteur Saint-Gérard, Shawinigan, QC G9N 1E9",
+        "locality": "Saint-Gérard",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q24013552"
+        },
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "les-cascades",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.009,
+          46.666
+        ]
+      },
+      "properties": {
+        "name": "Les Cascades Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2.2-km loop to a stream sliding over smooth rock into natural pools, the park's favourite summer swim. Lunch on the rocks. With the \"M\" bridge closed, in 2026 you crossed from Shewenegan on a floating footbridge; check the current route and come early since the lots fill.",
+        "address": "Ruisseau Brodeur Parking Lot, La Promenade, Shawinigan, QC G0X 1N0",
+        "locality": "Lac Wapizagonke",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "les-falaises",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.0095,
+          46.6662
+        ]
+      },
+      "properties": {
+        "name": "Les Falaises Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A moderate 4-km loop, about 1.5 hours, up to two lookouts on top of the cliffs above Lac Wapizagonke. It links to Les Cascades, so you can finish with a dip.",
+        "address": "Ruisseau Brodeur Parking Lot, La Promenade, Shawinigan, QC G0X 1N0",
+        "locality": "Lac Wapizagonke",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sentier Les Falaises"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lac-solitaire",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.8075,
+          46.7541
+        ]
+      },
+      "properties": {
+        "name": "Lac-Solitaire Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 6.1-km loop from behind the service centre, open in every season, past interpretive panels on a prescribed burn. It passes the red chairs over lac aux Chevaux. Dogs aren't allowed on any park trail.",
+        "address": "Rivière à la Pêche Service Centre, La Promenade, Shawinigan, QC G0X 2V0",
+        "locality": "Rivière à la Pêche",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "deux-criques",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.8072,
+          46.7542
+        ]
+      },
+      "properties": {
+        "name": "Deux-Criques Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's long day hike: an 18-km difficult loop, about 7.5 hours, past the waterfall on Ruisseau Bouchard to red chairs high above the Saint-Maurice River at the Lac Rosoy lookouts. Start early and carry plenty of water.",
+        "address": "Rivière à la Pêche Service Centre, La Promenade, Shawinigan, QC G0X 2V0",
+        "locality": "Rivière à la Pêche",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chutes-waber",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.13667,
+          46.765
+        ]
+      },
+      "properties": {
+        "name": "Chutes-Waber Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A full day on water and foot: paddle 4.6 km up Lac Wapizagonke from the Wapizagonke picnic area, then walk 3.4 km to the 27-m Waber Falls, with a lake lookout on the way. Rent a canoe at the picnic area and leave early.",
+        "address": "Wapizagonke Picnic Area, La Promenade, Shawinigan, QC G0X 1N0",
+        "locality": "Lac Wapizagonke",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Reached by canoe and trail; pinned at the falls rather than the paddle start"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chutes-parker",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.84714,
+          46.65228
+        ]
+      },
+      "properties": {
+        "name": "Chutes-Parker Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 9.4-km round trip, about 3.5 hours, from the Saint-Gérard entrance past the W8banaki and Andrew lodges to cascades in the forest. They run hardest in spring. Pay at the automated terminal at the entrance.",
+        "address": "Secteur Saint-Gérard, Shawinigan, QC G9N 1E9",
+        "locality": "Saint-Gérard",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Trail begins on multi-use trails from the Saint-Gérard entrance lot; pinned there"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

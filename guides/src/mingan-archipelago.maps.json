@@ -1,0 +1,42 @@
+{
+  "auberge-ile-aux-perroquets": {
+    "address": "Île aux Perroquets, Quebec, Canada",
+    "latitude": 50.220456,
+    "longitude": -64.206664,
+    "name": "Auberge de l'île aux perroquets"
+  },
+  "chez-julie": {
+    "address": "1023 Rue de la Dulcinée, Havre-Saint-Pierre QC G0G 1P0, Canada",
+    "appleMapsID": "I76CBB4A01AA9E219",
+    "latitude": 50.243997,
+    "longitude": -63.605223,
+    "name": "Chez Julie"
+  },
+  "hotel-motel-du-havre": {
+    "address": "970 Rue de l'Escale, Havre-Saint-Pierre QC G0G 1P0, Canada",
+    "appleMapsID": "I408CB2CC20157CFD",
+    "latitude": 50.24444,
+    "longitude": -63.605787,
+    "name": "Hotel Motel Du Havre"
+  },
+  "ile-aux-perroquets": {
+    "address": "Île aux Perroquets, Longue-Pointe-de-Mingan QC, Canada",
+    "appleMapsID": "IBB780A410D729DF6",
+    "latitude": 50.2206,
+    "longitude": -64.2067,
+    "name": "Île aux Perroquets Lighthouse"
+  },
+  "longue-pointe-reception-centre": {
+    "address": "Longue-Pointe-de-Mingan QC, Canada",
+    "latitude": 50.266247,
+    "longitude": -64.148525,
+    "name": "Longue-Pointe-de-Mingan"
+  },
+  "restaurant-la-promenade": {
+    "address": "1197 Promenade des Anciens, Havre-Saint-Pierre QC G0G 1P0, Canada",
+    "appleMapsID": "I1BD3AF2A56D94B5C",
+    "latitude": 50.239482,
+    "longitude": -63.597799,
+    "name": "La Promenade"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "auberge-saint-mathieu": {
+    "address": "2081 Principal, St-Mathieu-du-Parc QC G0X 1N0, Canada",
+    "appleMapsID": "IFED01982BD4CBADE",
+    "latitude": 46.578163,
+    "longitude": -72.927761,
+    "name": "Auberge Saint-Mathieu"
+  },
+  "ile-aux-pins-lookout": {
+    "address": "Parc National de la Mauricie, Shawinigan QC, Canada",
+    "appleMapsID": "I8A3BC831955FFF0B",
+    "latitude": 46.686589,
+    "longitude": -73.018379,
+    "name": "Belvédère De L’île-Aux-Pins"
+  },
+  "les-falaises": {
+    "address": "Parc National de la Mauricie, St-Roch-de-Mékinac QC, Canada",
+    "latitude": 46.666956,
+    "longitude": -73.020524,
+    "name": "Sentier les falaises"
+  },
+  "mistagance-campground": {
+    "address": "Camping, St-Roch-de-Mékinac QC, Canada",
+    "latitude": 46.665718,
+    "longitude": -72.994866,
+    "name": "Camping"
+  },
+  "riviere-a-la-peche-campground": {
+    "address": "St-Roch-de-Mékinac QC, Canada",
+    "appleMapsID": "IC790CD047AEFDC41",
+    "latitude": 46.75508,
+    "longitude": -72.807932,
+    "name": "Camping de la Riviere-a-la-Peche"
+  },
+  "trou-du-diable": {
+    "address": "412 Av Willow, Shawinigan QC G9N 1X2, Canada",
+    "appleMapsID": "I65FB1A6FC445774E",
+    "latitude": 46.540337,
+    "longitude": -72.753267,
+    "name": "Trou du diable"
+  },
+  "zele": {
+    "address": "3230 Ch.Ste-Flore, Shawinigan QC G9T 1A3, Canada",
+    "appleMapsID": "ID2F1FDE1198AB030",
+    "latitude": 46.615538,
+    "longitude": -72.735927,
+    "name": "Restaurant Zélé"
+  }
+}

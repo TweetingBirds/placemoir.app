@@ -1,0 +1,65 @@
+{
+  "churchill-airport": {
+    "address": "Churchill MB, Canada",
+    "appleMapsID": "I5B5545D37D5D51C1",
+    "latitude": 58.748264,
+    "longitude": -94.074844,
+    "name": "Churchill Airport"
+  },
+  "churchill-northern-studies-centre": {
+    "address": "1 Launch Rd, Churchill MB R0B 0E0, Canada",
+    "appleMapsID": "ICBD97D308B9CAF3F",
+    "latitude": 58.737793,
+    "longitude": -93.818096,
+    "name": "Churchill Northern Studies Centre"
+  },
+  "lazy-bear-cafe": {
+    "address": "313 Kelsey Blvd, Churchill MB R0B 0E0, Canada",
+    "appleMapsID": "I15A1341BCE8D5695",
+    "latitude": 58.765883,
+    "longitude": -94.164966,
+    "name": "Lazy Bear Cafe"
+  },
+  "lazy-bear-lodge": {
+    "address": "313 Kelsey Blvd, Churchill MB R0B 0E0, Canada",
+    "appleMapsID": "I15A1341BCE8D5695",
+    "latitude": 58.765883,
+    "longitude": -94.164966,
+    "name": "Lazy Bear Cafe"
+  },
+  "parks-canada-visitor-centre": {
+    "address": "Churchill MB, Canada",
+    "appleMapsID": "I614185250B27D09D",
+    "latitude": 58.767906,
+    "longitude": -94.175391,
+    "name": "Churchill Station"
+  },
+  "prince-of-wales-fort": {
+    "address": "Churchill MB R0B 0E0, Canada",
+    "appleMapsID": "I887FBEF92D61644A",
+    "latitude": 58.797196,
+    "longitude": -94.213541,
+    "name": "Prince of Wales Fort National Historic Site"
+  },
+  "seaport-hotel": {
+    "address": "215 Kelsey Blvd, Churchill MB R0B 0E0, Canada",
+    "appleMapsID": "I50097637C441119C",
+    "latitude": 58.769001,
+    "longitude": -94.171565,
+    "name": "The Seaport Hotel"
+  },
+  "tundra-inn": {
+    "address": "34 Franklin St, Churchill MB R0B 0E0, Canada",
+    "appleMapsID": "I95498CE105BC8FF3",
+    "latitude": 58.770708,
+    "longitude": -94.172668,
+    "name": "Tundra Inn"
+  },
+  "tundra-pub": {
+    "address": "23 Franklin St, Churchill MB, Canada",
+    "appleMapsID": "IDEA74BF3812DC53",
+    "latitude": 58.77056,
+    "longitude": -94.173689,
+    "name": "Tundra Pub"
+  }
+}

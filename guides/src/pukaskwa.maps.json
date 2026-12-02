@@ -1,0 +1,58 @@
+{
+  "bimose-kinoomagewnan": {
+    "address": "New Pukaskwa Rd, Mobert ON, Canada",
+    "appleMapsID": "I6B32A6831AD003A",
+    "latitude": 48.592211,
+    "longitude": -86.293412,
+    "name": "Bimose Kinoomagewnan"
+  },
+  "boardwalk-beach-trail": {
+    "address": "Thunder Bay, Unorganized ON, Canada",
+    "appleMapsID": "I708F6833AA5F8060",
+    "latitude": 48.59061,
+    "longitude": -86.294255,
+    "name": "Boardwalk Beach Trail"
+  },
+  "hattie-cove-campground": {
+    "address": "Mobert ON, Canada",
+    "appleMapsID": "I5CAE9C0B7A77B993",
+    "latitude": 48.591146,
+    "longitude": -86.2933,
+    "name": "Hattie Cove Campground"
+  },
+  "hattie-cove-visitor-centre": {
+    "address": "Thunder Bay ON P0T 1R0, Canada",
+    "appleMapsID": "IE62A99C8232F398A",
+    "latitude": 48.590398,
+    "longitude": -86.290404,
+    "name": "Pukaskwa National Park Visitor Centre"
+  },
+  "horseshoe-beach": {
+    "address": "Thunder Bay, Unorganized ON, Canada",
+    "appleMapsID": "I168BE6D1E9BE2600",
+    "latitude": 48.589886,
+    "longitude": -86.296846,
+    "name": "Horseshoe Beach"
+  },
+  "pebble-beach-marathon": {
+    "address": "39 Howe St, Marathon ON P0T 2E0, Canada",
+    "appleMapsID": "I6E57F13DAF49E203",
+    "latitude": 48.707035,
+    "longitude": -86.387225,
+    "name": "Pebble Beach"
+  },
+  "southern-headland-trail": {
+    "address": "Thunder Bay, Unorganized ON, Canada",
+    "appleMapsID": "I4E22C799A0C5144E",
+    "latitude": 48.590184,
+    "longitude": -86.290924,
+    "name": "Southern Headland Trail"
+  },
+  "white-river-suspension-bridge": {
+    "address": "Thunder Bay, Unorganized ON, Canada",
+    "appleMapsID": "IE0D2A470FCD3B8AD",
+    "latitude": 48.559621,
+    "longitude": -86.233165,
+    "name": "White River Suspension Bridge Trail"
+  }
+}

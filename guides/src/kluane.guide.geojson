@@ -1,0 +1,604 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "kluane",
+    "status": "draft",
+    "kind": "park",
+    "name": "Kluane from Kathleen Lake to Thechàl Dhâl",
+    "description": "Three days on the Yukon edge of Canada's highest mountains: the Da Kų Cultural Centre in Haines Junction, a climb to the King's Throne cirque above Kathleen Lake, Dall's sheep on Thechàl Dhâl, and a flight over the icefields around Mount Logan.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Yukon",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "wrangell-st-elias",
+      "glacier-bay"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/yt/kluane",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "travel-yukon",
+        "name": "Travel Yukon (Government of Yukon tourism)",
+        "url": "https://www.travelyukon.com"
+      },
+      {
+        "id": "western-producer",
+        "name": "The Western Producer",
+        "url": "https://www.producer.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "islands",
+        "name": "Islands",
+        "url": "https://www.islands.com"
+      },
+      {
+        "id": "yukon-news",
+        "name": "Yukon News",
+        "url": "https://www.yukon-news.com"
+      },
+      {
+        "id": "whitehorse-star",
+        "name": "Whitehorse Daily Star",
+        "url": "https://www.whitehorsestar.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "kathleen-lake-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.21049,
+          60.57648
+        ]
+      },
+      "properties": {
+        "name": "Kathleen Lake Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's one drive-in campground: 38 sites in the woods by Mät’àtäna Män (Kathleen Lake), with drinking water, firewood, food lockers and outhouses but no showers. Open mid-May to mid-September; some sites can be reserved, the rest are self-registration.",
+        "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Kathleen Lake",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kathleen-lake-otentik",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.2092,
+          60.57596
+        ]
+      },
+      "properties": {
+        "name": "Kathleen Lake oTENTiks",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Five oTENTik tent-cabins inside the Kathleen Lake campground, each sleeping six on three platforms, with a wood stove but no water or plumbing. Bring bedding and propane. Check in at the visitor centre in Haines Junction, 26 km north, or phone it after hours for the access code.",
+        "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Kathleen Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Kathleen Lake Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-logan-ecolodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.66735,
+          60.79525
+        ]
+      },
+      "properties": {
+        "name": "Mount Logan EcoLodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "An all-inclusive lodge on the Alaska Highway northwest of town, about 10 km out. Its website is down for maintenance, so book by email. It says it is taking bookings for winter 2026-27 and summer 2027.",
+        "address": "103084 Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Alaska Highway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "travel-yukon",
+          "western-producer",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dalton-trail-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.06453,
+          60.49642
+        ]
+      },
+      "properties": {
+        "name": "Dalton Trail Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A fishing and wilderness lodge on Dezadeash Lake, along the park's eastern edge, with lodge rooms, cabins, its own dining room and guided fishing and hiking packages. Nights with meals can also be booked by the day. The Rock Glacier and St. Elias Lake trails are close by.",
+        "address": "Km 208 Haines Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Road",
+        "countryCode": "CA",
+        "sources": [
+          "travel-yukon",
+          "western-producer",
+          "islands",
+          "official"
+        ],
+        "match": {
+          "skip": "Apple's listing is 38 km from our pin"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "village-bakery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.51529,
+          60.7533
+        ]
+      },
+      "properties": {
+        "name": "Village Bakery & Deli",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "Haines Junction's seasonal bakery and deli, known for its sourdough cheese sticks, with a big patio facing the mountains. Open daily late May to mid-September for breakfast and lunch, plus weekend dinners, a Friday salmon bake and live music. Pick up trail lunches here.",
+        "address": "Kluane St, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Junction",
+        "countryCode": "CA",
+        "match": {
+          "query": "Village Bakery & Deli Haines Junction"
+        },
+        "sources": [
+          "travel-yukon",
+          "yukon-news",
+          "whitehorse-star",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "da-ku-cultural-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.5147,
+          60.7624
+        ]
+      },
+      "properties": {
+        "name": "Da Kų Cultural Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Da Kų, 'Our House', is run by Champagne and Aishihik First Nations in Dakwäkäda (Haines Junction), with beadwork, a map room and local art. Parks Canada's visitor centre inside has exhibits, a 3-D icefield model and the permit desk. Both open daily from mid-May into September.",
+        "address": "280 Old Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Junction",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "travel-yukon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thechal-dhal-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -138.527,
+          61.0138
+        ]
+      },
+      "properties": {
+        "name": "Thechàl Dhâl Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's northern centre, an hour up the Alaska Highway below Thechàl Dhâl (Sheep Mountain), with Kluane First Nation beadwork and a deck scope for spotting Dall's sheep, best in spring and fall. Register here for Ä’äy Chù hikes. Open daily from about May 20 to September 6, 10 to 4.",
+        "address": "Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Thechàl Dhâl",
+        "countryCode": "CA",
+        "match": {
+          "query": "Thechàl Dhâl Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kathleen-lake-day-use",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.22283,
+          60.57641
+        ]
+      },
+      "properties": {
+        "name": "Kathleen Lake Day-Use Area",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A pebble beach, boat launch and picnic shelter on Mät’àtäna Män, 27 km south of town, looking across the water to the Kluane Range. Bears are often seen here, and kokanee may not be kept. Parks Canada's Northern Nights dark-sky festival is held here each September.",
+        "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Kathleen Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Kathleen Lake Day Use Area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kluane-glacier-air-tours",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.54064,
+          60.79046
+        ]
+      },
+      "properties": {
+        "name": "Kluane Glacier Air Tours",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Scenic flights from the Haines Junction airport in a six-seat Cessna 206, over the Kaskawulsh and Lowell glaciers and the icefields around Mount Logan, Canada's highest peak, which can't be seen from any road. Tours run one to two hours, daily from April 15 to October 1; no deposit to book.",
+        "address": "Tait Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Junction",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "parks-canada",
+          "travel-yukon"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kings-throne",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.21815,
+          60.57648
+        ]
+      },
+      "properties": {
+        "name": "King's Throne Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep climb from the Cottonwood trailhead at Kathleen Lake to the cirque that forms the throne's seat: 10 km return and 548 m up, with alpine flowers and lake views. An unmarked route goes on to the summit. Take poles, since the rock is slippery coming down.",
+        "address": "Kathleen Lake, Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Kathleen Lake",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kokanee-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.22283,
+          60.57641
+        ]
+      },
+      "properties": {
+        "name": "Kokanee Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat, wheelchair-accessible boardwalk along the Kathleen Lake shore from the day-use parking, with benches and panels on the lake's kokanee salmon. Ten to thirty minutes; past the end, a rough path keeps going along the rocky shore.",
+        "address": "Kathleen Lake Day-Use Area, Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Kathleen Lake",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple's Kokanee listing is 4 km away"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "auriol-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.42466,
+          60.71754
+        ]
+      },
+      "properties": {
+        "name": "Auriol Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 15-km loop starting 7 km south of town, through spruce and aspen and moose meadows to a subalpine bench under the Auriol Range, with views back over Haines Junction. Take the left fork for the gentler climb. The campsite at km 7.3 needs a permit and a bear canister.",
+        "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Road",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Auriol St"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dezadeash-river-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.52192,
+          60.75056
+        ]
+      },
+      "properties": {
+        "name": "Dezadeash River Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy loop of 3.5 or 5.5 km beside the Dezadeash River at the edge of Haines Junction, starting on boardwalk and wood chips, with a viewing platform and benches. A good evening walk, and the one park trail where horses need no permit.",
+        "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Junction",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Dezadeash St"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spruce-beetle-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.76855,
+          60.84109
+        ]
+      },
+      "properties": {
+        "name": "Spruce Beetle Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2-km self-guided loop 18 km north of town on the Alaska Highway, run by the Yukon government, explaining how spruce beetles killed the brown, dead spruce around you. A platform halfway looks over the valley; watch for roots and rocks underfoot.",
+        "address": "Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Alaska Highway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Spruce Beetle Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rock-glacier-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.0606,
+          60.45511
+        ]
+      },
+      "properties": {
+        "name": "Rock Glacier Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short walk 44 km south of town: boardwalk across a marsh, then flat slabs up onto the toe of a rock glacier for a view of Dezadeash Lake. It is 1.6 km return. Wear sturdy shoes, as the rock and boards get slick in rain.",
+        "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Road",
+        "countryCode": "CA",
+        "match": {
+          "query": "Rock Glacier Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "st-elias-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.04482,
+          60.3222
+        ]
+      },
+      "properties": {
+        "name": "St. Elias Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An old road 60 km south of town, 7.6 km return through spruce and aspen and down into a subalpine valley to a lake below the mountains; look for goats on the slopes. Easy for families, and the lakeside campsite makes a gentle first backcountry night with a permit.",
+        "address": "Haines Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Haines Road",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Lake; Apple lists only the lake, 4 km from the trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "soldiers-summit-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -138.5054,
+          61.02556
+        ]
+      },
+      "properties": {
+        "name": "Soldier's Summit Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1-km return walk up a stretch of the original Alaska Highway to the spot above Kluane Lake where the road was opened in 1942, with panels on how it was built. It starts 1 km north of the Thechàl Dhâl Visitor Centre; look for Dall's sheep in spring.",
+        "address": "Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Thechàl Dhâl",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sheep-creek-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -138.55849,
+          61.00475
+        ]
+      },
+      "properties": {
+        "name": "Sheep Creek Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steady climb up the side of Thechàl Dhâl from the lot 2.6 km past the visitor centre, 10 km return, with views up the Ä’äy Chù Valley toward the Kaskawulsh Glacier. The south face is closed all year, and the ridge route from May 1 to June 15 for lambing.",
+        "address": "Thechàl Dhâl Trailhead, Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Thechàl Dhâl",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sheep Creek Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aay-chu-west",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -138.55849,
+          61.00475
+        ]
+      },
+      "properties": {
+        "name": "Ä’äy Chù (Slims River) West Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 22.5-km trail up the Ä’äy Chù to the Canada Creek camp, where most hikers climb Observation Mountain to look over the Kaskawulsh Glacier. Plan two to four days, with a permit and bear canister; fires are banned. Expect dust storms and hard creek crossings.",
+        "address": "Thechàl Dhâl Trailhead, Alaska Hwy, Haines Junction, YT Y0B 1L0",
+        "locality": "Thechàl Dhâl",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alsek-valley-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.67291,
+          60.79574
+        ]
+      },
+      "properties": {
+        "name": "Alsek Valley Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An old mining road into the open Alsek Valley, 26 km one way from the end of Nygren Subdivision Road, 10.6 km north of town. Flat and rocky, it is a good bad-weather hike or bike ride; in good conditions 4x4s may drive to the gate at km 15.4. Creeks run high after rain.",
+        "address": "Nygren Subdivision Rd, Haines Junction, YT Y0B 1L0",
+        "locality": "Alaska Highway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Alsek Valley Pl"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

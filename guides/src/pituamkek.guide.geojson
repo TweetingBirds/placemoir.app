@@ -1,0 +1,359 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "pituamkek",
+    "status": "draft",
+    "kind": "park",
+    "name": "Pituamkek National Park Reserve and the North Cape coast",
+    "description": "Canada's newest national park, the Hog Island and Sandhills barrier islands off northwestern PEI, isn't open to visitors yet. Learn its story at the Lennox Island Mi'kmaq Cultural Centre, then base yourself in Tignish or Alberton for North Cape, the Confederation Trail and the Malpeque Bay shore.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Prince Edward Island",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "prince-edward-island"
+    ],
+    "sources": [
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "tourism-pei",
+        "name": "Tourism PEI (provincial tourism)",
+        "url": "https://www.tourismpei.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/cnpn-cnnp/pituamkek",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tignish-heritage-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.03651,
+          46.95402
+        ]
+      },
+      "properties": {
+        "name": "Tignish Heritage Inn & Gardens",
+        "category": "inn",
+        "section": "stay",
+        "notes": "The 1868 brick convent behind St. Simon and St. Jude Church, now a 16-room inn with big flower gardens and a small cafe. Open about mid-May to mid-October; you can walk to Tignish's shops and to the western start of the Confederation Trail.",
+        "address": "206 Maple St, Tignish, PE C0B 2B0",
+        "locality": "Tignish",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "tourism-pei",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "northport-pier-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.0587,
+          46.7972
+        ]
+      },
+      "properties": {
+        "name": "Northport Pier Inn & Restaurant",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A small waterfront inn on Northport harbour, just outside Alberton, looking across to Cascumpec lighthouse, with a seasonal restaurant next door. Open about late May to early October; every room faces the harbour, and breakfast on the patio catches the sunrise.",
+        "address": "298 Route 152, Alberton, PE C0B 1B0",
+        "locality": "Alberton",
+        "countryCode": "CA",
+        "match": {
+          "query": "Northport Pier Inn"
+        },
+        "sources": [
+          "fodors",
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tyne-valley-teas-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.9285,
+          46.5772
+        ]
+      },
+      "properties": {
+        "name": "Tyne Valley Teas Café",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A cafe in Tyne Valley village, a short drive from the Lennox Island causeway, with dozens of loose teas, espresso, soups, salads and sandwiches on house bread. Open roughly May to October and closed Tuesdays and Wednesdays; call ahead to book the afternoon tea.",
+        "address": "6980 - A Rte 12, Tyne Valley, PE C0B 2C0",
+        "locality": "Tyne Valley",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "tourism-pei",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pituamkek-hog-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.79487,
+          46.6139
+        ]
+      },
+      "properties": {
+        "name": "Pituamkek (Hog Island and the Sandhills)",
+        "category": "national-park",
+        "section": "see",
+        "notes": "A 50-km chain of barrier islands and dunes, sacred to the Mi'kmaq, made a national park reserve in 2024 and co-managed with them. There are no visitor services or facilities yet and it isn't open to visitors; email pituamkek@pc.gc.ca with questions.",
+        "address": "Hog Island, Malpeque Bay, PE",
+        "locality": "Lennox Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Barrier-island chain with no visitor access; pinned at the Hog Island name point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lennox-island-mikmaq-cultural-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.85586,
+          46.60013
+        ]
+      },
+      "properties": {
+        "name": "Lennox Island Mi'kmaq Cultural Centre",
+        "category": "museum",
+        "section": "see",
+        "notes": "The Lennox Island First Nation's centre, reached by a short causeway and bridge, with artifacts, language and history, a craft shop and hands-on sessions like quill work and drum making. Open about June 10 to September 19; book workshops ahead.",
+        "address": "8 Eagle Feather Trail, Lennox Island, PE C0B 1J0",
+        "locality": "Lennox Island",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lennox Island Mi'kmaq Cultural Centre"
+        },
+        "sources": [
+          "official",
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-cape",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.9949,
+          47.0561
+        ]
+      },
+      "properties": {
+        "name": "North Cape Wind Energy Interpretive Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The island's northwestern tip, where the gulf and the strait meet over a long rock reef. Come at low tide to see the reef and maybe seals, then learn about the turbines inside. The centre opens about mid-May to mid-October.",
+        "address": "21817 PE-12, North Cape, PE",
+        "locality": "North Cape",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "tourism-pei",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alberton-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.0686,
+          46.8125
+        ]
+      },
+      "properties": {
+        "name": "Alberton Museum & Genealogy Centre",
+        "category": "museum",
+        "section": "see",
+        "notes": "A small town museum in Alberton on how the area's early settlers lived and worked, with a genealogy centre for tracing West Prince families. Open about June to late September; call before you come if you plan to dig into family records.",
+        "address": "457 Church St, Alberton, PE",
+        "locality": "Alberton",
+        "countryCode": "CA",
+        "match": {
+          "query": "Alberton Museum"
+        },
+        "sources": [
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-park-shipbuilding-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.89146,
+          46.5895
+        ]
+      },
+      "properties": {
+        "name": "Green Park Shipbuilding Museum & Yeo House",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A provincial museum on the old Yeo shipyard by Campbell Creek: shipbuilding exhibits, a guided tour of the restored Victorian Yeo House, a schoolhouse and a blacksmith shop. Open about June through August; pack a picnic for the lawns.",
+        "address": "360 Green Park Rd, Port Hill, PE",
+        "locality": "Port Hill",
+        "countryCode": "CA",
+        "match": {
+          "query": "Green Park Shipbuilding Museum"
+        },
+        "sources": [
+          "tourism-pei",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-marsh-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.9971,
+          47.057
+        ]
+      },
+      "properties": {
+        "name": "Black Marsh Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.5-km (one way) nature trail from the North Cape centre at the island's windy northwestern tip, out past the wind turbines. Time it with low tide to see the reef, and bring a windproof layer even in summer.",
+        "address": "21831 Route 12, Tignish, PE C0B 2B0",
+        "locality": "North Cape",
+        "countryCode": "CA",
+        "match": {
+          "query": "Black Marsh Nature Trail"
+        },
+        "sources": [
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "confederation-trail-tignish",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.03358,
+          46.95049
+        ]
+      },
+      "properties": {
+        "name": "Confederation Trail (Tignish start)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Tignish is km 0 of the 273-km tip-to-tip trail to Elmira; the first stage, 45 km to O'Leary, is rated easy to moderate. Walk or cycle out and back. From December through March the trail is reserved for snowmobiles.",
+        "address": "Confederation Trail, Tignish, PE",
+        "locality": "Tignish",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Long rail trail with no single point; pinned in Tignish near its western start"
+        },
+        "sources": [
+          "tourism-pei"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "green-park-trails",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.89146,
+          46.5895
+        ]
+      },
+      "properties": {
+        "name": "Green Park Provincial Park trails",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Easy nature trails along Campbell Creek in a day-use provincial park on the old shipyard grounds, with a river beach. The park is open about early June to early October, and there are no lifeguards. Pair it with the shipbuilding museum.",
+        "address": "360 Green Park Rd, Port Hill, PE",
+        "locality": "Port Hill",
+        "countryCode": "CA",
+        "match": {
+          "query": "Green Park Provincial Park"
+        },
+        "sources": [
+          "tourism-pei"
+        ]
+      }
+    }
+  ]
+}

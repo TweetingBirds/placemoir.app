@@ -1,0 +1,57 @@
+{
+  "alberton-museum": {
+    "address": "Alberton PE, Canada",
+    "latitude": 46.812018,
+    "longitude": -64.069407,
+    "name": "Alberton"
+  },
+  "black-marsh-nature-trail": {
+    "address": "21831 Route 12, Tignish PE C0B 2B0, Canada",
+    "appleMapsID": "I549DB6B49E89690B",
+    "latitude": 47.056996,
+    "longitude": -63.997107,
+    "name": "Black Marsh Nature Trail"
+  },
+  "green-park-shipbuilding-museum": {
+    "address": "360 Green Park Rd, Tyne Valley PE C0B 2C0, Canada",
+    "appleMapsID": "IF228177AC79C632B",
+    "latitude": 46.588914,
+    "longitude": -63.890229,
+    "name": "Green Park Shipbuilding Museum and Yeo House"
+  },
+  "green-park-trails": {
+    "address": "Green Park Provincial Park, Lennox Island PE, Canada",
+    "appleMapsID": "I44DF5B84608596C1",
+    "latitude": 46.593493,
+    "longitude": -63.888674,
+    "name": "Green Park Provincial Park"
+  },
+  "lennox-island-mikmaq-cultural-centre": {
+    "address": "8 Eagle Feather Trail, Lennox Island PE C0B 1J0, Canada",
+    "appleMapsID": "I9E7A892BD4937194",
+    "latitude": 46.600141,
+    "longitude": -63.855859,
+    "name": "Lennox Island Mi’kmaq Cultural Centre"
+  },
+  "northport-pier-inn": {
+    "address": "298 Route 152, Alberton PE C0B 1B0, Canada",
+    "appleMapsID": "I7BF516ABE9529E5F",
+    "latitude": 46.797218,
+    "longitude": -64.05868,
+    "name": "Northport Pier Inn"
+  },
+  "tignish-heritage-inn": {
+    "address": "206 Maple St, Tignish PE C0B 2B0, Canada",
+    "appleMapsID": "I73D3E8437D8B3131",
+    "latitude": 46.954318,
+    "longitude": -64.036889,
+    "name": "Tignish Heritage Inn"
+  },
+  "tyne-valley-teas-cafe": {
+    "address": "6980 - A Rte 12, Tyne Valley PE C0B2C0, Canada",
+    "appleMapsID": "IF7E2DE2206A1D745",
+    "latitude": 46.577191,
+    "longitude": -63.928478,
+    "name": "Tyne Valley Teas Cafe"
+  }
+}
