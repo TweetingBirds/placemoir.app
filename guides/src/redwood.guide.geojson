@@ -1,0 +1,818 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "redwood",
+    "status": "draft",
+    "kind": "park",
+    "name": "Redwood from Jedediah Smith to the Tall Trees Grove",
+    "description": "Three days among the tallest trees on Earth on California's far north coast: Howland Hill Road and Stout Grove, elk meadows and Fern Canyon in Prairie Creek, a permit hike to the Tall Trees, and breakfast above the mouth of the Klamath.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "California",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "lassen-volcanic",
+      "crater-lake"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/redw/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "ca-state-parks",
+        "name": "California State Parks",
+        "url": "https://www.parks.ca.gov"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "visit-del-norte",
+        "name": "Visit Del Norte County (county tourism office)",
+        "url": "https://visitdelnortecounty.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "jedediah-smith-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.08628,
+          41.7959
+        ]
+      },
+      "properties": {
+        "name": "Jedediah Smith Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A state park campground beside the Smith River under old-growth redwoods, open all year and with a few cabins. From November to April sites are first come, first served; otherwise book on ReserveCalifornia. Trailers over 21 feet won't fit.",
+        "address": "US-199, Crescent City, CA 95531",
+        "locality": "Jedediah Smith Redwoods State Park",
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mill-creek-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.09778,
+          41.70272
+        ]
+      },
+      "properties": {
+        "name": "Mill Creek Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The biggest campground in the parks, 145 sites in second-growth forest two miles off Highway 101. Open May through September. Off-season the road gate is locked on weekdays and every evening; you can park on 101 and walk in to its trails.",
+        "address": "Mill Creek Campground Rd, Crescent City, CA 95531",
+        "locality": "Del Norte Coast Redwoods State Park",
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elk-prairie-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.02948,
+          41.35882
+        ]
+      },
+      "properties": {
+        "name": "Elk Prairie Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A year-round campground by the meadow where Roosevelt elk graze, steps from the Prairie Creek Visitor Center and its trailheads. Four cabins (bring your own bedding) can be booked six months out on ReserveCalifornia. Campers don't need the Fern Canyon day-use reservation.",
+        "address": "Newton B. Drury Scenic Pkwy, Orick, CA 95555",
+        "locality": "Prairie Creek Redwoods State Park",
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gold-bluffs-beach-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.06954,
+          41.38356
+        ]
+      },
+      "properties": {
+        "name": "Gold Bluffs Beach Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "26 sites behind the beach on gravel Davison Road, open all year. No trailers, RVs 24 feet at most, and two stream crossings on the way in. A landslide currently blocks the road past the campground to Fern Canyon.",
+        "address": "Davison Rd, Orick, CA 95555",
+        "locality": "Prairie Creek Redwoods State Park",
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "historic-requa-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.06468,
+          41.54709
+        ]
+      },
+      "properties": {
+        "name": "Historic Requa Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A 1914 inn above the mouth of the Klamath River, central to all four parks. Every room is different, furnished with antiques and with a private bath; some look over the river. Closed for annual maintenance Jan 4 to Feb 11, 2027.",
+        "address": "451 Requa Rd, Klamath, CA 95548",
+        "locality": "Klamath",
+        "sources": [
+          "frommers",
+          "fodors",
+          "afar",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elk-meadow-cabins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.03697,
+          41.32426
+        ]
+      },
+      "properties": {
+        "name": "Elk Meadow Cabins",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Old logging-company houses turned into roomy cabins with full kitchens, surrounded by Redwood National Park near Davison Road. Elk pass through, and Fern Canyon, Prairie Creek and the beaches are minutes away. Good for families who want to cook.",
+        "address": "7 Valley Green Camp Rd, Orick, CA 95555",
+        "locality": "Orick",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curly-redwood-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.18037,
+          41.74903
+        ]
+      },
+      "properties": {
+        "name": "Curly Redwood Lodge",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A retro motor lodge built from the lumber of a single curly-grained redwood, across the road from Crescent City's harbor and five minutes from the parks. Smoke-free and no pets. A simple base for the northern groves.",
+        "address": "701 US-101 S, Crescent City, CA 95531",
+        "locality": "Crescent City",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "requa-inn-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.06468,
+          41.54709
+        ]
+      },
+      "properties": {
+        "name": "Historic Requa Inn Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Breakfast at the inn with a view down the Klamath: biscuits and gravy, pancakes, house granola. Served 8 to 10 am April to October and 8:30 to 9:30 am in winter. Groups of six or more should call ahead.",
+        "address": "451 Requa Rd, Klamath, CA 95548",
+        "locality": "Klamath",
+        "match": {
+          "query": "Historic Requa Inn"
+        },
+        "sources": [
+          "frommers",
+          "afar",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "good-harvest-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.1828,
+          41.7511
+        ]
+      },
+      "properties": {
+        "name": "Good Harvest Cafe",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A Crescent City café on Highway 101, handy for a big breakfast, coffee or a sit-down meal on the way to or from the groves. Its website was down when we checked, so call ahead for hours.",
+        "address": "575 US Highway 101 S, Crescent City, CA 95531",
+        "locality": "Crescent City",
+        "sources": [
+          "frommers",
+          "fodors",
+          "visit-del-norte"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "seaquake-brewing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.20017,
+          41.74897
+        ]
+      },
+      "properties": {
+        "name": "SeaQuake Brewing",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A family brewpub on Front Street pouring its own beers and kombucha, with brick-oven pizza, grass-fed burgers and local fish. The patio is dog-friendly and faces Beach Front Park, a good end to a day on Howland Hill Road.",
+        "address": "400 Front St, Crescent City, CA 95531",
+        "locality": "Crescent City",
+        "sources": [
+          "fodors",
+          "visit-del-norte",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crescent-city-information-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.19435,
+          41.75298
+        ]
+      },
+      "properties": {
+        "name": "Crescent City Information Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The parks' headquarters and northern information stop, downtown, with a Redwood Parks Conservancy store for maps and books. Ask about Howland Hill Road and low tides here; GPS directions in the parks are often wrong.",
+        "address": "1111 2nd St, Crescent City, CA 95531",
+        "locality": "Crescent City",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hiouchi-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.08181,
+          41.79674
+        ]
+      },
+      "properties": {
+        "name": "Hiouchi Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "On US 199 nine miles northeast of Crescent City, at the edge of Jedediah Smith Redwoods State Park. Pick up a map and today's trail conditions before Stout Grove or the Grove of Titans; hours change with the season.",
+        "address": "US-199, Crescent City, CA 95531",
+        "locality": "Jedediah Smith Redwoods State Park",
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prairie-creek-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.02316,
+          41.36401
+        ]
+      },
+      "properties": {
+        "name": "Prairie Creek Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The hub of Prairie Creek Redwoods State Park, by the elk meadow on the scenic parkway. The James Irvine, Miners Ridge and West Ridge trails start here, and the short Revelation Trail is just down the road.",
+        "address": "Newton B. Drury Scenic Pkwy, Orick, CA 95555",
+        "locality": "Prairie Creek Redwoods State Park",
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kuchel-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.09099,
+          41.28685
+        ]
+      },
+      "properties": {
+        "name": "Thomas H. Kuchel Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The southern visitor center, on US 101 two miles south of Orick near the mouth of Redwood Creek. A good first stop coming up from Trinidad; staff can help if you're stuck on the online-only Tall Trees reservation.",
+        "address": "US-101, Orick, CA 95555",
+        "locality": "Redwood National Park",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "howland-hill-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.106,
+          41.77
+        ]
+      },
+      "properties": {
+        "name": "Howland Hill Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Ten mostly unpaved miles from Crescent City through the heart of Jedediah Smith Redwoods State Park, with trunks at the road's edge. Allow about 45 minutes; RVs and trailers won't fit. It reaches Stout Grove and the Boy Scout Tree and Titans trailheads.",
+        "address": "Howland Hill Rd, Crescent City, CA 95531",
+        "locality": "Jedediah Smith Redwoods State Park",
+        "match": {
+          "skip": "A road, not a single place; pinned midway near the Boy Scout Tree Trailhead"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newton-b-drury-scenic-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.02962,
+          41.40783
+        ]
+      },
+      "properties": {
+        "name": "Newton B. Drury Scenic Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Ten paved miles of old growth through Prairie Creek between US 101 exits 753 and 765, fine for RVs and trailers but closed to commercial vehicles. From October to May it closes to cars on the first Saturday of each month for walkers and cyclists.",
+        "address": "Newton B. Drury Scenic Pkwy, Orick, CA 95555",
+        "locality": "Prairie Creek Redwoods State Park",
+        "match": {
+          "skip": "A road, not a single place; pinned at the NPS parkway point"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-tree-wayside",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.01392,
+          41.37286
+        ]
+      },
+      "properties": {
+        "name": "Big Tree Wayside",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A level, wheelchair-accessible 75 yards from the lot to a redwood thought to be over 1,500 years old, with a viewing platform. The quickest big-tree stop on the parkway; the Circle and Cathedral Trees trails start here for more.",
+        "address": "Newton B. Drury Scenic Pkwy, Orick, CA 95555",
+        "locality": "Prairie Creek Redwoods State Park",
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "klamath-river-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.0859,
+          41.5543
+        ]
+      },
+      "properties": {
+        "name": "Klamath River Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A clifftop 650 feet above the spot where the Klamath River meets the Pacific. Bring binoculars for seals on the sandspit and gray whales in spring and fall, and stay for sunset if the fog allows. The steep, narrow road isn't for RVs.",
+        "address": "Requa Rd, Klamath, CA 95548",
+        "locality": "Redwood National Park",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Klamath Overlook"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stout-memorial-grove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.08498,
+          41.78919
+        ]
+      },
+      "properties": {
+        "name": "Stout Memorial Grove",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat half-mile loop through 300-foot redwoods on Smith River flood soils, given to Save the Redwoods League in 1929. Reach it from the east end of Howland Hill Road; the summer footbridge from the campground is out for the season.",
+        "address": "Howland Hill Rd, Crescent City, CA 95531",
+        "locality": "Jedediah Smith Redwoods State Park",
+        "match": {
+          "query": "Stout Memorial Grove"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grove-of-titans",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.09972,
+          41.77806
+        ]
+      },
+      "properties": {
+        "name": "Grove of Titans",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.5-mile walk with metal stairs and a raised boardwalk, built in 2022 to protect the forest floor, among huge redwoods with odd shapes. The trailhead on the eastern half of Howland Hill Road has very little parking, so come early.",
+        "address": "Howland Hill Rd, Crescent City, CA 95531",
+        "locality": "Jedediah Smith Redwoods State Park",
+        "match": {
+          "query": "Grove of Titans Trailhead"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boy-scout-tree-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.10988,
+          41.76874
+        ]
+      },
+      "properties": {
+        "name": "Boy Scout Tree Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "2.8 miles each way into deep old growth, ending at Fern Falls, with a spur to the double Boy Scout Tree. A fallen tree near mile 1.75 takes some climbing. Break-ins are common at the trailhead, so leave nothing in the car.",
+        "address": "Howland Hill Rd, Crescent City, CA 95531",
+        "locality": "Jedediah Smith Redwoods State Park",
+        "match": {
+          "query": "Boy Scout Tree Trailhead"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "simpson-reed-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.10658,
+          41.81314
+        ]
+      },
+      "properties": {
+        "name": "Simpson-Reed Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A level, barrier-free one-mile loop among 1,000-year-old redwoods and a stream full of fallen logs, just off US 199 on Walker Road. An easy first walk if you arrive from Oregon; parking is limited.",
+        "address": "Walker Rd, Crescent City, CA 95531",
+        "locality": "Jedediah Smith Redwoods State Park",
+        "match": {
+          "query": "Simpson-Reed Trailhead"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "damnation-creek-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.1125,
+          41.6476
+        ]
+      },
+      "properties": {
+        "name": "Damnation Creek Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 2.2 miles down 1,000 feet through old growth to a rocky shore; time it for low tide and save energy for the climb back. The trailhead is a pullout at milepost 16 on Highway 101, where break-ins are frequent.",
+        "address": "US-101, Crescent City, CA 95531",
+        "locality": "Del Norte Coast Redwoods State Park",
+        "match": {
+          "query": "Damnation Creek Trail Trailhead"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "enderts-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.1428,
+          41.70565
+        ]
+      },
+      "properties": {
+        "name": "Enderts Beach",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the end of Enderts Beach Road, follow the Coastal Trail's Last Chance section and a spur down 200 feet to tide pools, under a mile. Go at low tide and never turn your back on the waves. No dogs, and no facilities past the lot.",
+        "address": "Enderts Beach Rd, Crescent City, CA 95531",
+        "locality": "Redwood National Park",
+        "match": {
+          "skip": "Natural feature; Apple lists only Enderts Beach Rd"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yurok-loop-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.09872,
+          41.59121
+        ]
+      },
+      "properties": {
+        "name": "Yurok Loop Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy one-mile loop from the Lagoon Creek picnic area through coastal scrub, with views of False Klamath Cove. Bring binoculars for pelicans and cormorants on the sea stacks. Good with kids, and the lot has room for RVs.",
+        "address": "Lagoon Creek Picnic Area, US-101, Klamath, CA 95548",
+        "locality": "Redwood National Park",
+        "match": {
+          "query": "Yurok Loop Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fern-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.06587,
+          41.40063
+        ]
+      },
+      "properties": {
+        "name": "Fern Canyon",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Thirty-foot walls hung with ferns along Home Creek; expect wet feet. A landslide now blocks Davison Road past Gold Bluffs Beach Campground, so hike in on the James Irvine Trail. When the road is open, a reservation is needed to drive in May 15 to Sept 15.",
+        "address": "Davison Rd, Orick, CA 95555",
+        "locality": "Prairie Creek Redwoods State Park",
+        "match": {
+          "query": "Fern Canyon Trailhead"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "james-irvine-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.02314,
+          41.36382
+        ]
+      },
+      "properties": {
+        "name": "James Irvine Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "4.2 miles each way beside Godwood Creek through giant old growth, from the Prairie Creek Visitor Center to Fern Canyon; no permit on foot. The eastern stairs into the canyon are closed for work, so use the western ones; a small tree is down about 1.25 miles short of the canyon.",
+        "address": "Prairie Creek Visitor Center, Newton B. Drury Scenic Pkwy, Orick, CA 95555",
+        "locality": "Prairie Creek Redwoods State Park",
+        "match": {
+          "query": "James Irvine Trailhead"
+        },
+        "sources": [
+          "nps",
+          "ca-state-parks"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trillium-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.04513,
+          41.32301
+        ]
+      },
+      "properties": {
+        "name": "Trillium Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Half a mile through old growth to a 10-foot cascade, or the full loop in under 3 miles. It starts at Elk Meadow, where elk often graze and any vehicle can park. Stay on the bridge at the falls and keep 75 feet from elk.",
+        "address": "Elk Meadow Day Use Area, Davison Rd, Orick, CA 95555",
+        "locality": "Redwood National Park",
+        "match": {
+          "query": "Trillium Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lady-bird-johnson-grove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.01855,
+          41.30418
+        ]
+      },
+      "properties": {
+        "name": "Lady Bird Johnson Grove",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.5-mile loop around the spot where Redwood National Park was dedicated, about 2.5 miles up narrow Bald Hills Road. The small lot is often full 11 am to 4 pm in summer; load the walking tour in the NPS app first. No RVs or trailers.",
+        "address": "Bald Hills Rd, Orick, CA 95555",
+        "locality": "Redwood National Park",
+        "match": {
+          "query": "Lady Bird Johnson Grove Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tall-trees-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.99337,
+          41.20802
+        ]
+      },
+      "properties": {
+        "name": "Tall Trees Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "4.5 miles round trip, dropping 800 feet to a grove on Redwood Creek. A free reservation is required all year, up to 180 days ahead or the day before; the gate code comes by email. Allow four hours with the dirt-road drive; vehicles 21 feet max.",
+        "address": "Tall Trees Access Rd, Orick, CA 95555",
+        "locality": "Redwood National Park",
+        "match": {
+          "query": "Tall Trees Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

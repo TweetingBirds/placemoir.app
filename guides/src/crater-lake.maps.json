@@ -1,0 +1,134 @@
+{
+  "annie-creek-restaurant": {
+    "address": "Annie Creek Canyon Trail, Fort Klamath, OR 97626, United States",
+    "appleMapsID": "IDD2366B1E2139507",
+    "latitude": 42.867429,
+    "longitude": -122.167974,
+    "name": "Annie Creek Restaurant"
+  },
+  "aspen-inn": {
+    "address": "52250 Highway 62, Klamath, OR 97624, United States",
+    "appleMapsID": "IACECB8AED75C2464",
+    "latitude": 42.700467,
+    "longitude": -121.991825,
+    "name": "The Aspen Inn"
+  },
+  "beckies-cafe": {
+    "address": "56484 Crater Lake Hwy, Prospect, OR 97536, United States",
+    "appleMapsID": "ID56A1C14345C3584",
+    "latitude": 42.907203,
+    "longitude": -122.444889,
+    "name": "Beckie's Cafe"
+  },
+  "cabins-at-mazama-village": {
+    "address": "569 Mazama Village Dr, Crater Lake, OR 97604, United States",
+    "appleMapsID": "IC83F07F876FDAD3B",
+    "latitude": 42.867468,
+    "longitude": -122.166885,
+    "name": "The Cabins at Mazama Village"
+  },
+  "castle-crest": {
+    "address": "Castle Crest Wildflower Trail, Chiloquin, OR 97624, United States",
+    "latitude": 42.893476,
+    "longitude": -122.132532,
+    "name": "Castle Crest Wildflower Trail"
+  },
+  "cloudcap-overlook": {
+    "address": "Chiloquin, OR 97624, United States",
+    "appleMapsID": "I7482C7DCEB1FCCA9",
+    "latitude": 42.93477,
+    "longitude": -122.048582,
+    "name": "Cloudcap Overlook"
+  },
+  "crater-lake-lodge": {
+    "address": "570 Rim Village Dr, Chiloquin, OR 97604, United States",
+    "appleMapsID": "I3CAB932382C4775E",
+    "latitude": 42.909861,
+    "longitude": -122.140905,
+    "name": "Crater Lake Lodge"
+  },
+  "crater-lake-lodge-dining-room": {
+    "address": "570 Rim Village Dr, Chiloquin, OR 97604, United States",
+    "appleMapsID": "I3CAB932382C4775E",
+    "latitude": 42.909861,
+    "longitude": -122.140905,
+    "name": "Crater Lake Lodge"
+  },
+  "discovery-point": {
+    "address": "Rim Trail, Chiloquin, OR 97624, United States",
+    "appleMapsID": "IF779750CB16FAE9B",
+    "latitude": 42.920603,
+    "longitude": -122.162731,
+    "name": "Discovery Point Parking"
+  },
+  "garfield-peak": {
+    "address": "Rim Promenade, Chiloquin, OR 97624, United States",
+    "appleMapsID": "IB23A5B6DB440B2D8",
+    "latitude": 42.909636,
+    "longitude": -122.140235,
+    "name": "Garfield Peak Trailhead"
+  },
+  "godfrey-glen": {
+    "address": "Godfrey Glen Nature Trail, Fort Klamath, OR 97626, United States",
+    "appleMapsID": "I6FC3B8E4E94791FB",
+    "latitude": 42.866811,
+    "longitude": -122.145638,
+    "name": "Godfrey Glen Trailhead"
+  },
+  "jos-motel": {
+    "address": "52851 Oregon Hwy 62, Fort Klamath, 97626, United States",
+    "appleMapsID": "IEDAC9B07EBC17F45",
+    "latitude": 42.70418,
+    "longitude": -121.995615,
+    "name": "Jo's Motel & Campground"
+  },
+  "mazama-campground": {
+    "address": "Mazama Campground, Fort Klamath, OR 97626, United States",
+    "appleMapsID": "I3AE5F9EA8E1ED9B8",
+    "latitude": 42.865815,
+    "longitude": -122.162791,
+    "name": "Mazama Campground"
+  },
+  "mount-scott": {
+    "address": "Chiloquin, OR 97624, United States",
+    "appleMapsID": "IDD716E2EEFDF13CF",
+    "latitude": 42.929069,
+    "longitude": -122.029996,
+    "name": "Mount Scott Trailhead"
+  },
+  "phantom-ship-overlook": {
+    "address": "Rim Dr, Chiloquin, OR 97624, United States",
+    "appleMapsID": "ICF7B2E5A1C8B8AFF",
+    "latitude": 42.914079,
+    "longitude": -122.071286,
+    "name": "Phantom Ship Overlook"
+  },
+  "plaikni-falls": {
+    "address": "Pinnacles Rd, Chiloquin, OR 97624, United States",
+    "appleMapsID": "I7A225B4D9A12F99C",
+    "latitude": 42.901801,
+    "longitude": -122.060709,
+    "name": "Plaikni Falls Trailhead"
+  },
+  "rim-village-cafe": {
+    "address": "Rim Village Dr, Chiloquin, OR 97624, United States",
+    "appleMapsID": "I92DB4AE6B5C7D9F5",
+    "latitude": 42.911194,
+    "longitude": -122.146683,
+    "name": "Rim Village"
+  },
+  "steel-visitor-center": {
+    "address": "Crater Lake National Park, Crater Lake, OR 97604, United States",
+    "appleMapsID": "I700FEEA63DFB1204",
+    "latitude": 42.896856,
+    "longitude": -122.13428,
+    "name": "Steel Information Center"
+  },
+  "watchman-peak": {
+    "address": "Rim Trail, Chiloquin, OR 97624, United States",
+    "appleMapsID": "I2C161E52D90D89B8",
+    "latitude": 42.945939,
+    "longitude": -122.169128,
+    "name": "The Watchman Peak Trail"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "agate-bridge": {
+    "address": "Apache County, AZ, United States",
+    "appleMapsID": "I74ABFE41465869F5",
+    "latitude": 34.89225,
+    "longitude": -109.793725,
+    "name": "Agate Bridge"
+  },
+  "blue-mesa-trail": {
+    "address": "Blue Mesa Trail, Saint Johns, AZ 85936, United States",
+    "appleMapsID": "I75BEC7D71003F22B",
+    "latitude": 34.939422,
+    "longitude": -109.756193,
+    "name": "Blue Mesa Trail"
+  },
+  "crystal-forest-trail": {
+    "address": "Crystal Forest Trail, Saint Johns, AZ 85936, United States",
+    "appleMapsID": "I575BC25949FBD28B",
+    "latitude": 34.863725,
+    "longitude": -109.791988,
+    "name": "Crystal Forest Trailhead"
+  },
+  "giant-logs-trail": {
+    "address": "Rainbow Forest Sidewalk, Snowflake, AZ 85937, United States",
+    "appleMapsID": "IA6C17ADDEAEDBBB",
+    "latitude": 34.815499,
+    "longitude": -109.866967,
+    "name": "Giant Logs"
+  },
+  "jasper-forest": {
+    "address": "Jasper Forest Rd, Saint Johns, AZ 85936, United States",
+    "appleMapsID": "IAF412E8CB5FC865D",
+    "latitude": 34.89225,
+    "longitude": -109.80817,
+    "name": "Jasper Forest"
+  },
+  "long-logs-agate-house": {
+    "address": "Long Logs Trail, Snowflake, AZ 85937, United States",
+    "latitude": 34.810669,
+    "longitude": -109.858667,
+    "name": "Long Logs Trail"
+  },
+  "newspaper-rock": {
+    "address": "Newspaper Rock Walkway, Saint Johns, AZ 85936, United States",
+    "latitude": 34.961681,
+    "longitude": -109.798555,
+    "name": "Newspaper Rock Walkway"
+  },
+  "painted-desert-community-complex": {
+    "address": "Petrified Forest National Park, 1 Park Rd, Saint Johns, AZ 86028, United States",
+    "appleMapsID": "I846CAFAEFD74CE4D",
+    "latitude": 35.065561,
+    "longitude": -109.781566,
+    "name": "Petrified Forest National Park Visitor Center"
+  },
+  "painted-desert-inn": {
+    "address": "1 Park Rd, Petrified Forest, AZ 86028, United States",
+    "appleMapsID": "I7259F3EAF41795AA",
+    "latitude": 35.083841,
+    "longitude": -109.788764,
+    "name": "Painted Desert Inn"
+  },
+  "painted-desert-rim-trail": {
+    "address": "Saint Johns, AZ 86028, United States",
+    "appleMapsID": "IF3E0A837B5EF326C",
+    "latitude": 35.08017,
+    "longitude": -109.78358,
+    "name": "Painted Desert Rim Trail"
+  },
+  "pintado-point": {
+    "address": "1 Main Park Rd, Saint Johns, AZ 86028, United States",
+    "appleMapsID": "I6B149C00D6E490CC",
+    "latitude": 35.081384,
+    "longitude": -109.801639,
+    "name": "Pintado Point"
+  },
+  "rainbow-forest-museum": {
+    "address": "1 Main Park Rd, Saint Johns, AZ 86028, United States",
+    "appleMapsID": "I272AEC0610A846E9",
+    "latitude": 34.815186,
+    "longitude": -109.86581,
+    "name": "Rainbow Forest Museum"
+  },
+  "romos-holbrook": {
+    "address": "121 W Hopi Dr, Holbrook, AZ 86025, United States",
+    "appleMapsID": "ID61CE26894D29E37",
+    "latitude": 34.90163,
+    "longitude": -110.159568,
+    "name": "Romo's Cafe"
+  },
+  "wigwam-motel": {
+    "address": "811 W Hopi Dr, Holbrook, AZ 86025, United States",
+    "appleMapsID": "IF26881BDABEA06AB",
+    "latitude": 34.902566,
+    "longitude": -110.16883,
+    "name": "Wigwam Motel"
+  }
+}

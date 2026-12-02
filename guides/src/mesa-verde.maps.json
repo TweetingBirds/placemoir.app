@@ -1,0 +1,110 @@
+{
+  "balcony-house": {
+    "address": "Balcony House Trail, Mancos, CO 81328, United States",
+    "latitude": 37.162402,
+    "longitude": -108.464615,
+    "name": "Balcony House Trail"
+  },
+  "cliff-palace": {
+    "address": "Mancos, CO 81328, United States",
+    "appleMapsID": "IAAF2813FDE65016A",
+    "latitude": 37.166891,
+    "longitude": -108.473689,
+    "name": "Cliff Palace Overlook"
+  },
+  "far-view-lodge": {
+    "address": "Mile Marker 15, Mesa Verde National Park, CO 81330, United States",
+    "appleMapsID": "I7F15B0F03483BB87",
+    "latitude": 37.258206,
+    "longitude": -108.493761,
+    "name": "Far View Lodge"
+  },
+  "long-house-loop": {
+    "address": "Wetherill Mesa Kiosk Trail, Mancos, CO 81328, United States",
+    "latitude": 37.195797,
+    "longitude": -108.537389,
+    "name": "Wetherill Mesa Kiosk Trail"
+  },
+  "mancos-brewing-company": {
+    "address": "484 Highway 160 E Frontage Rd, Mancos, CO 81328, United States",
+    "appleMapsID": "IC51440D746FDA076",
+    "latitude": 37.348239,
+    "longitude": -108.282632,
+    "name": "Mancos Brewing Company"
+  },
+  "mesa-verde-motel": {
+    "address": "191 W. Railroad Ave, Mancos, CO 81328, United States",
+    "appleMapsID": "IE1AE642E0F53B9EA",
+    "latitude": 37.347083,
+    "longitude": -108.289974,
+    "name": "Mesa Verde Motel"
+  },
+  "mesa-verde-visitor-research-center": {
+    "address": "37620 US-160, Mancos, CO 81328, United States",
+    "appleMapsID": "IB844C4541664B1EC",
+    "latitude": 37.33574,
+    "longitude": -108.407947,
+    "name": "Mesa Verde Visitor and Research Center"
+  },
+  "metate-room": {
+    "address": "34879 US-160 W, Mancos, CO 81328, United States",
+    "appleMapsID": "I489781793BD12877",
+    "latitude": 37.258261,
+    "longitude": -108.493743,
+    "name": "Metate Room at Far View Lodge"
+  },
+  "morefield-campground": {
+    "address": "Ute Loop, Mancos, CO 81328, United States",
+    "appleMapsID": "I932ADF8E8FA7DF38",
+    "latitude": 37.302364,
+    "longitude": -108.418922,
+    "name": "Morefield Campground"
+  },
+  "petroglyph-point-trail": {
+    "address": "Petroglyph Point Trail, Mancos, CO 81328, United States",
+    "latitude": 37.183657,
+    "longitude": -108.487574,
+    "name": "Petroglyph Point Trail"
+  },
+  "point-lookout-trail": {
+    "address": "Point Lookout Trail, Mancos, CO 81328, United States",
+    "appleMapsID": "I7F981C8D14610A61",
+    "latitude": 37.307098,
+    "longitude": -108.420146,
+    "name": "Point Lookout Trailhead"
+  },
+  "prater-ridge-trail": {
+    "address": "Prater Ridge Trail, Mancos, CO 81328, United States",
+    "latitude": 37.296308,
+    "longitude": -108.427514,
+    "name": "Prater Ridge Trail"
+  },
+  "soda-canyon-overlook-trail": {
+    "address": "Soda Canyon Overlook Trail, Mancos, CO 81328, United States",
+    "appleMapsID": "I6C7314F0560B32BC",
+    "latitude": 37.167564,
+    "longitude": -108.469949,
+    "name": "Soda Canyon Overlook Trail"
+  },
+  "spruce-tree-house-overlook": {
+    "address": "Spruce Tree House Trail, Mancos, CO 81328, United States",
+    "appleMapsID": "I6744A3673E02205F",
+    "latitude": 37.184065,
+    "longitude": -108.487728,
+    "name": "Spruce Tree House"
+  },
+  "strater-hotel": {
+    "address": "699 Main Ave, Durango, CO 81301, United States",
+    "appleMapsID": "IE402FF455285E33A",
+    "latitude": 37.271079,
+    "longitude": -107.881858,
+    "name": "Strater Hotel"
+  },
+  "wildedge-brewing": {
+    "address": "111 N Market St, Cortez, CO 81321, United States",
+    "appleMapsID": "IEE3E9EA869EF8A2D",
+    "latitude": 37.349966,
+    "longitude": -108.585586,
+    "name": "WildEdge Brewing Collective"
+  }
+}

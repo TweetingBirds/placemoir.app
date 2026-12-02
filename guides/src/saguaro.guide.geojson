@@ -1,0 +1,743 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "saguaro",
+    "status": "draft",
+    "kind": "park",
+    "name": "Saguaro from the Tucson Mountains to the Rincons",
+    "description": "Two or three days in the Sonoran Desert on both sides of Tucson: saguaro forests on the west side's dirt loop, petroglyphs at Signal Hill, sunset from Gates Pass, the paved Cactus Forest loop and ridge trails in the east, and Sonoran hot dogs and carne seca in the city between.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Arizona",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "visit-arizona",
+        "name": "Visit Arizona (Arizona Office of Tourism)",
+        "url": "https://www.visitarizona.com"
+      },
+      {
+        "id": "hha",
+        "name": "Historic Hotels of America",
+        "url": "https://www.historichotels.org"
+      },
+      {
+        "id": "az-daily-star",
+        "name": "Arizona Daily Star",
+        "url": "https://tucson.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "james-beard",
+        "name": "James Beard Foundation Awards",
+        "url": "https://www.jamesbeard.org"
+      },
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      },
+      {
+        "id": "phoenix-new-times",
+        "name": "Phoenix New Times",
+        "url": "https://www.phoenixnewtimes.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/sagu/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tanque-verde-ranch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.6919,
+          32.23546
+        ]
+      },
+      "properties": {
+        "name": "Tanque Verde Ranch",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A guest ranch dating to 1868 at the far east end of Speedway, right up against the park's Rincon Mountain District. Stays are all-inclusive, with meals, trail rides and guided hikes in the rate. The Douglas Spring trailhead is a few minutes away.",
+        "address": "14301 E Speedway Blvd, Tucson, AZ 85748",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "white-stallion-ranch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.16705,
+          32.38086
+        ]
+      },
+      "properties": {
+        "name": "White Stallion Ranch",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A family-run dude ranch on about 3,000 acres of desert north of the Tucson Mountain District, owned by the True family since 1965. Three meals a day come with your stay, along with horseback rides. A good base for the west side.",
+        "address": "9251 W Twin Peaks Rd, Tucson, AZ 85743",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "visit-arizona",
+          "hha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arizona-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.93962,
+          32.24265
+        ]
+      },
+      "properties": {
+        "name": "Arizona Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A historic inn from 1930 in central Tucson, with pink adobe buildings spread around shaded gardens, clay tennis courts and a main dining room. A calm, central base between the two districts.",
+        "address": "2200 E Elm St, Tucson, AZ 85719",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "fodors",
+          "hha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hacienda-del-sol",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.91367,
+          32.30517
+        ]
+      },
+      "properties": {
+        "name": "Hacienda del Sol Guest Ranch Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A hacienda-style resort in the Catalina Foothills, welcoming guests since 1929. Book a table at The Grill on site for dinner after a day on the trails.",
+        "address": "5501 N Hacienda del Sol Rd, Tucson, AZ 85718",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "fodors",
+          "hha"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hotel-congress",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.96695,
+          32.22213
+        ]
+      },
+      "properties": {
+        "name": "Hotel Congress",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 1919 railroad-era hotel downtown with live music in its club and plaza and the Cup Cafe off the lobby. Lively and central. Light sleepers should ask about noise from the club.",
+        "address": "311 E Congress St, Tucson, AZ 85701",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saguaro-corners",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.73808,
+          32.17818
+        ]
+      },
+      "properties": {
+        "name": "Saguaro Corners",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A roadhouse open since 1956 just outside the east district's entrance, with comfort food, margaritas and a patio facing the Rincon Mountains. The easy stop after the Cactus Forest loop. Closed Mondays; brunch on Sundays.",
+        "address": "3750 S Old Spanish Trail, Tucson, AZ 85730",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "az-daily-star",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-charro-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.97447,
+          32.22581
+        ]
+      },
+      "properties": {
+        "name": "El Charro Café",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Tucson's family-run Mexican restaurant since 1922, in an 1896 stone house in the downtown historic district. Order the carne seca, beef dried in the desert sun, which you rarely find on menus outside southern Arizona.",
+        "address": "311 N Court Ave, Tucson, AZ 85701",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-guero-canelo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.97745,
+          32.15772
+        ]
+      },
+      "properties": {
+        "name": "El Güero Canelo",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The South Tucson original of the Sonoran hot dog stand that won a James Beard America's Classics award in 2018: a bacon-wrapped hot dog in a bolillo roll with beans and salsa. Quick, cheap and a Tucson rite of passage.",
+        "address": "5201 S 12th Ave, Tucson, AZ 85706",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "james-beard",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-minuto-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.97444,
+          32.21635
+        ]
+      },
+      "properties": {
+        "name": "El Minuto Cafe",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A long-running family Mexican cafe at the edge of the Barrio Histórico, south of downtown, serving Mexican home cooking since 1939. Pair it with a walk through the old barrio streets nearby.",
+        "address": "354 S Main Ave, Tucson, AZ 85701",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "seis-kitchen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.98539,
+          32.2201
+        ]
+      },
+      "properties": {
+        "name": "Seis Kitchen",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Regional Mexican cooking at the Mercado San Agustín west of downtown, on the way to the Tucson Mountain District. A relaxed spot for breakfast or lunch before driving out over Gates Pass.",
+        "address": "130 S Avenida del Convento, Tucson, AZ 85745",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "timeout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "barrio-bread",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.92783,
+          32.22132
+        ]
+      },
+      "properties": {
+        "name": "Barrio Bread",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "Don Guerra's bakery, which won him the James Beard award for Outstanding Baker in 2022. Open daily 9 am to 1 pm, so go in the morning and pick up picnic bread for the park.",
+        "address": "18 S Eastbourne Ave, Tucson, AZ 85716",
+        "locality": "Tucson",
+        "sources": [
+          "james-beard",
+          "phoenix-new-times",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tito-and-pep",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.90495,
+          32.23612
+        ]
+      },
+      "properties": {
+        "name": "Tito & Pep",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A midtown bistro on Speedway built around a mesquite-fired grill, with a strong cocktail list. Dinner nightly from 5 pm and brunch on weekends; reservations recommended. On the way back toward downtown from the east district.",
+        "address": "4122 E Speedway Blvd, Tucson, AZ 85712",
+        "locality": "Tucson",
+        "sources": [
+          "timeout",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kingfisher",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.934,
+          32.2503
+        ]
+      },
+      "properties": {
+        "name": "Kingfisher Bar & Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A central Tucson seafood restaurant, locally owned since 1993, with oysters, fresh fish and a list of American and Arizona wines. Closed Sundays and on major holidays.",
+        "address": "2564 E Grant Rd, Tucson, AZ 85716",
+        "locality": "Tucson",
+        "sources": [
+          "frommers",
+          "timeout",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-hills-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.1972,
+          32.25432
+        ]
+      },
+      "properties": {
+        "name": "Red Hills Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The west district's visitor center, with rangers, a cactus garden and water on the patio. Open daily 9 am to 5 pm October to May and 8 am to 4 pm in summer. The park takes cards only; one pass covers both districts for 7 days.",
+        "address": "2700 N Kinney Rd, Tucson, AZ 85743",
+        "locality": "Tucson Mountain District (West)",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bajada-loop-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.19579,
+          32.2773
+        ]
+      },
+      "properties": {
+        "name": "Bajada Loop Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A 6-mile graded dirt loop through dense saguaro forest, with pullouts, picnic areas and trailheads. Any car can manage it in daylight. Storm damage has closed most of it for now; check the park's alerts before you go.",
+        "address": "Hohokam Rd, Tucson, AZ 85743",
+        "locality": "Tucson Mountain District (West)",
+        "match": {
+          "skip": "A loop road, not a single place; pinned on Hohokam Road"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "signal-hill-petroglyphs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.20788,
+          32.2923
+        ]
+      },
+      "properties": {
+        "name": "Signal Hill Petroglyphs",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A short trail climbs a small rocky hill covered in more than 200 petroglyphs, some well over a thousand years old, including a spiral. Never touch the rock. Off the Bajada Loop at Signal Hill picnic area; while the loop is closed, check alerts or hike in on the Cactus Wren or Manville trail.",
+        "address": "Signal Hill Picnic Area, Golden Gate Rd, Tucson, AZ 85743",
+        "locality": "Tucson Mountain District (West)",
+        "match": {
+          "query": "Signal Hill Petroglyphs"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gates-pass",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.1013,
+          32.2232
+        ]
+      },
+      "properties": {
+        "name": "Gates Pass",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The park service's pick for west-side sunsets, in county-run Tucson Mountain Park on the drive between downtown and the west district. The lot at the top closes just after sunset. The road is steep and winding; vehicles over 25 feet are not advised.",
+        "address": "7799 W Gates Pass Rd, Tucson, AZ 85745",
+        "locality": "Tucson Mountain Park",
+        "match": {
+          "query": "Gates Pass Scenic Lookout"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rincon-mountain-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.73602,
+          32.18011
+        ]
+      },
+      "properties": {
+        "name": "Rincon Mountain Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The east district's visitor center and the start of the Cactus Forest loop. Same hours as the west side; restrooms are open around the clock. The park is rebuilding the parking lot and entrance road, so expect work zones.",
+        "address": "3693 S Old Spanish Trail, Tucson, AZ 85730",
+        "locality": "Rincon Mountain District (East)",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cactus-forest-loop-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.7065,
+          32.19518
+        ]
+      },
+      "properties": {
+        "name": "Cactus Forest Loop Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "An 8-mile paved, partly one-way loop through saguaro forest below the Rincons, open to cars from 5 am to 8:30 pm. Narrow with steep dips, and no parking for RVs. Popular with cyclists, so watch the first downhill.",
+        "address": "Cactus Forest Dr, Tucson, AZ 85730",
+        "locality": "Rincon Mountain District (East)",
+        "match": {
+          "skip": "A loop road, not a single place; pinned mid-loop"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "javelina-rocks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.71794,
+          32.17427
+        ]
+      },
+      "properties": {
+        "name": "Javelina Rocks",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A pullout on the Cactus Forest loop where footpaths lead up onto rounded granite boulders. One of the park's suggested sunset spots; the loop stays open until 8:30 pm, so there's time to drive out after dark.",
+        "address": "Cactus Forest Dr, Tucson, AZ 85730",
+        "locality": "Rincon Mountain District (East)",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desert-discovery-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.21052,
+          32.26256
+        ]
+      },
+      "properties": {
+        "name": "Desert Discovery Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A half-mile paved path off Kinney Road northwest of the Red Hills Visitor Center, and the west district's accessible trail. A good first walk among the saguaros; no trails start at the visitor center itself.",
+        "address": "Kinney Rd, Tucson, AZ 85743",
+        "locality": "Tucson Mountain District (West)",
+        "match": {
+          "query": "Desert Discovery Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-canyon-gould-mine",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.16718,
+          32.24733
+        ]
+      },
+      "properties": {
+        "name": "King Canyon and Gould Mine Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.4-mile loop: up the sandy King Canyon wash, with some rocky steps, and back down the King Canyon Trail, an old mining road. Watch for bees near damp spots. Cars have been broken into at this Kinney Road lot, so leave nothing inside.",
+        "address": "King Canyon Trailhead, Kinney Rd, Tucson, AZ 85743",
+        "locality": "Tucson Mountain District (West)",
+        "match": {
+          "query": "King Canyon Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wasson-peak",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.16757,
+          32.28486
+        ]
+      },
+      "properties": {
+        "name": "Wasson Peak via Sendero Esperanza",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat first mile, then switchbacks to the ridge and the Hugh Norris Trail. Turn back there for a 3.4-mile outing, or keep going to Wasson Peak, the west side's high point at 4,687 feet, for about 8 miles round trip. Golden Gate Road is part of the current storm closure, so check alerts first.",
+        "address": "Sendero Esperanza Trailhead, Golden Gate Rd, Tucson, AZ 85743",
+        "locality": "Tucson Mountain District (West)",
+        "match": {
+          "query": "Sendero Esperanza Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "freeman-homestead-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.72598,
+          32.16523
+        ]
+      },
+      "properties": {
+        "name": "Freeman Homestead Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile loop with signs down to an old homestead foundation, a grove of big saguaros and a cool wash where great horned owls often roost in the cliff. A good walk with kids.",
+        "address": "Freeman Homestead Trailhead, Cactus Forest Dr, Tucson, AZ 85730",
+        "locality": "Rincon Mountain District (East)",
+        "match": {
+          "query": "Freeman Homestead Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "loma-verde-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.70981,
+          32.20346
+        ]
+      },
+      "properties": {
+        "name": "Loma Verde Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A nearly level 3.8-mile loop through mesquite, past an old mine and up onto the bajada, with a short spur to a cactus forest overlook. Shade is scarce; in summer, finish before 10 am.",
+        "address": "Loma Verde Trailhead, Cactus Forest Dr, Tucson, AZ 85730",
+        "locality": "Rincon Mountain District (East)",
+        "match": {
+          "query": "Loma Verde Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tanque-verde-ridge-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.72411,
+          32.16543
+        ]
+      },
+      "properties": {
+        "name": "Tanque Verde Ridge Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A strenuous climb from the Javelina picnic area onto a long ridge. Views open up within the first mile, a crested saguaro waits at mile 2.5, and the rock outcrops near the start are fine for sunset. Juniper Basin camp is 6.9 miles up.",
+        "address": "Javelina Picnic Area, Cactus Forest Dr, Tucson, AZ 85730",
+        "locality": "Rincon Mountain District (East)",
+        "match": {
+          "query": "Tanque Verde Ridge Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "douglas-spring-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.68684,
+          32.23513
+        ]
+      },
+      "properties": {
+        "name": "Garwood Dam and Wildhorse Tank Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 6.4-mile loop from the end of Speedway through classic cactus forest to a 1950s dam and Little Wildhorse Tank, one of the few year-round water spots in the park. Steep in places; carry more water than you think.",
+        "address": "Douglas Spring Trailhead, E Speedway Blvd, Tucson, AZ 85748",
+        "locality": "Rincon Mountain District (East)",
+        "match": {
+          "query": "Douglas Spring Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

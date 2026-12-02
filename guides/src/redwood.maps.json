@@ -1,0 +1,187 @@
+{
+  "big-tree-wayside": {
+    "address": "Newton B Drury Scenic Pkwy, Orick, CA 95555, United States",
+    "appleMapsID": "I34A69E8736D4F6F3",
+    "latitude": 41.37395,
+    "longitude": -124.014004,
+    "name": "Big Tree Wayside"
+  },
+  "boy-scout-tree-trail": {
+    "address": "Boy Scout Tree Trail, Crescent City, CA 95531, United States",
+    "latitude": 41.776165,
+    "longitude": -124.122244,
+    "name": "Boy Scout Tree Trail"
+  },
+  "crescent-city-information-center": {
+    "address": "1111 Second St, Crescent City, CA 95531, United States",
+    "appleMapsID": "I3BACF37127D7D444",
+    "latitude": 41.752863,
+    "longitude": -124.194176,
+    "name": "Crescent City Information Center"
+  },
+  "curly-redwood-lodge": {
+    "address": "701 US-101, Crescent City, CA 95531, United States",
+    "appleMapsID": "I8596A21268C0EC6C",
+    "latitude": 41.749191,
+    "longitude": -124.179443,
+    "name": "Curly Redwood Lodge"
+  },
+  "damnation-creek-trail": {
+    "address": "US-101, Klamath, CA 95548, United States",
+    "appleMapsID": "I1EC38257CACD1734",
+    "latitude": 41.64818,
+    "longitude": -124.113148,
+    "name": "Damnation Creek Trail Trailhead"
+  },
+  "elk-meadow-cabins": {
+    "address": "7 Valley Green Camp Rd, Orick, CA 95555, United States",
+    "appleMapsID": "IF4FB5302A2BA1488",
+    "latitude": 41.324594,
+    "longitude": -124.037275,
+    "name": "Elk Meadow Cabins"
+  },
+  "elk-prairie-campground": {
+    "address": "Prairie Creek Rd, Hoopa, CA 95546, United States",
+    "appleMapsID": "I1FABB5E87326B9A3",
+    "latitude": 41.359825,
+    "longitude": -124.029433,
+    "name": "Elk Prairie Campground"
+  },
+  "fern-canyon": {
+    "address": "Fern Canyon Trail, Hoopa, CA 95546, United States",
+    "latitude": 41.402113,
+    "longitude": -124.061365,
+    "name": "Fern Canyon Trail"
+  },
+  "gold-bluffs-beach-campground": {
+    "address": "Orick, CA 95555, United States",
+    "appleMapsID": "IF9B38BDC3E92B8B3",
+    "latitude": 41.383641,
+    "longitude": -124.069558,
+    "name": "Gold Bluffs Beach & Campground"
+  },
+  "good-harvest-cafe": {
+    "address": "575 US Highway 101 S, Crescent City, CA 95531, United States",
+    "appleMapsID": "I13C9CD4F8E424F8F",
+    "latitude": 41.751116,
+    "longitude": -124.182758,
+    "name": "The Good Harvest Cafe"
+  },
+  "grove-of-titans": {
+    "address": "Mill Creek Trail, Crescent City, CA 95531, United States",
+    "appleMapsID": "I746343482BDA421C",
+    "latitude": 41.772372,
+    "longitude": -124.099293,
+    "name": "Grove of Titans Trailhead"
+  },
+  "hiouchi-visitor-center": {
+    "address": "1600 US-199, Crescent City, CA 95531, United States",
+    "appleMapsID": "IAB70187F9E902B51",
+    "latitude": 41.796764,
+    "longitude": -124.081865,
+    "name": "Hiouchi Visitor Center"
+  },
+  "historic-requa-inn": {
+    "address": "451 Requa Rd, Klamath, CA 95548, United States",
+    "appleMapsID": "I12075EC8F5F40FFF",
+    "latitude": 41.547131,
+    "longitude": -124.064779,
+    "name": "The Requa Inn"
+  },
+  "james-irvine-trail": {
+    "address": "Humboldt County, CA, United States",
+    "appleMapsID": "I7BDB1E5213B0AE34",
+    "latitude": 41.365187,
+    "longitude": -124.02252,
+    "name": "James Irvine Trail"
+  },
+  "jedediah-smith-campground": {
+    "address": "Crescent City, CA 95531, United States",
+    "appleMapsID": "I43154F7FA9020EED",
+    "latitude": 41.795974,
+    "longitude": -124.086253,
+    "name": "Jedediah Smith Campground"
+  },
+  "klamath-river-overlook": {
+    "address": "Klamath, CA 95548, United States",
+    "appleMapsID": "IAE72EBDDE823956D",
+    "latitude": 41.554293,
+    "longitude": -124.085898,
+    "name": "Klamath Overlook"
+  },
+  "kuchel-visitor-center": {
+    "address": "Trinidad, CA 95570, United States",
+    "appleMapsID": "I1C231565A0418C6C",
+    "latitude": 41.286809,
+    "longitude": -124.090935,
+    "name": "Thomas H. Kuchel Visitor Center"
+  },
+  "lady-bird-johnson-grove": {
+    "address": "Trinidad, CA 95570, United States",
+    "appleMapsID": "I33D7C6711B7638DE",
+    "latitude": 41.30401,
+    "longitude": -124.018377,
+    "name": "Lady Bird Johnson Grove Trailhead"
+  },
+  "mill-creek-campground": {
+    "address": "Crescent City, CA, United States",
+    "appleMapsID": "I89F1B3C16C513A6A",
+    "latitude": 41.702973,
+    "longitude": -124.097807,
+    "name": "Mill Creek Campground"
+  },
+  "prairie-creek-visitor-center": {
+    "address": "Prairie Creek Rd, Hoopa, CA 95546, United States",
+    "appleMapsID": "IBEBB450E7701298F",
+    "latitude": 41.363946,
+    "longitude": -124.023156,
+    "name": "Prairie Creek Visitor Center"
+  },
+  "requa-inn-dining-room": {
+    "address": "451 Requa Rd, Klamath, CA 95548, United States",
+    "appleMapsID": "I12075EC8F5F40FFF",
+    "latitude": 41.547131,
+    "longitude": -124.064779,
+    "name": "The Requa Inn"
+  },
+  "seaquake-brewing": {
+    "address": "400 Front St, Crescent City, CA 95531, United States",
+    "appleMapsID": "IBF7A906ED47E86A4",
+    "latitude": 41.749511,
+    "longitude": -124.200005,
+    "name": "SeaQuake Brewing"
+  },
+  "simpson-reed-trail": {
+    "address": "Simpson Reed Trail, Crescent City, CA 95531, United States",
+    "latitude": 41.813367,
+    "longitude": -124.107199,
+    "name": "Simpson Reed Trail"
+  },
+  "stout-memorial-grove": {
+    "address": "Crescent City, CA 95531, United States",
+    "appleMapsID": "IADD6AFF7EE12BECD",
+    "latitude": 41.790502,
+    "longitude": -124.083271,
+    "name": "Stout Memorial Grove Trail"
+  },
+  "tall-trees-trail": {
+    "address": "Tall Trees Trail, Trinidad, CA 95570, United States",
+    "appleMapsID": "I6373632FDEB70220",
+    "latitude": 41.20804,
+    "longitude": -123.993022,
+    "name": "Tall Trees Trailhead"
+  },
+  "trillium-falls-trail": {
+    "address": "Trillium Falls Trail, Trinidad, CA 95570, United States",
+    "latitude": 41.316029,
+    "longitude": -124.047311,
+    "name": "Trillium Falls Trail"
+  },
+  "yurok-loop-trail": {
+    "address": "Del Norte County, CA, United States",
+    "appleMapsID": "I202FF0A31717187E",
+    "latitude": 41.594295,
+    "longitude": -124.101917,
+    "name": "Yurok Loop Trail"
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "petrified-forest",
+    "status": "draft",
+    "kind": "park",
+    "name": "Petrified Forest from the Painted Desert to Rainbow Forest",
+    "description": "A day on the 28-mile park road across northeastern Arizona: red Painted Desert overlooks and a Route 66 relic in the north, petroglyphs and blue badlands in the middle, giant stone logs in the south, and a night in a concrete teepee in Holbrook.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Arizona",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "grand-canyon",
+      "route-66"
+    ],
+    "sources": [
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "visit-arizona",
+        "name": "Visit Arizona (Arizona Office of Tourism)",
+        "url": "https://www.visitarizona.com"
+      },
+      {
+        "id": "phoenix-new-times",
+        "name": "Phoenix New Times",
+        "url": "https://www.phoenixnewtimes.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/pefo/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "arizona-highways",
+        "name": "Arizona Highways",
+        "url": "https://www.arizonahighways.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "wigwam-motel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.16838,
+          34.90274
+        ]
+      },
+      "properties": {
+        "name": "Wigwam Motel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Wigwam Village #6, a family-run row of teepee-shaped rooms on old Route 66, with vintage cars parked out front. It's the most memorable bed near the park, 19 miles from the south entrance. Romo's is under a mile east on Hopi Drive.",
+        "address": "811 W Hopi Dr, Holbrook, AZ 86025",
+        "locality": "Holbrook",
+        "sources": [
+          "fodors",
+          "visit-arizona",
+          "phoenix-new-times",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wilderness-backpacking",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.78809,
+          35.08455
+        ]
+      },
+      "properties": {
+        "name": "Petrified Forest National Wilderness",
+        "category": "campground",
+        "section": "stay",
+        "notes": "There is no campground or car camping in the park; the only way to spend the night is to backpack into the wilderness. Permits are free but issued in person on the day, at the Painted Desert Inn or Rainbow Forest Museum, until 4:30 pm. Carry all your water.",
+        "address": "Kachina Point, Petrified Forest National Park, AZ 86028",
+        "locality": "Painted Desert",
+        "match": {
+          "skip": "A wilderness area, not a single place; pinned at the Kachina Point access"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "painted-desert-diner",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.781,
+          35.066
+        ]
+      },
+      "properties": {
+        "name": "Painted Desert Diner",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The park's only place for a real meal, run by the park concessioner beside the gift shop and gas station at the north entrance. It closes well before the park does, and the south end has only snacks, so eat here first.",
+        "address": "Painted Desert Community Complex, I-40 Exit 311, Petrified Forest, AZ 86028",
+        "locality": "Painted Desert",
+        "sources": [
+          "nps",
+          "fodors"
+        ],
+        "match": {
+          "skip": "Apple lists only the Painted Desert Oasis store next door"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "romos-holbrook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.1596,
+          34.9016
+        ]
+      },
+      "properties": {
+        "name": "Romo's Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A longtime family-run Mexican cafe on Holbrook's stretch of Route 66, with plenty of regulars. Green chile is the house specialty, so order it on whatever you pick.",
+        "address": "121 W Hopi Dr, Holbrook, AZ 86025",
+        "locality": "Holbrook",
+        "sources": [
+          "arizona-highways",
+          "visit-arizona"
+        ],
+        "match": {
+          "query": "Romo's Cafe"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "painted-desert-community-complex",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.78154,
+          35.06544
+        ]
+      },
+      "properties": {
+        "name": "Painted Desert Community Complex",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The mid-century park headquarters at the north entrance. Its visitor center is closed for renovation until about June 2027 (go to the Painted Desert Inn instead), but the diner, gift shop, gas, restrooms, picnic pavilion and a short signed loop stay open.",
+        "address": "I-40 Exit 311, Petrified Forest, AZ 86028",
+        "locality": "Painted Desert",
+        "match": {
+          "query": "Petrified Forest National Park Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "painted-desert-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.78861,
+          35.08343
+        ]
+      },
+      "properties": {
+        "name": "Painted Desert Inn",
+        "category": "museum",
+        "section": "see",
+        "notes": "A petrified-wood trading post rebuilt in Pueblo Revival style by the CCC, now a National Historic Landmark. While the Painted Desert Visitor Center is closed, it is the north visitor center, with permits and an ice cream parlor. Look for Fred Kabotie's Hopi murals.",
+        "address": "Kachina Point, Petrified Forest National Park, AZ 86028",
+        "locality": "Painted Desert",
+        "match": {
+          "query": "Painted Desert Inn National Historic Landmark"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pintado-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.80158,
+          35.08153
+        ]
+      },
+      "properties": {
+        "name": "Pintado Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "One of several overlooks on the rim drive near the Painted Desert Inn, looking over the red badlands of the Painted Desert. Its parking lot is small, so leave big rigs and trailers at the visitor center lot.",
+        "address": "Petrified Forest Rd, Petrified Forest National Park, AZ 86028",
+        "locality": "Painted Desert",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "route-66-alignment",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.80529,
+          35.05127
+        ]
+      },
+      "properties": {
+        "name": "Route 66 Alignment",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A rusting old Studebaker marks where Route 66 once crossed the park, next to wayside exhibits, about six miles in from the north entrance. Taking Route 66 debris is against the law here.",
+        "address": "Petrified Forest Rd, Petrified Forest National Park, AZ 86028",
+        "locality": "Painted Desert",
+        "match": {
+          "skip": "Apple has no listing for the pullout"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "puerco-pueblo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.79417,
+          34.97611
+        ]
+      },
+      "properties": {
+        "name": "Puerco Pueblo",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A paved 0.3-mile loop through the remains of a pueblo of about 100 rooms built by ancestral Puebloan people over 600 years ago, with petroglyphs along the south end. Restrooms here. Don't climb on walls or touch the rock art.",
+        "address": "Petrified Forest Rd, Petrified Forest National Park, AZ 86028",
+        "locality": "Puerco River",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newspaper-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.79906,
+          34.96207
+        ]
+      },
+      "properties": {
+        "name": "Newspaper Rock",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "An overlook down onto boulders covered with more than 650 petroglyphs, some about 2,000 years old. It's a short spur off the main road; you view the panel from above, so binoculars help.",
+        "address": "Petrified Forest Rd, Petrified Forest National Park, AZ 86028",
+        "locality": "Puerco River",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "agate-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.79373,
+          34.89225
+        ]
+      },
+      "properties": {
+        "name": "Agate Bridge",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A petrified log about 110 feet long that spans a gully. The parking area is tight for large RVs and anything towing.",
+        "address": "Petrified Forest Rd, Petrified Forest National Park, AZ 86028",
+        "locality": "Central Park",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jasper-forest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.80751,
+          34.88893
+        ]
+      },
+      "properties": {
+        "name": "Jasper Forest",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A wide overlook onto one of the park's densest scatters of petrified wood. A quick stop on the drive between Agate Bridge and Crystal Forest.",
+        "address": "Petrified Forest Rd, Petrified Forest National Park, AZ 86028",
+        "locality": "Central Park",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rainbow-forest-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.8658,
+          34.8152
+        ]
+      },
+      "properties": {
+        "name": "Rainbow Forest Museum",
+        "category": "museum",
+        "section": "see",
+        "notes": "The south visitor center: fossil exhibits with skeletons of prehistoric animals, backcountry permits and trail guides; the park film plays in the gift shop. Paleontologists work in the Demo Lab Thursday to Saturday, 9 to noon and 1 to 4; call to confirm before you go.",
+        "address": "1 Main Park Rd, Saint Johns, AZ 86028",
+        "locality": "Rainbow Forest",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "painted-desert-rim-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.78343,
+          35.08108
+        ]
+      },
+      "properties": {
+        "name": "Painted Desert Rim Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile round trip on dirt and gravel along the rim between Tawa Point and Kachina Point, through rim woodland with views over the red desert. It's about half a mile each way, so start at Tawa and turn around at the Painted Desert Inn.",
+        "address": "Tawa Point, Petrified Forest National Park, AZ 86028",
+        "locality": "Painted Desert",
+        "match": {
+          "query": "Painted Desert Rim Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blue-mesa-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.75664,
+          34.93936
+        ]
+      },
+      "properties": {
+        "name": "Blue Mesa Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile loop that drops steeply from the mesa into badland hills of blue and gray clay with petrified wood. Even if you skip the walk, drive the 3.5-mile Blue Mesa loop road for its overlooks.",
+        "address": "Blue Mesa Rd, Petrified Forest National Park, AZ 86028",
+        "locality": "Blue Mesa",
+        "match": {
+          "query": "Blue Mesa Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crystal-forest-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.79183,
+          34.86376
+        ]
+      },
+      "properties": {
+        "name": "Crystal Forest Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved 0.75-mile loop among petrified logs, many of them glinting with quartz crystals. One of the best close looks at the wood; leave every piece where it lies.",
+        "address": "Petrified Forest Rd, Petrified Forest National Park, AZ 86028",
+        "locality": "Central Park",
+        "match": {
+          "query": "Crystal Forest Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "giant-logs-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.86682,
+          34.81551
+        ]
+      },
+      "properties": {
+        "name": "Giant Logs Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.4-mile paved loop right behind the museum past some of the park's biggest, most colorful logs, including Old Faithful, nearly ten feet across at the base. There are stairs; grab the trail guide in the museum.",
+        "address": "Rainbow Forest Museum, Petrified Forest National Park, AZ 86028",
+        "locality": "Rainbow Forest",
+        "match": {
+          "query": "Giant Logs Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "long-logs-agate-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.86185,
+          34.81468
+        ]
+      },
+      "properties": {
+        "name": "Long Logs and Agate House",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Two trails from the museum lot that combine into 2.6 miles: an ancient logjam below gray badlands, and a small pueblo once built of petrified wood. Agate House itself is closed; stay 15 feet back. The first half mile is paved.",
+        "address": "Rainbow Forest Museum, Petrified Forest National Park, AZ 86028",
+        "locality": "Rainbow Forest",
+        "match": {
+          "query": "Long Logs Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

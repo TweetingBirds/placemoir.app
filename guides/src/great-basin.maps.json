@@ -1,0 +1,91 @@
+{
+  "487-grill": {
+    "address": "120 N Baker Ave, Baker, NV 89311, United States",
+    "appleMapsID": "IA8BC54E5148A5DB9",
+    "latitude": 39.013312,
+    "longitude": -114.123279,
+    "name": "487 Grill"
+  },
+  "bristlecone-trail": {
+    "address": "Bristlecone Pine Grove Interpretive Trail, Baker, NV 89311, United States",
+    "latitude": 39.00078,
+    "longitude": -114.304927,
+    "name": "Bristlecone Pine Grove Interpretive Trail"
+  },
+  "great-basin-cafe": {
+    "address": "100 Great Basin National Park, Baker, NV 89311, United States",
+    "appleMapsID": "I88C382524564C710",
+    "latitude": 39.005597,
+    "longitude": -114.219848,
+    "name": "Great Basin Café"
+  },
+  "great-basin-visitor-center": {
+    "address": "57 N Baker Ave, Baker, NV 89311, United States",
+    "appleMapsID": "IB80BAEAC2FC8765C",
+    "latitude": 39.015205,
+    "longitude": -114.12657,
+    "name": "Great Basin Visitor Center"
+  },
+  "lehman-caves": {
+    "address": "100 Great Basin National Park, Baker, NV 89311, United States",
+    "appleMapsID": "I9A454C00E749EE6B",
+    "latitude": 39.005691,
+    "longitude": -114.219904,
+    "name": "Lehman Caves Visitor Center"
+  },
+  "lehman-creek-trail": {
+    "address": "Lehman Creek Trail, Baker, NV 89311, United States",
+    "appleMapsID": "ICBCFFB6A4A73174D",
+    "latitude": 39.013034,
+    "longitude": -114.253912,
+    "name": "Lehman Creek Trailhead"
+  },
+  "lexington-arch": {
+    "address": "Lexington Arch Trail, Baker, NV 89311, United States",
+    "latitude": 38.846303,
+    "longitude": -114.186145,
+    "name": "Lexington Arch Trail"
+  },
+  "lower-lehman-creek-campground": {
+    "address": "Wheeler Peak Scenic Dr, Baker, NV 89311, United States",
+    "appleMapsID": "I35569C3847AB9B6",
+    "latitude": 39.01737,
+    "longitude": -114.23798,
+    "name": "Lower Lehman Creek Campground"
+  },
+  "mather-overlook": {
+    "address": "Baker, NV 89311, United States",
+    "appleMapsID": "ID7969D478F7DD9FF",
+    "latitude": 39.020342,
+    "longitude": -114.274764,
+    "name": "Mather Overlook"
+  },
+  "stargazer-inn": {
+    "address": "115 S Baker Ave, Baker, NV 89311, United States",
+    "appleMapsID": "I510C2E9C51031483",
+    "latitude": 39.010978,
+    "longitude": -114.123267,
+    "name": "Stargazer Inn & Bristlecone General Store"
+  },
+  "wheeler-peak-campground": {
+    "address": "Wheeler Park Scenic Dr, Baker, NV 89311, United States",
+    "appleMapsID": "I74CA17E5B27958A4",
+    "latitude": 39.010806,
+    "longitude": -114.302493,
+    "name": "Wheeler Peak Campground"
+  },
+  "wheeler-peak-overlook": {
+    "address": "Wheeler Peak Scenic Dr, Baker, NV 89311, United States",
+    "appleMapsID": "I5C3A7EE1CFB9F99E",
+    "latitude": 39.027062,
+    "longitude": -114.286666,
+    "name": "Wheeler Peak Overlook Parking"
+  },
+  "wheeler-peak-summit-trail": {
+    "address": "Wheeler Peak Summit Trail, Baker, NV 89311, United States",
+    "appleMapsID": "I3CE27885CAEC4D45",
+    "latitude": 39.017202,
+    "longitude": -114.303255,
+    "name": "Summit Trailhead"
+  }
+}
