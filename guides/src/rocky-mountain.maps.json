@@ -1,0 +1,218 @@
+{
+  "alluvial-fan": {
+    "address": "Larimer County, CO, United States",
+    "appleMapsID": "I86A97A74AC2D6C57",
+    "latitude": 40.410043,
+    "longitude": -105.632666,
+    "name": "Alluvial Fan Trail"
+  },
+  "alpine-visitor-center": {
+    "address": "Alpine Ridge Trail, Estes Park, CO 80517, United States",
+    "appleMapsID": "I1F09248512826356",
+    "latitude": 40.440919,
+    "longitude": -105.754491,
+    "name": "Alpine Visitor Center"
+  },
+  "bear-lake": {
+    "address": "1578 Bear Lake Road, Estes Park, CO 80517, United States",
+    "appleMapsID": "I9D68777EAC71C579",
+    "latitude": 40.311932,
+    "longitude": -105.645706,
+    "name": "Bear Lake Trailhead"
+  },
+  "beaver-meadows-visitor-center": {
+    "address": "1000 US-36, Estes Park, CO 80517, United States",
+    "appleMapsID": "IF49BF3D0E926C5DE",
+    "latitude": 40.366224,
+    "longitude": -105.560959,
+    "name": "Beaver Meadows Visitor Center"
+  },
+  "bird-and-jim": {
+    "address": "915 Moraine Ave, Estes Park, CO 80517, United States",
+    "appleMapsID": "I28EA96C739755F5B",
+    "latitude": 40.364335,
+    "longitude": -105.545161,
+    "name": "Bird & Jim"
+  },
+  "boulder-brook-on-fall-river": {
+    "address": "1900 Fall River Rd, Estes Park, CO 80517, United States",
+    "appleMapsID": "I78D05E725C74FD49",
+    "latitude": 40.387371,
+    "longitude": -105.557354,
+    "name": "Boulder Brook on Fall River"
+  },
+  "colorado-river-trailhead": {
+    "address": "Grand Lake, CO 80447, United States",
+    "appleMapsID": "I8C539D9457CAB21C",
+    "latitude": 40.401703,
+    "longitude": -105.848765,
+    "name": "Colorado River Trailhead"
+  },
+  "cub-lake-trailhead": {
+    "address": "Estes Park, CO, United States",
+    "appleMapsID": "IBF3EE5FCDF949EFD",
+    "latitude": 40.356395,
+    "longitude": -105.615516,
+    "name": "Cub Lake Trailhead Stop"
+  },
+  "east-inlet-trailhead": {
+    "address": "Grand Lake, CO 80446, United States",
+    "appleMapsID": "I9C1A9B26653EA67B",
+    "latitude": 40.239376,
+    "longitude": -105.799855,
+    "name": "East Inlet Trailhead"
+  },
+  "forest-canyon-overlook": {
+    "address": "Forest Canyon Overlook Trail, Estes Park, CO 80517, United States",
+    "appleMapsID": "I395B8E3320868765",
+    "latitude": 40.395878,
+    "longitude": -105.7137,
+    "name": "Forest Canyon Overlook"
+  },
+  "gem-lake-trailhead": {
+    "address": "1144 Lumpy Ridge Rd, Estes Park, CO 80517, United States",
+    "appleMapsID": "I398A8881E3FC4B04",
+    "latitude": 40.396768,
+    "longitude": -105.512374,
+    "name": "Lumpy Ridge Trailhead"
+  },
+  "glacier-basin-campground": {
+    "address": "1000 US Hwy 36, Estes Park, CO 80517, United States",
+    "appleMapsID": "ID89BECCF14BF375E",
+    "latitude": 40.328041,
+    "longitude": -105.595334,
+    "name": "Glacier Basin Campground"
+  },
+  "glacier-gorge-trailhead": {
+    "address": "Estes Park, CO 80517, United States",
+    "appleMapsID": "I1D0B7D37B0A4A4A3",
+    "latitude": 40.310425,
+    "longitude": -105.640389,
+    "name": "Glacier Gorge Trailhead"
+  },
+  "grand-lake-lodge": {
+    "address": "15500 US-34, Grand Lake, CO 80447, United States",
+    "appleMapsID": "I5F21E41DF36E8723",
+    "latitude": 40.257004,
+    "longitude": -105.826716,
+    "name": "Grand Lake Lodge"
+  },
+  "holzwarth-historic-site": {
+    "address": "Grand Lake, CO 80447, United States",
+    "appleMapsID": "I8726BD52234F46FA",
+    "latitude": 40.372436,
+    "longitude": -105.86225,
+    "name": "Holzwarth Historic Site"
+  },
+  "kawuneeche-visitor-center": {
+    "address": "16018 US Highway 34, Grand Lake, CO 80447, United States",
+    "appleMapsID": "IE7B0A1AA9CD15D31",
+    "latitude": 40.266824,
+    "longitude": -105.832723,
+    "name": "Kawuneeche Visitor Center"
+  },
+  "longs-peak-trailhead": {
+    "address": "Longs Peak Rd, Estes Park, CO 80517, United States",
+    "appleMapsID": "I26C7113C684B643D",
+    "latitude": 40.272309,
+    "longitude": -105.556717,
+    "name": "Longs Peak Trailhead"
+  },
+  "lumpy-ridge-brewing": {
+    "address": "531 S St Vrain Ave, Estes Park, CO 80517, United States",
+    "appleMapsID": "IB2533ED33D415F59",
+    "latitude": 40.368961,
+    "longitude": -105.504707,
+    "name": "Lumpy Ridge Brewing"
+  },
+  "moraine-park-campground": {
+    "address": "1000 US-36, Estes Park, CO 80517, United States",
+    "appleMapsID": "I99F3CCECE4B34515",
+    "latitude": 40.360655,
+    "longitude": -105.600056,
+    "name": "Moraine Park Campground"
+  },
+  "mountain-home-cafe": {
+    "address": "457 E Wonder View Ave, Ste C, Estes Park, CO 80517, United States",
+    "appleMapsID": "IF013988905F5B9A3",
+    "latitude": 40.381203,
+    "longitude": -105.515434,
+    "name": "Mountain Home Cafe"
+  },
+  "rainbow-curve": {
+    "address": "1043 Trail Ridge Rd, Estes Park, CO 80517, United States",
+    "appleMapsID": "IDA8C6D4E7666FA1",
+    "latitude": 40.40055,
+    "longitude": -105.663786,
+    "name": "Rainbow Curve Overlook"
+  },
+  "sagebrush-bbq-and-grill": {
+    "address": "1101 Grand Ave, Grand Lake, CO 80447, United States",
+    "appleMapsID": "IE32DB59D9ACA5242",
+    "latitude": 40.251468,
+    "longitude": -105.817831,
+    "name": "Sagebrush BBQ & Grill"
+  },
+  "sheep-lakes": {
+    "address": "Larimer County, CO, United States",
+    "latitude": 40.404898,
+    "longitude": -105.621465,
+    "name": "Sheep Lakes"
+  },
+  "sprague-lake": {
+    "address": "Estes Park, CO 80517, United States",
+    "appleMapsID": "I927BCDFDE46305D1",
+    "latitude": 40.320299,
+    "longitude": -105.608373,
+    "name": "Sprague Lake Trailhead"
+  },
+  "the-rock-inn-mountain-tavern": {
+    "address": "1675 SH-66, Estes Park, CO 80517, United States",
+    "appleMapsID": "IA847E0CBC8C34697",
+    "latitude": 40.361684,
+    "longitude": -105.553717,
+    "name": "The Rock Inn"
+  },
+  "the-stanley-hotel": {
+    "address": "333 Wonderview Ave, Estes Park, CO 80517, United States",
+    "appleMapsID": "IB09C9891F2B644F3",
+    "latitude": 40.382879,
+    "longitude": -105.51919,
+    "name": "The Stanley Hotel"
+  },
+  "the-wapiti-colorado-pub": {
+    "address": "1350 Fall River Rd, Estes Park, CO 80517, United States",
+    "appleMapsID": "I853120140B342102",
+    "latitude": 40.383711,
+    "longitude": -105.54751,
+    "name": "Wapiti Colorado Pub"
+  },
+  "timber-creek-campground": {
+    "address": "Grand Lake, Grand Lake, CO 80447, United States",
+    "appleMapsID": "I4CA2B90B7E15460A",
+    "latitude": 40.378488,
+    "longitude": -105.85199,
+    "name": "Timber Creek Campground"
+  },
+  "trail-ridge-store": {
+    "address": "B170 Old Fall River Road, Estes Park, CO 80517, United States",
+    "appleMapsID": "IFC752B3E257E1C4D",
+    "latitude": 40.44126,
+    "longitude": -105.75378,
+    "name": "Trail Ridge Store & Cafe"
+  },
+  "wild-basin-trailhead": {
+    "address": "1046 County Road 115, Ward, CO 80510, United States",
+    "appleMapsID": "I26C870D1D8BA8C30",
+    "latitude": 40.208094,
+    "longitude": -105.566455,
+    "name": "Wild Basin Trailhead"
+  },
+  "ymca-of-the-rockies-estes-park-center": {
+    "address": "2515 Tunnel Rd, Estes Park, CO 80511, United States",
+    "appleMapsID": "I2E35FCB9AA6076FB",
+    "latitude": 40.339773,
+    "longitude": -105.573431,
+    "name": "YMCA of the Rockies"
+  }
+}

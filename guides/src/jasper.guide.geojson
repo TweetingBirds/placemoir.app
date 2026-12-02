@@ -1,0 +1,960 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "jasper",
+    "status": "draft",
+    "kind": "park",
+    "name": "Jasper from Maligne Lake to the Columbia Icefield",
+    "description": "Four days in the biggest park in the Canadian Rockies: the boat to Spirit Island on Maligne Lake, the Icefields Parkway to the Athabasca Glacier, the rebuilt trails of the Valley of the Five Lakes, and dinner back in a town that is rebuilding after the 2024 wildfire.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alberta",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "banff"
+    ],
+    "sources": [
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "michelin",
+        "name": "Michelin Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "travel-alberta",
+        "name": "Travel Alberta",
+        "url": "https://www.travelalberta.com"
+      },
+      {
+        "id": "tourism-jasper",
+        "name": "Tourism Jasper",
+        "url": "https://www.jasper.travel"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/ab/jasper",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "avenue-calgary",
+        "name": "Avenue Calgary",
+        "url": "https://www.avenuecalgary.com"
+      },
+      {
+        "id": "jasper-local",
+        "name": "The Jasper Local",
+        "url": "https://www.jasperlocal.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fairmont-jasper-park-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.05684,
+          52.88606
+        ]
+      },
+      "properties": {
+        "name": "Fairmont Jasper Park Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The historic resort of lodge rooms and log cabins on Lac Beauvert, a few minutes' drive from town. Book the guided sauna and glacial plunge in the lake, which runs year-round, or dinner at Orso Trattoria, the lodge's Italian room with lake views.",
+        "address": "1 Old Lodge Rd, Jasper, AB T0E 1E0",
+        "locality": "Lac Beauvert",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "fodors",
+          "michelin",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-crimson",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0726,
+          52.8822
+        ]
+      },
+      "properties": {
+        "name": "The Crimson",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A modern hotel on Connaught Drive in the middle of town, with studios and suites that add a fireplace or kitchen. Terra, the restaurant downstairs, cooks with farmed and foraged ingredients. Hotel parking is limited; street parking is paid from May to October.",
+        "address": "200 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "fodors",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "forest-park-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0692,
+          52.8842
+        ]
+      },
+      "properties": {
+        "name": "Forest Park Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A renovated hotel at the north end of Connaught Drive with an indoor pool, hot tub and steam room open year-round. Ask for the Alpine wing if you want a kitchen suite.",
+        "address": "76 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "fodors",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "park-place-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.084,
+          52.876
+        ]
+      },
+      "properties": {
+        "name": "Park Place Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A 14-room boutique inn on Patricia Street, in the middle of downtown. Few extras, but restaurants and shops are right outside, so you can leave the car parked.",
+        "address": "623 Patricia St, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pyramid-lake-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0905,
+          52.916
+        ]
+      },
+      "properties": {
+        "name": "Pyramid Lake Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Lodge rooms on the shore of Pyramid Lake, about 6 km north of town; many have a gas fireplace and a balcony. Rent a canoe, kayak or bike in summer; in winter there are sleigh rides and skating. Aalto, the lodge restaurant, is on site.",
+        "address": "Pyramid Lake Rd, Jasper, AB T0E 1E0",
+        "locality": "Pyramid Bench",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "fodors",
+          "tourism-jasper"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-view-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2241,
+          52.2203
+        ]
+      },
+      "properties": {
+        "name": "Glacier View Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Rooms on the third floor of the Icefield Discovery Centre, looking across the road at the Athabasca Glacier, an hour south of Jasper. Open from early May to mid-October. Nothing else is nearby, so plan on eating here.",
+        "address": "Columbia Icefield Discovery Centre, Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
+        "locality": "Columbia Icefield",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "fodors",
+          "travel-alberta"
+        ],
+        "match": {
+          "query": "Glacier View Inn"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "whistlers-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0791,
+          52.84713
+        ]
+      },
+      "properties": {
+        "name": "Whistlers Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's biggest campground, just south of town, with hot showers, a playground, summer evening programs and a trail you can walk or bike into Jasper. Open early May to mid-October; reserve through the Parks Canada Reservation Service.",
+        "address": "Whistlers Rd, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wapiti-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.06386,
+          52.8385
+        ]
+      },
+      "properties": {
+        "name": "Wapiti Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Sites on the Athabasca River a few kilometres south of town, with electrical hookups for RVs. Part of it stays open through winter, first come, first served, from late October to May. Capacity is reduced after the wildfire, so book summer stays early.",
+        "address": "Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evil-daves-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0703,
+          52.8838
+        ]
+      },
+      "properties": {
+        "name": "Evil Dave's Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-run dinner spot on Connaught Drive since 2006, with a playful, globe-trotting menu and vegan and gluten-free choices. It opens at 5 p.m.; reserve in peak season.",
+        "address": "86 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "tourism-jasper",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-raven-bistro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0826,
+          52.8771
+        ]
+      },
+      "properties": {
+        "name": "The Raven Bistro",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A Mediterranean-leaning bistro on Patricia Street with game, vegan and gluten-free dishes on the same menu. It opens at 11 a.m., so an early lunch is the easy way in on a busy day.",
+        "address": "504 Patricia St, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "fodors",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fiddle-river-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0822,
+          52.8757
+        ]
+      },
+      "properties": {
+        "name": "Fiddle River Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A second-floor dining room on Connaught Drive with views over town, known for Canadian seafood and Alberta game. Avenue Calgary's readers picked it as Jasper's best restaurant in 2024. Dinner daily from 5 p.m.; lunch on Fridays and Saturdays only.",
+        "address": "620 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "avenue-calgary",
+          "jasper-local"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jasper-brewing-co",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0825,
+          52.8756
+        ]
+      },
+      "properties": {
+        "name": "Jasper Brewing Co.",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "The town's brewpub, back open since May 2025 after the wildfire left smoke and water damage. Six house beers are brewed on site with Rockies water, alongside Alberta-style pub food; come for a pint and a casual family meal.",
+        "address": "624 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "tourism-jasper",
+          "travel-alberta",
+          "jasper-local"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-maligne-range",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0817,
+          52.8759
+        ]
+      },
+      "properties": {
+        "name": "The Maligne Range",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A dining room built around Canadian whisky, run by an independent Jasper whisky maker. It's the more polished sit-down choice on Connaught Drive; order a whisky pairing with dinner.",
+        "address": "604 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "tourism-jasper",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jasper-pizza-place",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0781,
+          52.8789
+        ]
+      },
+      "properties": {
+        "name": "Jasper Pizza Place",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Wood-fired pizza and a covered rooftop patio on the main strip, open from noon daily. There are no reservations, so big groups should come early.",
+        "address": "402 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "tourism-jasper",
+          "jasper-local"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "aalto",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.0905,
+          52.916
+        ]
+      },
+      "properties": {
+        "name": "Aalto",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The restaurant at Pyramid Lake Lodge, with big windows on the lake and Pyramid Mountain. The menu draws on regional ingredients, with five-course tasting menus at dinner, one of them vegetarian. Open for breakfast and dinner.",
+        "address": "Pyramid Lake Rd, Jasper, AB T0E 1E0",
+        "locality": "Pyramid Bench",
+        "countryCode": "CA",
+        "match": {
+          "query": "Aalto Pyramid Lake Lodge"
+        },
+        "sources": [
+          "tourism-jasper",
+          "travel-alberta",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bears-paw-bakery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.08,
+          52.88
+        ]
+      },
+      "properties": {
+        "name": "Bear's Paw Bakery",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "Jasper's long-running bakery, open from 6 a.m. every day. Pick up breakfast, coffee and sandwiches for the trail before you head out of town; there are only a few tables inside.",
+        "address": "4 Pyramid Lake Rd, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "fodors",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jasper-information-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.08071,
+          52.8773
+        ]
+      },
+      "properties": {
+        "name": "Jasper Information Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The 1913 stone building in the town park, itself a national historic site. Parks Canada staff have trail conditions, maps and passes; open year-round except December 25, with longer hours in summer.",
+        "address": "500 Connaught Dr, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q6164023"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jasper-yellowhead-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.08639,
+          52.87917
+        ]
+      },
+      "properties": {
+        "name": "Jasper-Yellowhead Museum and Archives",
+        "category": "museum",
+        "section": "see",
+        "notes": "The town's history museum, a few blocks from downtown, with admission by donation. Open daily in summer and Thursday to Sunday the rest of the year.",
+        "address": "400 Bonhomme St, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q135921133"
+        },
+        "sources": [
+          "official"
+        ],
+        "match": {
+          "query": "Jasper Yellowhead Museum"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jasper-skytram",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.114,
+          52.8465
+        ]
+      },
+      "properties": {
+        "name": "Jasper SkyTram",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A guided tramway up Whistlers Mountain to 2,263 m, with a boardwalk and a summit trail at the top. Opens for the season in late May. For 2027 there's no parking at the base: book ahead and ride the free shuttle from town.",
+        "address": "Whistlers Rd, Jasper, AB T0E 1E0",
+        "locality": "Whistlers Mountain",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q6164065"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pyramid-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.09864,
+          52.92532
+        ]
+      },
+      "properties": {
+        "name": "Pyramid Lake and Pyramid Island",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A picnic spot on a small island in Pyramid Lake, under Pyramid Mountain, at the end of the road above town. The road is open year-round; vehicles longer than 7.5 m can't drive past the resort.",
+        "address": "Pyramid Lake Rd, Jasper, AB T0E 1E0",
+        "locality": "Pyramid Bench",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q110471893"
+        },
+        "match": {
+          "skip": "Apple returns Pyramid Island in Antarctica; pinned at the Pyramid Lake footbridge"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "maligne-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6383,
+          52.72939
+        ]
+      },
+      "properties": {
+        "name": "Maligne Lake",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The long glacier-fed lake at the end of the 47 km Maligne Road. The boat cruise to Spirit Island runs May to October. There's no gas on the road, so fill up in town.",
+        "address": "Maligne Lake Rd, Jasper, AB T0E 1E0",
+        "locality": "Maligne Lake",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q429646"
+        },
+        "match": {
+          "skip": "Apple lists only the lake's center; pinned at the boathouse"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "athabasca-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.88182,
+          52.66505
+        ]
+      },
+      "properties": {
+        "name": "Athabasca Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "The Athabasca River thunders into a canyon 31 km south of town, with paved paths and bridges along the rim. Stay on the trails and behind the railings: the rock beyond is slippery.",
+        "address": "Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
+        "locality": "Icefields Parkway",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q739181"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunwapta-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.64589,
+          52.53266
+        ]
+      },
+      "properties": {
+        "name": "Sunwapta Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "A short paved walk to the falls on the Sunwapta River. For fewer people, keep going on the 2.6 km round-trip trail to the three lower falls.",
+        "address": "Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
+        "locality": "Icefields Parkway",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q937311"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "columbia-icefield",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2242,
+          52.2204
+        ]
+      },
+      "properties": {
+        "name": "Columbia Icefield Discovery Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The stop across from the Athabasca Glacier, about 100 km south of town. The Parks Canada desk opens mid-May to late September. Pursuit runs its glacier and Skywalk tours from here; never walk onto the ice on your own.",
+        "address": "Columbia Icefield Discovery Centre, Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
+        "locality": "Columbia Icefield",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "official"
+        ],
+        "match": {
+          "query": "Columbia Icefield Glacier Adventure"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "icefields-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.88182,
+          52.66505
+        ]
+      },
+      "properties": {
+        "name": "Icefields Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Highway 93 south from Jasper toward Banff, past waterfalls, glaciers and pullouts. In winter, check 511 Alberta before you go, and read Parks Canada's winter driving advice for the parkway.",
+        "address": "Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
+        "locality": "Icefields Parkway",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q1344271"
+        },
+        "match": {
+          "skip": "A highway, not a single place; pinned at Athabasca Falls"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "miette-hot-springs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.76983,
+          53.13036
+        ]
+      },
+      "properties": {
+        "name": "Miette Hot Springs",
+        "category": "spa",
+        "section": "see",
+        "notes": "The hottest springs in the Canadian Rockies, cooled to about 40°C in the pools, at the end of the narrow, winding Miette Road, about 60 km from town. Open late spring to fall; closed for the season now, reopening spring 2027.",
+        "address": "Miette Rd, Jasper, AB T0E 1E0",
+        "locality": "Miette Hot Springs",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "valley-of-the-five-lakes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.02327,
+          52.80847
+        ]
+      },
+      "properties": {
+        "name": "Valley of the Five Lakes",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Reopened after the wildfire, 9 km south of town (lot P15). The flat Wetland Way is 1.8 km return and crosses a wetland on a footbridge; the Emerald Loop passes all five lakes and a pair of red chairs. Stay on the trail: the burned land beside it is closed.",
+        "address": "Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "match": {
+          "query": "Valley of the Five Lakes Trailhead"
+        },
+        "sources": [
+          "parks-canada",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-fort-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.06209,
+          52.87114
+        ]
+      },
+      "properties": {
+        "name": "Old Fort Point Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.8 km loop over a rocky knoll just across the Athabasca River from town, in the corridor the 2024 fire burned. Short but steep in places, with a big view of Jasper from the top; allow an hour or so.",
+        "address": "Old Fort Point Rd, Jasper, AB T0E 1E0",
+        "locality": "Jasper",
+        "countryCode": "CA",
+        "match": {
+          "query": "Old Fort Point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mina-riley-lakes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.08676,
+          52.87996
+        ]
+      },
+      "properties": {
+        "name": "Mina and Riley Lakes Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 9 km loop past forest lakes on the bench above town, starting from the Jasper Activity Centre lot, so no car is needed. Lower Mina Lake comes in under 2 km; watch for loons.",
+        "address": "Pyramid Lake Rd, Jasper, AB T0E 1E0",
+        "locality": "Pyramid Bench",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mary-schaffer-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.63389,
+          52.7262
+        ]
+      },
+      "properties": {
+        "name": "Mary Schäffer Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 3.2 km loop along the Maligne Lake shore past an old boathouse to panels on Mary Schäffer, who reached the lake in 1908. Snowy and icy in late fall; bring traction.",
+        "address": "Maligne Lake Rd, Jasper, AB T0E 1E0",
+        "locality": "Maligne Lake",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bald-hills",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6449,
+          52.7261
+        ]
+      },
+      "properties": {
+        "name": "Bald Hills",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An old fire road climbs 500 m to the site of a former lookout with a view down the length of Maligne Lake; 10.4 km return. The alpine meadows beyond are best from late July, once the snow is gone.",
+        "address": "Maligne Lake Rd, Jasper, AB T0E 1E0",
+        "locality": "Maligne Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Bald Hill Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wilcox-pass",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.1845,
+          52.21838
+        ]
+      },
+      "properties": {
+        "name": "Wilcox Pass",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep start from the Wilcox Campground road, then open meadows looking across at the Athabasca Glacier. Red chairs mark the first viewpoint, 2.4 km return; the pass is 8 km return. Often snowy into late July.",
+        "address": "Wilcox Campground Rd, Icefields Pkwy (Hwy 93), Jasper, AB T0E 1E0",
+        "locality": "Columbia Icefield",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wilcox Pass Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "toe-of-the-athabasca-glacier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.23293,
+          52.21237
+        ]
+      },
+      "properties": {
+        "name": "Toe of the Athabasca Glacier",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.8 km round trip over rock the glacier covered in the 1950s, up to a bench near the ice edge. The road in is open roughly June to mid-October. Bring a warm layer and stay off the glacier itself.",
+        "address": "Toe of the Glacier Rd, Jasper, AB T0E 1E0",
+        "locality": "Columbia Icefield",
+        "countryCode": "CA",
+        "match": {
+          "skip": "No Apple listing for the Toe of the Glacier trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sulphur-skyline",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.77007,
+          53.12961
+        ]
+      },
+      "properties": {
+        "name": "Sulphur Skyline",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A hard 8.8 km round trip from the hot springs lot, climbing 700 m to a bare summit above the springs. Miette Road is open mid-May to mid-October. A soak afterward is the reward.",
+        "address": "Miette Rd, Jasper, AB T0E 1E0",
+        "locality": "Miette Hot Springs",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sulphur Skyline Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

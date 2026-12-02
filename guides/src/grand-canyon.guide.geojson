@@ -1,0 +1,866 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "grand-canyon",
+    "status": "draft",
+    "kind": "park",
+    "name": "Grand Canyon from Hermits Rest to Point Imperial",
+    "description": "Three days on the South Rim: sunrise at Mather Point, the shuttle out Hermit Road, a morning below the rim on the Bright Angel or South Kaibab, the Watchtower at Desert View, and in season a quiet day on the North Rim.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Arizona",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "zion"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/grca/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "el-tovar-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.13756,
+          36.05745
+        ]
+      },
+      "properties": {
+        "name": "El Tovar Hotel",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The grand old hotel of the South Rim, built of stone and timber a few steps from the canyon edge in the Village Historic District. Rooms sell out far ahead for spring through fall, so book as soon as your dates are set.",
+        "address": "1 El Tovar Rd, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bright-angel-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.14181,
+          36.05739
+        ]
+      },
+      "properties": {
+        "name": "Bright Angel Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Rooms and cabins in the historic district, right next to the Bright Angel Trailhead. A good middle-price base if you plan to hike early: you can walk from your door to the trail before the shuttles start.",
+        "address": "9 North Village Loop Dr, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thunderbird-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.13932,
+          36.05672
+        ]
+      },
+      "properties": {
+        "name": "Thunderbird Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A low, modern block on the rim walk between El Tovar and Bright Angel Lodge, with its twin, Kachina Lodge, next door. Plain rooms, but the historic district's restaurants and the Rim Trail are just outside.",
+        "address": "7 North Village Loop Dr, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "maswik-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.14431,
+          36.05346
+        ]
+      },
+      "properties": {
+        "name": "Maswik Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Rooms at the southwest end of the village, a short walk back from the rim. It has a food court and a pizza pub, and the blue shuttle stops out front.",
+        "address": "202 South Village Loop Dr, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yavapai-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.11965,
+          36.05427
+        ]
+      },
+      "properties": {
+        "name": "Yavapai Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Motel-style rooms in the woods by Market Plaza, near the general store and post office and a shuttle ride from the visitor center. Rooms in Yavapai West take pets, for a nightly fee per pet.",
+        "address": "11 Yavapai Lodge Rd, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mather-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1185,
+          36.04918
+        ]
+      },
+      "properties": {
+        "name": "Mather Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The South Rim's year-round campground, in the forest near Market Plaza. Reserve up to six months ahead for March through November; a handful of first-come sites go on sale at the office at 8 am. No hookups, and dry camping only for now.",
+        "address": "1 Mather Campground Rd, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desert-view-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.82261,
+          36.03894
+        ]
+      },
+      "properties": {
+        "name": "Desert View Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A small campground near the East Entrance, open from early April to mid-October. Every site must be reserved in advance, and there are no hookups. Walk to the Watchtower for sunset.",
+        "address": "Desert View Dr, Grand Canyon, AZ 86023",
+        "locality": "Desert View",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-rim-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0595,
+          36.209
+        ]
+      },
+      "properties": {
+        "name": "North Rim Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "With the lodge lost to the 2025 fire, this is the only developed place to stay on the North Rim inside the park. It opens late spring and closes in mid-October; there are no hookups and, for now, no water. Reserve ahead.",
+        "address": "AZ-67, North Rim, AZ 86052",
+        "locality": "North Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-grand-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1266,
+          35.9737
+        ]
+      },
+      "properties": {
+        "name": "The Grand Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A big lodge-style hotel in Tusayan, about seven miles south of Grand Canyon Village, with the Canyon Star restaurant and saloon on site. In summer a free shuttle runs from town to the park visitor center.",
+        "address": "149 State Highway 64, Grand Canyon, AZ 86023",
+        "locality": "Tusayan",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-tovar-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.13756,
+          36.05745
+        ]
+      },
+      "properties": {
+        "name": "El Tovar Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The park's special-occasion dinner: the hotel's dining room a few steps from the rim. Dinner needs a reservation, made online well ahead. The lounge next door serves drinks and a lighter menu with a canyon-side veranda.",
+        "address": "1 El Tovar Rd, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "match": {
+          "query": "El Tovar Dining Room"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "arizona-steakhouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1404,
+          36.0569
+        ]
+      },
+      "properties": {
+        "name": "Arizona Steakhouse",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Steaks and Arizona-sourced plates in Bright Angel Lodge, right on the rim, with local beer and wine. A more relaxed dinner than El Tovar; book a table online, since dinner reservations are strongly recommended.",
+        "address": "10 Albright Street, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "match": {
+          "query": "Arizona Steakhouse Grand Canyon"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "harvey-house-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.14181,
+          36.05739
+        ]
+      },
+      "properties": {
+        "name": "Harvey House Cafe",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The casual, family-friendly dining room inside Bright Angel Lodge, serving diner classics from breakfast through dinner. An easy meal before or after a hike on the Bright Angel Trail, which starts just outside.",
+        "address": "9 North Village Loop Dr, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "match": {
+          "query": "Harvey House Cafe Bright Angel Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cameron-trading-post",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.41341,
+          35.87056
+        ]
+      },
+      "properties": {
+        "name": "Cameron Trading Post",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A trading post on the Navajo Nation, in business since 1916, about 30 miles east of the Desert View entrance. Come for a meal in the dining room and a browse through the Native American crafts on the way in or out.",
+        "address": "466 US-89, Cameron, AZ 86020",
+        "locality": "Cameron",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grand-canyon-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.10928,
+          36.05921
+        ]
+      },
+      "properties": {
+        "name": "Grand Canyon Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Park in one of the four big lots here and leave the car: this is the hub for the free South Rim shuttles. Trip-planning exhibits and hiking signs are on the plaza, and Mather Point is a short walk away.",
+        "address": "8 S Entrance Rd, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mather-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1077,
+          36.06172
+        ]
+      },
+      "properties": {
+        "name": "Mather Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Most visitors' first look into the canyon, a short walk from the visitor center. Busy at midday; come for sunrise, or walk the Rim Trail west for quieter spots along the edge.",
+        "address": "Mather Point, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yavapai-geology-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1176,
+          36.0661
+        ]
+      },
+      "properties": {
+        "name": "Yavapai Geology Museum",
+        "category": "museum",
+        "section": "see",
+        "notes": "A small stone museum on the rim with big windows and exhibits that explain the rock layers you're looking at. The Trail of Time, a walking timeline of the canyon's geology, starts nearby. On the orange shuttle route.",
+        "address": "Yavapai Point, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "query": "Yavapai Museum of Geology"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "verkamps-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.1356,
+          36.0576
+        ]
+      },
+      "properties": {
+        "name": "Verkamp's Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A ranger information desk in the historic district, with exhibits on what life has been like for people who lived and worked on the South Rim.",
+        "address": "2 El Tovar Rd, Grand Canyon, AZ 86046",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hopi-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.13675,
+          36.05784
+        ]
+      },
+      "properties": {
+        "name": "Hopi House",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A 1905 stone building modelled on a Hopi pueblo, just east of El Tovar, still selling Native American arts and crafts. Walk through even if you're not shopping.",
+        "address": "Village Historic District, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kolb-studio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.14267,
+          36.05796
+        ]
+      },
+      "properties": {
+        "name": "Kolb Studio",
+        "category": "museum",
+        "section": "see",
+        "notes": "The home and photo studio of the Kolb brothers, early canyon photographers, perched on the rim at the head of the Bright Angel Trail. Exhibits downstairs, a shop above.",
+        "address": "Village Historic District, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lookout-studio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.14139,
+          36.05781
+        ]
+      },
+      "properties": {
+        "name": "Lookout Studio",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Mary Colter's 1914 stone-and-log lookout built into the edge of the rim west of El Tovar, made for viewing and photographing the canyon. Today it's a small gift shop with a fine view.",
+        "address": "Village Historic District, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hopi-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.15494,
+          36.07441
+        ]
+      },
+      "properties": {
+        "name": "Hopi Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A wide point on Hermit Road and one of the best spots on the rim for sunset, with several glimpses of the Colorado River. From March through November it's reached by the free red shuttle; cars are allowed only in winter.",
+        "address": "Hermit Rd, Grand Canyon, AZ 86023",
+        "locality": "Hermit Road",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hermits-rest",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.21108,
+          36.06221
+        ]
+      },
+      "properties": {
+        "name": "Hermits Rest",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Mary Colter's rough stone rest house at the end of Hermit Road, with a big fireplace, a gift shop and a snack bar. Ride the red shuttle out and walk part of the Rim Trail back.",
+        "address": "Hermit Rd, Grand Canyon, AZ 86023",
+        "locality": "Hermit Road",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grandview-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.98778,
+          35.99822
+        ]
+      },
+      "properties": {
+        "name": "Grandview Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Halfway along Desert View Drive, a high point with a sweeping east-west view and bends of the river below. A favorite at sunrise, with parking right by the rim.",
+        "address": "Desert View Dr, Grand Canyon, AZ 86023",
+        "locality": "Desert View Drive",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tusayan-pueblo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8674,
+          36.0136
+        ]
+      },
+      "properties": {
+        "name": "Tusayan Pueblo Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The low stone walls of a small Ancestral Puebloan village, three miles west of Desert View, circled by a short self-guiding trail. The museum is closed; the site opens from spring through October.",
+        "address": "Desert View Dr, Grand Canyon, AZ 86023",
+        "locality": "Desert View Drive",
+        "match": {
+          "query": "Tusayan Ruin and Museum"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "desert-view-watchtower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.82613,
+          36.04414
+        ]
+      },
+      "properties": {
+        "name": "Desert View Watchtower",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Mary Colter's 1932 stone tower at the east end of the South Rim, over a big bend of the Colorado. A free ticket gets you a short visit to the upper floors when staffing allows; go early in the day.",
+        "address": "Desert View Dr, Grand Canyon, AZ 86023",
+        "locality": "Desert View",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "point-imperial",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.97738,
+          36.27894
+        ]
+      },
+      "properties": {
+        "name": "Point Imperial",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The highest point on the canyon rim, looking east over the Painted Desert and the mouth of Marble Canyon. The North Rim has no services after the fire; bring water and fuel. Roads close for winter.",
+        "address": "Point Imperial Rd, North Rim, AZ 86052",
+        "locality": "North Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cape-royal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.94954,
+          36.11727
+        ]
+      },
+      "properties": {
+        "name": "Cape Royal",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The end of the long scenic road on the North Rim, where a short paved path leads to views of Angels Window and the river. The railed overlook on top of Angels Window is closed; the viewpoints at the cape are open in season.",
+        "address": "Cape Royal Rd, North Rim, AZ 86052",
+        "locality": "North Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bright-angel-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.14345,
+          36.05729
+        ]
+      },
+      "properties": {
+        "name": "Bright Angel Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The main trail into the canyon from the village, with some shade and resthouses on the way down. Turn around early: going down is the easy half. Water along the trail is off for now, so fill up at the trailhead tank.",
+        "address": "Bright Angel Trailhead, Village Loop Dr, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "match": {
+          "query": "Bright Angel Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-kaibab-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0837,
+          36.0534
+        ]
+      },
+      "properties": {
+        "name": "South Kaibab Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep ridgeline trail with the best views for a short day hike, but no shade and no water below the rim. There's no parking at the trailhead: take the orange shuttle or the early Hikers' Express.",
+        "address": "Yaki Point Rd, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "match": {
+          "query": "South Kaibab Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rim-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.10864,
+          36.06151
+        ]
+      },
+      "properties": {
+        "name": "Rim Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A mostly paved, mostly level walk along the edge from the South Kaibab Trailhead to Hermits Rest. Walk any stretch and catch a shuttle back. Water and restrooms are limited along Hermit Road, so carry your own.",
+        "address": "Mather Point, Grand Canyon, AZ 86023",
+        "locality": "Grand Canyon Village",
+        "match": {
+          "skip": "A long rim path, not a single place; pinned near Mather Point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hermit-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.21249,
+          36.06044
+        ]
+      },
+      "properties": {
+        "name": "Hermit Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An old, unmaintained trail that drops steeply from just west of Hermits Rest; Santa Maria Spring is a tough 5-mile round trip. For experienced desert hikers only, and treat any spring water.",
+        "address": "Hermit Rd, Grand Canyon, AZ 86023",
+        "locality": "Hermit Road",
+        "match": {
+          "query": "Hermit Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grandview-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.98765,
+          35.99845
+        ]
+      },
+      "properties": {
+        "name": "Grandview Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A very steep, rocky old miners' trail from Grandview Point. Even the short trip to Coconino Saddle is a serious workout, and ice makes it treacherous in winter.",
+        "address": "Grandview Point, Desert View Dr, Grand Canyon, AZ 86023",
+        "locality": "Desert View Drive",
+        "match": {
+          "query": "Grandview Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cliff-spring-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.94787,
+          36.12459
+        ]
+      },
+      "properties": {
+        "name": "Cliff Spring Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short North Rim walk down a wooded ravine to a spring under an overhanging cliff, starting near the end of Cape Royal Road. Don't drink the spring water.",
+        "address": "Cape Royal Rd, North Rim, AZ 86052",
+        "locality": "North Rim",
+        "match": {
+          "query": "Cliff Spring Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cape-final-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.9355,
+          36.14589
+        ]
+      },
+      "properties": {
+        "name": "Cape Final Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A mostly flat walk through the forest to a remote point over the eastern canyon, from a dirt lot on Cape Royal Road. About 4 miles out and back, two to four hours, with views opening up halfway. No water on the trail.",
+        "address": "Cape Royal Rd, North Rim, AZ 86052",
+        "locality": "North Rim",
+        "match": {
+          "query": "Cape Final Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

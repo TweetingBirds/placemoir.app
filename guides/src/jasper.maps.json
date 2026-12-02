@@ -1,0 +1,211 @@
+{
+  "aalto": {
+    "address": "North Pyramid Lake Road, Jasper AB T0E 0A8, Canada",
+    "appleMapsID": "IA871CF38CAEC2D1",
+    "latitude": 52.916164,
+    "longitude": -118.089001,
+    "name": "Aalto"
+  },
+  "athabasca-falls": {
+    "address": "Highway 93A, Jasper AB, Canada",
+    "appleMapsID": "I5BEDA54DF0349A47",
+    "latitude": 52.66447,
+    "longitude": -117.883623,
+    "name": "Athabasca Falls"
+  },
+  "bald-hills": {
+    "address": ", Jasper AB, Canada",
+    "appleMapsID": "I8C0C9EB98EC2D1D0",
+    "latitude": 52.72609,
+    "longitude": -117.64488,
+    "name": "Bald Hill Trail"
+  },
+  "bears-paw-bakery": {
+    "address": "4 Pyramid Lake Road, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "IC956A6A574592A28",
+    "latitude": 52.879057,
+    "longitude": -118.079714,
+    "name": "Bear’s Paw Bakery"
+  },
+  "columbia-icefield": {
+    "address": "Icefields Pky, Cadomin AB, Canada",
+    "appleMapsID": "IE7AF5127596407C2",
+    "latitude": 52.220373,
+    "longitude": -117.224191,
+    "name": "Columbia Icefield Glacier Adventure"
+  },
+  "evil-daves-grill": {
+    "address": "86 Connaught Dr, Jasper, AB T0E 1E0, Canada",
+    "appleMapsID": "IDFD792BFC7D730DD",
+    "latitude": 52.888074,
+    "longitude": -118.077458,
+    "name": "Evil Dave's Grill"
+  },
+  "fairmont-jasper-park-lodge": {
+    "address": "1 Old Lodge Rd, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "IE7360F048E2B2796",
+    "latitude": 52.885784,
+    "longitude": -118.057144,
+    "name": "Fairmont Jasper Park Lodge"
+  },
+  "fiddle-river-restaurant": {
+    "address": "620 Connaught Dr, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I3E69D46E9BFCF2C5",
+    "latitude": 52.874958,
+    "longitude": -118.08099,
+    "name": "Fiddle River Restaurant"
+  },
+  "forest-park-hotel": {
+    "address": "76 Connaught Dr, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I8AB32DD88E78700C",
+    "latitude": 52.889526,
+    "longitude": -118.077493,
+    "name": "Forest Park Hotel"
+  },
+  "glacier-view-lodge": {
+    "address": "Highway 93 N Icefields Parkway, Sunwapta AB T1L 1J3, Canada",
+    "appleMapsID": "I819769DBD324E260",
+    "latitude": 52.220264,
+    "longitude": -117.224132,
+    "name": "Glacier View Inn"
+  },
+  "jasper-brewing-co": {
+    "address": "624 Connaught Dr, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "IE2C9AD87D650BF17",
+    "latitude": 52.874599,
+    "longitude": -118.081071,
+    "name": "Jasper Brewing Company"
+  },
+  "jasper-information-centre": {
+    "address": "500 Connaught Dr, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "IF1476AB07E53D844",
+    "latitude": 52.877415,
+    "longitude": -118.080738,
+    "name": "Jasper Park Information Centre National Historic Site"
+  },
+  "jasper-pizza-place": {
+    "address": "402 Connaught Dr, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I4457DD9578D9E6A7",
+    "latitude": 52.878808,
+    "longitude": -118.079754,
+    "name": "Jasper Pizza Place"
+  },
+  "jasper-skytram": {
+    "address": "1 Whistlers Road, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I3AC422DD1E38ABCC",
+    "latitude": 52.851232,
+    "longitude": -118.123906,
+    "name": "Jasper SkyTram"
+  },
+  "jasper-yellowhead-museum": {
+    "address": "400 Bonhomme St, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I9A689D26E3A3E825",
+    "latitude": 52.879135,
+    "longitude": -118.086433,
+    "name": "Jasper Museum"
+  },
+  "mary-schaffer-loop": {
+    "address": "Mary Schaeffer Loop, Cadomin AB, Canada",
+    "latitude": 52.728474,
+    "longitude": -117.637117,
+    "name": "Mary Schaeffer Loop"
+  },
+  "miette-hot-springs": {
+    "address": "Jasper National Park, Cadomin AB T0E 1E0, Canada",
+    "appleMapsID": "I9DD437060185EFAB",
+    "latitude": 53.130346,
+    "longitude": -117.769736,
+    "name": "Miette Hot Springs"
+  },
+  "mina-riley-lakes": {
+    "address": "Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I3C19827C4A16C97C",
+    "latitude": 52.879659,
+    "longitude": -118.086505,
+    "name": "Mina - Riley Lakes Loop"
+  },
+  "old-fort-point": {
+    "address": "Jasper AB, Canada",
+    "appleMapsID": "IA6AE97201B730F5",
+    "latitude": 52.87095,
+    "longitude": -118.06236,
+    "name": "Old Fort Point Trail"
+  },
+  "park-place-inn": {
+    "address": "623 Patricia St, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I3B5ED9A17D46DC9F",
+    "latitude": 52.87458,
+    "longitude": -118.081909,
+    "name": "Park Place Inn"
+  },
+  "pyramid-lake-lodge": {
+    "address": "5 KM North Pyramid Lake Rd, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I6F7C0E6451810C85",
+    "latitude": 52.916203,
+    "longitude": -118.088951,
+    "name": "Pyramid Lake Lodge"
+  },
+  "sulphur-skyline": {
+    "address": "Jasper National Park, Cadomin AB, Canada",
+    "appleMapsID": "I9A434ECEB844A2F5",
+    "latitude": 53.1295,
+    "longitude": -117.77009,
+    "name": "Skyline Trail"
+  },
+  "sunwapta-falls": {
+    "address": "Jasper National Park, Jasper AB, Canada",
+    "appleMapsID": "I79EF6D1D023DD4C3",
+    "latitude": 52.53237,
+    "longitude": -117.64497,
+    "name": "Sunwapta Falls"
+  },
+  "the-crimson": {
+    "address": "200 Connaught Dr, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I534C4A286646876D",
+    "latitude": 52.881568,
+    "longitude": -118.078734,
+    "name": "Crimson Jasper"
+  },
+  "the-maligne-range": {
+    "address": "604 Connaught Dr, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I97DCE7036420BF5F",
+    "latitude": 52.87612,
+    "longitude": -118.080476,
+    "name": "The Maligne Range"
+  },
+  "the-raven-bistro": {
+    "address": "504 Patricia St, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "I49C6F97EE20E5607",
+    "latitude": 52.876745,
+    "longitude": -118.081554,
+    "name": "The Raven Bistro"
+  },
+  "valley-of-the-five-lakes": {
+    "address": "Jasper AB, Canada",
+    "appleMapsID": "I5349EA86A6CA6DE6",
+    "latitude": 52.808229,
+    "longitude": -118.023119,
+    "name": "Valley of the Five Lakes Trailhead"
+  },
+  "wapiti-campground": {
+    "address": "Jasper National Park, Jasper AB, Canada",
+    "appleMapsID": "IC3F55CEA7F5EA44E",
+    "latitude": 52.840464,
+    "longitude": -118.067303,
+    "name": "Wapiti Campground"
+  },
+  "whistlers-campground": {
+    "address": "67 19, Jasper AB T0E 1E0, Canada",
+    "appleMapsID": "IE324E0E23F090824",
+    "latitude": 52.850285,
+    "longitude": -118.076983,
+    "name": "Whistlers Campground"
+  },
+  "wilcox-pass": {
+    "address": "Icefields Pky, Cadomin AB, Canada",
+    "appleMapsID": "I28650CAD9476A2C9",
+    "latitude": 52.218638,
+    "longitude": -117.185862,
+    "name": "Wilcox Pass"
+  }
+}

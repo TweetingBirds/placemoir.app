@@ -1,0 +1,197 @@
+{
+  "angels-landing": {
+    "address": "Springdale, UT 84767, United States",
+    "appleMapsID": "I37992C191584784F",
+    "latitude": 37.274787,
+    "longitude": -112.950724,
+    "name": "Angels Landing Trailhead"
+  },
+  "big-bend": {
+    "address": "Zion Canyon Scenic Dr, Virgin, UT 84779, United States",
+    "appleMapsID": "I7B55E419C8463006",
+    "latitude": 37.272924,
+    "longitude": -112.946529,
+    "name": "Big Bend Parking"
+  },
+  "bit-and-spur": {
+    "address": "1212 Zion Park Blvd, Springdale, UT 84737, United States",
+    "appleMapsID": "I135F2037D92E351F",
+    "latitude": 37.184728,
+    "longitude": -113.003204,
+    "name": "The Bit And Spur"
+  },
+  "canyon-overlook-trail": {
+    "address": "Canyon Overlook Trail, Springdale, UT 84767, United States",
+    "appleMapsID": "I1CAB9A616951E6E2",
+    "latitude": 37.213338,
+    "longitude": -112.940633,
+    "name": "Canyon Overlook Trailhead"
+  },
+  "checkerboard-mesa": {
+    "address": "Kane County, UT, United States",
+    "appleMapsID": "IBBE65A3282FA784A",
+    "latitude": 37.21562,
+    "longitude": -112.87997,
+    "name": "Checkerboard Mesa"
+  },
+  "cliffrose-springdale": {
+    "address": "281 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "IEF1E6D80849646",
+    "latitude": 37.197095,
+    "longitude": -112.991742,
+    "name": "Cliffrose Springdale, Curio Collection by Hilton"
+  },
+  "court-of-the-patriarchs": {
+    "address": "Court of Patriarchs Overview Trail, Springdale, UT 84767, United States",
+    "appleMapsID": "I317BC265DA4A94FB",
+    "latitude": 37.237051,
+    "longitude": -112.960562,
+    "name": "Court of the Patriarchs Trailhead"
+  },
+  "desert-pearl-inn": {
+    "address": "707 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "I3926BA924C08AD07",
+    "latitude": 37.190203,
+    "longitude": -112.994471,
+    "name": "Desert Pearl Inn"
+  },
+  "emerald-pools": {
+    "address": "Emerald Pools, Virgin, UT 84779, United States",
+    "appleMapsID": "I881E90FB7200B878",
+    "latitude": 37.250955,
+    "longitude": -112.95796,
+    "name": "Emerald Pools Trailhead"
+  },
+  "flanigans-inn": {
+    "address": "450 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "I411624849E1013C2",
+    "latitude": 37.19453,
+    "longitude": -112.993412,
+    "name": "Flanigans Resort and Spa"
+  },
+  "kings-landing-bistro": {
+    "address": "1515 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "IEA0E3B7579D184C",
+    "latitude": 37.179879,
+    "longitude": -113.006126,
+    "name": "King's Landing Bistro"
+  },
+  "kolob-canyons-visitor-center": {
+    "address": "3752 E Kolob Canyons Rd, Toquerville, UT 84757, United States",
+    "appleMapsID": "I4C9FBC4A2B1767C9",
+    "latitude": 37.453411,
+    "longitude": -113.225393,
+    "name": "Kolob Canyons Visitor Center"
+  },
+  "lava-point-overlook": {
+    "address": "Lava Point Overlook Loop, Virgin, UT 84779, United States",
+    "appleMapsID": "I749AB24DB9A800D3",
+    "latitude": 37.383633,
+    "longitude": -113.028452,
+    "name": "Lava Point Overlook"
+  },
+  "observation-point": {
+    "address": "Springdale, UT 84767, United States",
+    "appleMapsID": "IA7AF68EB4EB4022D",
+    "latitude": 37.297026,
+    "longitude": -112.900142,
+    "name": "East Mesa Trailhead"
+  },
+  "oscars-cafe": {
+    "address": "948 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "I2981A75A39862FF9",
+    "latitude": 37.189027,
+    "longitude": -113.000302,
+    "name": "Oscar's Cafe"
+  },
+  "parus-trail": {
+    "address": "Pa'rus Trail, Springdale, UT 84767, United States",
+    "latitude": 37.208725,
+    "longitude": -112.978657,
+    "name": "Pa'rus Trail"
+  },
+  "red-rock-grill": {
+    "address": "1 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "I51CA1EDFEC4DFBE7",
+    "latitude": 37.250123,
+    "longitude": -112.956469,
+    "name": "Red Rock Grill"
+  },
+  "spotted-dog-cafe": {
+    "address": "428 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "I1EABE9E2650DC4A3",
+    "latitude": 37.194697,
+    "longitude": -112.993256,
+    "name": "Spotted Dog"
+  },
+  "taylor-creek-trail": {
+    "address": "3752 E Kolob Canyons Rd, Virgin, UT 84757, United States",
+    "appleMapsID": "I57F44000C3BB3E19",
+    "latitude": 37.461792,
+    "longitude": -113.199512,
+    "name": "Taylor Creek Trailhead"
+  },
+  "the-narrows": {
+    "address": "Riverside Walk, Virgin, UT 84779, United States",
+    "appleMapsID": "I6289B9CD72EACB09",
+    "latitude": 37.285164,
+    "longitude": -112.947675,
+    "name": "Riverside Walk Trailhead"
+  },
+  "the-subway": {
+    "address": "The Subway (Bottom) Trail, Springdale, UT 84767, United States",
+    "appleMapsID": "ICC57A35CD6910BC6",
+    "latitude": 37.284776,
+    "longitude": -113.09574,
+    "name": "Left Fork Trailhead"
+  },
+  "timber-creek-overlook": {
+    "address": "Timber Creek Trail, Toquerville, UT 84774, United States",
+    "appleMapsID": "I9EA314BA2AA56644",
+    "latitude": 37.435463,
+    "longitude": -113.201751,
+    "name": "Timber Creek Overlook Trailhead"
+  },
+  "watchman-campground": {
+    "address": "1 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "ID5FF9C4E2479135D",
+    "latitude": 37.198437,
+    "longitude": -112.98629,
+    "name": "Watchman Campground"
+  },
+  "whiptail-grill": {
+    "address": "445 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "IEC6E18A901CA5467",
+    "latitude": 37.194272,
+    "longitude": -112.992702,
+    "name": "Whiptail Grill"
+  },
+  "zion-brewery": {
+    "address": "95 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "I2CAF800DA8E8BD7E",
+    "latitude": 37.199238,
+    "longitude": -112.988932,
+    "name": "Zion Canyon Brewpub"
+  },
+  "zion-canyon-visitor-center": {
+    "address": "1 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "IDB1D18BBAC22A513",
+    "latitude": 37.200079,
+    "longitude": -112.986889,
+    "name": "Zion Canyon Visitor Center"
+  },
+  "zion-human-history-museum": {
+    "address": "Oak Creek Drive, Springdale, UT 84767, United States",
+    "appleMapsID": "I782E83EFA736C41D",
+    "latitude": 37.209339,
+    "longitude": -112.980477,
+    "name": "Human History Museum"
+  },
+  "zion-lodge": {
+    "address": "1 Zion Park Blvd, Springdale, UT 84767, United States",
+    "appleMapsID": "I574B26A756BECC9",
+    "latitude": 37.250718,
+    "longitude": -112.956429,
+    "name": "Zion National Park Lodge"
+  }
+}

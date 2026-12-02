@@ -1,0 +1,225 @@
+{
+  "abels-lobster": {
+    "address": "13 Abels Ln, Mount Desert, ME 04660, United States",
+    "appleMapsID": "IC630730614E5FF27",
+    "latitude": 44.357319,
+    "longitude": -68.306251,
+    "name": "Abel's Lobster"
+  },
+  "acadia-mountain": {
+    "address": "Hancock County, ME, United States",
+    "appleMapsID": "IBEBC8D1B74A84113",
+    "latitude": 44.32359,
+    "longitude": -68.32293,
+    "name": "Acadia Mountain"
+  },
+  "asticou-hotel": {
+    "address": "15 Peabody Dr, Northeast Harbor, ME 04662, United States",
+    "appleMapsID": "I4FEF5C5BE3B032BC",
+    "latitude": 44.303497,
+    "longitude": -68.281896,
+    "name": "Asticou Inn"
+  },
+  "atlantic-brewing-midtown": {
+    "address": "52 Cottage St, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IAC6EFDCE00555B0E",
+    "latitude": 44.389258,
+    "longitude": -68.206979,
+    "name": "Atlantic Brewing Company"
+  },
+  "bar-harbor-inn": {
+    "address": "1 Newport Dr, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "I2E49AE7578D06BF3",
+    "latitude": 44.390441,
+    "longitude": -68.202428,
+    "name": "Bar Harbor Inn"
+  },
+  "bar-island": {
+    "address": "1 Bridge St, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "I325C4A7ECA96BCD9",
+    "latitude": 44.391995,
+    "longitude": -68.210072,
+    "name": "Bar Island Land Bridge"
+  },
+  "bass-harbor-head-light": {
+    "address": "116 Lighthouse Rd, Southwest Harbor, ME 04679, United States",
+    "appleMapsID": "I99D0F7D992764A8A",
+    "latitude": 44.221986,
+    "longitude": -68.337288,
+    "name": "Bass Harbor Head Lighthouse"
+  },
+  "beals-lobster-pier": {
+    "address": "182 Clark Point Rd, SW Harbor, ME 04679, United States",
+    "appleMapsID": "I98E2F862A837BF18",
+    "latitude": 44.275292,
+    "longitude": -68.313037,
+    "name": "Beal's Lobster Pier"
+  },
+  "beehive-loop": {
+    "address": "Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IE4705EAF0C39FA5B",
+    "latitude": 44.331538,
+    "longitude": -68.185283,
+    "name": "Beehive Trailhead"
+  },
+  "blackwoods-campground": {
+    "address": "155 Blackwoods Rd, Otter Creek, ME 04660, United States",
+    "appleMapsID": "I59F5E954371C3FF7",
+    "latitude": 44.310185,
+    "longitude": -68.203965,
+    "name": "Blackwoods Campground"
+  },
+  "cadillac-mountain": {
+    "address": "Hancock County, ME, United States",
+    "appleMapsID": "IFDA104696380A92B",
+    "latitude": 44.35126,
+    "longitude": -68.22649,
+    "name": "Cadillac Mountain"
+  },
+  "cadillac-north-ridge": {
+    "address": "Park Loop Rd, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IFF698D37DF59FFA0",
+    "latitude": 44.378487,
+    "longitude": -68.229594,
+    "name": "Cadillac North Ridge Trailhead"
+  },
+  "cafe-this-way": {
+    "address": "14 1/2 Mt Desert St, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "I249D95A8F6226D4",
+    "latitude": 44.386837,
+    "longitude": -68.205353,
+    "name": "Cafe This Way"
+  },
+  "claremont-hotel": {
+    "address": "22 Claremont Rd, Southwest Harbor, ME 04679, United States",
+    "appleMapsID": "I13645BB612214DCB",
+    "latitude": 44.278577,
+    "longitude": -68.313133,
+    "name": "The Claremont Hotel"
+  },
+  "gorham-mountain": {
+    "address": "1411 Park Loop Rd, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "ID87A9E46FD8FAD1F",
+    "latitude": 44.3166,
+    "longitude": -68.1917,
+    "name": "Gorham Mountain Trail"
+  },
+  "havana": {
+    "address": "318 Main St, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IE083C2B5324A1A5A",
+    "latitude": 44.384097,
+    "longitude": -68.20312,
+    "name": "Havana"
+  },
+  "hulls-cove-visitor-center": {
+    "address": "25 Visitor Center Rd, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IB153D4FA4BFEC783",
+    "latitude": 44.408928,
+    "longitude": -68.247315,
+    "name": "Hulls Cove Visitor Center"
+  },
+  "jordan-pond-house": {
+    "address": "2928 Jordan Pond Rd, Mount Desert, ME 04675, United States",
+    "appleMapsID": "I7F12AC716C8E6FB5",
+    "latitude": 44.320535,
+    "longitude": -68.253573,
+    "name": "Jordan Pond House"
+  },
+  "jordan-pond-path": {
+    "address": "Jordan Pond Path, Mount Desert, ME 04660, United States",
+    "latitude": 44.330803,
+    "longitude": -68.256989,
+    "name": "Jordan Pond Path"
+  },
+  "ocean-path": {
+    "address": "Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IE08BEF2DC80DD648",
+    "latitude": 44.310742,
+    "longitude": -68.189786,
+    "name": "Ocean Path Trailhead"
+  },
+  "precipice-trail": {
+    "address": "Hancock County, ME, United States",
+    "appleMapsID": "I89898D6EBA83D37C",
+    "latitude": 44.349562,
+    "longitude": -68.188513,
+    "name": "Precipice Trail"
+  },
+  "sand-beach": {
+    "address": "1254 Park Loop Rd, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IA37C9C80D44F4780",
+    "latitude": 44.33015,
+    "longitude": -68.184282,
+    "name": "Sand Beach Parking"
+  },
+  "schoodic-head": {
+    "address": "Blueberry Hill, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "I42E47A3EF6131F7C",
+    "latitude": 44.33887,
+    "longitude": -68.045408,
+    "name": "Blueberry Hill Parking"
+  },
+  "schoodic-point": {
+    "address": "9 Attebury Cir, Bar Harbor, ME 04693, United States",
+    "appleMapsID": "I7388153BB0B37A78",
+    "latitude": 44.333426,
+    "longitude": -68.060861,
+    "name": "Schoodic Point"
+  },
+  "schoodic-woods-campground": {
+    "address": "54 Fairview Dr, Winter Harbor, ME 04693, United States",
+    "appleMapsID": "I914BA31CC35ABC90",
+    "latitude": 44.380268,
+    "longitude": -68.066359,
+    "name": "Schoodic Woods Campground"
+  },
+  "seawall-campground": {
+    "address": "664 Seawall Rd, Southwest Harbor, ME 04679, United States",
+    "appleMapsID": "I64A4D8181533B6E5",
+    "latitude": 44.240607,
+    "longitude": -68.304153,
+    "name": "Seawall Campground"
+  },
+  "ship-harbor-trail": {
+    "address": "16 Seasonal Way, Southwest Harbor, ME 04679, United States",
+    "appleMapsID": "I55D8EA34D07FC7F3",
+    "latitude": 44.231663,
+    "longitude": -68.325598,
+    "name": "Ship Harbor Trail"
+  },
+  "sieur-de-monts": {
+    "address": "47 Sweet Water Cir, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IAB84E87A2E7ED69E",
+    "latitude": 44.362095,
+    "longitude": -68.207892,
+    "name": "Sieur de Monts Nature Center"
+  },
+  "the-bubbles": {
+    "address": "2890–2892 Jordan Pond Rd, Mount Desert, ME 04660, United States",
+    "appleMapsID": "IC1D5E591476D1740",
+    "latitude": 44.341124,
+    "longitude": -68.250503,
+    "name": "Bubbles Divide Trail Trailhead"
+  },
+  "thunder-hole": {
+    "address": "1411 Park Loop Rd, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "IA2925861E61335D",
+    "latitude": 44.32139,
+    "longitude": -68.18953,
+    "name": "Thunder Hole"
+  },
+  "trenton-bridge-lobster-pound": {
+    "address": "1237 Bar Harbor Rd, Trenton, ME 04605, United States",
+    "appleMapsID": "I324B78711176838D",
+    "latitude": 44.432328,
+    "longitude": -68.368837,
+    "name": "Trenton Bridge Lobster Pound"
+  },
+  "west-street-hotel": {
+    "address": "50 West St, Bar Harbor, ME 04609, United States",
+    "appleMapsID": "I3FAD6F6D48F4995B",
+    "latitude": 44.390809,
+    "longitude": -68.205882,
+    "name": "West Street Hotel"
+  }
+}

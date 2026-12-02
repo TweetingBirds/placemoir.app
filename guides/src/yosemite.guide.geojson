@@ -1,0 +1,911 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "yosemite",
+    "status": "draft",
+    "kind": "park",
+    "name": "Yosemite from the Valley to Tuolumne Meadows",
+    "description": "Three or four days in California's Sierra Nevada: waterfalls and granite walls in Yosemite Valley, giant sequoias at Mariposa Grove, the high country along Tioga Road in summer, and a fireside dinner at The Ahwahnee.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "California",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "sequoia-kings-canyon"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/yose/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "visit-tuolumne",
+        "name": "Visit Tuolumne County",
+        "url": "https://www.visittuolumne.com"
+      },
+      {
+        "id": "sunset",
+        "name": "Sunset",
+        "url": "https://www.sunset.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "the-ahwahnee",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.574,
+          37.74677
+        ]
+      },
+      "properties": {
+        "name": "The Ahwahnee",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The park's grand stone-and-timber hotel at the east end of the Valley, a National Historic Landmark and open all year. Book as early as you can: in-park rooms open 366 days ahead.",
+        "address": "1 Ahwahnee Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "afar"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yosemite-valley-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.59829,
+          37.74349
+        ]
+      },
+      "properties": {
+        "name": "Yosemite Valley Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Year-round rooms a short walk from the base of Yosemite Falls, with a casual eatery, the Mountain Room, seasonal bike rentals and a summer pool. A practical base: the Valley shuttle and YARTS buses stop here.",
+        "address": "9006 Yosemite Lodge Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "afar"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curry-village",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.57203,
+          37.73756
+        ]
+      },
+      "properties": {
+        "name": "Curry Village",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Rows of canvas tent cabins and wood cabins under Glacier Point, in business since 1899. Bring food containers for the bear lockers, and note it closes for a short stretch in early winter.",
+        "address": "Curry Village Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tuolumne-meadows-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.33295,
+          37.87732
+        ]
+      },
+      "properties": {
+        "name": "Tuolumne Meadows Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Canvas tent cabins by the Tuolumne River at 8,700 feet, open only from about mid-June to mid-September while Tioga Road is open. No electricity in the tents; bring a headlamp and warm layers.",
+        "address": "Tioga Rd, Yosemite National Park, CA 95389",
+        "locality": "Tuolumne Meadows",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "upper-pines-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.56441,
+          37.73843
+        ]
+      },
+      "properties": {
+        "name": "Upper Pines Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A big pine-shaded campground at the east end of the Valley, open all year and a short walk from Happy Isles and the Mist Trail. Reservations open five months ahead and spring-to-fall sites go fast.",
+        "address": "Upper Pines Campground, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "camp-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.60225,
+          37.74205
+        ]
+      },
+      "properties": {
+        "name": "Camp 4",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The walk-in, tents-only campground near the Yosemite Falls trailhead, long the Valley's climbers' camp. Expect to share your site with others; reservations are needed through the busy season.",
+        "address": "Northside Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "match": {
+          "skip": "Apple's search returns Crane Flat, 17 km away; Camp 4 is on Northside Dr by Yosemite Falls"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evergreen-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.85826,
+          37.87582
+        ]
+      },
+      "properties": {
+        "name": "Evergreen Lodge at Yosemite",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Cabins in the woods just outside the park on the road to Hetch Hetchy, with a restaurant, tavern, general store and pool on site. Quieter than the Valley, and a short drive from the Hetch Hetchy entrance.",
+        "address": "33160 Evergreen Rd, Groveland, CA 95321",
+        "locality": "Hetch Hetchy",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors",
+          "visit-tuolumne"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rush-creek-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.8817,
+          37.81265
+        ]
+      },
+      "properties": {
+        "name": "Rush Creek Lodge & Spa",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A modern, family-friendly resort on Highway 120 less than a mile from the Big Oak Flat entrance, with a spa, pool, restaurant and tavern. A good pick for groups who want space after a day in the park.",
+        "address": "34001 Highway 120, Groveland, CA 95321",
+        "locality": "Groveland",
+        "sources": [
+          "official",
+          "afar",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tenaya-at-yosemite",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.6348,
+          37.4735
+        ]
+      },
+      "properties": {
+        "name": "Tenaya at Yosemite",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A big forest resort just outside the South Entrance, with pools, a spa and dining on site. Handy for the Mariposa Grove and Wawona; pick it for the south end of the park rather than as a Valley base.",
+        "address": "1122 CA-41, Fish Camp, CA 93623",
+        "locality": "Fish Camp",
+        "sources": [
+          "official",
+          "frommers",
+          "afar"
+        ],
+        "match": {
+          "query": "Tenaya Lodge at Yosemite"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ahwahnee-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.574,
+          37.74677
+        ]
+      },
+      "properties": {
+        "name": "The Ahwahnee Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A vast, high-ceilinged dining room with granite pillars, serving breakfast, lunch and a prix fixe dinner. Reserve dinner ahead, and leave the hiking clothes behind; the hotel asks for collars or dresses.",
+        "address": "1 Ahwahnee Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "match": {
+          "query": "The Ahwahnee Dining Room"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mountain-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.59829,
+          37.74349
+        ]
+      },
+      "properties": {
+        "name": "Mountain Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dinner restaurant at Yosemite Valley Lodge, with Yosemite Falls in view through the windows. Book a table ahead in busy months; the lounge next door is the casual fallback.",
+        "address": "9006 Yosemite Lodge Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "match": {
+          "query": "Mountain Room Restaurant"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "curry-village-pizza-deck",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.57203,
+          37.73756
+        ]
+      },
+      "properties": {
+        "name": "Curry Village Pizza Deck",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Pizza on an outdoor deck at Curry Village, the easy dinner after a day on the Mist Trail. Bar 1899 is next door for a drink; outdoor seating is best on warm evenings.",
+        "address": "Curry Village Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "concessioner",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tuolumne-meadows-lodge-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.33295,
+          37.87732
+        ]
+      },
+      "properties": {
+        "name": "Tuolumne Meadows Lodge Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Hearty breakfasts and family-style dinners in a dining tent by the Tuolumne River, served only in the short summer season. Dinner reservations are required, so call ahead; box lunches can be ordered for the next day.",
+        "address": "Tioga Rd, Yosemite National Park, CA 95389",
+        "locality": "Tuolumne Meadows",
+        "match": {
+          "query": "Tuolumne Meadows Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "evergreen-lodge-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.85826,
+          37.87582
+        ]
+      },
+      "properties": {
+        "name": "Evergreen Lodge Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The restaurant and tavern at Evergreen Lodge, worth the short detour on the way back from Hetch Hetchy. The tavern is the easy choice for a drink and a casual meal.",
+        "address": "33160 Evergreen Rd, Groveland, CA 95321",
+        "locality": "Hetch Hetchy",
+        "match": {
+          "query": "Evergreen Lodge Yosemite"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iron-door-saloon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.2298,
+          37.8391
+        ]
+      },
+      "properties": {
+        "name": "Iron Door Saloon",
+        "category": "bar",
+        "section": "eat",
+        "notes": "A granite building from before 1852 on Highway 120 in Groveland, the Iron Door Saloon since 1937, with pub food and live music on many weekends. A good stop on the drive to the Big Oak Flat entrance.",
+        "address": "18761 Main St, Groveland, CA 95321",
+        "locality": "Groveland",
+        "sources": [
+          "frommers",
+          "sunset",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yosemite-exploration-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.58715,
+          37.74878
+        ]
+      },
+      "properties": {
+        "name": "Yosemite Exploration Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The Valley's main visitor center, once called the Valley Visitor Center, with hands-on exhibits and a theater. The Wilderness Center and Yosemite Museum are next door; park once in the Village lots and walk.",
+        "address": "Yosemite Village, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tunnel-view",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.67688,
+          37.71553
+        ]
+      },
+      "properties": {
+        "name": "Tunnel View",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The classic first look at the Valley: El Capitan, Half Dome and Bridalveil Fall from a pullout at the east end of the Wawona Tunnel. Best at sunset or as a storm clears.",
+        "address": "Wawona Rd, Yosemite National Park, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-capitan-meadow",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.63564,
+          37.72337
+        ]
+      },
+      "properties": {
+        "name": "El Capitan Meadow",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A meadow at the foot of El Capitan's 3,000-foot face, with Cathedral Rocks across the road. Bring binoculars to spot climbers; bridge work nearby causes weekday delays through December 2026.",
+        "address": "Northside Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.57378,
+          37.73067
+        ]
+      },
+      "properties": {
+        "name": "Glacier Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "An overlook 3,200 feet above the Valley, facing Half Dome and the high peaks. The road is usually open from May to November and closes with the snow; it's about an hour's drive from the Valley.",
+        "address": "Glacier Point Rd, Yosemite National Park, CA 95389",
+        "locality": "Glacier Point",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mariposa-grove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.63003,
+          37.50676
+        ]
+      },
+      "properties": {
+        "name": "Mariposa Grove of Giant Sequoias",
+        "category": "park",
+        "section": "see",
+        "notes": "Yosemite's largest sequoia grove, with over 500 mature trees. Park at the Welcome Plaza near the South Entrance and take the free shuttle (spring to fall); otherwise it's a 2-mile walk up.",
+        "address": "Mariposa Grove Welcome Plaza, Wawona Rd, Yosemite National Park, CA 95389",
+        "locality": "Wawona",
+        "match": {
+          "query": "Mariposa Grove Welcome Plaza"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tuolumne-meadows",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.3615,
+          37.87512
+        ]
+      },
+      "properties": {
+        "name": "Tuolumne Meadows",
+        "category": "park",
+        "section": "see",
+        "notes": "One of the biggest high-country meadows in the Sierra Nevada, ringed by granite domes, with the Tuolumne River winding through. Reachable by car only while Tioga Road is open, usually late May or June into November.",
+        "address": "Tioga Rd, Yosemite National Park, CA 95389",
+        "locality": "Tuolumne Meadows",
+        "match": {
+          "skip": "A large meadow, not a single place; pinned near the river crossing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "olmsted-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.48555,
+          37.81067
+        ]
+      },
+      "properties": {
+        "name": "Olmsted Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A pullout on Tioga Road looking down Tenaya Canyon to the back side of Half Dome and Clouds Rest. Stop on the way to or from Tuolumne; Tioga Road closes for winter.",
+        "address": "Tioga Rd, Yosemite National Park, CA 95389",
+        "locality": "Tioga Road",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tenaya-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.46452,
+          37.8332
+        ]
+      },
+      "properties": {
+        "name": "Tenaya Lake",
+        "category": "park",
+        "section": "see",
+        "notes": "The biggest lake in the park's frontcountry, set between granite domes, for picnics, a cold swim or a paddle (bring a life jacket for each person). Arrive early on summer weekends; overnight parking on Tioga Road ends October 15.",
+        "address": "Tioga Rd, Yosemite National Park, CA 95389",
+        "locality": "Tioga Road",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hetch-hetchy",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.7875,
+          37.9465
+        ]
+      },
+      "properties": {
+        "name": "Hetch Hetchy Reservoir",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Walk out on O'Shaughnessy Dam for views of the reservoir and two waterfalls across the water. The road is open sunrise to sunset; swimming and boating are prohibited.",
+        "address": "O'Shaughnessy Dam, Hetch Hetchy Rd, Yosemite National Park, CA 95389",
+        "locality": "Hetch Hetchy",
+        "match": {
+          "query": "O'Shaughnessy Dam"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mist-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.5306,
+          37.7263
+        ]
+      },
+      "properties": {
+        "name": "Mist Trail to Vernal Fall",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Granite steps beside Vernal Fall, and on to Nevada Fall for a longer day. Expect to get soaked in spring. In winter, icy sections near the top close; check current conditions first.",
+        "address": "Happy Isles, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "match": {
+          "query": "Mist Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "half-dome",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.55779,
+          37.73283
+        ]
+      },
+      "properties": {
+        "name": "Half Dome",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 14- to 16-mile day ending on the cables up the dome. A permit is required while the cables are up (late May to mid-October); day hikers apply in the March lottery. Start at dawn and set a turnaround time.",
+        "address": "Happy Isles, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "match": {
+          "skip": "Apple lists only the summit; the hike starts at Happy Isles"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "upper-yosemite-fall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.6033,
+          37.7427
+        ]
+      },
+      "properties": {
+        "name": "Upper Yosemite Fall Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "One of the park's oldest trails, switchbacking steeply to Columbia Rock (about a mile) and on to the top of the falls. Turn around at Columbia Rock for a shorter, still hard climb.",
+        "address": "Camp 4, Northside Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "match": {
+          "query": "Upper Yosemite Fall Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lower-yosemite-fall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.59627,
+          37.74636
+        ]
+      },
+      "properties": {
+        "name": "Lower Yosemite Fall Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy one-mile loop to the foot of the falls, at its loudest in spring. Ride the Valley shuttle to the Yosemite Falls stop; by late summer the falls may be a trickle.",
+        "address": "Northside Dr, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "match": {
+          "query": "Lower Yosemite Fall Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mirror-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.55978,
+          37.73952
+        ]
+      },
+      "properties": {
+        "name": "Mirror Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy, nearly flat walk of about 2 miles round trip to the lake below Half Dome, or about 4.5 miles for the full loop. Take the Valley shuttle to the Mirror Lake stop.",
+        "address": "Mirror Lake Trailhead, Yosemite Valley, CA 95389",
+        "locality": "Yosemite Valley",
+        "match": {
+          "query": "Mirror Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sentinel-dome-taft-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.58635,
+          37.71255
+        ]
+      },
+      "properties": {
+        "name": "Sentinel Dome and Taft Point",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Two short hikes from one lot on Glacier Point Road: up a granite dome for a 360-degree view, or through the forest to a sheer rim facing El Capitan. Stay off the dome in thunderstorms.",
+        "address": "Glacier Point Rd, Yosemite National Park, CA 95389",
+        "locality": "Glacier Point",
+        "match": {
+          "query": "Sentinel Dome and Taft Point Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grizzly-giant-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.61087,
+          37.50159
+        ]
+      },
+      "properties": {
+        "name": "Grizzly Giant Loop Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2-mile loop from the grove's arrival area past the Bachelor and Three Graces, the Grizzly Giant and the California Tunnel Tree. Pets aren't allowed anywhere in the grove.",
+        "address": "Mariposa Grove Arrival Area, Yosemite National Park, CA 95389",
+        "locality": "Wawona",
+        "match": {
+          "query": "Mariposa Grove Arrival Area"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cathedral-lakes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.37471,
+          37.87263
+        ]
+      },
+      "properties": {
+        "name": "Cathedral Lakes",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A busy stretch of the John Muir Trail, climbing steadily for 7.6 miles round trip to Upper Cathedral Lake beneath Cathedral Peak. Only while Tioga Road is open; trails can stay snowy into early summer.",
+        "address": "Tioga Rd, Yosemite National Park, CA 95389",
+        "locality": "Tuolumne Meadows",
+        "match": {
+          "query": "Cathedral Lakes Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dog-lake-lembert-dome",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.33899,
+          37.87841
+        ]
+      },
+      "properties": {
+        "name": "Dog Lake and Lembert Dome",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep half-day climb through the forest to Dog Lake, with a side trip up the bare granite of Lembert Dome for a view across the meadows. Get off the dome if a storm builds.",
+        "address": "Tioga Rd, Yosemite National Park, CA 95389",
+        "locality": "Tuolumne Meadows",
+        "match": {
+          "query": "Dog Lake Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wapama-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.7655,
+          37.9663
+        ]
+      },
+      "properties": {
+        "name": "Wapama Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Cross the dam, walk through the tunnel and follow the reservoir shore 2.5 miles to Wapama Falls. The low elevation gives it one of the park's longest hiking seasons; watch for rattlesnakes and poison oak.",
+        "address": "Hetch Hetchy Rd, Yosemite National Park, CA 95389",
+        "locality": "Hetch Hetchy",
+        "match": {
+          "query": "Wapama Falls"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
