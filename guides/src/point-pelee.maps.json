@@ -1,0 +1,79 @@
+{
+  "camp-henry-otentiks": {
+    "address": "Leamington ON, Canada",
+    "appleMapsID": "I9ACCC7EC51228281",
+    "latitude": 41.936716,
+    "longitude": -82.514491,
+    "name": "Camp Henry"
+  },
+  "freddys": {
+    "address": "655 Point Pelee Dr, Leamington ON N8H 3V4, Canada",
+    "appleMapsID": "I333CE59811D5CA6E",
+    "latitude": 42.007046,
+    "longitude": -82.568535,
+    "name": "Freddy's"
+  },
+  "grove-brewing-company": {
+    "address": "1-86 Wigle Ave, Kingsville ON N9Y 2J8, Canada",
+    "appleMapsID": "IBBE9EB31B08B0BD3",
+    "latitude": 42.034967,
+    "longitude": -82.728016,
+    "name": "The Grove Brewing Company"
+  },
+  "mettawas-station": {
+    "address": "169 Lansdowne Ave, Kingsville ON N9Y 1S4, Canada",
+    "appleMapsID": "IE09BD1A58EE4F654",
+    "latitude": 42.032442,
+    "longitude": -82.736041,
+    "name": "Mettawas Station Mediterranean Restaurant"
+  },
+  "northwest-beach": {
+    "address": "Leamington ON, Canada",
+    "appleMapsID": "I386E69DAFEFBD871",
+    "latitude": 41.969574,
+    "longitude": -82.53582,
+    "name": "Northwest Beach"
+  },
+  "seacliffe-inn": {
+    "address": "388 Erie St S, Leamington ON N8H 3E5, Canada",
+    "appleMapsID": "ICBE8104C0AAA375D",
+    "latitude": 42.029505,
+    "longitude": -82.601119,
+    "name": "Seacliffe Inn"
+  },
+  "the-goose-kitchen-bar": {
+    "address": "31 Division St S, Kingsville ON N9Y 1P4, Canada",
+    "appleMapsID": "IC73A968E41925F45",
+    "latitude": 42.036735,
+    "longitude": -82.739412,
+    "name": "The Goose Kitchen and Bar"
+  },
+  "the-main-grill-ale-house": {
+    "address": "24 Main St W, Kingsville ON N9Y 1H1, Canada",
+    "appleMapsID": "ID5B1B4C18D25E6A8",
+    "latitude": 42.03811,
+    "longitude": -82.740681,
+    "name": "The Main Grill & Ale House"
+  },
+  "tilden-woods-trail": {
+    "address": "Leamington ON, Canada",
+    "appleMapsID": "I4DC2F08AD34773",
+    "latitude": 41.936381,
+    "longitude": -82.512667,
+    "name": "Tilden Woods Trail"
+  },
+  "visitor-centre": {
+    "address": "Leamington ON, Canada",
+    "appleMapsID": "I7CDDB37145EFFFF8",
+    "latitude": 41.931611,
+    "longitude": -82.513045,
+    "name": "Point Pelee National Park Visitor Centre"
+  },
+  "woodland-nature-trail": {
+    "address": "Leamington ON N8H 3V4, Canada",
+    "appleMapsID": "IBD3271DA7E8A960F",
+    "latitude": 41.931473,
+    "longitude": -82.513477,
+    "name": "Woodland Nature Trail"
+  }
+}

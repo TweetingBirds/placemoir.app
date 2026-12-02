@@ -1,0 +1,84 @@
+{
+  "amisk-wuche-trail": {
+    "address": "Improvement District No. 13 Elk Island AB, Canada",
+    "appleMapsID": "I1B0AC12AA80A1CE6",
+    "latitude": 53.678682,
+    "longitude": -112.822809,
+    "name": "Amisk Wuche Trail"
+  },
+  "astotin-lake-campground": {
+    "address": "Fort Saskatchewan AB, Canada",
+    "appleMapsID": "IF3F1227491BADBF3",
+    "latitude": 53.676947,
+    "longitude": -112.82723,
+    "name": "Astotin Lake Campground"
+  },
+  "astotin-lake-recreation-area": {
+    "address": "Astotin Lake, Improvement District No. 13 Elk Island AB, Canada",
+    "latitude": 53.680918,
+    "longitude": -112.851972,
+    "name": "Astotin Lake"
+  },
+  "cafe-celeste": {
+    "address": "280-590 Baseline Rd, Sherwood Park AB T8H 1Y4, Canada",
+    "appleMapsID": "I28EBF402450FE020",
+    "latitude": 53.542488,
+    "longitude": -113.26638,
+    "name": "Cafe Celeste Bistro"
+  },
+  "elk-island-retreat": {
+    "address": "54371 Range Road 205, Fort Saskatchewan AB T8L 3Z3, Canada",
+    "appleMapsID": "IAA3B3C8774751F7A",
+    "latitude": 53.685459,
+    "longitude": -112.925453,
+    "name": "Elk Island Retreat"
+  },
+  "hayburger-trail": {
+    "address": "Range Rd 202A, Lamont AB, Canada",
+    "appleMapsID": "I1C5C3CEF99DC9446",
+    "latitude": 53.633379,
+    "longitude": -112.857506,
+    "name": "Hayburger Trail"
+  },
+  "la-patrona": {
+    "address": "2 Athabascan Ave, Sherwood Park AB T8A 4E3, Canada",
+    "appleMapsID": "IB01B46945832083B",
+    "latitude": 53.536839,
+    "longitude": -113.321003,
+    "name": "La Patrona"
+  },
+  "living-waters-boardwalk": {
+    "address": "Improvement District No. 13 Elk Island AB, Canada",
+    "appleMapsID": "I6897C911B8C6DEC1",
+    "latitude": 53.674713,
+    "longitude": -112.83077,
+    "name": "Living Waters Boardwalk"
+  },
+  "ukrainian-cultural-heritage-village": {
+    "address": "195041 Highway 16 East, Lamont County AB T0B 4J5, Canada",
+    "appleMapsID": "I3626B4B4C5C37C8E",
+    "latitude": 53.5686,
+    "longitude": -112.795542,
+    "name": "Ukrainian Cultural Heritage Village"
+  },
+  "wahkotowin-visitor-information-centre": {
+    "address": "1-54401 Range Road 203, Fort Saskatchewan AB T8L 0V3, Canada",
+    "appleMapsID": "I59DA5F24F818C822",
+    "latitude": 53.578764,
+    "longitude": -112.838248,
+    "name": "Elk Island National Park - Visitor Centre"
+  },
+  "wood-bison-trail": {
+    "address": "Improvement District No. 13 Elk Island AB, Canada",
+    "appleMapsID": "ICFB9E32B753E13AF",
+    "latitude": 53.569842,
+    "longitude": -112.846628,
+    "name": "Wood Bison Trail"
+  },
+  "woodshed-burgers-sherwood-park": {
+    "address": "Sherwood Park, Strathcona County AB, Canada",
+    "latitude": 53.523317,
+    "longitude": -113.308688,
+    "name": "Sherwood Park"
+  }
+}

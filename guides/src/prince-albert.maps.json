@@ -1,0 +1,100 @@
+{
+  "beaver-glen-campground": {
+    "address": "Prince Albert National Park, Waskesiu Lake SK, Canada",
+    "appleMapsID": "IC9DBBC4333BABB84",
+    "latitude": 53.936775,
+    "longitude": -106.065714,
+    "name": "Beaver Glen Campground"
+  },
+  "boundary-bog-trail": {
+    "address": "Highway 264, Waskesiu Lake SK, Canada",
+    "appleMapsID": "I9DA8CE50468A7D85",
+    "latitude": 53.909388,
+    "longitude": -106.02092,
+    "name": "Boundary Bog Trail"
+  },
+  "elk-ridge-resort": {
+    "address": "1 Elk Ridge Road, Waskesiu Lake SK S0J 2Y0, Canada",
+    "appleMapsID": "IE18DF46D498EE26F",
+    "latitude": 53.895577,
+    "longitude": -105.989093,
+    "name": "Elk Ridge Resort"
+  },
+  "hawood-inn": {
+    "address": "851 Lakeview Dr, Waskesiu Lake SK S0J 2Y0, Canada",
+    "appleMapsID": "I581F4E2840F50755",
+    "latitude": 53.922669,
+    "longitude": -106.086408,
+    "name": "The Hawood Inn"
+  },
+  "height-of-land-tower": {
+    "address": "Prince Albert SK, Canada",
+    "appleMapsID": "IC0E6D7B713C8303",
+    "latitude": 53.866751,
+    "longitude": -106.096956,
+    "name": "Height-of-Land Lookout Tower"
+  },
+  "mud-creek-trail": {
+    "address": "Prince Albert National Park SK, Canada",
+    "appleMapsID": "IA47C5B4C94690C5E",
+    "latitude": 53.899623,
+    "longitude": -106.157198,
+    "name": "Mud Creek Trail"
+  },
+  "red-deer-trail": {
+    "address": "Waskesiu Dr, Waskesiu Lake SK, Canada",
+    "appleMapsID": "I259369566CD74C39",
+    "latitude": 53.922848,
+    "longitude": -106.081699,
+    "name": "Red Deer Trail"
+  },
+  "spruce-river-highlands": {
+    "address": "Highway 263, Waskesiu Lake SK, Canada",
+    "appleMapsID": "I569C126ADB37A947",
+    "latitude": 53.713606,
+    "longitude": -106.055274,
+    "name": "Spruce River Highlands Trail"
+  },
+  "treebeard-trail": {
+    "address": "Prince Albert National Park SK, Canada",
+    "appleMapsID": "IFF68342B694047A7",
+    "latitude": 53.972625,
+    "longitude": -106.290193,
+    "name": "Treebeard Trail"
+  },
+  "waskesiu-heritage-museum": {
+    "address": "928 Waskesiu Dr, Waskesiu Lake SK S0J 2Y0, Canada",
+    "appleMapsID": "I75F35E3F2DA4FE4E",
+    "latitude": 53.922079,
+    "longitude": -106.083452,
+    "name": "Waskesiu Heritage Museum"
+  },
+  "waskesiu-lobstick-golf-course": {
+    "address": "Kingsmere Street, Waskesiu Lake SK S0J 2Y0, Canada",
+    "appleMapsID": "IA192E321E333679F",
+    "latitude": 53.920181,
+    "longitude": -106.098474,
+    "name": "Waskesiu Golf Course"
+  },
+  "waskesiu-main-beach": {
+    "address": "Lakeview Dr, Waskesiu Lake SK S0J 2Y0, Canada",
+    "appleMapsID": "IC896A04AEF0D956",
+    "latitude": 53.924079,
+    "longitude": -106.083534,
+    "name": "Waskesiu Main Beach"
+  },
+  "waskesiu-river-trail": {
+    "address": "Highway 264, Waskesiu Lake SK, Canada",
+    "appleMapsID": "I103032E4F2E9060",
+    "latitude": 53.964064,
+    "longitude": -106.072311,
+    "name": "Waskesiu River Trail"
+  },
+  "waskesiu-visitor-centre": {
+    "address": "Highway 264, Waskesiu Lake SK, Canada",
+    "appleMapsID": "I324C3F54FD6BC6B3",
+    "latitude": 53.963461,
+    "longitude": -106.071707,
+    "name": "Prince Albert National Park-Visitor Centre"
+  }
+}

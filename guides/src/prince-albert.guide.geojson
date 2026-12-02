@@ -1,0 +1,618 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "prince-albert",
+    "status": "draft",
+    "kind": "park",
+    "name": "Prince Albert from Waskesiu to Grey Owl's Cabin",
+    "description": "Two or three days where Saskatchewan's aspen parkland turns into boreal forest: a base in the lakeside town of Waskesiu, a boardwalk into Boundary Bog, a long hike or paddle up Kingsmere Lake to Grey Owl's cabin on Ajawaan Lake, and free-roaming plains bison on the park's west side.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Saskatchewan",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "grasslands"
+    ],
+    "sources": [
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "globe-and-mail",
+        "name": "The Globe and Mail",
+        "url": "https://www.theglobeandmail.com"
+      },
+      {
+        "id": "tourism-sask",
+        "name": "Tourism Saskatchewan",
+        "url": "https://www.tourismsaskatchewan.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/sk/princealbert",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "elk-ridge-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.9891,
+          53.8956
+        ]
+      },
+      "properties": {
+        "name": "Elk Ridge Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A four-season resort just outside the park's east gate, about 8 km before Waskesiu on Highway 264. Lodge rooms, cabins, cottages and townhouses, 27 holes of golf in the forest and a saltwater pool. Handy when the townsite is quiet in winter.",
+        "address": "1 Elk Ridge Road, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Elk Ridge Resort"
+        },
+        "sources": [
+          "natgeo",
+          "globe-and-mail",
+          "tourism-sask",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hawood-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.084,
+          53.922
+        ]
+      },
+      "properties": {
+        "name": "Hawood Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A year-round hotel in the middle of Waskesiu, across Lakeview Drive from the main beach, with lakefront rooms, fireplaces, a rooftop patio and its own restaurant and lounge. You can walk to the beach, shops and the Visitor Centre from here.",
+        "address": "851 Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "sources": [
+          "natgeo",
+          "tourism-sask",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beaver-glen-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.079,
+          53.929
+        ]
+      },
+      "properties": {
+        "name": "Beaver Glen Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Two hundred powered, reservable sites at the north edge of the townsite, with hot showers, shared camp kitchens and the shops and beach of Waskesiu a short walk away. Ten oTENTiks in the R-loop have beds and a heater; book them early. Open mid-May to mid-October.",
+        "address": "Beaver Glen Campground, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Beaver Glen Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "narrows-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.27,
+          53.985
+        ]
+      },
+      "properties": {
+        "name": "Narrows Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Eighty-five unserviced first-come sites at the end of the gravel Narrows Road, beside a marina and boat launch on Waskesiu Lake. Quieter than town, with good wildlife viewing. Open mid-May to early October; it can't be reserved.",
+        "address": "Narrows Rd, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "The Narrows",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waskesiu-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.0717,
+          53.9635
+        ]
+      },
+      "properties": {
+        "name": "Prince Albert National Park Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's office beside \"the Rock\", across from the main beach: passes, fishing licences, trail reports and the backcountry registration every overnight hiker needs. Until May 19, 2027 it's closed Mondays and Tuesdays; washrooms stay open 24 hours.",
+        "address": "969 Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Prince Albert National Park-Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waskesiu-main-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.0835,
+          53.9235
+        ]
+      },
+      "properties": {
+        "name": "Waskesiu Main Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The sandy town beach in the heart of Waskesiu, with the Bears on the Beach playground and, in peak season, washrooms and showers. It's unsupervised, with no lifeguards. The lake is usually warm enough to swim from the end of June to early September.",
+        "address": "Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Waskesiu Main Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pa-nature-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.085,
+          53.9215
+        ]
+      },
+      "properties": {
+        "name": "Prince Albert National Park Nature Centre",
+        "category": "museum",
+        "section": "see",
+        "notes": "Hands-on exhibits on the park's lakes, grasslands and boreal forest, and on the Indigenous history that came before the park, with staff to suggest a trail. It's closed for winter and reopens on the May long weekend in 2027; afternoons are quieter.",
+        "address": "Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waskesiu-heritage-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.087,
+          53.921
+        ]
+      },
+      "properties": {
+        "name": "Waskesiu Heritage Museum",
+        "category": "museum",
+        "section": "see",
+        "notes": "Park and townsite history since 1928, in the old warden's headquarters: a canvas shack tent, a fire-tower cupola and a railcar portage outside. The Friends of the Park bookstore shares the building and has a room recreating the inside of Grey Owl's cabin.",
+        "address": "928 Waskesiu Dr, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Waskesiu Heritage Museum"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waskesiu-lobstick-golf-course",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.088,
+          53.917
+        ]
+      },
+      "properties": {
+        "name": "Waskesiu Lobstick Golf Course",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A 1935 Stanley Thompson course on the edge of town, with a log Tudor-style clubhouse from the same years that now houses Stanley's restaurant. Non-golfers can walk the Red Deer Trail's Red Loop past it and out to Prospect Point.",
+        "address": "Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Waskesiu Golf Course"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "height-of-land-tower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.09694,
+          53.86676
+        ]
+      },
+      "properties": {
+        "name": "Height of Land Lookout Tower",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A 15-metre tower 8.5 km south of the Visitor Centre on Highway 263, on the divide between the Churchill and Saskatchewan river basins. It's a 60-metre walk from the car to views of King Island and Shady Lake; come back after dark for stars.",
+        "address": "Hwy 263, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Highway 263",
+        "countryCode": "CA",
+        "match": {
+          "query": "Height of Land Lookout Tower"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "narrows-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.15694,
+          53.89969
+        ]
+      },
+      "properties": {
+        "name": "Narrows Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A 24-km gravel drive along the south shore of Waskesiu Lake past South Bay, Trippes and Paignton beaches to the Narrows. It's narrow, winding and has no shoulders, so go slowly; dawn and dusk are best for wildlife.",
+        "address": "Narrows Rd, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "The Narrows",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A road, not a single place; pinned at South Bay day-use area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grey-owls-cabin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.46489,
+          54.14902
+        ]
+      },
+      "properties": {
+        "name": "Grey Owl's Cabin (Beaver Lodge)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The 1931 cabin on Ajawaan Lake where the conservation writer Grey Owl lived with his beavers, with Anahareo's cabin and the family graves up the hill. There's no road: hike about 20 km or paddle across Kingsmere Lake, and register first if staying overnight.",
+        "address": "Ajawaan Lake, Prince Albert National Park, SK S0J 2Y0",
+        "locality": "Kingsmere",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Backcountry cabin with no road access; pinned at the federal property registry point for the cabin on Ajawaan Lake"
+        },
+        "sources": [
+          "parks-canada",
+          "globe-and-mail"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boundary-bog-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.02114,
+          53.90951
+        ]
+      },
+      "properties": {
+        "name": "Boundary Bog Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2-km loop over knob-and-kettle hills to a boardwalk into a black spruce and tamarack fen, where pitcher plants catch insects. Easy, under an hour, and 4.5 km from the Visitor Centre on Highway 264. Tamaracks turn gold in autumn.",
+        "address": "Hwy 264, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Boundary Bog Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grey-owl-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.41562,
+          54.02583
+        ]
+      },
+      "properties": {
+        "name": "Grey Owl Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the end of the Kingsmere Road (32.5 km from town), about 20 km one way up the east shore of Kingsmere Lake to Grey Owl's cabin, with backcountry campgrounds along the way. Allow 10 to 12 hours each way, so plan an overnight and register at the Visitor Centre first.",
+        "address": "Kingsmere River Day Use Area, Kingsmere Rd, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Kingsmere",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kingsmere-rail-portage",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.417,
+          54.027
+        ]
+      },
+      "properties": {
+        "name": "Kingsmere River Rail Portage",
+        "category": "landmark",
+        "section": "hike",
+        "notes": "Paddlers bound for Grey Owl's cabin push their boats on a rail cart around the Kingsmere River rapids, a 1-km portage that starts 400 m upstream of the lot. Allow three or more hours to cross Kingsmere Lake, and keep to the east shore: wind comes up fast.",
+        "address": "Kingsmere River Day Use Area, Kingsmere Rd, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Kingsmere",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A portage with no listed name; pinned at the Kingsmere River day-use area"
+        },
+        "sources": [
+          "parks-canada",
+          "globe-and-mail"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "valleyview-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.71878,
+          53.71045
+        ]
+      },
+      "properties": {
+        "name": "Valleyview Trail Network",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Bison country, on the park's remote west side: nested loops through rough fescue meadows above the Sturgeon River, from a 200-m accessible lookout walk to a 24.5-km day. It's reached from outside the park, so ask the Visitor Centre for directions. Stay 100 m from bison.",
+        "address": "Valleyview Day Use Area, Prince Albert National Park, SK S0J 2Y0",
+        "locality": "West Side",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spruce-river-highlands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.05556,
+          53.71345
+        ]
+      },
+      "properties": {
+        "name": "Spruce River Highlands Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 8.5-km roller-coaster loop over aspen hilltops, starting with a 10-m lookout tower over the Spruce River valley and Anglin Lake. Steep and rooty; allow three to four hours. It's 29 km south of the Visitor Centre, and best when the aspens turn in autumn.",
+        "address": "Hwy 263, Prince Albert National Park, SK S0J 2Y0",
+        "locality": "Highway 263",
+        "countryCode": "CA",
+        "match": {
+          "query": "Spruce River Highlands Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "treebeard-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.2902,
+          53.97263
+        ]
+      },
+      "properties": {
+        "name": "Treebeard Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, steep 1.2-km loop at km 17.6 of the Narrows Road, climbing from balsam fir into white spruce that hasn't burned since 1823, hung with old man's beard lichen. Under an hour, but wear good shoes for the steep sections.",
+        "address": "Narrows Rd, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "The Narrows",
+        "countryCode": "CA",
+        "match": {
+          "query": "Treebeard Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waskesiu-river-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.07224,
+          53.96409
+        ]
+      },
+      "properties": {
+        "name": "Waskesiu River Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.5-km loop 6 km up the Kingsmere Road: half a kilometre of boardwalk along the river through black spruce, a bridge, then the valley slopes. Turn back at the bridge for a shorter walk, and watch for bald eagles.",
+        "address": "Kingsmere Rd, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Waskesiu River Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mud-creek-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.15694,
+          53.89969
+        ]
+      },
+      "properties": {
+        "name": "Mud Creek Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2-km loop from the South Bay day-use area, 4.5 km along the Narrows Road, following the shore and then Mud Creek upstream. Spawning fish draw black bears in spring, so make noise and keep dogs leashed.",
+        "address": "South Bay Day Use Area, Narrows Rd, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "The Narrows",
+        "countryCode": "CA",
+        "match": {
+          "query": "Mud Creek Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-deer-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.08169,
+          53.92284
+        ]
+      },
+      "properties": {
+        "name": "Red Deer Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Three loops, 19 km in all, from the Rock at Waskesiu Drive and Lakeview Drive: the Red past Prospect Point and the golf course, the Yellow through the fuel break, the Blue around Beaver Glen. No car needed if you stay in town.",
+        "address": "Waskesiu Dr & Lakeview Dr, Waskesiu Lake, SK S0J 2Y0",
+        "locality": "Waskesiu Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Red Deer Trail Waskesiu"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

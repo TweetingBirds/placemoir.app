@@ -1,0 +1,526 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "point-pelee",
+    "status": "draft",
+    "kind": "park",
+    "name": "Point Pelee from the Marsh Boardwalk to the Tip",
+    "description": "A day or two at the southern end of mainland Canada: the shuttle to the Tip, a paddle or a walk over the cattail marsh, warblers during the Festival of Birds in May and resting monarchs in September, then Lake Erie perch in Leamington or Kingsville and the ferry out to Pelee Island.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Ontario",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "bruce-peninsula"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/on/pelee",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "destination-ontario",
+        "name": "Destination Ontario",
+        "url": "https://www.destinationontario.com"
+      },
+      {
+        "id": "twepi",
+        "name": "Tourism Windsor Essex Pelee Island",
+        "url": "https://www.visitwindsoressex.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "ontarios-southwest",
+        "name": "Ontario's Southwest (Regional Tourism Organization 1)",
+        "url": "https://www.ontariossouthwest.com"
+      },
+      {
+        "id": "ctv-windsor",
+        "name": "CTV News Windsor",
+        "url": "https://www.ctvnews.ca/windsor"
+      },
+      {
+        "id": "ostc",
+        "name": "Owen Sound Transportation Company (Pelee Island Ferries)",
+        "url": "https://www.ontarioferries.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "camp-henry-otentiks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.519,
+          41.936
+        ]
+      },
+      "properties": {
+        "name": "Camp Henry oTENTiks",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only overnight option: 24 heated oTENTiks under the forest near West Beach, open all year and sleeping six. Sites are walk-in with carts and no water at the tent; weekends need two nights. Book through Parks Canada; 2027-28 dates open February 3, 2027.",
+        "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "query": "Camp Henry Point Pelee"
+        },
+        "sources": [
+          "parks-canada",
+          "destination-ontario"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "seacliffe-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.60146,
+          42.02957
+        ]
+      },
+      "properties": {
+        "name": "Seacliffe Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A heritage inn on the Lake Erie shore in Leamington, a short walk from Seacliff Park and the Pelee Island ferry dock. Thirteen at the Inn, downstairs, serves dinner Wednesday to Saturday from 5 pm. The park gate is about a quarter-hour drive.",
+        "address": "388 Erie St S, Leamington, ON N8H 3E5",
+        "locality": "Leamington",
+        "countryCode": "CA",
+        "sources": [
+          "destination-ontario",
+          "twepi",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "distinctive-inns-of-kingsville",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.74598,
+          42.03661
+        ]
+      },
+      "properties": {
+        "name": "Distinctive Inns of Kingsville",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Eleven themed rooms and suites split between two buildings in downtown Kingsville, within walking distance of dinner. Check-in is self-serve: give a mobile number when you book and door codes arrive by text on the afternoon you arrive.",
+        "address": "136 Mill St W, Kingsville, ON",
+        "locality": "Kingsville",
+        "countryCode": "CA",
+        "sources": [
+          "destination-ontario",
+          "ontarios-southwest",
+          "official"
+        ],
+        "match": {
+          "skip": "Apple's listing is the Main St office, 600 m from this inn"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-goose-kitchen-bar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.73972,
+          42.03674
+        ]
+      },
+      "properties": {
+        "name": "The Goose Kitchen + Bar",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A farm-to-table gastropub in a century house a block south of downtown Kingsville, from the family behind the former Jack's; Lake Erie perch is a signature. Inn 31 upstairs has three rooms and a private Nordic spa. Ask for the heated patio, where tables come with blankets.",
+        "address": "31 Division St S, Kingsville, ON",
+        "locality": "Kingsville",
+        "countryCode": "CA",
+        "sources": [
+          "destination-ontario",
+          "twepi",
+          "ontarios-southwest"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-main-grill-ale-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.7407,
+          42.03802
+        ]
+      },
+      "properties": {
+        "name": "The Main Grill & Ale House",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A husband-and-wife pub on Kingsville's main street since 2010, with burgers, pasta and Canadian craft beer and wine. Open Tuesday to Saturday from noon and closed Sunday and Monday, so plan a weekend trip around that.",
+        "address": "24 Main St W, Kingsville, ON",
+        "locality": "Kingsville",
+        "countryCode": "CA",
+        "sources": [
+          "twepi",
+          "ontarios-southwest",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mettawas-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.73603,
+          42.03252
+        ]
+      },
+      "properties": {
+        "name": "Mettawas Station",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An Italian and Mediterranean grill in Kingsville's old railway station, right on the Chrysler Canada Greenway, so it works as a lunch stop on a bike ride. Call 519-733-2459 or book online for dinner.",
+        "address": "169 Lansdowne Ave, Kingsville, ON N9Y 1S4",
+        "locality": "Kingsville",
+        "countryCode": "CA",
+        "match": {
+          "query": "Mettawas Station Mediterranean Restaurant"
+        },
+        "sources": [
+          "ontarios-southwest",
+          "ctv-windsor",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grove-brewing-company",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.728,
+          42.035
+        ]
+      },
+      "properties": {
+        "name": "The Grove Brewing Company",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A big brewery and taproom on Wigle Avenue pouring its own award-winning beers and Pelee-themed hard seltzers, with a farm-to-table menu that includes Lake Erie perch tacos. Breakfast on Saturdays and Sundays makes it a good start before the drive to the park.",
+        "address": "1-86 Wigle Ave, Kingsville, ON N9Y 2J8",
+        "locality": "Kingsville",
+        "countryCode": "CA",
+        "sources": [
+          "destination-ontario",
+          "twepi",
+          "ontarios-southwest"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "freddys",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5605,
+          41.99926
+        ]
+      },
+      "properties": {
+        "name": "Freddy's",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A sit-down meal close to the park, about 2 km before the gate, serving Lake Erie perch and pickerel next to Lebanese mezza and burgers. Handy after a dawn birding walk; call 519-325-1257 to reserve in May.",
+        "address": "655 Point Pelee Dr, Leamington, ON",
+        "locality": "Leamington",
+        "countryCode": "CA",
+        "match": {
+          "query": "Freddy's Restaurant Leamington"
+        },
+        "sources": [
+          "twepi",
+          "ontarios-southwest"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.507,
+          41.9324
+        ]
+      },
+      "properties": {
+        "name": "Point Pelee Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Exhibits, a theatre and the stop for the free Tip shuttle. Closed Nov 2, 2026 to Mar 31, 2027, but washrooms and a water station stay open off the south entrance. Morning Festival of Birds hikes leave from here in May; register ahead.",
+        "address": "1118 Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "query": "Point Pelee National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-tip",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5087,
+          41.91
+        ]
+      },
+      "properties": {
+        "name": "The Tip",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The sand spit at the southern end of mainland Canada, with an outdoor exhibit and the reopened Tip Tower. April to October you ride the shuttle; Nov to Mar you can drive. Never wade past the red signs. In Sept, look for resting monarchs here at dusk or dawn.",
+        "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Natural feature; Apple lists only Point Pelee Dr"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marsh-boardwalk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5289,
+          41.973
+        ]
+      },
+      "properties": {
+        "name": "Marsh Boardwalk",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A 1-km boardwalk loop, about 45 minutes, through the cattail marsh with an observation tower and telescopes. In season Pelee Wings rents canoes, kayaks and bikes beside it, first come; weekend freighter canoe tours go at 11:30, 1:30 and 3:30 (call 519-322-2365 ext. 0).",
+        "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Point Pelee Dr"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "delaurier-homestead",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5142,
+          41.9524
+        ]
+      },
+      "properties": {
+        "name": "DeLaurier Homestead & Trail",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The DeLaurier homestead and a 1.2-km loop, about 50 minutes, telling the peninsula's human story from the First Peoples to farmers and cottagers. Its road closes from the first snowfall. In May, twilight Festival hikes come here for woodcock courtship flights.",
+        "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "northwest-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.53544,
+          41.9684
+        ]
+      },
+      "properties": {
+        "name": "Northwest Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "One of the two main swimming beaches, on the west shore, with washrooms, change rooms and picnic tables. There are no lifeguards, so stay out in big waves and check the health unit's weekly E. coli count first. Closed November 1 to March 31.",
+        "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "query": "Northwest Beach Point Pelee"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pelee-island-ferry-leamington",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.6005,
+          42.026
+        ]
+      },
+      "properties": {
+        "name": "Pelee Island Ferry (Leamington dock)",
+        "category": "station",
+        "section": "see",
+        "notes": "Car ferries to Pelee Island, Canada's southernmost inhabited land, leave from Leamington or Kingsville: about 90 minutes across. The 2026 season ran daily April 1 to December 7; check the 2027 schedule, which port your sailing uses, and book ahead with a car.",
+        "address": "500 Erie St S, Leamington, ON N8H 3E5",
+        "locality": "Leamington",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the ferry ramp on Pelee Island, 30 km away"
+        },
+        "sources": [
+          "ostc",
+          "destination-ontario"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "woodland-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5053,
+          41.926
+        ]
+      },
+      "properties": {
+        "name": "Woodland Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.75-km loop, about an hour, through the park's oldest forest, starting near the Visitor Centre. In late May, take the Redbud Footpath off its middle for the trees in flower. Pick up the self-guiding booklet at the Visitor Centre when it's open.",
+        "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "query": "Woodland Nature Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tilden-woods-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5111,
+          41.9345
+        ]
+      },
+      "properties": {
+        "name": "Tilden Woods Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1-km loop, about 45 minutes, through swamp forest and savannah on gravel and boardwalk. Spring Beauty and May Apples bloom beside it in spring, and the boardwalks keep feet dry when it floods. Fine for strollers and wheelchairs.",
+        "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "query": "Tilden Woods Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chinquapin-oak-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5093,
+          41.939
+        ]
+      },
+      "properties": {
+        "name": "Chinquapin Oak Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The longest walking loop, 4 km and about two hours, through dry oak forest from the Visitor Centre lot or White Pine picnic area. Detour on the Cactus Field Footpath to see prickly pear cactus. In winter the trails aren't maintained.",
+        "address": "Point Pelee Dr, Leamington, ON N8H 3V4",
+        "locality": "Point Pelee",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

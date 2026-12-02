@@ -1,0 +1,92 @@
+{
+  "1929-dining-lounge": {
+    "address": "132 Wasagaming Dr, Wasagaming MB R0J 2H0, Canada",
+    "appleMapsID": "IA25477316C7F34EC",
+    "latitude": 50.657256,
+    "longitude": -99.971337,
+    "name": "1929 Dining & Lounge"
+  },
+  "camp-cantina": {
+    "address": "119 Wasagaming Dr, Lake Audy MB, Canada",
+    "appleMapsID": "I4B72A3F067F524F7",
+    "latitude": 50.656174,
+    "longitude": -99.97285,
+    "name": "Camp Cantina"
+  },
+  "east-gate-registration-complex": {
+    "address": "Highway 19, Onanole MB, Canada",
+    "appleMapsID": "IFCEE08C46D12A034",
+    "latitude": 50.683269,
+    "longitude": -99.555277,
+    "name": "Riding Mountain Park East Gate Registration Complex"
+  },
+  "elkhorn-resort": {
+    "address": "3-Mooswa Dr E, Onanole MB R0J 1N0, Canada",
+    "appleMapsID": "IF489A23A916CF3AB",
+    "latitude": 50.651031,
+    "longitude": -99.959801,
+    "name": "Elkhorn Resort Spa & Conference Centre"
+  },
+  "lake-audy-bison-enclosure": {
+    "address": "Division No. 17, Unorganized MB, Canada",
+    "appleMapsID": "I5EE492AE67DE4AFB",
+    "latitude": 50.773386,
+    "longitude": -100.222977,
+    "name": "Lake Audy Bison Enclosure"
+  },
+  "lake-audy-campground": {
+    "address": "Division No. 17, Unorganized MB, Canada",
+    "appleMapsID": "I3C597C3BABD5597",
+    "latitude": 50.753667,
+    "longitude": -100.233702,
+    "name": "Lake Audy Campground"
+  },
+  "lakehouse-wasagaming": {
+    "address": "Wasagaming, Division No. 17, Unorganized MB, Canada",
+    "latitude": 50.658547,
+    "longitude": -99.968511,
+    "name": "Wasagaming"
+  },
+  "manigaming-resort": {
+    "address": "137 Ta-Wa-Pit Dr, Wasagaming MB R0J 1N0, Canada",
+    "appleMapsID": "I9C7F10C943BF6264",
+    "latitude": 50.657505,
+    "longitude": -99.969223,
+    "name": "Manigaming Resort"
+  },
+  "mooswa-resort": {
+    "address": "Mooswa Dr, Onanole MB R0J 1N0, Canada",
+    "appleMapsID": "I7A1E5E2BACEA012E",
+    "latitude": 50.653705,
+    "longitude": -99.96814,
+    "name": "Mooswa Resort & Arbutus Cabins"
+  },
+  "ominnik-marsh": {
+    "address": "Lake Audy MB R0J 0Z0, Canada",
+    "appleMapsID": "I9B7165C2B01214CB",
+    "latitude": 50.654113,
+    "longitude": -99.97506,
+    "name": "Ominnik Marsh Trail"
+  },
+  "velvet-dip-lakeside": {
+    "address": "119 Wasagaming Dr, Lake Audy MB, Canada",
+    "appleMapsID": "I86E51D9B91FEB28F",
+    "latitude": 50.656528,
+    "longitude": -99.972587,
+    "name": "Velvet Dip Lakeside"
+  },
+  "wasagaming-campground": {
+    "address": "Buffalo Dr, Onanole MB, Canada",
+    "appleMapsID": "I3DFBFF2A4CC8B62C",
+    "latitude": 50.655673,
+    "longitude": -99.96168,
+    "name": "Wasagaming Campground"
+  },
+  "whitehouse-bakery": {
+    "address": "104 Buffalo Dr, Wasagaming MB R0J 2H0, Canada",
+    "appleMapsID": "IBCABA8EE87A1858F",
+    "latitude": 50.655786,
+    "longitude": -99.971358,
+    "name": "Whitehouse Bakery And Restaurant"
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "georgian-bay-islands",
+    "status": "draft",
+    "kind": "park",
+    "name": "Georgian Bay Islands from Cedar Spring to Fairy Lake",
+    "description": "A boat-only park in the 30,000 Islands, two hours north of Toronto: the DayTripper shuttle from Honey Harbour to Beausoleil Island, a night in a waterfront cabin or oTENTik at Cedar Spring, granite and windswept pines around Fairy Lake, and a corned beef sandwich in Midland on the way home.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Ontario",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "bruce-peninsula"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/on/georg",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "tsc",
+        "name": "Tourism Simcoe County",
+        "url": "https://experience.simcoe.ca"
+      },
+      {
+        "id": "midlandtoday",
+        "name": "MidlandToday",
+        "url": "https://www.midlandtoday.ca"
+      },
+      {
+        "id": "bgs",
+        "name": "Bruce Grey Simcoe (Regional Tourism Organization 7)",
+        "url": "https://brucegreysimcoe.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "landmark",
+        "name": "Landmark Cruises (official park day shuttle)",
+        "url": "https://landmarkcruises.com/shuttle-to-beausoleil"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "cedar-spring-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8636,
+          44.8515
+        ]
+      },
+      "properties": {
+        "name": "Cedar Spring Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "45 unserviced tent sites at the park's hub on south Beausoleil, with showers, flush toilets, water taps and a fire pit with grill at each site. You arrange your own boat; book one of the park's licensed water taxis from Honey Harbour when you reserve the site.",
+        "address": "Cedar Spring, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "query": "Cedar Spring Campground Beausoleil Island"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cedar-spring-cabins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.862,
+          44.8493
+        ]
+      },
+      "properties": {
+        "name": "Cedar Spring Cabins",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Six rustic waterfront cabins for up to four, each with a kitchenette, running water, power, a screened porch and a propane barbecue; washrooms are shared. The park boat from Honey Harbour and parking for one car are included. Two-night minimum, no Wednesday or Thursday check-ins.",
+        "address": "Cedar Spring, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Park-run cabins inside Cedar Spring Campground with no separate Apple Maps listing; pinned from the park map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cedar-spring-otentiks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8638,
+          44.8525
+        ]
+      },
+      "properties": {
+        "name": "Cedar Spring oTENTiks",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Tent-cabins on raised floors in the campground, sleeping four on two queens and a double, with a propane camp stove but no water or power inside. Bring your own cookware and an extra blanket in spring or fall. Park boat transfer included; two-night minimum.",
+        "address": "Cedar Spring, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "oTENTiks inside Cedar Spring Campground with no separate Apple Maps listing; pinned from the park map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "christian-beach-cabins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8783,
+          44.8469
+        ]
+      },
+      "properties": {
+        "name": "Christian Beach Cabins",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Four one-room cabins for couples on the island's quiet west shore, facing the sunset, with no power and composting toilets. It's a 1.8 km walk from the boat drop-off, but staff carry your luggage. Ice and drinking water are supplied; bring a battery pack.",
+        "address": "Christian Trail, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Remote park cabins with no Apple Maps listing; pinned from the park map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "honeymoon-bay-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8565,
+          44.8989
+        ]
+      },
+      "properties": {
+        "name": "Honeymoon Bay Backcountry Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A boat-in campground at the island's north tip, around a small sandy bay with a marked swimming area and the Fairy Lake Trail close by. Sites have a fire box and picnic table, plus a shared food locker. Some can be reserved; register at the dock if you just arrive.",
+        "address": "Honeymoon Bay, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat-in backcountry sites with no Apple Maps listing; pinned from the park map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rawley-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.71727,
+          44.80567
+        ]
+      },
+      "properties": {
+        "name": "Rawley Resort, Spa & Marina",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 1920s fishing lodge on the Trent-Severn Waterway, now a boutique waterfront resort of suites with a spa, a seasonal pool, gardens and Lighthouse45 for dinner. Guests can borrow bikes for free. Book a spa treatment for the day after a night on the island.",
+        "address": "2900 Kellys Rd, Port Severn, ON L0K 1S0",
+        "locality": "Port Severn",
+        "countryCode": "CA",
+        "sources": [
+          "tsc",
+          "midlandtoday"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dinos-fresh-food-deli",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88438,
+          44.74869
+        ]
+      },
+      "properties": {
+        "name": "Dino's Fresh Food Deli",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family deli on Midland's main street for more than 30 years, known for a towering corned beef on rye with a side of pasta salad. Order at the takeout window or online and pack the sandwich for the boat; it travels well.",
+        "address": "319 King St, Midland, ON L4R 3M5",
+        "locality": "Midland",
+        "countryCode": "CA",
+        "sources": [
+          "tsc",
+          "bgs"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-arch-steakhouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.89412,
+          44.74214
+        ]
+      },
+      "properties": {
+        "name": "The Arch Steakhouse & Tavern",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An old-school, family-run steakhouse in Midland since the 1970s, serving steaks, seafood and souvlaki in a cosy dining room. Ask for the flaming saganaki done at the table. A good dinner after a day on the island; takeout is offered too.",
+        "address": "771 Yonge St, Midland, ON L4R 2E1",
+        "locality": "Midland",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Arch Steakhouse and Tavern"
+        },
+        "sources": [
+          "tsc",
+          "bgs",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daytripper-shuttle",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.822,
+          44.86942
+        ]
+      },
+      "properties": {
+        "name": "DayTripper Shuttle (Landmark Cruises)",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Parks Canada's official day shuttle leaves the Port of Honey Harbour for Cedar Spring (20 min) or Chimney Bay at the north end. Book ahead; park admission is charged with the ticket, and pets and bikes can't come aboard. It runs Friday to Sunday in spring and fall, Friday to Tuesday in summer.",
+        "address": "1 Delawana Rd, Honey Harbour, ON P0E 1E0",
+        "locality": "Honey Harbour",
+        "countryCode": "CA",
+        "match": {
+          "query": "Port of Honey Harbour"
+        },
+        "sources": [
+          "parks-canada",
+          "landmark"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cedar-spring-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8636,
+          44.8515
+        ]
+      },
+      "properties": {
+        "name": "Cedar Spring Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main staffed desk, by the Cedar Spring beach and docks: trail advice, adult bike rentals, ice, firewood and phone charging. Open mid-May to mid-October, Friday to Tuesday outside high summer. Closed now and reopening in May 2027.",
+        "address": "Cedar Spring, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "query": "Cedar Spring Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chimney-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.851,
+          44.8907
+        ]
+      },
+      "properties": {
+        "name": "Chimney Bay",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The sheltered north-end bay where the DayTripper drops hikers among Canadian Shield granite and windswept white pines. It's a favourite anchorage for boaters, with docks, campsites and the start of the Fairy Lake and Massasauga trails. Bring water; there are no stores on the island.",
+        "address": "Chimney Bay, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A bay named in the national gazetteer at a coarse grid point; pinned at the dock from the park map"
+        },
+        "sources": [
+          "parks-canada",
+          "landmark"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fairy-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.851,
+          44.8907
+        ]
+      },
+      "properties": {
+        "name": "Fairy Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's must-do 2.5 km loop around Fairy Lake over bare, uneven rock that turns slick when wet. Play the self-guided audio tour in the Parks Canada app as you walk; it tells the lake's story. Not ideal for small children or anyone unsteady on their feet.",
+        "address": "Chimney Bay, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Beausoleil Island itself"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cambrian-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8464,
+          44.8932
+        ]
+      },
+      "properties": {
+        "name": "Cambrian Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2 km extension of the Fairy loop down to Little Dog Channel and through the pines. Parks Canada singles it out for summer views of pink Shield rock, dark pines and cobalt water. Add it to Fairy for a half day from Chimney Bay.",
+        "address": "Fairy Trail, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Beausoleil Island itself"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "massasauga-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8543,
+          44.891
+        ]
+      },
+      "properties": {
+        "name": "Massasauga Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rocky 2 km trail down the east shore, named for the threatened Massasauga rattlesnake that lives here. The snake is shy and will move off if given room. Wear boots and long pants, watch your feet and hands, and keep dogs leashed; if bitten, sit still and call 911.",
+        "address": "Chimney Bay, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Beausoleil Island itself"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lookout-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8675,
+          44.8494
+        ]
+      },
+      "properties": {
+        "name": "Lookout Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.5 km walk from Cedar Spring with views of the bay and a platform for looking into the forest canopy. Pair it with the short Heritage Loop past the Cemetery of the Oak and you are back at the beach in time for the return shuttle.",
+        "address": "Cedar Spring, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Beausoleil Island itself"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "huron-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8658,
+          44.8509
+        ]
+      },
+      "properties": {
+        "name": "Huron Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The island's 6.9 km spine through beech-maple forest, past a glacial drumlin and into a hemlock stand, open to bikes as well as hikers. Rent an adult bike at the visitor centre, ride north, then switch to foot for the Massasauga or Rockview trails.",
+        "address": "Cedar Spring, Beausoleil Island, Honey Harbour, ON P0E 1E0",
+        "locality": "Beausoleil Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Beausoleil Island itself"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}
