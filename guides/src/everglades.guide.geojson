@@ -3,7 +3,7 @@
   "placemoirGuide": "0.2",
   "guide": {
     "id": "everglades",
-    "status": "draft",
+    "status": "published",
     "kind": "park",
     "name": "Everglades from Shark Valley to Flamingo",
     "description": "Three corners of the River of Grass that don't connect by road: the tram loop at Shark Valley, alligators on the Anhinga Trail and a night on Florida Bay at Flamingo, and stone crab and boat tours in Everglades City.",
@@ -11,7 +11,7 @@
       "name": "friends of Placemoir"
     },
     "inLanguage": "en",
-    "dateModified": "2026-11-29",
+    "dateModified": "2026-12-07",
     "region": "Florida",
     "countries": [
       "US"
@@ -100,6 +100,7 @@
         "notes": "The only hotel in the park: 24 rooms built from shipping containers at the end of the main road, 38 miles past the Homestead entrance. Every room has a kitchenette and a balcony facing Florida Bay. Winter is the busy season, so book ahead through the park's concessioner.",
         "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps",
           "timeout",
@@ -124,6 +125,7 @@
         "notes": "Twenty safari-style tents at Flamingo, a step up from a campsite. From November 1 to April 30 they come furnished; the summer tents (May to October) are bare, so bring your own bedding and plenty of bug spray.",
         "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Flamingo Adventures"
         },
@@ -151,6 +153,7 @@
         "notes": "A big campground on Florida Bay with over 230 drive-up sites, 41 with electric hookups in T Loop, plus walk-in sites by the water when weather allows. Reservations are strongly encouraged in winter; in the quiet summer and fall you can usually just show up.",
         "address": "Flamingo Campground, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ]
@@ -173,6 +176,7 @@
         "notes": "108 drive-up sites for tents and RVs in the pinelands, a few miles past the Homestead entrance. Open November to April only, with some sites bookable and the rest first come, first served. Rangers give evening talks at the amphitheater; check the park calendar.",
         "address": "Long Pine Key Rd, Homestead, FL 33034",
         "locality": "Pine Island",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ]
@@ -195,6 +199,7 @@
         "notes": "A small hotel in Everglades City with king and queen rooms set around a screened courtyard and pool. Seasonal kayak tours leave right from the hotel, and the park's Gulf Coast visitor center is a short drive south.",
         "address": "605 Buckner Ave N, Everglades City, FL 34139",
         "locality": "Everglades City",
+        "lastVerified": "2026-12-07",
         "sources": [
           "fodors",
           "timeout",
@@ -219,6 +224,7 @@
         "notes": "A historic lodge on the Barron River with simple rooms and a restaurant whose screened porch sits over the water. Its website was down when we checked, so call ahead to book a room or a table, and bring cash for dinner.",
         "address": "200 W Broadway, Everglades City, FL 34139",
         "locality": "Everglades City",
+        "lastVerified": "2026-12-07",
         "sources": [
           "frommers",
           "paradise-coast"
@@ -242,6 +248,7 @@
         "notes": "The one restaurant inside the park, next to Flamingo Lodge, open daily for breakfast, lunch and dinner, with a full bar and South Florida dishes. It's 38 miles from the entrance, so plan meals around it or pack a cooler.",
         "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Flamingo Restaurant Everglades"
         },
@@ -268,6 +275,7 @@
         "notes": "A family farm stand on the road to the main entrance for more than 60 years, selling local fruit, homemade sauces and jams, and thick fruit milkshakes. Stop for a shake on the way back from Royal Palm.",
         "address": "19200 SW 344th St, Homestead, FL 33034",
         "locality": "Homestead",
+        "lastVerified": "2026-12-07",
         "sources": [
           "infatuation",
           "fodors",
@@ -293,6 +301,7 @@
         "notes": "A Homestead barbecue joint smoking ribs since 1950, with shared tables and a takeout window. Order baby back ribs to go for a picnic on the way to the park.",
         "address": "28001 S Dixie Hwy, Homestead, FL 33033",
         "locality": "Homestead",
+        "lastVerified": "2026-12-07",
         "sources": [
           "infatuation",
           "gmcvb",
@@ -318,6 +327,7 @@
         "notes": "A small Puerto Rican restaurant in downtown Homestead, known for mofongo with a choice of toppings and a long list of burgers. A filling dinner after a long day out at Flamingo.",
         "address": "10 E Mowry Dr, Homestead, FL 33030",
         "locality": "Homestead",
+        "lastVerified": "2026-12-07",
         "sources": [
           "infatuation",
           "gmcvb",
@@ -342,6 +352,7 @@
         "notes": "An old roadside barbecue stop on the Tamiami Trail, about half an hour east of Shark Valley, serving smoked ribs, barbecued chicken and gator. An easy lunch before or after the tram tour.",
         "address": "16400 SW 8th St, Miami, FL 33194",
         "locality": "Tamiami Trail",
+        "lastVerified": "2026-12-07",
         "sources": [
           "frommers",
           "fodors"
@@ -365,6 +376,7 @@
         "notes": "A seafood market and casual cafe on the Barron River, with picnic tables by the water and stone crab claws from its own boats. Stone crab is in season from mid-October to May; the market sells seafood to take home too.",
         "address": "702 Begonia St, Everglades City, FL 34139",
         "locality": "Everglades City",
+        "lastVerified": "2026-12-07",
         "sources": [
           "paradise-coast",
           "fodors"
@@ -388,6 +400,7 @@
         "notes": "A rustic waterfront seafood grill in Everglades City, open each year from October through May, with stone crab in season and salads from its own garden. Come on a weekend for live music.",
         "address": "202 Camellia St W, Everglades City, FL 34139",
         "locality": "Everglades City",
+        "lastVerified": "2026-12-07",
         "sources": [
           "frommers",
           "paradise-coast"
@@ -411,6 +424,7 @@
         "notes": "The main entrance near Homestead, open every day of the year, with exhibits, a film and rangers to help plan the drive to Royal Palm and Flamingo. The park is cashless, so pay the entrance fee by card.",
         "address": "40001 State Road 9336, Homestead, FL 33034",
         "locality": "Homestead Entrance",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ]
@@ -433,6 +447,7 @@
         "notes": "Four miles past the main entrance, the start of the Anhinga and Gumbo Limbo trails. Rangers lead walks here, including night hikes on the Anhinga Trail. Programs change by season, so check the park calendar or call 305-242-7700.",
         "address": "40001 State Road 9336, Homestead, FL 33034",
         "locality": "Royal Palm",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ],
@@ -458,6 +473,7 @@
         "notes": "A short boardwalk loop to a raised, roofed platform over the open sawgrass, 13 miles from the entrance. It reopened in winter 2026 after a full renovation with a wider boardwalk and better accessible parking.",
         "address": "State Road 9336, Homestead, FL 33034",
         "locality": "Pine Island",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ]
@@ -480,6 +496,7 @@
         "notes": "A Cold War missile base built after the Cuban Missile Crisis, with missile barns, a dog kennel and a real missile. Most days from early December to late March it's open 10 am to 2 pm; the rest of the year, go with the Everglades Institute.",
         "address": "40001 State Road 9336, Homestead, FL 33034",
         "locality": "Pine Island",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "HM69 Nike Missile Base"
         },
@@ -505,6 +522,7 @@
         "notes": "On the Tamiami Trail west of Miami, the start of a 15-mile paved loop into the sawgrass. The gate is open 8:30 am to 6 pm. Book the two-hour tram tour ahead from November to April, when it books up early.",
         "address": "36000 SW 8th St, Miami, FL 33194",
         "locality": "Shark Valley",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ]
@@ -527,6 +545,7 @@
         "notes": "Halfway around the Shark Valley loop, a ramp climbs to the highest point you can reach on foot in the park, with views for miles over the River of Grass. Get here by tram, by bike or on a long walk.",
         "address": "Shark Valley Tram Rd, Miami, FL 33194",
         "locality": "Shark Valley",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ],
@@ -552,6 +571,7 @@
         "notes": "Flamingo's visitor center on Florida Bay, restored in its pink Mission 66 style. Open 8 to 5 daily from mid-November to April; in summer it closes Wednesdays and Thursdays. Rangers here help with wilderness permit reservations.",
         "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ]
@@ -574,6 +594,7 @@
         "notes": "Two 90-minute narrated tours leave the Flamingo marina: one up the Buttonwood Canal to Whitewater Bay all year, the other out on Florida Bay from November 1 to April 30 only. Buy tickets at the marina or online.",
         "address": "Flamingo Marina, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Flamingo Marina"
         },
@@ -599,6 +620,7 @@
         "notes": "The Gulf Coast entrance's new visitor center, opened in 2026 and open daily 9 to 5, with a kayak launch. This side of the park is reached only by water: paddle to Sandfly Island, or book the park-authorized 90-minute Ten Thousand Islands boat tour.",
         "address": "815 Oyster Bar Ln, Everglades City, FL 34139",
         "locality": "Gulf Coast",
+        "lastVerified": "2026-12-07",
         "sources": [
           "nps"
         ]
@@ -621,6 +643,7 @@
         "notes": "Exhibits on 2,000 years of people in the region, in a restored 1927 laundry from the days when Everglades City was the base for building the Tamiami Trail. Open Tuesday to Saturday, 9 to 4.",
         "address": "105 W Broadway Ave, Everglades City, FL 34139",
         "locality": "Everglades City",
+        "lastVerified": "2026-12-07",
         "sources": [
           "official"
         ]
@@ -643,6 +666,7 @@
         "notes": "A 0.8-mile paved path and boardwalk over a sawgrass marsh, the park's best bet for alligators, turtles and wading birds, especially in winter. The shaded 0.4-mile Gumbo Limbo Trail starts at the same lot. Both are wheelchair accessible.",
         "address": "Royal Palm Visitor Center, State Road 9336, Homestead, FL 33034",
         "locality": "Royal Palm",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Anhinga Trail"
         },
@@ -668,6 +692,7 @@
         "notes": "A half-mile boardwalk loop through a dense tropical hammock of gumbo-limbos and air plants, past the largest living mahogany tree in the US. It's 20 miles from the entrance, a good stop on the drive to Flamingo.",
         "address": "State Road 9336, Homestead, FL 33034",
         "locality": "Pine Island",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Mahogany Hammock Trail"
         },
@@ -693,6 +718,7 @@
         "notes": "A half-mile boardwalk through four kinds of mangrove trees to the edge of West Lake, seven miles north of Flamingo on the main road. Wheelchair accessible, with portable toilets at the lot.",
         "address": "State Road 9336, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "West Lake Boardwalk"
         },
@@ -718,6 +744,7 @@
         "notes": "A 1.6-mile path (one way) through tropical hardwood hammock to a boardwalk on Florida Bay; bikes are allowed except on the boardwalk. Time it for high tide for the birds. The trail is passable but not maintained.",
         "address": "State Road 9336, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Snake Bight Tram Trail"
         },
@@ -743,6 +770,7 @@
         "notes": "A short, wheelchair-accessible boardwalk through sawgrass slough and hardwood forest, just behind the Shark Valley Visitor Center. Otter Cave Hammock, a rough limestone path nearby, can flood in summer; ask at the desk.",
         "address": "5300 SW Eighth St, Homestead, FL 33030",
         "locality": "Shark Valley",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Bobcat Boardwalk Trail"
         },
@@ -768,6 +796,7 @@
         "notes": "A flat, paved 15-mile loop shared by trams, walkers and bikes, with alligators and wading birds along the way. Bikes rent at the visitor center until 4 pm and must be back by 5; the gate closes to cars at 6.",
         "address": "36000 SW 8th St, Miami, FL 33194",
         "locality": "Shark Valley",
+        "lastVerified": "2026-12-07",
         "match": {
           "skip": "A loop road, not a single place; pinned at the visitor center"
         },
@@ -794,6 +823,7 @@
         "notes": "A sheltered paddle through mangrove creeks and ponds to a string of small bays, marked by more than 160 poles. Motors are banned to Lard Can, and any overnight needs a wilderness permit. Rent canoes or kayaks at Flamingo.",
         "address": "State Road 9336, Homestead, FL 33034",
         "locality": "Flamingo",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Hells Bay Canoe Trail"
         },
