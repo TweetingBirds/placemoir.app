@@ -3,7 +3,7 @@
   "placemoirGuide": "0.3",
   "guide": {
     "id": "us-national-parks",
-    "status": "draft",
+    "status": "published",
     "kind": "checklist",
     "name": "Every US national park, all 64",
     "description": "All 64 US national parks in one list, from Acadia to Zion and newest Chiricahua, to add to Want to go and tick off one by one. Each has a full guide of its own where we've made one.",
@@ -82,7 +82,8 @@
         ],
         "match": {
           "query": "Denali National Park & Preserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -107,7 +108,8 @@
         ],
         "match": {
           "query": "Gates of the Arctic National Park and Preserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -132,7 +134,8 @@
         ],
         "match": {
           "query": "Glacier Bay National Park & Preserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -157,7 +160,8 @@
         ],
         "match": {
           "query": "Katmai National Park and Preserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -182,7 +186,8 @@
         ],
         "match": {
           "query": "Kenai Fjords National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -207,7 +212,8 @@
         ],
         "match": {
           "query": "Kobuk Valley National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -232,7 +238,8 @@
         ],
         "match": {
           "query": "Lake Clark National Park and Preserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -257,7 +264,8 @@
         ],
         "match": {
           "query": "Wrangell-St. Elias National Park & Preserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -282,7 +290,8 @@
         ],
         "match": {
           "query": "Channel Islands National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -307,7 +316,8 @@
         ],
         "match": {
           "query": "Crater Lake National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -329,7 +339,8 @@
         "locality": "Death Valley",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -354,7 +365,8 @@
         ],
         "match": {
           "query": "Joshua Tree Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -379,7 +391,8 @@
         ],
         "match": {
           "query": "Kings Canyon National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -401,7 +414,8 @@
         "locality": "Mineral",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -423,7 +437,8 @@
         "locality": "Ashford",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -448,7 +463,8 @@
         ],
         "match": {
           "query": "North Cascades Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -473,7 +489,8 @@
         ],
         "match": {
           "query": "Olympic National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -495,7 +512,8 @@
         "locality": "Paicines",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -520,7 +538,8 @@
         ],
         "match": {
           "query": "Redwood National and State Parks"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -542,7 +561,8 @@
         "locality": "Three Rivers",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -564,7 +584,8 @@
         "locality": "Yosemite Valley",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -586,7 +607,8 @@
         "locality": "Kula",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -611,7 +633,8 @@
         ],
         "match": {
           "query": "Hawaiʻi Volcanoes National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -636,7 +659,8 @@
         ],
         "match": {
           "query": "National Park of American Samoa Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -661,7 +685,8 @@
         ],
         "match": {
           "query": "Arches National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -686,7 +711,8 @@
         ],
         "match": {
           "query": "Panther Junction Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -708,7 +734,8 @@
         "locality": "Bryce Canyon City",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -730,7 +757,8 @@
         "locality": "Moab",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -755,7 +783,8 @@
         ],
         "match": {
           "query": "Capitol Reef National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -777,7 +806,8 @@
         "locality": "Carlsbad",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -799,7 +829,8 @@
         "locality": "Willcox",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -824,7 +855,8 @@
         ],
         "match": {
           "query": "South Rim Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -849,7 +881,8 @@
         ],
         "match": {
           "query": "Lehman Caves Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -874,7 +907,8 @@
         ],
         "match": {
           "query": "Pine Springs Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -896,7 +930,8 @@
         "locality": "Mancos",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -921,7 +956,8 @@
         ],
         "match": {
           "query": "Petrified Forest National Park Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -946,7 +982,8 @@
         ],
         "match": {
           "query": "Saguaro National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -968,7 +1005,8 @@
         "locality": "Alamogordo",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -990,7 +1028,8 @@
         "locality": "Springdale",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1012,7 +1051,8 @@
         "locality": "Montrose",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1037,7 +1077,8 @@
         ],
         "match": {
           "query": "Glacier National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1062,7 +1103,8 @@
         ],
         "match": {
           "query": "Grand Teton National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1087,7 +1129,8 @@
         ],
         "match": {
           "query": "Great Sand Dunes National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1109,7 +1152,8 @@
         "locality": "Estes Park",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1134,7 +1178,8 @@
         ],
         "match": {
           "query": "Yellowstone National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1159,7 +1204,8 @@
         ],
         "match": {
           "query": "Ben Reifel Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1181,7 +1227,8 @@
         "locality": "Peninsula",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1203,7 +1250,8 @@
         "locality": "St. Louis",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1225,7 +1273,8 @@
         "locality": "Porter",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1247,7 +1296,8 @@
         "locality": "Houghton",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1272,7 +1322,8 @@
         ],
         "match": {
           "query": "Theodore Roosevelt National Park South Unit"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1294,7 +1345,8 @@
         "locality": "International Falls",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1319,7 +1371,8 @@
         ],
         "match": {
           "query": "Wind Cave Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1344,7 +1397,8 @@
         ],
         "match": {
           "query": "Acadia National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1366,7 +1420,8 @@
         "locality": "Hopkins",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1388,7 +1443,8 @@
         "locality": "Gatlinburg",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1410,7 +1466,8 @@
         "locality": "Hot Springs",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1432,7 +1489,8 @@
         "locality": "Mammoth Cave",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1457,7 +1515,8 @@
         ],
         "match": {
           "query": "New River Gorge National Park and Preserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1479,7 +1538,8 @@
         "locality": "Luray",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1504,7 +1564,8 @@
         ],
         "match": {
           "query": "Biscayne National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1529,7 +1590,8 @@
         ],
         "match": {
           "query": "Dry Tortugas National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1554,7 +1616,8 @@
         ],
         "match": {
           "query": "Ernest F. Coe Visitor Center"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1576,7 +1639,8 @@
         "locality": "Cruz Bay",
         "sources": [
           "nps"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     }
   ]

@@ -3,7 +3,7 @@
   "placemoirGuide": "0.3",
   "guide": {
     "id": "canada-national-parks",
-    "status": "draft",
+    "status": "published",
     "kind": "checklist",
     "name": "Every national park in Canada, all 48",
     "description": "All 37 national parks and 11 national park reserves in Canada, from Gros Morne to Gwaii Haanas, to add to Want to go and tick off one by one. Some are a drive from a city; many in the North take a charter flight.",
@@ -77,7 +77,8 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -103,7 +104,8 @@
         ],
         "match": {
           "query": "Cape Breton Highlands National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -129,7 +131,8 @@
         ],
         "match": {
           "query": "Fundy National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -155,7 +158,8 @@
         ],
         "match": {
           "query": "Gros Morne National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -181,7 +185,8 @@
         ],
         "match": {
           "query": "Kejimkujik National Park and National Historic Site"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -207,7 +212,8 @@
         ],
         "match": {
           "query": "Kouchibouguac National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -233,7 +239,8 @@
         ],
         "match": {
           "query": "Pituamkek National Park Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -256,7 +263,8 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -282,7 +290,8 @@
         ],
         "match": {
           "query": "Sable Island National Park Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -308,7 +317,8 @@
         ],
         "match": {
           "skip": "Apple's search returns the park only on some runs"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -334,7 +344,8 @@
         ],
         "match": {
           "query": "Torngat Mountains National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -357,7 +368,8 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -383,7 +395,8 @@
         ],
         "match": {
           "query": "Parc national de la Mauricie"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -409,7 +422,8 @@
         ],
         "match": {
           "query": "Mingan Archipelago National Park Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -435,7 +449,8 @@
         ],
         "match": {
           "query": "Bruce Peninsula National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -458,7 +473,8 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -481,7 +497,8 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -507,7 +524,8 @@
         ],
         "match": {
           "query": "Pukaskwa National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -533,7 +551,8 @@
         ],
         "match": {
           "query": "Thousand Islands National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -556,7 +575,8 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -582,7 +602,8 @@
         ],
         "match": {
           "query": "Grasslands National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -608,7 +629,8 @@
         ],
         "match": {
           "query": "Prince Albert National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -634,7 +656,8 @@
         ],
         "match": {
           "query": "Riding Mountain National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -660,7 +683,8 @@
         ],
         "match": {
           "query": "Wapusk National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -686,7 +710,8 @@
         ],
         "match": {
           "query": "Banff National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -712,7 +737,8 @@
         ],
         "match": {
           "query": "Glacier National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -738,7 +764,8 @@
         ],
         "match": {
           "query": "Jasper National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -764,7 +791,8 @@
         ],
         "match": {
           "query": "Kootenay National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -787,7 +815,8 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -813,7 +842,8 @@
         ],
         "match": {
           "query": "Waterton Lakes National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -836,7 +866,8 @@
         "countryCode": "CA",
         "sources": [
           "parks-canada"
-        ]
+        ],
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -862,7 +893,8 @@
         ],
         "match": {
           "query": "Gulf Islands National Park Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -888,7 +920,8 @@
         ],
         "match": {
           "query": "Gwaii Haanas National Park Reserve and Haida Heritage Site"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -914,7 +947,8 @@
         ],
         "match": {
           "query": "Pacific Rim National Park Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -940,7 +974,8 @@
         ],
         "match": {
           "query": "Aulavik National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -966,7 +1001,8 @@
         ],
         "match": {
           "query": "Auyuittuq National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -992,7 +1028,8 @@
         ],
         "match": {
           "query": "Ivvavik National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1018,7 +1055,8 @@
         ],
         "match": {
           "query": "Kluane National Park and Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1044,7 +1082,8 @@
         ],
         "match": {
           "query": "Nááts'įhch'oh National Park Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1070,7 +1109,8 @@
         ],
         "match": {
           "query": "Nahanni National Park Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1096,7 +1136,8 @@
         ],
         "match": {
           "query": "Qausuittuq National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1122,7 +1163,8 @@
         ],
         "match": {
           "query": "Quttinirpaaq National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1148,7 +1190,8 @@
         ],
         "match": {
           "query": "Sirmilik National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1174,7 +1217,8 @@
         ],
         "match": {
           "query": "Thaidene Nene National Park Reserve"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1200,7 +1244,8 @@
         ],
         "match": {
           "query": "Tuktut Nogait National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1226,7 +1271,8 @@
         ],
         "match": {
           "query": "Ukkusiksalik National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1252,7 +1298,8 @@
         ],
         "match": {
           "query": "Vuntut National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     },
     {
@@ -1278,7 +1325,8 @@
         ],
         "match": {
           "query": "Wood Buffalo National Park"
-        }
+        },
+        "lastVerified": "2026-12-01"
       }
     }
   ]
