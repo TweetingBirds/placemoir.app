@@ -1,0 +1,591 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "great-sand-dunes",
+    "status": "draft",
+    "kind": "park",
+    "name": "Great Sand Dunes from Medano Creek to Zapata Falls",
+    "description": "Two days at the tallest dunes in North America: a dawn climb to High Dune, a spring splash in Medano Creek, a cool forest walk or a waterfall in a rock crevasse, and green chile or a brewpub dinner down the road in Alamosa.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Colorado",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "rocky-mountain"
+    ],
+    "sources": [
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "5280",
+        "name": "5280 (Denver magazine)",
+        "url": "https://5280.com"
+      },
+      {
+        "id": "visit-alamosa",
+        "name": "Visit Alamosa (Alamosa County tourism office)",
+        "url": "https://www.alamosa.org"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/grsa/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "blm",
+        "name": "Bureau of Land Management",
+        "url": "https://www.blm.gov/visit/zapata-falls-srma",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "denver-gazette",
+        "name": "Denver Gazette",
+        "url": "https://www.denvergazette.com"
+      },
+      {
+        "id": "thirst-colorado",
+        "name": "Thirst Colorado",
+        "url": "https://www.thirstcolorado.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "great-sand-dunes-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5436,
+          37.6922
+        ]
+      },
+      "properties": {
+        "name": "Great Sand Dunes Lodge",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The closest motel rooms to the dunes, on the hill just south of the park entrance, most with patios facing the dunefield, and microwaves and fridges inside. Open mid-March through October. Wi-Fi is spotty, and only some rooms take dogs, so ask when you book.",
+        "address": "7900 SH-150, Mosca, CO 81146",
+        "locality": "Mosca",
+        "sources": [
+          "frommers",
+          "fodors",
+          "5280",
+          "visit-alamosa"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-sand-dunes-oasis",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.54836,
+          37.69299
+        ]
+      },
+      "properties": {
+        "name": "Great Sand Dunes Oasis",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A family-run stop at the park entrance with tent and RV sites, rustic cabins, a small motel, showers, a store and the last gas before the dunes. Open April through October. Tent sites are first come, first served; for the rest you book by phone, as there is no online booking.",
+        "address": "7800 Highway 150 North, Mosca, CO 81146",
+        "locality": "Mosca",
+        "sources": [
+          "5280",
+          "visit-alamosa",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pinon-flats-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.50485,
+          37.74565
+        ]
+      },
+      "properties": {
+        "name": "Piñon Flats Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only drive-in campground, a mile north of the visitor center among piñon pines, open April through October. Every site is reserved on Recreation.gov, up to three months out, and creek season fills it early. Flush toilets and water, but no showers or hookups.",
+        "address": "Piñon Flats Campground, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "ids": {
+          "wikidata": "Q63607946"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zapata-falls-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.56,
+          37.62
+        ]
+      },
+      "properties": {
+        "name": "Zapata Falls Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A primitive BLM campground at 9,000 feet, 11 miles south of the visitor center, looking out over the whole dunefield and valley. Open all year and reserved on Recreation.gov. Bring all your water; there are only pit toilets, and the dirt road is not plowed in winter.",
+        "address": "Zapata Falls Rd, Mosca, CO 81146",
+        "locality": "Zapata Falls",
+        "sources": [
+          "nps",
+          "blm"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "best-western-alamosa-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.88457,
+          37.47092
+        ]
+      },
+      "properties": {
+        "name": "Best Western Alamosa Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A dependable year-round base on Alamosa's Main Street, about 38 miles from the visitor center, with an indoor pool, hot breakfast and pet-friendly rooms. Handy in winter, when the lodgings at the park entrance are closed.",
+        "address": "2005 Main St, Alamosa, CO 81101",
+        "locality": "Alamosa",
+        "sources": [
+          "frommers",
+          "fodors",
+          "visit-alamosa",
+          "denver-gazette"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oasis-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.54836,
+          37.69299
+        ]
+      },
+      "properties": {
+        "name": "Oasis Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The only restaurant within 20 miles of the park, at the Oasis by the entrance: pancakes, huevos rancheros and burritos smothered in red or green chile, then lunch and dinner. It usually runs May through September with shorter hours at the ends, so call ahead.",
+        "address": "7800 Highway 150 North, Mosca, CO 81146",
+        "locality": "Mosca",
+        "match": {
+          "query": "Great Sand Dunes Oasis"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "official",
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "san-luis-valley-brewing-company",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.86602,
+          37.46822
+        ]
+      },
+      "properties": {
+        "name": "San Luis Valley Brewing Company",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "The valley's first brewery, opened in 2006 in an 1897 building on Main Street, with house beers and a full food menu. Open daily from May to October; from November to April it closes on Sundays.",
+        "address": "631 Main St, Alamosa, CO 81101",
+        "locality": "Alamosa",
+        "sources": [
+          "5280",
+          "visit-alamosa",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "calvillos-mexican-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.86219,
+          37.46813
+        ]
+      },
+      "properties": {
+        "name": "Calvillo's Mexican Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A big downtown Mexican restaurant with a full bar, a regular menu and an all-day buffet, plus a banquet room for large groups. Hours vary, so call (719) 587-5500 before driving in from the dunes.",
+        "address": "400 Main St, Alamosa, CO 81101",
+        "locality": "Alamosa",
+        "sources": [
+          "5280",
+          "visit-alamosa",
+          "denver-gazette"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "milagros-coffeehouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8644,
+          37.46815
+        ]
+      },
+      "properties": {
+        "name": "Milagros Coffeehouse",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A nonprofit coffeehouse on Main Street run by La Puente, a local charity, whose proceeds go to its hunger and homelessness work. Stop for coffee and something to eat before the drive north to the dunes.",
+        "address": "529 Main St, Alamosa, CO 81101",
+        "locality": "Alamosa",
+        "sources": [
+          "fodors",
+          "visit-alamosa"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dune-valley-distillery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8753,
+          37.65086
+        ]
+      },
+      "properties": {
+        "name": "Dune Valley Distillery",
+        "category": "bar",
+        "section": "eat",
+        "notes": "A small-town distillery in Mosca making vodka from San Luis Valley potatoes and quinoa, with cocktails and small bites. It also rents sandboards and sleds, which the park does not. Open Tuesday to Saturday; check its site for hours, which change by season.",
+        "address": "5301 Terry St, Mosca, CO 81146",
+        "locality": "Mosca",
+        "sources": [
+          "thirst-colorado",
+          "visit-alamosa",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-sand-dunes-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.51222,
+          37.73278
+        ]
+      },
+      "properties": {
+        "name": "Great Sand Dunes Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Rangers, exhibits on the dunes and the valley's cultures, and a 20-minute park film. Open all year except Thanksgiving, Christmas and New Year's Day. Fill bottles at the water station; you can borrow a dunes wheelchair here for free.",
+        "address": "11999 State Highway 150, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "medano-creek",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5165,
+          37.7405
+        ]
+      },
+      "properties": {
+        "name": "Medano Creek",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Snowmelt spreads across the sand at the foot of the dunes, peaking in late May and early June, when small waves of surge flow roll down the creek. It is usually dry by July. Peak weekends are packed, so come on a weekday and check the NPS creek page first.",
+        "address": "Dunes Parking Area, Great Sand Dunes National Park, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "ids": {
+          "wikidata": "Q49926972"
+        },
+        "match": {
+          "skip": "Natural feature, not in Apple Maps"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "medano-pass-primitive-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.504,
+          37.7505
+        ]
+      },
+      "properties": {
+        "name": "Medano Pass Primitive Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A rough 22-mile road past the dunes and up through the preserve, with deep sand and nine creek crossings. Past Point of No Return only high-clearance 4WD with low range is allowed. It is closed past Castle Creek until spring 2027; check road conditions first.",
+        "address": "Medano Pass Primitive Rd, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "match": {
+          "skip": "A road, not a single place; pinned near the end of the pavement"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fort-garland-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.4317,
+          37.424
+        ]
+      },
+      "properties": {
+        "name": "Fort Garland Museum & Cultural Center",
+        "category": "museum",
+        "section": "see",
+        "notes": "Five adobe buildings survive from this 1858-1883 Army post, now set up as period quarters and exhibits on the valley's history. Run by History Colorado; open daily (10 to 4 in winter) except Thanksgiving and Christmas. Leashed dogs are welcome. About 30 miles southeast of the park.",
+        "address": "29477 Highway 159, Fort Garland, CO 81133",
+        "locality": "Fort Garland",
+        "ids": {
+          "wikidata": "Q117817397"
+        },
+        "sources": [
+          "official",
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "high-dune-on-first-ridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.53278,
+          37.74908
+        ]
+      },
+      "properties": {
+        "name": "High Dune on First Ridge",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The classic climb: cross the creek bed from the Dunes Parking Area, then zigzag up the ridgelines to a view over the whole dunefield. There is no trail. Allow two hours for 2.5 miles, up to four if you aren't used to the altitude, and skip hot summer afternoons.",
+        "address": "Dunes Parking Area, Great Sand Dunes National Park, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "match": {
+          "skip": "No trail in the sand; pinned at the summit from NPS coordinates"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "star-dune",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.55806,
+          37.75176
+        ]
+      },
+      "properties": {
+        "name": "Star Dune",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The pyramid-shaped dune, now second tallest in North America. Walk about 2 miles south along the Medano Creek bed until it comes into view, then follow a ridge up. Plan on six hours for about 6 miles, more at altitude, and start early in warm months.",
+        "address": "Dunes Parking Area, Great Sand Dunes National Park, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "match": {
+          "skip": "No trail in the sand; pinned at the summit from NPS coordinates"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hidden-dune",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.53191,
+          37.77592
+        ]
+      },
+      "properties": {
+        "name": "Hidden Dune",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The tallest dune in North America, out of sight from most of the main area. Head north-northwest from the Dunes Parking Area for about 7 miles round trip and six hours. A false summit fools most hikers; the real top is a quarter mile farther north.",
+        "address": "Dunes Parking Area, Great Sand Dunes National Park, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "match": {
+          "skip": "No trail in the sand; pinned at the summit from NPS coordinates"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mosca-pass-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.511,
+          37.735
+        ]
+      },
+      "properties": {
+        "name": "Mosca Pass Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A historic route over the Sangre de Cristos, following a small creek up through aspen and evergreens for 3.5 miles to a low pass. Allow two to three hours each way. Hunting is allowed in the preserve in fall; ask a ranger about the seasons.",
+        "address": "Montville Trailhead, Great Sand Dunes National Park, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "match": {
+          "query": "Mosca Pass Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "montville-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.511,
+          37.735
+        ]
+      },
+      "properties": {
+        "name": "Montville Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, shady walk named for a settlement of the late 1800s, with views of Mount Herard, the dunes and the valley from its high point. It's the best place to cool off on a summer afternoon when the sand is too hot.",
+        "address": "Montville Trailhead, Great Sand Dunes National Park, Mosca, CO 81146",
+        "locality": "Dunes Area",
+        "match": {
+          "query": "Montville Nature Loop Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zapata-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.553,
+          37.6189
+        ]
+      },
+      "properties": {
+        "name": "Zapata Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "On BLM land south of the park: drive 3.5 miles up a rough dirt road, walk half a mile, then wade into a crevasse where a 30-foot fall pours down. Wear water shoes; the rocks are slippery and the falls freeze in winter. The parking lot alone has a view of the dunes.",
+        "address": "Zapata Falls Rd, Mosca, CO 81146",
+        "locality": "Zapata Falls",
+        "ids": {
+          "wikidata": "Q38831"
+        },
+        "match": {
+          "query": "Zapata Falls Trailhead"
+        },
+        "sources": [
+          "nps",
+          "blm"
+        ]
+      }
+    }
+  ]
+}

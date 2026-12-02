@@ -1,0 +1,204 @@
+{
+  "artists-drive": {
+    "address": "Inyo County, CA, United States",
+    "appleMapsID": "I2D9EDC5B666424AC",
+    "latitude": 36.363679,
+    "longitude": -116.802446,
+    "name": "Artists Palette"
+  },
+  "badwater-saloon": {
+    "address": "51880 Highway 190, Death Valley, CA 92328, United States",
+    "appleMapsID": "ICBDC359B1967B15F",
+    "latitude": 36.606136,
+    "longitude": -117.146176,
+    "name": "Badwater Saloon"
+  },
+  "dantes-view": {
+    "address": "Dantes View Rd, Shoshone, CA 92384, United States",
+    "appleMapsID": "I947BA3D098593C12",
+    "latitude": 36.220565,
+    "longitude": -116.7264,
+    "name": "Dantes View"
+  },
+  "darwin-falls": {
+    "address": "Darwin Falls, Trona, CA 93592, United States",
+    "appleMapsID": "I375EE1C71E2F1F47",
+    "latitude": 36.327645,
+    "longitude": -117.51468,
+    "name": "Darwin Falls Trail Head"
+  },
+  "desolation-canyon": {
+    "address": "Desolation Canyon, Shoshone, CA 92384, United States",
+    "appleMapsID": "I80F7C4890CC02FBA",
+    "latitude": 36.395787,
+    "longitude": -116.838603,
+    "name": "Desolation Canyon Trailhead"
+  },
+  "father-crowley-vista-point": {
+    "address": "Death Valley, CA 92328, United States",
+    "appleMapsID": "I1274FF1444262F8F",
+    "latitude": 36.351845,
+    "longitude": -117.550664,
+    "name": "Father Crowley Vista Point"
+  },
+  "furnace-creek-campground": {
+    "address": "Greenland Blvd, Death Valley, CA 92328, United States",
+    "appleMapsID": "I6CE0235124C866DF",
+    "latitude": 36.463147,
+    "longitude": -116.868761,
+    "name": "Furnace Creek Campground"
+  },
+  "furnace-creek-visitor-center": {
+    "address": "328 Greenland Blvd, Death Valley, CA 92328, United States",
+    "appleMapsID": "I425D1945316C06BC",
+    "latitude": 36.461744,
+    "longitude": -116.866631,
+    "name": "Furnace Creek Visitor Center"
+  },
+  "golden-canyon": {
+    "address": "Gower Gulch, Shoshone, CA 92384, United States",
+    "appleMapsID": "I8998CA4D953DBB2C",
+    "latitude": 36.420745,
+    "longitude": -116.846589,
+    "name": "Golden Canyon Trailhead"
+  },
+  "harmony-borax-works": {
+    "address": "Borax Mill Rd, Death Valley, CA 92328, United States",
+    "appleMapsID": "I6BCA521196B2A9AC",
+    "latitude": 36.479791,
+    "longitude": -116.87105,
+    "name": "Harmony Borax Works"
+  },
+  "inn-at-death-valley": {
+    "address": "CA-190, Death Valley, CA 92328, United States",
+    "appleMapsID": "ID9CF3E46255A9D0A",
+    "latitude": 36.450311,
+    "longitude": -116.852284,
+    "name": "The Inn at Death Valley"
+  },
+  "inn-dining-room": {
+    "address": "190 Death Valley National Park, Death Valley, CA 92384, United States",
+    "appleMapsID": "I1A8A2D383C825FBE",
+    "latitude": 36.450358,
+    "longitude": -116.852147,
+    "name": "The Inn Dining Room"
+  },
+  "keane-wonder-mine": {
+    "address": "Keane Wonder Mine, Death Valley, CA 92328, United States",
+    "appleMapsID": "I7EFAC7A4B6463BAD",
+    "latitude": 36.669167,
+    "longitude": -116.909444,
+    "name": "Keane Wonder Mine"
+  },
+  "mesquite-flat-sand-dunes": {
+    "address": "CA-190, Independence, CA 93526, United States",
+    "appleMapsID": "I9CE1E80A915A2E42",
+    "latitude": 36.605957,
+    "longitude": -117.116159,
+    "name": "Mesquite Flat Sand Dunes Parking"
+  },
+  "mesquite-spring-campground": {
+    "address": "Independence, CA 93526, United States",
+    "appleMapsID": "I7EEB5C0599D355F2",
+    "latitude": 36.962392,
+    "longitude": -117.368231,
+    "name": "Mesquite Spring Campground"
+  },
+  "mosaic-canyon": {
+    "address": "Mosaic Canyon, Death Valley, CA 92328, United States",
+    "appleMapsID": "I93C39903413C7A52",
+    "latitude": 36.571781,
+    "longitude": -117.144223,
+    "name": "Mosaic Canyon Trailhead"
+  },
+  "natural-bridge": {
+    "address": "Natural Bridge, Shoshone, CA 92384, United States",
+    "appleMapsID": "IB6A0F535CC3E48B",
+    "latitude": 36.2813,
+    "longitude": -116.76964,
+    "name": "Natural Bridge Trailhead"
+  },
+  "panamint-springs-resort": {
+    "address": "40440 CA-190, Inyokern, CA 93545, United States",
+    "appleMapsID": "I7A21017F1C5932CE",
+    "latitude": 36.338707,
+    "longitude": -117.468903,
+    "name": "Panamint Springs Resort"
+  },
+  "panamint-springs-restaurant": {
+    "address": "40440 CA-190, Inyokern, CA 93545, United States",
+    "appleMapsID": "I2C1B33A899124950",
+    "latitude": 36.339557,
+    "longitude": -117.468654,
+    "name": "Panamint Springs Restaurant"
+  },
+  "ranch-at-death-valley": {
+    "address": "Highway 190, Death Valley, CA 92328, United States",
+    "appleMapsID": "I420358F4C153DB2D",
+    "latitude": 36.456341,
+    "longitude": -116.86615,
+    "name": "The Ranch at Death Valley"
+  },
+  "salt-creek": {
+    "address": "Salt Creek Interpretive Trail Boardwalk, Death Valley, CA 92328, United States",
+    "latitude": 36.591665,
+    "longitude": -116.994163,
+    "name": "Salt Creek Interpretive Trail Boardwalk"
+  },
+  "stovepipe-wells-village": {
+    "address": "51880 CA-190, Death Valley, CA 92328, United States",
+    "appleMapsID": "I4C9F9E5312F4D47B",
+    "latitude": 36.606166,
+    "longitude": -117.146625,
+    "name": "Stovepipe Wells"
+  },
+  "sunset-campground": {
+    "address": "Death Valley, CA 92328, United States",
+    "appleMapsID": "I58468836308526ED",
+    "latitude": 36.458241,
+    "longitude": -116.864201,
+    "name": "Sunset Campground"
+  },
+  "telescope-peak": {
+    "address": "Telescope Peak Trail, Death Valley, CA 92328, United States",
+    "appleMapsID": "IE39722429EAC5D1E",
+    "latitude": 36.229969,
+    "longitude": -117.068317,
+    "name": "Telescope Peak"
+  },
+  "toll-road-restaurant": {
+    "address": "51880 Hwy 190, Death Valley, CA 92328, United States",
+    "appleMapsID": "IA19FA12C789B396C",
+    "latitude": 36.605969,
+    "longitude": -117.146127,
+    "name": "Toll Road Restaurant"
+  },
+  "ubehebe-crater": {
+    "address": "Death Valley National Park, Independence, CA 92328, United States",
+    "appleMapsID": "IAB7B2067EC10E352",
+    "latitude": 37.010072,
+    "longitude": -117.450747,
+    "name": "Ubehebe Craters"
+  },
+  "wildrose-charcoal-kilns": {
+    "address": "Wildrose Peak, Death Valley, CA 92328, United States",
+    "appleMapsID": "IB37522B21C4A3081",
+    "latitude": 36.246848,
+    "longitude": -117.076058,
+    "name": "Wildrose Charcoal Kilns"
+  },
+  "wildrose-peak": {
+    "address": "Wildrose Peak Trail, Death Valley, CA 92328, United States",
+    "appleMapsID": "I4DE9FDB2DDC22C4",
+    "latitude": 36.246601,
+    "longitude": -117.076321,
+    "name": "Wildrose Peak Trailhead"
+  },
+  "zabriskie-point": {
+    "address": "Death Valley, CA, United States",
+    "appleMapsID": "IDB4CE4CB3D44708",
+    "latitude": 36.42002,
+    "longitude": -116.8122,
+    "name": "Zabriskie Point"
+  }
+}

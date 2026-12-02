@@ -1,0 +1,902 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "sequoia-kings-canyon",
+    "status": "draft",
+    "kind": "park",
+    "name": "Sequoia and Kings Canyon from Giant Forest to Cedar Grove",
+    "description": "Three days in the southern Sierra Nevada: the General Sherman Tree and the stairs up Moro Rock in Giant Forest, the General Grant Tree at Grant Grove, the summer drive down into Kings Canyon to Cedar Grove, and a riverside dinner in Three Rivers.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "California",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "yosemite"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "visit-california",
+        "name": "Visit California (state tourism board)",
+        "url": "https://www.visitcalifornia.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/seki/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "tpg",
+        "name": "The Points Guy",
+        "url": "https://thepointsguy.com"
+      },
+      {
+        "id": "sunset",
+        "name": "Sunset",
+        "url": "https://www.sunset.com"
+      },
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "wuksachi-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.75205,
+          36.60961
+        ]
+      },
+      "properties": {
+        "name": "Wuksachi Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A stone-and-cedar lodge with 102 rooms near Lodgepole, usually open all year, with The Peaks restaurant and a lounge in the main building. Carry chains in winter, and expect weekday delays on the Generals Highway just north of here from hazard-tree removal.",
+        "address": "64740 Wuksachi Way, Sequoia National Park, CA 93262",
+        "locality": "Lodgepole",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors",
+          "visit-california"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "john-muir-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.96056,
+          36.74182
+        ]
+      },
+      "properties": {
+        "name": "John Muir Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A 36-room lodge built in 1998 in Grant Grove Village, with a stone fireplace in the lobby and porches outside. There's no restaurant inside; walk over to Grant Grove Restaurant. Dog-friendly rooms carry a nightly pet fee.",
+        "address": "86728 Highway 180, Kings Canyon National Park, CA 93633",
+        "locality": "Grant Grove",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors",
+          "visit-california"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grant-grove-cabins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.9608,
+          36.7405
+        ]
+      },
+      "properties": {
+        "name": "Grant Grove Cabins",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Cabins in Grant Grove Village, from tent cabins with no heat or power to cabins with a private bath. The simpler ones share a bathhouse and open only from spring to fall; ask which type you're booking if heat matters.",
+        "address": "86728 CA-180, Miramonte, CA 93633",
+        "locality": "Grant Grove",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "visit-california"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cedar-grove-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.66799,
+          36.7898
+        ]
+      },
+      "properties": {
+        "name": "Cedar Grove Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A small lodge beside the Kings River deep in Kings Canyon, with a counter-service snack bar and a market at the lodge. Open only from about May to mid-October, and closed now until spring 2027. Check in before the front desk closes at 9 pm.",
+        "address": "86724 CA-180, Kings Canyon National Park, CA 93633",
+        "locality": "Cedar Grove",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "visit-california"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodgepole-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.7258,
+          36.60671
+        ]
+      },
+      "properties": {
+        "name": "Lodgepole Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The parks' most popular campground, under lodgepole pines along the Marble Fork, about two miles from the Sherman Tree. Closed in winter; in season, book on Recreation.gov well ahead. The market, showers and laundry are a short walk away.",
+        "address": "Lodgepole Rd, Sequoia National Park, CA 93262",
+        "locality": "Lodgepole",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "potwisha-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.80038,
+          36.51744
+        ]
+      },
+      "properties": {
+        "name": "Potwisha Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "An oak-woodland campground by the Kaweah River, about four miles inside the Ash Mountain entrance and open all year. Reservations are required year-round. Wood and charcoal fires are banned there right now, and summer heat often brings fire restrictions.",
+        "address": "Generals Hwy, Three Rivers, CA 93271",
+        "locality": "Foothills",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "azalea-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.96533,
+          36.74353
+        ]
+      },
+      "properties": {
+        "name": "Azalea Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A 110-site campground in mixed conifer forest near Grant Grove Village, the Kings Canyon campground that stays open in winter. From spring to fall it's reservation only; in winter part of it is first come, first served.",
+        "address": "Grant Grove, Kings Canyon National Park, CA 93633",
+        "locality": "Grant Grove",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "buckeye-tree-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.8383,
+          36.48023
+        ]
+      },
+      "properties": {
+        "name": "Buckeye Tree Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Twelve rooms and ten cabins above the Kaweah River, about a minute's drive from the Sequoia entrance, with salt-water pools. Staying this close lets you reach Giant Forest before its lots fill by mid-morning.",
+        "address": "46000 Sierra Dr, Three Rivers, CA 93271",
+        "locality": "Three Rivers",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "autocamp-sequoia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.9204,
+          36.42043
+        ]
+      },
+      "properties": {
+        "name": "AutoCamp Sequoia",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Airstream suites, cabins and bunk rooms in Three Rivers, with a pool, a clubhouse and a kitchen and general store on site. It's at the lower end of town, so allow extra time for the drive up to the park entrance.",
+        "address": "40457 Sierra Dr, Three Rivers, CA 93271",
+        "locality": "Three Rivers",
+        "sources": [
+          "afar",
+          "tpg",
+          "sunset",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-peaks-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.75205,
+          36.60961
+        ]
+      },
+      "properties": {
+        "name": "The Peaks Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The sit-down dining room at Wuksachi Lodge, with breakfast and dinner, a breakfast buffet, and forest views through big windows. Dinner reservations are required, especially in summer; book through OpenTable from the lodge's site.",
+        "address": "64740 Wuksachi Way, Sequoia National Park, CA 93262",
+        "locality": "Lodgepole",
+        "match": {
+          "query": "The Peaks Restaurant Wuksachi Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grant-grove-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.96335,
+          36.74096
+        ]
+      },
+      "properties": {
+        "name": "Grant Grove Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A fast-casual restaurant in Grant Grove Village overlooking Bradley Meadow, serving breakfast, lunch and dinner, with ordering kiosks inside. Winter hours can change, so check the concessioner's service-updates page before you drive up.",
+        "address": "83923 CA-180, Hume, CA 93628",
+        "locality": "Grant Grove",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodgepole-market",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.73195,
+          36.60427
+        ]
+      },
+      "properties": {
+        "name": "Lodgepole Market",
+        "category": "market",
+        "section": "eat",
+        "notes": "Groceries, grab-and-go food, clothing and an ATM in Lodgepole Village, with showers and laundry. The market is open (10 am to 5 pm) but the grill is closed for the season; stock up here for a Giant Forest picnic.",
+        "address": "63204 Lodgepole Rd, Sequoia National Park, CA 93262",
+        "locality": "Lodgepole",
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gateway-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.8385,
+          36.47998
+        ]
+      },
+      "properties": {
+        "name": "The Gateway Restaurant & Lodge",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A restaurant and seven-room lodge on the Kaweah River just below the Sequoia entrance, open for breakfast, lunch and dinner, with a big patio over the river and a bar open until about midnight. Reservations are recommended.",
+        "address": "45978 Sierra Dr, Three Rivers, CA 93271",
+        "locality": "Three Rivers",
+        "sources": [
+          "fodors",
+          "sunset",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sierra-subs-and-salads",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.90525,
+          36.43834
+        ]
+      },
+      "properties": {
+        "name": "Sierra Subs and Salads",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A from-scratch sandwich and salad shop in Three Rivers with two decks over the Kaweah River, good for a packed lunch on the way into the park. Open Tuesday to Friday 10:30 to 5 and Saturday to 3; closed Sunday and Monday.",
+        "address": "41651 Sierra Dr, Three Rivers, CA 93271",
+        "locality": "Three Rivers",
+        "sources": [
+          "fodors",
+          "timeout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "giant-forest-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.77272,
+          36.56472
+        ]
+      },
+      "properties": {
+        "name": "Giant Forest Museum",
+        "category": "museum",
+        "section": "see",
+        "notes": "The starting point for Giant Forest, open all year, with exhibits, maps and a park store, and the Big Trees Trail out the door. Its lot is usually full by mid-morning, so arrive early or park at Wolverton and ride the free shuttle when it runs.",
+        "address": "Generals Hwy, Sequoia National Park, CA 93262",
+        "locality": "Giant Forest",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "general-sherman-tree",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.75139,
+          36.58167
+        ]
+      },
+      "properties": {
+        "name": "General Sherman Tree",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The largest tree on Earth by volume, about 275 feet tall. From the main lot off Wolverton Road a paved half-mile trail with stairs leads down; the walk back is uphill. When snow closes that lot, park at the accessible lot on the Generals Highway.",
+        "address": "Wolverton Rd, Sequoia National Park, CA 93262",
+        "locality": "Giant Forest",
+        "match": {
+          "query": "General Sherman Tree"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moro-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.765,
+          36.5442
+        ]
+      },
+      "properties": {
+        "name": "Moro Rock",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A granite dome with a stairway to the top and views of the Great Western Divide and the western half of the park. The side road isn't plowed and is closed to cars by snow right now; never climb the stairs with ice or snow on them.",
+        "address": "Moro Rock Crescent Meadow Rd, Sequoia National Park, CA 93262",
+        "locality": "Giant Forest",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tunnel-log",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.76137,
+          36.55255
+        ]
+      },
+      "properties": {
+        "name": "Tunnel Log",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A fallen sequoia with a car-sized passage cut through it, just past Moro Rock on the road to Crescent Meadow. In summer the road is closed to private cars on weekends and holidays (ride shuttle Route 2); in winter snow often closes it to cars, as it is now.",
+        "address": "Moro Rock Crescent Meadow Rd, Sequoia National Park, CA 93262",
+        "locality": "Giant Forest",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crystal-cave",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.82707,
+          36.58527
+        ]
+      },
+      "properties": {
+        "name": "Crystal Cave",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A marble cave seen only on guided tours, sold online ahead (none at the cave). The 2026 season is over and the road is closed; tours should resume in late spring 2027. Bring a jacket, since it's 50°F inside; vehicles over 22 feet aren't allowed on the road.",
+        "address": "Crystal Cave Rd, Sequoia National Park, CA 93262",
+        "locality": "Giant Forest",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "foothills-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.82623,
+          36.49011
+        ]
+      },
+      "properties": {
+        "name": "Foothills Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The first stop inside the Ash Mountain entrance, open all year, with exhibits, a park store, free Wi-Fi and a native plant garden. The self-issue wilderness permit kiosk is behind it. Ask here about chains before the long, winding climb to Giant Forest.",
+        "address": "47050 Generals Hwy, Three Rivers, CA 93271",
+        "locality": "Foothills",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hospital-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.77121,
+          36.52133
+        ]
+      },
+      "properties": {
+        "name": "Hospital Rock",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A boulder on the Generals Highway with Native American pictographs and grinding mortars, plus a picnic area with water and flush toilets. Enjoy the river from the bank: the Kaweah is cold and fast, and drowning is the parks' top cause of death.",
+        "address": "Generals Hwy, Sequoia National Park, CA 93262",
+        "locality": "Foothills",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kings-canyon-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.96339,
+          36.73999
+        ]
+      },
+      "properties": {
+        "name": "Kings Canyon Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The year-round visitor center in Grant Grove Village, with exhibits, maps, a park store, wilderness permits and free Wi-Fi. Ask here which Grant Grove trails are open after the recent prescribed burn near the General Grant Tree.",
+        "address": "Grant Grove Village, CA-180, Kings Canyon National Park, CA 93633",
+        "locality": "Grant Grove",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "redwood-mountain-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.91838,
+          36.71845
+        ]
+      },
+      "properties": {
+        "name": "Redwood Mountain Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A pullout on the Generals Highway south of Grant Grove looking over Redwood Mountain Grove, one of the largest sequoia groves. The 2021 KNP Complex Fire burned parts of it; a quick stop on the drive between the parks.",
+        "address": "Generals Hwy, Kings Canyon National Park, CA 93633",
+        "locality": "Grant Grove",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "skip": "Overlook; Apple lists only the mountain and the grove"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kings-canyon-scenic-byway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.74406,
+          36.80384
+        ]
+      },
+      "properties": {
+        "name": "Kings Canyon Scenic Byway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Highway 180 drops from Grant Grove into one of the country's deepest canyons, past Junction View and Grizzly Falls to Road's End. Allow 45 minutes to an hour each way. Past Hume Lake Road it closes in winter, usually from early or mid-November to late April or early May.",
+        "address": "CA-180, Kings Canyon National Park, CA 93633",
+        "locality": "Cedar Grove",
+        "match": {
+          "skip": "A highway, not a single place; pinned at Grizzly Falls"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roaring-river-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.62195,
+          36.78183
+        ]
+      },
+      "properties": {
+        "name": "Roaring River Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "A short, shady, paved walk from a lot three miles east of Cedar Grove Village to a waterfall pouring through a granite chute. Reachable only while Highway 180 to Cedar Grove is open, usually May to mid-November.",
+        "address": "CA-180, Kings Canyon National Park, CA 93633",
+        "locality": "Cedar Grove",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "congress-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.75139,
+          36.58167
+        ]
+      },
+      "properties": {
+        "name": "Congress Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved, roughly two-mile loop from the Sherman Tree through some of the grove's best-known giants. Reconstruction through September 2026 closed a section and swapped the one-mile loop for an out-and-back; ask at the museum about the trail's status.",
+        "address": "General Sherman Tree, Wolverton Rd, Sequoia National Park, CA 93262",
+        "locality": "Giant Forest",
+        "match": {
+          "query": "Congress Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-trees-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.77272,
+          36.56472
+        ]
+      },
+      "properties": {
+        "name": "Big Trees Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved, accessible three-quarter-mile loop around Round Meadow with signs on sequoia ecology. Start at the Giant Forest Museum and allow about an hour; placard holders can park closer, at the trailhead itself.",
+        "address": "Giant Forest Museum, Generals Hwy, Sequoia National Park, CA 93262",
+        "locality": "Giant Forest",
+        "match": {
+          "query": "Big Trees Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crescent-meadow-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.74843,
+          36.55883
+        ]
+      },
+      "properties": {
+        "name": "Crescent Meadow Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A loop around the meadow at the end of the Moro Rock–Crescent Meadow road, near Tharp's Log. The road isn't plowed and is closed to cars by snow now (ski or snowshoe in); in summer it's shuttle-only on weekends.",
+        "address": "Crescent Meadow Rd, Sequoia National Park, CA 93262",
+        "locality": "Giant Forest",
+        "match": {
+          "query": "Crescent Meadow Picnic Area and Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tokopah-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.7258,
+          36.60671
+        ]
+      },
+      "properties": {
+        "name": "Tokopah Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.7 miles each way along the Marble Fork from Lodgepole Campground to a 1,200-foot cascade under granite cliffs. Best in early summer at peak snowmelt; stay back from the water.",
+        "address": "Lodgepole Campground, Sequoia National Park, CA 93262",
+        "locality": "Lodgepole",
+        "match": {
+          "query": "Tokopah Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "general-grant-tree-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.9711,
+          36.748
+        ]
+      },
+      "properties": {
+        "name": "General Grant Tree Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A paved third-of-a-mile loop to one of the world's largest trees, named the Nation's Christmas Tree in 1926, past Gamlin Cabin and the Fallen Monarch. Some nearby trails are closed after a prescribed burn; check at the visitor center first.",
+        "address": "Grant Tree Rd, Kings Canyon National Park, CA 93633",
+        "locality": "Grant Grove",
+        "match": {
+          "query": "General Grant Tree Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-stump-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.96927,
+          36.71689
+        ]
+      },
+      "properties": {
+        "name": "Big Stump Loop Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A two-mile loop just inside the Big Stump entrance through a sequoia grove logged in the late 1800s, past huge stumps and a meadow. The Big Stump Picnic Area by the entrance has flush restrooms, and a snow-play area is nearby in winter.",
+        "address": "Big Stump Picnic Area, CA-180, Kings Canyon National Park, CA 93633",
+        "locality": "Grant Grove",
+        "match": {
+          "query": "Big Stump Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "buena-vista-peak",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.89751,
+          36.71957
+        ]
+      },
+      "properties": {
+        "name": "Buena Vista Peak",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A two-mile round trip up a granite peak for a 360-degree view, starting just south of Kings Canyon Overlook, about six miles southeast of Grant Grove. A short climb with a big payoff on clear days.",
+        "address": "Generals Hwy, Kings Canyon National Park, CA 93633",
+        "locality": "Grant Grove",
+        "match": {
+          "query": "Buena Vista Peak Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zumwalt-meadow",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.59593,
+          36.79133
+        ]
+      },
+      "properties": {
+        "name": "Zumwalt Meadow",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.8-mile walk across the Kings River on a bridge to views of the meadow and granite walls. Floods in 2019 broke the old loop. Park 4.5 miles east of Cedar Grove Village; open only while the road is, usually May to mid-November.",
+        "address": "CA-180, Kings Canyon National Park, CA 93633",
+        "locality": "Cedar Grove",
+        "match": {
+          "query": "Zumwalt Meadow Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mist-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.58352,
+          36.79336
+        ]
+      },
+      "properties": {
+        "name": "Mist Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An eight-mile round trip up the sandy South Fork canyon to one of the parks' largest waterfalls, flat at first and climbing 600 feet in the last mile. Allow four to five hours; start past the Road's End permit station, a seasonal drive.",
+        "address": "Road's End, CA-180, Kings Canyon National Park, CA 93633",
+        "locality": "Cedar Grove",
+        "match": {
+          "query": "Road's End Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

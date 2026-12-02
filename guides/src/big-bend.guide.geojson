@@ -1,0 +1,768 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "big-bend",
+    "status": "draft",
+    "kind": "park",
+    "name": "Big Bend from the Chisos to the Rio Grande",
+    "description": "Three days where the Rio Grande turns: a cool morning hike in the Chisos Mountains, the walk into Santa Elena Canyon, a soak in the hot spring on the riverbank, a rowboat to Boquillas, and dinner on a ghost-town porch in Terlingua or at a 1927 hotel in Marathon.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Texas",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/bibe/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "big-bend-sentinel",
+        "name": "Big Bend Sentinel",
+        "url": "https://bigbendsentinel.com"
+      },
+      {
+        "id": "texas-highways",
+        "name": "Texas Highways",
+        "url": "https://texashighways.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "visit-big-bend",
+        "name": "Visit Big Bend (Brewster County Tourism Council)",
+        "url": "https://visitbigbend.com"
+      },
+      {
+        "id": "texas-monthly",
+        "name": "Texas Monthly",
+        "url": "https://www.texasmonthly.com"
+      },
+      {
+        "id": "papercity",
+        "name": "PaperCity Magazine",
+        "url": "https://www.papercitymag.com"
+      },
+      {
+        "id": "austin-chronicle",
+        "name": "The Austin Chronicle",
+        "url": "https://www.austinchronicle.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "chisos-mountains-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.29927,
+          29.27061
+        ]
+      },
+      "properties": {
+        "name": "Chisos Mountains Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The park's only lodging: 72 rooms and stone cottages in the Chisos Basin at 5,400 feet, with no TVs or room phones. The dining room is closed, so plan on the food truck outside the lodge or the Basin Store. The rebuild planned for 2026 was called off and the basin stays open.",
+        "address": "1 Basin Rural Station, Big Bend National Park, TX 79834",
+        "locality": "Chisos Basin",
+        "sources": [
+          "concessioner",
+          "nps",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chisos-basin-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.30237,
+          29.27595
+        ]
+      },
+      "properties": {
+        "name": "Chisos Basin Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Sites ringed by the peaks of the basin, a short walk from the trailheads and the store. All park campgrounds are by reservation only on Recreation.gov, and November through April is the busy season, so book early.",
+        "address": "Chisos Basin Rd, Big Bend National Park, TX 79834",
+        "locality": "Chisos Basin",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rio-grande-village-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.95614,
+          29.18098
+        ]
+      },
+      "properties": {
+        "name": "Rio Grande Village Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Sites near the river on the east side, close to the store, the nature trail, the hot spring and the Boquillas crossing. Reservations are required. Wood fires are banned park-wide; charcoal in a raised grill is fine.",
+        "address": "Rio Grande Village, Big Bend National Park, TX 79834",
+        "locality": "Rio Grande Village",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "willow-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5733,
+          29.32654
+        ]
+      },
+      "properties": {
+        "name": "Willow House",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Concrete casitas on open desert about six miles from the park, each facing the Chisos range. Guests share a main house where you can cook and mix drinks with other travelers. Bring groceries from town for dinner in the communal kitchen.",
+        "address": "23112 FM 170, Terlingua, TX 79852",
+        "locality": "Terlingua",
+        "sources": [
+          "fodors",
+          "big-bend-sentinel",
+          "texas-highways",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-bend-holiday-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.61846,
+          29.32067
+        ]
+      },
+      "properties": {
+        "name": "Big Bend Holiday Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Restored mining-era rooms, suites and casitas scattered through the Terlingua Ghost Town, run by a longtime local family. You can walk to dinner and the porch at the Starlight, so no one has to drive back on dark desert roads.",
+        "address": "100 Ivey Rd, Terlingua, TX 79852",
+        "locality": "Terlingua",
+        "sources": [
+          "fodors",
+          "visit-big-bend",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lajitas-golf-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.76937,
+          29.26331
+        ]
+      },
+      "properties": {
+        "name": "Lajitas Golf Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A golf resort and spa on FM 170 west of Terlingua, about 20 miles from the park's Maverick entrance. Stay here to pair Santa Elena Canyon with the River Road drive along the Rio Grande to the west.",
+        "address": "21701 FM 170, Terlingua, TX 79852",
+        "locality": "Lajitas",
+        "sources": [
+          "fodors",
+          "texas-monthly"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gage-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.24615,
+          30.20687
+        ]
+      },
+      "properties": {
+        "name": "The Gage Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 1927 hotel designed by Henry Trost for a cattle rancher, now on the National Register, with a spa and the White Buffalo Bar. It's about 40 miles to the Persimmon Gap entrance, so fill the tank in town before you head south.",
+        "address": "102 NW 1st St, Marathon, TX 79842",
+        "locality": "Marathon",
+        "sources": [
+          "texas-monthly",
+          "papercity",
+          "visit-big-bend",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "starlight-theatre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.61846,
+          29.32067
+        ]
+      },
+      "properties": {
+        "name": "Starlight Theatre Restaurant & Saloon",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Dinner in an old ghost-town movie theater, stage and all, with Texas and Tex-Mex plates and live music. The wait for a table can be long, so put your name in and sit on the porch out front with the locals at sunset.",
+        "address": "631 Ivey Rd, Terlingua, TX 79852",
+        "locality": "Terlingua",
+        "sources": [
+          "fodors",
+          "austin-chronicle",
+          "texas-highways",
+          "visit-big-bend"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "12-gage-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.2459,
+          30.2068
+        ]
+      },
+      "properties": {
+        "name": "12 Gage Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Gage Hotel's dining room, cooking West Texas game, beef and seafood with herbs from the hotel garden on a menu that changes with the seasons. Dinner only, nightly from 6 to 9; book ahead, since it is the main dinner spot in town.",
+        "address": "102 US-90, Marathon, TX 79842",
+        "locality": "Marathon",
+        "sources": [
+          "fodors",
+          "visit-big-bend",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brick-vault-brewery-barbecue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.24615,
+          30.20687
+        ]
+      },
+      "properties": {
+        "name": "Brick Vault Brewery & Barbecue",
+        "category": "barbecue",
+        "section": "eat",
+        "notes": "The Gage's barbecue joint in an old filling station: brisket, pork ribs and sausage from a cafeteria line, with beer brewed on site. Open only Thursday to Saturday, so check the day before you plan around it.",
+        "address": "102 NW 1st St, Marathon, TX 79842",
+        "locality": "Marathon",
+        "match": {
+          "query": "Brick Vault Brewery"
+        },
+        "sources": [
+          "texas-monthly",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "panther-junction-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.20589,
+          29.32783
+        ]
+      },
+      "properties": {
+        "name": "Panther Junction Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Park headquarters and the one visitor center open all year, daily 8:30 to 5. Get backcountry permits here; for now they are issued only in person. Walk the short Panther Path cactus garden out front, and fill up at the gas station next door.",
+        "address": "Panther Junction, Big Bend National Park, TX 79834",
+        "locality": "Panther Junction",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chisos-basin-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.29935,
+          29.27052
+        ]
+      },
+      "properties": {
+        "name": "Chisos Basin Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The small visitor center beside the lodge and store, and the place to ask about trail conditions in the mountains. Open daily 8:30 to 4 but closed for lunch from noon to 1, so come before or after if you need a ranger.",
+        "address": "Chisos Basin Rd, Big Bend National Park, TX 79834",
+        "locality": "Chisos Basin",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fossil-discovery-exhibit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.13712,
+          29.4189
+        ]
+      },
+      "properties": {
+        "name": "Fossil Discovery Exhibit",
+        "category": "museum",
+        "section": "see",
+        "notes": "An open-air exhibit eight miles north of Panther Junction on the road to Persimmon Gap, walking through 130 million years of fossils, with tactile displays. Open dawn to dusk; there is no water, so bring your own.",
+        "address": "US-385, Big Bend National Park, TX 79834",
+        "locality": "Persimmon Gap Road",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ross-maxwell-scenic-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.36866,
+          29.27921
+        ]
+      },
+      "properties": {
+        "name": "Ross Maxwell Scenic Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Thirty miles of paved road from the Chisos foothills down to Castolon and Santa Elena Canyon, past old ranches, volcanic rock and overlooks. Allow a full day and pull off at Sam Nail Ranch to sit by the windmill and watch for birds.",
+        "address": "Ross Maxwell Scenic Drive, Big Bend National Park, TX 79834",
+        "locality": "West Side",
+        "match": {
+          "skip": "A road, not a single place; pinned at Sam Nail Ranch"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sotol-vista",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.37724,
+          29.21477
+        ]
+      },
+      "properties": {
+        "name": "Sotol Vista Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A high pullout on the scenic drive that looks out over the whole west side of the park, with the notch of Santa Elena Canyon on the far horizon. Stop on the way down for the big picture before you reach the river.",
+        "address": "Ross Maxwell Scenic Drive, Big Bend National Park, TX 79834",
+        "locality": "West Side",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mule-ears-viewpoint",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.4354,
+          29.16634
+        ]
+      },
+      "properties": {
+        "name": "Mule Ears Viewpoint",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A paved overlook facing the twin rock spires of the Mule Ears. A trail of almost two miles each way crosses dry washes and low divides, past an old rock corral, to a small fern-lined spring. Come early, when the morning sun lights the peaks.",
+        "address": "Ross Maxwell Scenic Drive, Big Bend National Park, TX 79834",
+        "locality": "West Side",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "skip": "Overlook; Apple lists only Mule Ears Rd"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "castolon-historic-district",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5145,
+          29.13406
+        ]
+      },
+      "properties": {
+        "name": "Castolon Historic District",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "An old cavalry camp and trading post near the river, where farming went on until 1961. It has a visitor center (November to April, closed noon to 1) and a camper store. Stop for a cold drink on the way to Santa Elena Canyon.",
+        "address": "Castolon, Big Bend National Park, TX 79834",
+        "locality": "Castolon",
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "skip": "Apple has no listing for Castolon"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "santa-elena-canyon-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.60376,
+          29.16845
+        ]
+      },
+      "properties": {
+        "name": "Santa Elena Canyon Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The roadside view into the 1,500-foot-deep slot the Rio Grande has cut through limestone, with Mexico across the river. The canyon runs eight miles; from here you see only its mouth, so walk the trail in if the creek allows.",
+        "address": "Ross Maxwell Scenic Drive, Big Bend National Park, TX 79834",
+        "locality": "Santa Elena Canyon",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boquillas-crossing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.94704,
+          29.19041
+        ]
+      },
+      "properties": {
+        "name": "Boquillas Port of Entry",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Cross to the village of Boquillas, Mexico by rowboat. From November to April the port opens Thursday to Sunday, 9 to 4. A passport book or card is required; bring small U.S. bills, and no food can come back across.",
+        "address": "Boquillas Canyon Rd, Big Bend National Park, TX 79834",
+        "locality": "Rio Grande Village",
+        "match": {
+          "query": "Boquillas Crossing Port of Entry"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lost-mine-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.28671,
+          29.27448
+        ]
+      },
+      "properties": {
+        "name": "Lost Mine Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4.8-mile round trip through juniper, oak and pine to a ridge looking over Pine Canyon into Mexico. Short on time? The saddle one mile up already looks out at Casa Grande. The lot holds about 15 cars and often fills by 8 or 9 am in busy season.",
+        "address": "Chisos Basin Rd, mile 5.1, Big Bend National Park, TX 79834",
+        "locality": "Chisos Basin",
+        "match": {
+          "query": "Lost Mine Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "window-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.30113,
+          29.27024
+        ]
+      },
+      "properties": {
+        "name": "Window Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Down Oak Creek Canyon to the pour-off that frames the desert below, 5.6 miles round trip. The last stretch is slick rock with tricky footing, and the whole climb comes on the way back, so save water for it. For an easy sunset, take the short Window View Trail.",
+        "address": "Chisos Basin Trailhead, Big Bend National Park, TX 79834",
+        "locality": "Chisos Basin",
+        "match": {
+          "skip": "Starts at the Chisos Basin trailhead; no Apple listing for the trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emory-peak",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.30113,
+          29.27024
+        ]
+      },
+      "properties": {
+        "name": "Emory Peak",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's high point at 7,832 feet: 10 miles round trip up the Pinnacles Trail and a spur, ending with a short scramble up bare rock. Keep going on the Boot Canyon loop to the South Rim if you have a long day in you.",
+        "address": "Chisos Basin Trailhead, Big Bend National Park, TX 79834",
+        "locality": "Chisos Basin",
+        "match": {
+          "skip": "Summit; the hike starts at the Chisos Basin trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "santa-elena-canyon-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.61054,
+          29.16767
+        ]
+      },
+      "properties": {
+        "name": "Santa Elena Canyon Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.7-mile round trip into the canyon mouth, until the walls meet the river. First you must cross Terlingua Creek, which can be dry, deep mud or running water. Ask a ranger first, and don't cross if the water is high.",
+        "address": "End of Ross Maxwell Scenic Drive, Big Bend National Park, TX 79834",
+        "locality": "Santa Elena Canyon",
+        "match": {
+          "query": "Santa Elena Canyon Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boquillas-canyon-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.91951,
+          29.20077
+        ]
+      },
+      "properties": {
+        "name": "Boquillas Canyon Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.4-mile round trip over a small rise, with old grinding holes in the rock, then down to the river and along the sand into the canyon mouth. In summer go in the morning; afternoons here often top 110°F.",
+        "address": "Boquillas Canyon Rd, Big Bend National Park, TX 79834",
+        "locality": "Rio Grande Village",
+        "match": {
+          "query": "Boquillas Canyon Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hot-springs-historic-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.99942,
+          29.17743
+        ]
+      },
+      "properties": {
+        "name": "Hot Springs Historic Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short walk past an old post office and rock art to the 105°F spring in the foundation of a 1900s bathhouse at the river's edge. Soak only, without soap, glass or alcohol. The two-mile gravel road in is rough and narrow, and motor homes are barred from its one-way stretches.",
+        "address": "Hot Springs Rd, Big Bend National Park, TX 79834",
+        "locality": "Hot Springs",
+        "match": {
+          "query": "Hot Springs Historic Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lower-burro-mesa-pouroff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.40701,
+          29.23412
+        ]
+      },
+      "properties": {
+        "name": "Lower Burro Mesa Pour-off Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy mile round trip up a gravel wash into a box canyon that ends at a smooth, 100-foot dry waterfall. Take the short spur road off the scenic drive, and skip it when summer storms threaten, since the canyon floods.",
+        "address": "Burro Mesa Spur Rd, Big Bend National Park, TX 79834",
+        "locality": "West Side",
+        "match": {
+          "query": "Lower Burro Mesa Pouroff Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grapevine-hills-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.20763,
+          29.41044
+        ]
+      },
+      "properties": {
+        "name": "Grapevine Hills Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.2-mile round trip to Balanced Rock, flat along a wash and then a steep scramble over boulders. The 6.5-mile dirt road in needs a high-clearance vehicle, not a car or RV. There's no shade.",
+        "address": "Grapevine Hills Rd, Big Bend National Park, TX 79834",
+        "locality": "Grapevine Hills",
+        "match": {
+          "query": "Grapevine Hills Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rio-grande-village-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.95393,
+          29.1789
+        ]
+      },
+      "properties": {
+        "name": "Rio Grande Village Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A three-quarter-mile loop from campsite 18: a boardwalk over a small pond full of birds, then a climb up a low ridge. Go at sunset, when the light hits the Chisos and the Sierra del Carmen.",
+        "address": "Rio Grande Village Campground, Big Bend National Park, TX 79834",
+        "locality": "Rio Grande Village",
+        "match": {
+          "query": "Rio Grande Village Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

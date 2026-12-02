@@ -1,0 +1,196 @@
+{
+  "bearfence-mountain": {
+    "address": "Skyline Dr, Stanley, VA 22851, United States",
+    "appleMapsID": "IE34B461BA93E254A",
+    "latitude": 38.452349,
+    "longitude": -78.46691,
+    "name": "Bearfence Loop Trail Trailhead"
+  },
+  "big-meadows": {
+    "address": "Big Meadows, Syria, VA, United States",
+    "latitude": 38.526513,
+    "longitude": -78.439729,
+    "name": "Big Meadows"
+  },
+  "big-meadows-campground": {
+    "address": "304 Big Meadows Access Road, Robertson, VA 22851, United States",
+    "appleMapsID": "I60355C21D5B381E5",
+    "latitude": 38.527986,
+    "longitude": -78.43693,
+    "name": "Big Meadows Campground"
+  },
+  "big-meadows-lodge": {
+    "address": "346 Big Meadows Entrance Rd, Stanley, VA 22727, United States",
+    "appleMapsID": "I10B982E962052D20",
+    "latitude": 38.529634,
+    "longitude": -78.441089,
+    "name": "Big Meadows Lodge"
+  },
+  "big-meadows-wayside": {
+    "address": "130 Big Meadows Entrance Rd, Syria, VA 22727, United States",
+    "appleMapsID": "IEA1CB57D2877282C",
+    "latitude": 38.517428,
+    "longitude": -78.438405,
+    "name": "Big Meadows Wayside"
+  },
+  "blackrock-summit": {
+    "address": "8640 Loft Mountain Rd, Grottoes, VA 22932, United States",
+    "appleMapsID": "I7C7688D74D571A97",
+    "latitude": 38.223045,
+    "longitude": -78.733372,
+    "name": "Blackrock Summit Trailhead"
+  },
+  "byrd-visitor-center": {
+    "address": "259 Big Meadows Entrance Rd, Syria, VA 22727, United States",
+    "appleMapsID": "I96FCA5CAB7FD34A6",
+    "latitude": 38.51787,
+    "longitude": -78.436811,
+    "name": "Harry F. Byrd Sr. Visitor Center"
+  },
+  "crescent-rock-overlook": {
+    "address": "Skyline Dr, Luray, VA 22835, United States",
+    "appleMapsID": "ID191B09289C97455",
+    "latitude": 38.562768,
+    "longitude": -78.382725,
+    "name": "Crescent Rock Overlook"
+  },
+  "dark-hollow-falls": {
+    "address": "",
+    "appleMapsID": "IC29D00FEE76B5C52",
+    "latitude": 38.51964,
+    "longitude": -78.43089,
+    "name": "Dark Hollow Falls Trail"
+  },
+  "dickey-ridge-visitor-center": {
+    "address": "17070 Skyline Dr, Front Royal, VA 22630, United States",
+    "appleMapsID": "I71937DAB10C55C03",
+    "latitude": 38.871719,
+    "longitude": -78.204658,
+    "name": "Dickey Ridge Visitor Center"
+  },
+  "doyles-river-falls": {
+    "address": "Doyles River Trail, Crozet, VA 22932, United States",
+    "latitude": 38.2425,
+    "longitude": -78.688365,
+    "name": "Doyles River Trail"
+  },
+  "hopkins-ordinary": {
+    "address": "47 Main St, Sperryville, VA 22740, United States",
+    "appleMapsID": "I3754184D0DA40B10",
+    "latitude": 38.657773,
+    "longitude": -78.226921,
+    "name": "Hopkins Ordinary Bed & Breakfast + Ale Works"
+  },
+  "lewis-mountain-cabins": {
+    "address": "Shenandoah National Park, Elkton, VA 22827, United States",
+    "appleMapsID": "I76082947E565F932",
+    "latitude": 38.437091,
+    "longitude": -78.478459,
+    "name": "Lewis Mountain Cabins"
+  },
+  "limberlost": {
+    "address": "Old Rag Rd, Sperryville, VA 22740, United States",
+    "appleMapsID": "I23933A8050897098",
+    "latitude": 38.580073,
+    "longitude": -78.381347,
+    "name": "Limberlost Trail Trailhead"
+  },
+  "loft-mountain-campground": {
+    "address": "8640 Loft Mountain Rd, Grottoes, VA 22932, United States",
+    "appleMapsID": "I57FA9B15D01D13FA",
+    "latitude": 38.246415,
+    "longitude": -78.670701,
+    "name": "Loft Mountain Campground"
+  },
+  "marys-rock": {
+    "address": "Skyline Dr, Sperryville, VA 22740, United States",
+    "appleMapsID": "I75B0DC825270D696",
+    "latitude": 38.659178,
+    "longitude": -78.321661,
+    "name": "Marys Rock Summit Trailhead"
+  },
+  "mathews-arm-campground": {
+    "address": "221 Skyline Dr, Bracey, VA 23919, United States",
+    "appleMapsID": "IC82840A81B16EA62",
+    "latitude": 38.762268,
+    "longitude": -78.295723,
+    "name": "Mathews Arm Campground"
+  },
+  "mimslyn-inn": {
+    "address": "401 W Main St, Luray, VA 22835, United States",
+    "appleMapsID": "I9980D4620EEEC824",
+    "latitude": 38.664262,
+    "longitude": -78.466744,
+    "name": "The Mimslyn Inn"
+  },
+  "overall-run-falls": {
+    "address": "Appalachian National Scenic Trail, Front Royal, VA 22630, United States",
+    "appleMapsID": "I166761A6DC69564C",
+    "latitude": 38.761097,
+    "longitude": -78.282318,
+    "name": "Overall Ruin Falls Trailhead"
+  },
+  "patty-os-cafe": {
+    "address": "389 Main St, Washington, VA 22747, United States",
+    "appleMapsID": "I5906CCCF9BF93121",
+    "latitude": 38.713493,
+    "longitude": -78.160247,
+    "name": "Patty O's Café & Bakery"
+  },
+  "pen-druid": {
+    "address": "3863 Sperryville Pike, Sperryville, VA 22740, United States",
+    "appleMapsID": "I3181DAB161DC623D",
+    "latitude": 38.652208,
+    "longitude": -78.213204,
+    "name": "Pen Druid Fermentation"
+  },
+  "pollock-dining-room": {
+    "address": "400 Skyland, Luray, VA 22835, United States",
+    "appleMapsID": "I2C9F2C9CB6F930F2",
+    "latitude": 38.592999,
+    "longitude": -78.380345,
+    "name": "Pollock Dining Room"
+  },
+  "range-view-overlook": {
+    "address": "Skyline Dr, Washington, VA 22747, United States",
+    "appleMapsID": "IA41DFE0E00106761",
+    "latitude": 38.764257,
+    "longitude": -78.227327,
+    "name": "Range View Overlook"
+  },
+  "skyland": {
+    "address": "400 Skyland Upper Loop, Luray, VA 22835, United States",
+    "appleMapsID": "I4FB32AE24C01D3A",
+    "latitude": 38.592673,
+    "longitude": -78.380886,
+    "name": "Skyland"
+  },
+  "spelunkers": {
+    "address": "116 South St, Front Royal, VA 22630, United States",
+    "appleMapsID": "IBE51E9DA8D3E2C48",
+    "latitude": 38.912219,
+    "longitude": -78.192937,
+    "name": "Spelunker's Frozen Custard & Cavern Burgers"
+  },
+  "spottswood-dining-room": {
+    "address": "Big Meadows, Stanley, VA 22851, United States",
+    "appleMapsID": "IAFA86D700C3676BE",
+    "latitude": 38.529535,
+    "longitude": -78.441167,
+    "name": "Spottswood Dining Room"
+  },
+  "stony-man": {
+    "address": "Appalachian National Scenic Trail, Sperryville, VA 22740, United States",
+    "appleMapsID": "I351752F14C2BBF6D",
+    "latitude": 38.593194,
+    "longitude": -78.37555,
+    "name": "Stony Man Trailhead"
+  },
+  "three-blacksmiths": {
+    "address": "20 Main St, Sperryville, VA 22740, United States",
+    "appleMapsID": "I73E47805BEB56B5E",
+    "latitude": 38.658617,
+    "longitude": -78.229631,
+    "name": "Three Blacksmiths"
+  }
+}

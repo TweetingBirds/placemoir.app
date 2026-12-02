@@ -1,0 +1,97 @@
+{
+  "440-main": {
+    "address": "440 E Main Ave, Bowling Green, KY 42101, United States",
+    "latitude": 36.993166,
+    "longitude": -86.440507,
+    "name": "440 E Main Ave"
+  },
+  "cedar-sink-trail": {
+    "address": "Cedar Sink Trail, Park City, KY 42160, United States",
+    "appleMapsID": "IE1F82A778CB0B028",
+    "latitude": 37.15555,
+    "longitude": -86.160391,
+    "name": "Cedar Sink Trailhead"
+  },
+  "diamond-caverns": {
+    "address": "1900 Mammoth Cave Pkwy, Park City, KY 42160, United States",
+    "appleMapsID": "IC04A79207915746F",
+    "latitude": 37.11632,
+    "longitude": -86.0619,
+    "name": "Diamond Caverns"
+  },
+  "doyel-valley-overlook": {
+    "address": "Mammoth Cave Pkwy, Park City, KY 42160, United States",
+    "appleMapsID": "I46772104D0D36B6B",
+    "latitude": 37.163622,
+    "longitude": -86.093022,
+    "name": "Doyle Valley Overlook Parking"
+  },
+  "echo-river-springs-trail": {
+    "address": "Echo River Spring Trail, Cub Run, KY 42729, United States",
+    "appleMapsID": "I722814D13158621D",
+    "latitude": 37.179531,
+    "longitude": -86.111309,
+    "name": "Echo River Spring Trail Trailhead"
+  },
+  "green-river-bluffs-trail": {
+    "address": "Edmonson County, KY, United States",
+    "appleMapsID": "I75ACE90D4579229C",
+    "latitude": 37.190672,
+    "longitude": -86.101614,
+    "name": "Green River Bluffs Trail"
+  },
+  "green-river-ferry": {
+    "address": "Green River Ferry Rd, Cub Run, KY 42729, United States",
+    "latitude": 37.179252,
+    "longitude": -86.111201,
+    "name": "Green River Ferry Rd"
+  },
+  "historic-entrance": {
+    "address": "Cub Run, KY 42729, United States",
+    "appleMapsID": "IA36C5AFC769E6BDE",
+    "latitude": 37.18716,
+    "longitude": -86.10319,
+    "name": "Mammoth Cave Historic Entrance"
+  },
+  "houchin-ferry-campground": {
+    "address": "Houchin Ferry Rd, Brownsville, KY 42210, United States",
+    "appleMapsID": "I4A95654743D79E23",
+    "latitude": 37.20169,
+    "longitude": -86.237722,
+    "name": "Houchin Ferry Campground"
+  },
+  "lodge-at-mammoth-cave": {
+    "address": "171 Hotel Road, Mammoth Cave, KY 42259, United States",
+    "appleMapsID": "IF1FA05C8774BF5ED",
+    "latitude": 37.186006,
+    "longitude": -86.101168,
+    "name": "The Lodge At Mammoth Cave"
+  },
+  "mammoth-cave-campground": {
+    "address": "Maca Rr Bike And Hike Trail, Cub Run, KY 42729, United States",
+    "appleMapsID": "I10385D3DE0FB782C",
+    "latitude": 37.183561,
+    "longitude": -86.098062,
+    "name": "Mammoth Cave Campground"
+  },
+  "mammoth-cave-visitor-center": {
+    "address": "1 Mammoth Cave Pkwy, Mammoth Cave, KY 42259, United States",
+    "appleMapsID": "I35689920255D5ADE",
+    "latitude": 37.187022,
+    "longitude": -86.101071,
+    "name": "Mammoth Cave Visitor Center"
+  },
+  "maple-springs-trailhead": {
+    "address": "Raymer Hollow-Good Springs Connector, Cub Run, KY 42729, United States",
+    "appleMapsID": "I25A5DDC963DABC1",
+    "latitude": 37.205843,
+    "longitude": -86.138432,
+    "name": "Maple Springs Trailhead"
+  },
+  "sloans-crossing-pond-walk": {
+    "address": "Sloan's Crossing Pond Walk, Park City, KY 42160, United States",
+    "latitude": 37.150609,
+    "longitude": -86.09938,
+    "name": "Sloan's Crossing Pond Walk"
+  }
+}

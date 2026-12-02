@@ -1,0 +1,997 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "shenandoah",
+    "status": "draft",
+    "kind": "park",
+    "name": "Shenandoah along Skyline Drive",
+    "description": "A long weekend on the Blue Ridge: 105 miles of Skyline Drive by milepost, a night at Skyland or Big Meadows, waterfalls and rock scrambles off the ridge, and dinner down in Sperryville or Little Washington.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Virginia",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "blue-ridge-parkway"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/shen/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "hha",
+        "name": "Historic Hotels of America",
+        "url": "https://www.historichotels.org"
+      },
+      {
+        "id": "arlington-mag",
+        "name": "Arlington Magazine",
+        "url": "https://www.arlingtonmagazine.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "washingtonian",
+        "name": "Washingtonian",
+        "url": "https://www.washingtonian.com"
+      },
+      {
+        "id": "eater-dc",
+        "name": "Eater DC",
+        "url": "https://dc.eater.com"
+      },
+      {
+        "id": "michelin",
+        "name": "Michelin Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "nova-mag",
+        "name": "Northern Virginia Magazine",
+        "url": "https://northernvirginiamag.com"
+      },
+      {
+        "id": "washington-post",
+        "name": "The Washington Post",
+        "url": "https://www.washingtonpost.com"
+      },
+      {
+        "id": "ashburn-mag",
+        "name": "Ashburn Magazine",
+        "url": "https://ashburnmagazine.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "skyland",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.38076,
+          38.59268
+        ]
+      },
+      "properties": {
+        "name": "Skyland",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Rooms and small cabins in 28 buildings spread over the ridge at 3,680 feet, the highest point on Skyline Drive, with the Stony Man trail and Skyland Stables next door. Open late March to early November; no in-room phones.",
+        "address": "Skyline Dr, Milepost 41.7, Luray, VA 22835",
+        "locality": "Central District",
+        "sources": [
+          "concessioner",
+          "nps",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-meadows-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.44113,
+          38.52955
+        ]
+      },
+      "properties": {
+        "name": "Big Meadows Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Lodge rooms, suites and detached cabins a mile from the meadow at the center of the park, with a dining room, taproom and dark skies for stargazing. It opens in early May and stays open later than Skyland, to late November. Some rooms have wood-burning fireplaces.",
+        "address": "Skyline Dr, Milepost 51.2, Luray, VA 22835",
+        "locality": "Central District",
+        "sources": [
+          "concessioner",
+          "nps",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lewis-mountain-cabins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.47821,
+          38.43734
+        ]
+      },
+      "properties": {
+        "name": "Lewis Mountain Cabins",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Historic one- and two-room cabins with baths and a sheltered outdoor grill pit (the bunk-bed hiker's cabin has no bathroom), open April to early November. There's no kitchen or fridge, so bring a cooler, utensils and food. Check in at the campstore before 6 pm.",
+        "address": "Skyline Dr, Milepost 57.5, Elkton, VA 22827",
+        "locality": "Central District",
+        "sources": [
+          "concessioner",
+          "nps",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-meadows-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.43659,
+          38.52829
+        ]
+      },
+      "properties": {
+        "name": "Big Meadows Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's central campground, a short walk from the lodge, the wayside and Byrd Visitor Center. Sites are by reservation only, late March to late November. Bookings for 2027 open in early January, after a change of campground operator.",
+        "address": "Skyline Dr, Milepost 51.2, Luray, VA 22835",
+        "locality": "Central District",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mathews-arm-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.29588,
+          38.76342
+        ]
+      },
+      "properties": {
+        "name": "Mathews Arm Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The northern campground, with both reservable and first-come sites from late April to the start of November. The trail to Overall Run Falls, the park's tallest waterfall, starts at the registration lot.",
+        "address": "Skyline Dr, Milepost 22.2, Front Royal, VA 22630",
+        "locality": "North District",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "loft-mountain-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.6674,
+          38.25215
+        ]
+      },
+      "properties": {
+        "name": "Loft Mountain Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The big campground in the quieter South District, with a campstore, showers and laundry nearby. Mixed reservable and first-come sites, late April to the start of November. Doyles River Falls and Blackrock Summit are a short drive south.",
+        "address": "Skyline Dr, Milepost 79.5, Grottoes, VA 24441",
+        "locality": "South District",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mimslyn-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.46678,
+          38.6656
+        ]
+      },
+      "properties": {
+        "name": "The Mimslyn Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A Georgian Revival inn in downtown Luray that opened in 1931, now a Historic Hotels of America member, with 45 rooms and suites, a manor house and cottages, two restaurants, outdoor pools and a spa. Book here when the park lodges are full or closed for winter.",
+        "address": "401 W Main St, Luray, VA 22835",
+        "locality": "Luray",
+        "ids": {
+          "wikidata": "Q56426410"
+        },
+        "sources": [
+          "hha",
+          "arlington-mag",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hopkins-ordinary",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.22844,
+          38.65843
+        ]
+      },
+      "properties": {
+        "name": "Hopkins Ordinary",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A bed-and-breakfast with its own brewery in the 1820s cellar, on Sperryville's main street. Rooms have private baths and a hot breakfast, and the biergarten is a pleasant end to a day on Old Rag. Walk to dinner in town.",
+        "address": "47 Main St, Sperryville, VA 22740",
+        "locality": "Sperryville",
+        "sources": [
+          "washingtonian",
+          "eater-dc",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "inn-at-little-washington",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.1595,
+          38.7135
+        ]
+      },
+      "properties": {
+        "name": "The Inn at Little Washington",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Patrick O'Connell's celebrated restaurant and inn in the village of Washington, holding Michelin stars and Michelin Keys, a short drive east of Sperryville. Book the dining room well ahead, and plan the stay around dinner.",
+        "address": "309 Middle St, Washington, VA 22747",
+        "locality": "Washington",
+        "ids": {
+          "wikidata": "Q7742075"
+        },
+        "sources": [
+          "michelin",
+          "washingtonian",
+          "nova-mag",
+          "official"
+        ],
+        "match": {
+          "skip": "Apple's search returns a different inn 53 km away"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pollock-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.3804,
+          38.59297
+        ]
+      },
+      "properties": {
+        "name": "Pollock Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Skyland's full-service dining room, with big windows over the Shenandoah Valley, a summer patio and the Mountain Taproom next door. Save room for the blackberry ice cream pie. No reservations, so arrive early at peak times.",
+        "address": "Skyline Dr, Milepost 41.7, Luray, VA 22835",
+        "locality": "Central District",
+        "match": {
+          "query": "Pollock Dining Room Skyland"
+        },
+        "sources": [
+          "concessioner",
+          "nps",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spottswood-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.44113,
+          38.52955
+        ]
+      },
+      "properties": {
+        "name": "Spottswood Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Breakfast, lunch and dinner in the main building of Big Meadows Lodge, with a pet-friendly terrace and the New Market Taproom for a drink after. First come, first served; ask the front desk for a lunch to go before a hike.",
+        "address": "Skyline Dr, Milepost 51.2, Luray, VA 22835",
+        "locality": "Central District",
+        "match": {
+          "query": "Spottswood Dining Room Big Meadows Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "nps",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-meadows-wayside",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.43842,
+          38.51745
+        ]
+      },
+      "properties": {
+        "name": "Big Meadows Wayside",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A casual counter for sit-down or carry-out meals, plus grab-and-go food, groceries and camping supplies, next to the only gas station in the park, so fill up here. Food service runs late April to early November; the store stays open to late November.",
+        "address": "Skyline Dr, Milepost 51.2, Luray, VA 22835",
+        "locality": "Central District",
+        "sources": [
+          "concessioner",
+          "nps",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "three-blacksmiths",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.22951,
+          38.65869
+        ]
+      },
+      "properties": {
+        "name": "Three Blacksmiths",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A 20-seat tasting-menu restaurant with an open-hearth kitchen and a weekly menu built on Rappahannock County produce. There's one 7 pm seating, Wednesday to Saturday, booked online only, and dinner can run four hours; reserve well before the trip.",
+        "address": "20 Main St, Sperryville, VA 22740",
+        "locality": "Sperryville",
+        "sources": [
+          "washingtonian",
+          "eater-dc",
+          "washington-post",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pen-druid",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.2132,
+          38.6522
+        ]
+      },
+      "properties": {
+        "name": "Pen Druid",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A farm brewery near the Route 522 and 231 junction making wild-fermented, barrel-aged beer, natural cider and wine, with mountain views and food from the Sumac wood-fired kitchen. Hours change with the seasons, so check before you drive.",
+        "address": "3863 Sperryville Pike, Sperryville, VA 22740",
+        "locality": "Sperryville",
+        "sources": [
+          "washingtonian",
+          "eater-dc",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "patty-os-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.15965,
+          38.71431
+        ]
+      },
+      "properties": {
+        "name": "Patty O's Cafe & Bakery",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "The Inn at Little Washington's casual cafe in a former gas station across the street, with a bakery counter, bar and dining room. Lunch Monday to Saturday, Sunday brunch and dinner every night but Wednesday; a way to taste the Inn without the full splurge.",
+        "address": "389 Main St, Washington, VA 22747",
+        "locality": "Washington",
+        "sources": [
+          "eater-dc",
+          "washingtonian",
+          "nova-mag",
+          "michelin",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spelunkers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.1924,
+          38.9119
+        ]
+      },
+      "properties": {
+        "name": "Spelunker's Frozen Custard & Cavern Burgers",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An old-school Front Royal burger-and-frozen-custard joint a few minutes from the north entrance of Skyline Drive. Use the drive-thru for a quick stop before or after a hike.",
+        "address": "116 South St, Front Royal, VA 22630",
+        "locality": "Front Royal",
+        "match": {
+          "query": "Spelunker's"
+        },
+        "sources": [
+          "eater-dc",
+          "ashburn-mag"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skyline-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.19259,
+          38.90305
+        ]
+      },
+      "properties": {
+        "name": "Skyline Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The only public road through the park, 105 miles along the Blue Ridge crest from Front Royal to Rockfish Gap, with mileposts on the west side. Allow about three hours end to end at 35 mph. Weather closes sections often; text SHENALERTS to 888777 for updates.",
+        "address": "Skyline Dr, Milepost 0, Front Royal, VA 22630",
+        "locality": "North District",
+        "ids": {
+          "wikidata": "Q911052"
+        },
+        "match": {
+          "skip": "A 105-mile road, not a single place; pinned at the north entrance"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dickey-ridge-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.20465,
+          38.87174
+        ]
+      },
+      "properties": {
+        "name": "Dickey Ridge Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The first stop from Front Royal, with rangers, a park store and an orientation film. It is the visitor center that stays open through winter, Friday to Tuesday 9 to 4:30, when the drive is open. The Fox Hollow and Snead Farm trails start here.",
+        "address": "Skyline Dr, Milepost 4.6, Front Royal, VA 22630",
+        "locality": "North District",
+        "ids": {
+          "wikidata": "Q35985530"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "byrd-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.43674,
+          38.51778
+        ]
+      },
+      "properties": {
+        "name": "Byrd Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The visitor center at Big Meadows, with exhibits, a park store and rangers to help plan hikes. Open seasonally from spring to late fall, Thursday to Monday; it closed early for the 2026 season because of poor weather on the drive.",
+        "address": "Skyline Dr, Milepost 51, Luray, VA 22835",
+        "locality": "Central District",
+        "ids": {
+          "wikidata": "Q35991284"
+        },
+        "match": {
+          "query": "Harry F. Byrd Sr. Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-meadows",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.43848,
+          38.51649
+        ]
+      },
+      "properties": {
+        "name": "Big Meadows",
+        "category": "park",
+        "section": "see",
+        "notes": "A surprising open meadow on the mountaintop in the middle of the park, good for watching wildlife and, on clear nights, the stars. Lodge, wayside, campground and visitor center are all within a short walk.",
+        "address": "Skyline Dr, Milepost 51, Luray, VA 22835",
+        "locality": "Central District",
+        "ids": {
+          "wikidata": "Q4906002"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rapidan-camp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.41952,
+          38.49076
+        ]
+      },
+      "properties": {
+        "name": "Rapidan Camp",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Herbert and Lou Henry Hoover's rustic retreat during his presidency, now a National Historic Landmark with exhibits on the First Couple. The road is closed to private cars: walk the 4-mile round trip from Milam Gap (mile 52.8) or book a shuttle bus tour.",
+        "address": "Mill Prong Trail, Rapidan Rd, Madison County, VA",
+        "locality": "Central District",
+        "ids": {
+          "wikidata": "Q7294243"
+        },
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "skip": "Apple lists only Rapidan Rd"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "range-view-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.22753,
+          38.76436
+        ]
+      },
+      "properties": {
+        "name": "Range View Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A south-facing view from 2,810 feet straight down the spine of the park, from Keyser Mountain to Old Rag and Stony Man in the distance. One of the first big views on a drive south from Front Royal.",
+        "address": "Skyline Dr, Front Royal, VA 22630",
+        "locality": "North District",
+        "ids": {
+          "wikidata": "Q97478198"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marys-rock-tunnel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.31183,
+          38.6534
+        ]
+      },
+      "properties": {
+        "name": "Marys Rock Tunnel",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The tunnel at mile 32.2, just south of Thornton Gap. Turn on your headlights, and check that an RV or trailer clears 12 feet 8 inches before you go through.",
+        "address": "Skyline Dr, Milepost 32.2, Luray, VA 22835",
+        "locality": "Central District",
+        "ids": {
+          "wikidata": "Q28230503"
+        },
+        "match": {
+          "skip": "A road tunnel; Apple has no fitting listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crescent-rock-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.38309,
+          38.56222
+        ]
+      },
+      "properties": {
+        "name": "Crescent Rock Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A west-facing overlook at 3,550 feet with the best roadside view of Hawksbill, the park's highest peak, and a sign about the families who were moved out to make the park.",
+        "address": "Skyline Dr, Milepost 44.4, Luray, VA 22835",
+        "locality": "Central District",
+        "ids": {
+          "wikidata": "Q97431146"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-rag",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.29374,
+          38.57004
+        ]
+      },
+      "properties": {
+        "name": "Old Rag Mountain",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's most famous hike: a 9.4-mile circuit with a long rock scramble and a 360-degree summit view. From March to November you need a day-use ticket bought in advance. The main lot is closed for work into early 2027; use the overflow lots. No pets.",
+        "address": "Old Rag Parking Area, Nethers Rd, Etlan, VA 22719",
+        "locality": "Old Rag",
+        "match": {
+          "skip": "Summit; Apple's trailhead listing is 8 km away"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stony-man",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.37549,
+          38.593
+        ]
+      },
+      "properties": {
+        "name": "Stony Man",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.6-mile round trip on the Appalachian Trail to the park's second-highest peak, with a big view over the valley to Massanutten Mountain. Start at the north Skyland entrance. No pets on this trail.",
+        "address": "Skyline Dr, Milepost 41.7, Luray, VA 22835",
+        "locality": "Central District",
+        "match": {
+          "query": "Stony Man Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hawksbill-summit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.39326,
+          38.54372
+        ]
+      },
+      "properties": {
+        "name": "Hawksbill Summit",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The highest point in the park at 4,050 feet. From Upper Hawksbill parking it's a gentle 2.1 miles round trip to a stone platform with a full-circle view; the route from Hawksbill Gap (mile 45.5) is shorter but steeper.",
+        "address": "Skyline Dr, Milepost 46.5, Luray, VA 22835",
+        "locality": "Central District",
+        "match": {
+          "skip": "Summit; Apple lists only the Upper Hawksbill parking"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dark-hollow-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.43078,
+          38.51967
+        ]
+      },
+      "properties": {
+        "name": "Dark Hollow Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, steep descent of under a mile beside a stream to a waterfall near Big Meadows, one of the busiest trails in the park. The climb back is the hard part, and the rocks get slick when wet. No pets.",
+        "address": "Skyline Dr, Milepost 50.7, Luray, VA 22835",
+        "locality": "Central District",
+        "match": {
+          "query": "Dark Hollow Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "whiteoak-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.38288,
+          38.58589
+        ]
+      },
+      "properties": {
+        "name": "Whiteoak Canyon",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4.6-mile round trip from the Skyline Drive lot down to a ledge facing the upper falls, past cascades that have drawn hikers since the early Skyland days. About 1,000 feet of climbing on the way back.",
+        "address": "Skyline Dr, Milepost 42.6, Luray, VA 22835",
+        "locality": "Central District",
+        "match": {
+          "skip": "Apple's White Oak Canyon listing is the lower trailhead, 6 km away"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "limberlost",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.38121,
+          38.57999
+        ]
+      },
+      "properties": {
+        "name": "Limberlost Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A fully accessible 1.3-mile loop on a crushed-greenstone path through the woods, with mountain laurel in late spring. Wheelchair users can do the whole loop. No pets.",
+        "address": "Skyline Dr, Milepost 43, Luray, VA 22835",
+        "locality": "Central District",
+        "match": {
+          "query": "Limberlost Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bearfence-mountain",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.46702,
+          38.45236
+        ]
+      },
+      "properties": {
+        "name": "Bearfence Mountain",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.4-mile loop with a short, hands-on rock scramble to a 360-degree view. Fun for confident hikers; skip it if you mind heights or the rock is wet or icy. No pets.",
+        "address": "Skyline Dr, Milepost 56.4, Elkton, VA 22827",
+        "locality": "Central District",
+        "match": {
+          "query": "Bearfence Loop Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "marys-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.3216,
+          38.65915
+        ]
+      },
+      "properties": {
+        "name": "Marys Rock",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.7-mile round trip on the Appalachian Trail from the Panorama lot at Thornton Gap to a rocky viewpoint over the valley and Massanutten Mountain. Panorama has restrooms and is open all year.",
+        "address": "Skyline Dr, Milepost 31.5, Luray, VA 22835",
+        "locality": "Central District",
+        "match": {
+          "query": "Marys Rock Summit Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "overall-run-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.2823,
+          38.76107
+        ]
+      },
+      "properties": {
+        "name": "Overall Run Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 5.1-mile round trip through Wilderness to the park's tallest waterfall, 93 feet. Go after rain; in dry spells it can barely trickle. When the campground is closed, park at mile 21 and take the Appalachian Trail, about a mile longer.",
+        "address": "Skyline Dr, Milepost 22.1, Front Royal, VA 22630",
+        "locality": "North District",
+        "match": {
+          "query": "Overall Run Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "doyles-river-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.68291,
+          38.25421
+        ]
+      },
+      "properties": {
+        "name": "Doyles River Falls",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.3-mile round trip down to an upper and a lower waterfall in a quiet Wilderness valley in the South District. Expect a stream crossing and almost 1,200 feet of climbing back to the car.",
+        "address": "Skyline Dr, Milepost 81.1, Grottoes, VA 24441",
+        "locality": "South District",
+        "match": {
+          "query": "Doyles River Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blackrock-summit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.73335,
+          38.22306
+        ]
+      },
+      "properties": {
+        "name": "Blackrock Summit",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1-mile loop on the Appalachian Trail to a jumble of boulders with wide views over the Shenandoah Valley. Kids can follow the TRACK Trail brochure, and leashed dogs are welcome.",
+        "address": "Skyline Dr, Milepost 84.4, Grottoes, VA 24441",
+        "locality": "South District",
+        "match": {
+          "query": "Blackrock Summit Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

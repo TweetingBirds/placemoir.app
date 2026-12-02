@@ -1,0 +1,162 @@
+{
+  "12-gage-restaurant": {
+    "address": "102 US-90, Marathon, TX 79842, United States",
+    "appleMapsID": "I87D495576E304CA3",
+    "latitude": 30.206793,
+    "longitude": -103.245941,
+    "name": "12 Gage Restaurant"
+  },
+  "big-bend-holiday-hotel": {
+    "address": "100 Ivey Rd, Terlingua, TX 79852, United States",
+    "appleMapsID": "I949AC008C6A6E7FB",
+    "latitude": 29.321152,
+    "longitude": -103.616791,
+    "name": "Big Bend Holiday Hotel"
+  },
+  "boquillas-canyon-trail": {
+    "address": "207 W Lockhart Ave, Alpine, TX 79830, United States",
+    "appleMapsID": "ICD994872D07C5424",
+    "latitude": 29.200671,
+    "longitude": -102.919408,
+    "name": "Boquillas Canyon Trail Trailhead"
+  },
+  "boquillas-crossing": {
+    "address": "36 Boquillas Crossing, Alpine, TX 79834, United States",
+    "appleMapsID": "IE9BA3B34404FDD3B",
+    "latitude": 29.190041,
+    "longitude": -102.946765,
+    "name": "Boquillas Crossing Port of Entry"
+  },
+  "brick-vault-brewery-barbecue": {
+    "address": "102 NW First St,Hwy 90, Marathon, , TX 79842, United States",
+    "appleMapsID": "I4DFD92EE7D23D8AA",
+    "latitude": 30.206677,
+    "longitude": -103.245119,
+    "name": "Brick Vault"
+  },
+  "chisos-basin-campground": {
+    "address": "Alpine, TX 79830, United States",
+    "appleMapsID": "I3DAE10CCC8A1C63F",
+    "latitude": 29.275497,
+    "longitude": -103.302407,
+    "name": "Chisos Basin Campground"
+  },
+  "chisos-basin-visitor-center": {
+    "address": "142 Park Route 14, Alpine, TX 79834, United States",
+    "appleMapsID": "IE3766D2056C89A01",
+    "latitude": 29.270398,
+    "longitude": -103.300401,
+    "name": "Chisos Basin Visitor Center"
+  },
+  "chisos-mountains-lodge": {
+    "address": "1 Basin Rural Station, Big Bend National Park, TX 79834, United States",
+    "appleMapsID": "I3810C9B17CE33168",
+    "latitude": 29.270448,
+    "longitude": -103.299351,
+    "name": "Chisos Mountains Lodge"
+  },
+  "fossil-discovery-exhibit": {
+    "address": "1 Panther Junction Sewage Plant Road, Alpine, TX 79834, United States",
+    "appleMapsID": "IBB70B969225BDB52",
+    "latitude": 29.419003,
+    "longitude": -103.13718,
+    "name": "Fossil Discovery Exhibit"
+  },
+  "gage-hotel": {
+    "address": "102 NW First St-Hwy 90 W, Marathon, TX 79842, United States",
+    "appleMapsID": "I201BBFD3DBDDA85",
+    "latitude": 30.206901,
+    "longitude": -103.246183,
+    "name": "Gage Hotel"
+  },
+  "grapevine-hills-trail": {
+    "address": "Grapevine Hills Trail, Alpine, TX 79830, United States",
+    "appleMapsID": "I2AAED9B37FEC7C45",
+    "latitude": 29.410472,
+    "longitude": -103.207682,
+    "name": "Grapevine Hills Trail Trailhead"
+  },
+  "hot-springs-historic-trail": {
+    "address": "Terlingua, TX 79852, United States",
+    "appleMapsID": "I8CE58FD245B86987",
+    "latitude": 29.177476,
+    "longitude": -102.999276,
+    "name": "Hot Springs Historic Trailhead"
+  },
+  "lajitas-golf-resort": {
+    "address": "21701 FM 170, Lajitas, TX 79852, United States",
+    "appleMapsID": "ID6C94AA35705F1AD",
+    "latitude": 29.260873,
+    "longitude": -103.775144,
+    "name": "Lajitas Golf Resort"
+  },
+  "lost-mine-trail": {
+    "address": "Lost Mine Trail, Alpine, TX 79830, United States",
+    "appleMapsID": "I7F871B5DEAF5E168",
+    "latitude": 29.274408,
+    "longitude": -103.286341,
+    "name": "Lost Mine Trail Trailhead"
+  },
+  "lower-burro-mesa-pouroff": {
+    "address": "Lower Burro Mesa Trail, Alpine, TX 79830, United States",
+    "appleMapsID": "IFEA9A79BA8C29966",
+    "latitude": 29.234096,
+    "longitude": -103.407049,
+    "name": "Lower Burro Mesa Pouroff Trail Trailhead"
+  },
+  "panther-junction-visitor-center": {
+    "address": "1 Panther Junction Sewage Plant Road, Alpine, TX 79834, United States",
+    "appleMapsID": "I3A687529B5F3EB73",
+    "latitude": 29.327931,
+    "longitude": -103.205977,
+    "name": "Panther Junction Visitor Center"
+  },
+  "rio-grande-village-campground": {
+    "address": "Nature Trail, Terlingua, TX 79852, United States",
+    "appleMapsID": "I19C9BE68B6B195F2",
+    "latitude": 29.18019,
+    "longitude": -102.955626,
+    "name": "Rio Grande Village Campground"
+  },
+  "rio-grande-village-nature-trail": {
+    "address": "Nature Trail, Alpine, TX 79830, United States",
+    "appleMapsID": "I2969A8B3D211B3E",
+    "latitude": 29.179197,
+    "longitude": -102.95408,
+    "name": "Rio Grande Village Nature Trail Trailhead"
+  },
+  "santa-elena-canyon-overlook": {
+    "address": "Terlingua, TX 79852, United States",
+    "appleMapsID": "I687F843381BB6A24",
+    "latitude": 29.168257,
+    "longitude": -103.604081,
+    "name": "Santa Elena Canyon Overlook"
+  },
+  "santa-elena-canyon-trail": {
+    "address": "Santa Elena Canyon Trail, Terlingua, TX 79852, United States",
+    "appleMapsID": "I5122FD83D60E13C2",
+    "latitude": 29.167357,
+    "longitude": -103.610413,
+    "name": "Santa Elena Canyon Trail Trailhead"
+  },
+  "sotol-vista": {
+    "address": "Sotol Vista Overlook, Terlingua, TX 79852, United States",
+    "latitude": 29.214528,
+    "longitude": -103.374942,
+    "name": "Sotol Vista Overlook"
+  },
+  "starlight-theatre": {
+    "address": "631 Ivey Road, Terlingua, TX 79852, United States",
+    "appleMapsID": "I92AD642E7A922078",
+    "latitude": 29.321301,
+    "longitude": -103.61676,
+    "name": "Starlight Theatre Restaurant & Saloon"
+  },
+  "willow-house": {
+    "address": "23112 FM 170, Terlingua, TX 79852, United States",
+    "appleMapsID": "IC42685BB6F593354",
+    "latitude": 29.326076,
+    "longitude": -103.572745,
+    "name": "Willow House"
+  }
+}

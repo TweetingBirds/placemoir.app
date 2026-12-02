@@ -1,0 +1,202 @@
+{
+  "anhinga-trail": {
+    "address": "Anhinga Trail, Homestead, FL 33030, United States",
+    "latitude": 25.382102,
+    "longitude": -80.609556,
+    "name": "Anhinga Trail"
+  },
+  "bobcat-boardwalk": {
+    "address": "5300 SW Eighth St, Homestead, FL 33030, United States",
+    "appleMapsID": "I76817A4A1CC63E36",
+    "latitude": 25.755742,
+    "longitude": -80.766423,
+    "name": "Bobcat Boardwalk Trailhead"
+  },
+  "camellia-street-grill": {
+    "address": "202 Camellia St W, Everglades City, FL 34139, United States",
+    "appleMapsID": "I628B53FFDF449E3E",
+    "latitude": 25.866218,
+    "longitude": -81.385831,
+    "name": "Camellia Street Grill"
+  },
+  "chefs-on-the-run": {
+    "address": "10 E Mowry Dr, Homestead, FL 33030, United States",
+    "appleMapsID": "I674AF7D473C283B9",
+    "latitude": 25.469677,
+    "longitude": -80.476877,
+    "name": "Chefs on the Run Assorted Cuisine"
+  },
+  "city-seafood": {
+    "address": "702 Begonia St, Everglades City, FL 34139, United States",
+    "appleMapsID": "I1F2B0964A6112ABB",
+    "latitude": 25.866701,
+    "longitude": -81.384941,
+    "name": "City Seafood Restaurant & Market"
+  },
+  "ernest-f-coe-visitor-center": {
+    "address": "40001 State Hwy 9336, Homestead, FL 33196, United States",
+    "appleMapsID": "I81D4CE57674026E7",
+    "latitude": 25.395312,
+    "longitude": -80.583106,
+    "name": "Ernest F. Coe Visitor Center"
+  },
+  "flamingo-boat-tours": {
+    "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034, United States",
+    "appleMapsID": "I5376374AFFB31523",
+    "latitude": 25.14292,
+    "longitude": -80.922643,
+    "name": "Flamingo Marina"
+  },
+  "flamingo-campground": {
+    "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034, United States",
+    "appleMapsID": "I6F271B31DA31B83C",
+    "latitude": 25.136373,
+    "longitude": -80.941386,
+    "name": "Flamingo Campground"
+  },
+  "flamingo-eco-tents": {
+    "address": "1 Flamingo Lodge Hwy, FL 33034, United States",
+    "appleMapsID": "IB710A34D8FC51F8A",
+    "latitude": 25.141418,
+    "longitude": -80.923793,
+    "name": "Flamingo Adventures"
+  },
+  "flamingo-lodge": {
+    "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034, United States",
+    "appleMapsID": "I7FEA5C9B041F231",
+    "latitude": 25.139384,
+    "longitude": -80.927053,
+    "name": "Flamingo Lodge"
+  },
+  "flamingo-restaurant": {
+    "address": "1 Flamingo Lodge Hwy, Homestead, FL 33034, United States",
+    "appleMapsID": "I4E1A8981189F5414",
+    "latitude": 25.139792,
+    "longitude": -80.925926,
+    "name": "Flamingo Restaurant"
+  },
+  "gulf-coast-visitor-center": {
+    "address": "815 Oyster Bar Ln, Everglades City, FL 34114, United States",
+    "appleMapsID": "IA75AC16887675529",
+    "latitude": 25.845589,
+    "longitude": -81.38682,
+    "name": "Marjory Stoneman Douglas Visitor Center"
+  },
+  "guy-bradley-visitor-center": {
+    "address": "1 Flamingo Lodge Hwy, FL 33034, United States",
+    "appleMapsID": "I311915B5D1C468A5",
+    "latitude": 25.141244,
+    "longitude": -80.923936,
+    "name": "Guy Bradley Visitor Center"
+  },
+  "hells-bay-canoe-trail": {
+    "address": "Homestead, FL 33030, United States",
+    "appleMapsID": "I9703DA79727F8E95",
+    "latitude": 25.232492,
+    "longitude": -80.823256,
+    "name": "Hells Bay Canoe Trail"
+  },
+  "ivey-house": {
+    "address": "605 Buckner Ave, Everglades City, FL 34139, United States",
+    "appleMapsID": "I3AD46D08A2AF757E",
+    "latitude": 25.866464,
+    "longitude": -81.383897,
+    "name": "Ivey House Everglades Adventures Hotel"
+  },
+  "long-pine-key-campground": {
+    "address": "40001 Ingraham Hwy, Homestead, FL 33196, United States",
+    "appleMapsID": "I200D2FA751C3C355",
+    "latitude": 25.3979,
+    "longitude": -80.65697,
+    "name": "Long Pine Key Campground"
+  },
+  "mahogany-hammock-trail": {
+    "address": "Mahogany Hammock Boardwalk, Homestead, FL 33030, United States",
+    "appleMapsID": "I54586A2A69854F35",
+    "latitude": 25.323689,
+    "longitude": -80.832017,
+    "name": "Mahogany Hammock Trailhead"
+  },
+  "museum-of-the-everglades": {
+    "address": "105 W Broadway Ave, Everglades City, FL 34139, United States",
+    "appleMapsID": "IEBBBD535CD8A160D",
+    "latitude": 25.857266,
+    "longitude": -81.385951,
+    "name": "Museum of the Everglades"
+  },
+  "nike-missile-site-hm69": {
+    "address": "40001 State Road 9336, Homestead, FL 33034, United States",
+    "appleMapsID": "I88A4563F04422A4B",
+    "latitude": 25.369563,
+    "longitude": -80.684602,
+    "name": "HM69 Nike Missile Base"
+  },
+  "pa-hay-okee-overlook": {
+    "address": "Miami-Dade County, FL, United States",
+    "appleMapsID": "IE584FD0CAAFA82D3",
+    "latitude": 25.440935,
+    "longitude": -80.783356,
+    "name": "Pa-Hay-Okee Overlook"
+  },
+  "pit-bar-b-q": {
+    "address": "16400 SW Eighth St, Miami, FL 33194, United States",
+    "appleMapsID": "I614A278292C8D897",
+    "latitude": 25.760539,
+    "longitude": -80.461595,
+    "name": "The Pit BBQ"
+  },
+  "robert-is-here": {
+    "address": "19200 SW 344th St, Homestead, FL 33034, United States",
+    "appleMapsID": "IF2BC12DF979E3097",
+    "latitude": 25.447499,
+    "longitude": -80.501772,
+    "name": "Robert Is Here Fruit Stand and Farm"
+  },
+  "rod-and-gun-club": {
+    "address": "200 W Broadway, Everglades City, FL 34139, United States",
+    "appleMapsID": "ID470CF6BC03D4DB9",
+    "latitude": 25.858251,
+    "longitude": -81.387266,
+    "name": "Rod & Gun Club"
+  },
+  "royal-palm-visitor-center": {
+    "address": "40001 State Road 9336, Homestead, FL 33034, United States",
+    "appleMapsID": "ICBB342CEDEF0AE62",
+    "latitude": 25.395316,
+    "longitude": -80.58309,
+    "name": "Royal Palm Visitor Center"
+  },
+  "shark-valley-observation-tower": {
+    "address": "Shark Valley Tower Trail, Homestead, FL 33030, United States",
+    "appleMapsID": "I938BA8A350F440DF",
+    "latitude": 25.656093,
+    "longitude": -80.766464,
+    "name": "Shark Valley Lookout Tower"
+  },
+  "shark-valley-visitor-center": {
+    "address": "36000 SW 8th Street, Miami, FL 33194, United States",
+    "appleMapsID": "IF74B87198EDA4548",
+    "latitude": 25.756962,
+    "longitude": -80.765351,
+    "name": "Shark Valley Visitor Center"
+  },
+  "shivers-bbq": {
+    "address": "28001 S Dixie Hwy, Homestead, FL 33033, United States",
+    "appleMapsID": "I7DF27BEA3D3E6F8D",
+    "latitude": 25.506109,
+    "longitude": -80.439219,
+    "name": "Shiver's BBQ"
+  },
+  "snake-bight-trail": {
+    "address": "Snake Bight Tram Trail, FL, United States",
+    "latitude": 25.191104,
+    "longitude": -80.874202,
+    "name": "Snake Bight Tram Trail"
+  },
+  "west-lake-trail": {
+    "address": "West Lake Boardwalk, Homestead, FL 33030, United States",
+    "latitude": 25.213164,
+    "longitude": -80.851118,
+    "name": "West Lake Boardwalk"
+  }
+}

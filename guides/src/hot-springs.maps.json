@@ -1,0 +1,118 @@
+{
+  "arlington-resort-hotel": {
+    "address": "239 Central Ave, Hot Springs National Park, AR 71901, United States",
+    "appleMapsID": "I1661FCEB23469B96",
+    "latitude": 34.516758,
+    "longitude": -93.053146,
+    "name": "The Arlington Resort Hotel & Spa"
+  },
+  "bathhouse-row": {
+    "address": "101 Reserve St, Hot Springs National Park, AR 71901, United States",
+    "appleMapsID": "IB55432F94E3266E1",
+    "latitude": 34.513764,
+    "longitude": -93.053554,
+    "name": "Bathhouse Row"
+  },
+  "delucas-pizzeria": {
+    "address": "833 Central Ave, Hot Springs, AR 71901, United States",
+    "appleMapsID": "I4B93F7E817210392",
+    "latitude": 34.508284,
+    "longitude": -93.054176,
+    "name": "Deluca's Pizza"
+  },
+  "eden-hotel-hale": {
+    "address": "341 Central Ave, Hot Springs , AR 71901, United States",
+    "appleMapsID": "I7CE65D2F85B9339F",
+    "latitude": 34.514562,
+    "longitude": -93.053436,
+    "name": "Eden"
+  },
+  "fordyce-bathhouse-visitor-center": {
+    "address": "369 Central Ave, Hot Springs, AR 71901, United States",
+    "appleMapsID": "I94C15DA0CA7BBB63",
+    "latitude": 34.51377,
+    "longitude": -93.053412,
+    "name": "Fordyce Bathhouse Visitor Center"
+  },
+  "goat-rock-trail": {
+    "address": "Goat Rock Trail, Hot Springs National Park, AR 71901, United States",
+    "latitude": 34.528094,
+    "longitude": -93.038163,
+    "name": "Goat Rock Trail"
+  },
+  "grand-promenade": {
+    "address": "Grand Promenade, Hot Springs National Park, AR 71901, United States",
+    "latitude": 34.515721,
+    "longitude": -93.052536,
+    "name": "Grand Promenade"
+  },
+  "gulpha-gorge-campground": {
+    "address": "305 Gulpha Gorge Road, Hot Springs, AR 71901, United States",
+    "appleMapsID": "IA0AE371DAB1023D5",
+    "latitude": 34.52383,
+    "longitude": -93.036316,
+    "name": "Gulpha Gorge Campground"
+  },
+  "hot-springs-mountain-tower": {
+    "address": "Hot Springs, AR, United States",
+    "appleMapsID": "I685E6B67C6A311ED",
+    "latitude": 34.5174,
+    "longitude": -93.04586,
+    "name": "Hot Springs Mountain"
+  },
+  "hotel-hale": {
+    "address": "341 Central Ave, Hot Springs, AR 71901, United States",
+    "appleMapsID": "IEF6FCCE76258A4C",
+    "latitude": 34.514574,
+    "longitude": -93.053414,
+    "name": "Hotel Hale"
+  },
+  "mcclards-bar-b-q": {
+    "address": "505 Albert Pike Rd, Hot Springs, AR 71901, United States",
+    "appleMapsID": "IFE381D7C1F9868A6",
+    "latitude": 34.496066,
+    "longitude": -93.074766,
+    "name": "McClard's Bar-B-Q"
+  },
+  "ohio-club": {
+    "address": "336 Central Ave, Hot Springs, AR 71901, United States",
+    "appleMapsID": "IDEAC94F225E9E5B7",
+    "latitude": 34.514787,
+    "longitude": -93.053862,
+    "name": "The Ohio Club"
+  },
+  "pancake-shop": {
+    "address": "216 Central Ave, Hot Springs, AR 71901, United States",
+    "appleMapsID": "I479C45C409EF7804",
+    "latitude": 34.517148,
+    "longitude": -93.054352,
+    "name": "The Pancake Shop"
+  },
+  "peak-trail": {
+    "address": "Peak Trail, Hot Springs National Park, AR 71901, United States",
+    "latitude": 34.516184,
+    "longitude": -93.049859,
+    "name": "Peak Trail"
+  },
+  "quapaw-baths-spa": {
+    "address": "413 Central Ave, Hot Springs National Park, AR 71901, United States",
+    "appleMapsID": "IF6E863BDA5A11F06",
+    "latitude": 34.513312,
+    "longitude": -93.053604,
+    "name": "Quapaw Baths & Spa"
+  },
+  "superior-bathhouse-brewery": {
+    "address": "329 Central Ave, Hot Springs, AR 71901, United States",
+    "appleMapsID": "I41BAE6CF2FE0A8EB",
+    "latitude": 34.514858,
+    "longitude": -93.053354,
+    "name": "Superior Bathhouse Brewery"
+  },
+  "waters-hotel": {
+    "address": "340 Central Ave, Hot Springs, AR 71901, United States",
+    "appleMapsID": "ID446120660B053ED",
+    "latitude": 34.514639,
+    "longitude": -93.053967,
+    "name": "The Waters Hot Springs, Tapestry Collection by Hilton"
+  }
+}
