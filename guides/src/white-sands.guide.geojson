@@ -1,0 +1,404 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "white-sands",
+    "status": "draft",
+    "kind": "park",
+    "name": "White Sands from Dunes Drive to the Alkali Flat",
+    "description": "Two days in the world's largest gypsum dunefield: the drive into the white dunes, sledding down a slip face, a hike to the edge of an ancient lakebed, and Texas-style barbecue up the mountain in Cloudcroft.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "New Mexico",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "carlsbad-caverns"
+    ],
+    "sources": [
+      {
+        "id": "nm-state-parks",
+        "name": "New Mexico State Parks",
+        "url": "https://www.emnrd.nm.gov/spd/"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/whsa/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "nm-magazine",
+        "name": "New Mexico Magazine (New Mexico Tourism Department)",
+        "url": "https://www.newmexicomagazine.org"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "edible-nm",
+        "name": "Edible New Mexico",
+        "url": "https://www.ediblenm.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "oliver-lee-memorial-state-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.916,
+          32.7467
+        ]
+      },
+      "properties": {
+        "name": "Oliver Lee Memorial State Park",
+        "category": "campground",
+        "section": "stay",
+        "notes": "There's no camping in the park right now, so this is the nearest campground, about 30 minutes away at the mouth of Dog Canyon. Sites are dry and rocky with wide views over the basin. Some can be reserved all year. Entrance roadwork runs through December 2026.",
+        "address": "409 Dog Canyon Rd, Alamogordo, NM 88310",
+        "locality": "Alamogordo",
+        "ids": {
+          "wikidata": "Q14706084"
+        },
+        "sources": [
+          "nm-state-parks",
+          "nps",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-lodge-cloudcroft",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.7447,
+          32.95208
+        ]
+      },
+      "properties": {
+        "name": "The Lodge at Cloudcroft",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A mountain resort at almost 9,000 feet, opened by the railroad in 1899; today's lodge was rebuilt in 1911 after a fire. It has its own golf course, the restaurant 1899, and a resident ghost named Rebecca. Nights are cool after a hot day in the dunes; allow about 45 minutes to the park.",
+        "address": "601 Corona Pl, Cloudcroft, NM 88317",
+        "locality": "Cloudcroft",
+        "sources": [
+          "nm-magazine",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "heart-of-the-desert",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.98561,
+          32.98723
+        ]
+      },
+      "properties": {
+        "name": "Heart of the Desert Pistachios & Wine",
+        "category": "winery",
+        "section": "eat",
+        "notes": "New Mexico's largest producing pistachio farm, just north of Alamogordo, where the nuts are still processed on site. The free farm tour runs weekdays at 1:30 pm; afterwards taste the wines, or stay for happy hour on the patio under the trees. Buy a bag for your dune picnic.",
+        "address": "7288 Hwy 54/70, Alamogordo, NM 88310",
+        "locality": "Alamogordo",
+        "sources": [
+          "nm-magazine",
+          "edible-nm",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mad-jacks-mountaintop-barbecue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.74746,
+          32.96116
+        ]
+      },
+      "properties": {
+        "name": "Mad Jack's Mountaintop Barbecue",
+        "category": "barbecue",
+        "section": "eat",
+        "notes": "Texas-style barbecue in Cloudcroft, famous for its brisket and for the line that forms before opening. It's open Thursday to Sunday from 11 am until the meat sells out, so come early and check its Facebook or Instagram for the day's news.",
+        "address": "105 James Canyon Hwy, Cloudcroft, NM 88317",
+        "locality": "Cloudcroft",
+        "sources": [
+          "nm-magazine",
+          "edible-nm",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "white-sands-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.1725,
+          32.7797
+        ]
+      },
+      "properties": {
+        "name": "White Sands Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start at the historic visitor center, built by WPA crews from 1936 to 1940: rangers, exhibits, a 17-minute film, and a gift shop with packaged snacks, water and sled saucers. Fill your bottles here, as there's no water in the dunefield. The park closes on Thanksgiving and Christmas.",
+        "address": "19955 US-70 W, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "ids": {
+          "wikidata": "Q68453237"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dunes-drive",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.21152,
+          32.7956
+        ]
+      },
+      "properties": {
+        "name": "Dunes Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The park's only road, 8 miles from the visitor center into the dunes, paved and then packed gypsum. Missile tests can close it for up to three hours, so check the park's closures page the day before. For now you may not stop or get out between miles 3 and 5.5.",
+        "address": "Dunes Drive, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "match": {
+          "skip": "A road, not a single place; pinned at the Playa Trail pullout"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dunes-drive-loop-sledding",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.26085,
+          32.80643
+        ]
+      },
+      "properties": {
+        "name": "Sledding on the Dunes Drive Loop",
+        "category": "attraction",
+        "section": "see",
+        "notes": "The tall dunes around the loop at the end of Dunes Drive are good for sledding; the area by the closed Interdune Boardwalk is off limits. Pick a gentle slope with a level runout, sit with feet downhill, and stay with young children; the base can be very hard. The gift shop sells saucers.",
+        "address": "Dunes Drive, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "match": {
+          "skip": "An activity area across the dunes, not a single place; pinned at a loop pullout"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roadrunner-picnic-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.2618,
+          32.81446
+        ]
+      },
+      "properties": {
+        "name": "Roadrunner Picnic Area",
+        "category": "park",
+        "section": "see",
+        "notes": "One of three picnic areas near the end of Dunes Drive, with shaded tables and grills, first come, first served, plus two pavilions for groups of up to 20. Bring colored plates and bag your trash, because the wind carries off anything white. Alcohol is allowed here.",
+        "address": "Dunes Drive, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-lucero",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.46173,
+          32.69196
+        ]
+      },
+      "properties": {
+        "name": "Lake Lucero",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The dry lakebed, strewn with selenite crystals, where the dunes are born. You can only go on a ranger tour, held once a month from November to March. Tickets go on sale on Recreation.gov a month before; the tour meets at the Small Missile Range Gate on US-70.",
+        "address": "US-70, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "ids": {
+          "wikidata": "Q14706048"
+        },
+        "match": {
+          "skip": "Reached only on a ranger-led tour; pinned at the Lake Lucero trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "alkali-flat-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.27307,
+          32.82049
+        ]
+      },
+      "properties": {
+        "name": "Alkali Flat Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's hardest hike: 5 miles out and back, up and down dunes, following red posts with a diamond to the edge of the dry bed of an ancient lake. No shade or water. Don't start at 85°F or above, and turn back if you can't see the next post.",
+        "address": "Dunes Drive, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "backcountry-camping-loop-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.26435,
+          32.80983
+        ]
+      },
+      "properties": {
+        "name": "Backcountry Camping Loop Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2-mile loop deep in the dunes, with views west to the San Andres Mountains, marked by orange posts with a spade. It climbs 40- to 50-foot dunes throughout; allow 2 to 3 hours. Backcountry camping itself is closed for now, so this is a day hike.",
+        "address": "Dunes Drive, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "match": {
+          "query": "Backcountry Camping Loop Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dune-life-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.2126,
+          32.79356
+        ]
+      },
+      "properties": {
+        "name": "Dune Life Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile family loop with blue posts marked with a club and signs about kit foxes, badgers and other dune dwellers. Two steep sandy climbs make it harder than it looks; allow an hour and look for animal tracks.",
+        "address": "Dunes Drive, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "match": {
+          "query": "Dune Life Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "playa-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.21159,
+          32.79564
+        ]
+      },
+      "properties": {
+        "name": "Playa Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy, level half-mile walk, marked by green posts with a heart, to a small playa that may be dry, flooded or growing crystals. Signs at the end show the ice-age animals that once roamed here. Stay on the trail to protect the soil crust. No restroom.",
+        "address": "Dunes Drive, Alamogordo, NM 88310",
+        "locality": "White Sands",
+        "match": {
+          "query": "Playa Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

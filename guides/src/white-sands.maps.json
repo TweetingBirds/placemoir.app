@@ -1,0 +1,63 @@
+{
+  "backcountry-camping-loop-trail": {
+    "address": "Backcountry Camping Loop Trail, Alamogordo, NM 88310, United States",
+    "latitude": 32.809502,
+    "longitude": -106.270563,
+    "name": "Backcountry Camping Loop Trail"
+  },
+  "dune-life-nature-trail": {
+    "address": "Dune Life Nature Trail, Alamogordo, NM 88310, United States",
+    "latitude": 32.790553,
+    "longitude": -106.212823,
+    "name": "Dune Life Nature Trail"
+  },
+  "heart-of-the-desert": {
+    "address": "7288 Hwy 54/70, Alamogordo, NM 88310, United States",
+    "appleMapsID": "I1A41694E475561EA",
+    "latitude": 32.988941,
+    "longitude": -105.98698,
+    "name": "Heart of the Desert Pistachios & Wines"
+  },
+  "mad-jacks-mountaintop-barbecue": {
+    "address": "105 James Canyon Hwy, Cloudcroft, NM 88317, United States",
+    "appleMapsID": "I4AFA1DE352C76A6A",
+    "latitude": 32.957289,
+    "longitude": -105.743896,
+    "name": "Mad Jack's Mountaintop Barbecue"
+  },
+  "oliver-lee-memorial-state-park": {
+    "address": "409 Dog Canyon Rd, Alamogordo, NM 88310, United States",
+    "appleMapsID": "I44ED843FCE4C2CC5",
+    "latitude": 32.747237,
+    "longitude": -105.91552,
+    "name": "Oliver Lee Memorial State Park"
+  },
+  "playa-trail": {
+    "address": "Otero County, NM, United States",
+    "appleMapsID": "IDA58E25E216758B1",
+    "latitude": 32.795674,
+    "longitude": -106.211615,
+    "name": "Playa Trail"
+  },
+  "roadrunner-picnic-area": {
+    "address": "Alamogordo, NM 88310, United States",
+    "appleMapsID": "IA7C12804ADD51BC1",
+    "latitude": 32.814583,
+    "longitude": -106.261683,
+    "name": "Roadrunner Picnic Area"
+  },
+  "the-lodge-cloudcroft": {
+    "address": "601 Corona Pl, Cloudcroft, NM 88317, United States",
+    "appleMapsID": "IC831A847B698BEA9",
+    "latitude": 32.952781,
+    "longitude": -105.743521,
+    "name": "The Lodge at Cloudcroft"
+  },
+  "white-sands-visitor-center": {
+    "address": "19955 US-70 W, Alamogordo, NM 88310, United States",
+    "appleMapsID": "I585DC8C86A9D7023",
+    "latitude": 32.779689,
+    "longitude": -106.172529,
+    "name": "White Sands National Park Visitor Center"
+  }
+}

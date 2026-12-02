@@ -1,0 +1,498 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "guadalupe-mountains",
+    "status": "draft",
+    "kind": "park",
+    "name": "Guadalupe Mountains from the Top of Texas to McKittrick Canyon",
+    "description": "Two or three days in the empty corner of West Texas: an early start up Guadalupe Peak, fall color along McKittrick Canyon, a shady spring above Frijole Ranch, and nights in a campsite at Pine Springs or a 1930 hotel in Van Horn.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Texas",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "carlsbad-caverns",
+      "big-bend"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/gumo/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "texas-highways",
+        "name": "Texas Highways (Texas Department of Transportation travel magazine)",
+        "url": "https://texashighways.com"
+      },
+      {
+        "id": "tpw-magazine",
+        "name": "Texas Parks & Wildlife Magazine",
+        "url": "https://tpwmagazine.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "nm-magazine",
+        "name": "New Mexico Magazine (New Mexico Tourism Department)",
+        "url": "https://www.newmexicomagazine.org"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "pine-springs-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.82637,
+          31.89545
+        ]
+      },
+      "properties": {
+        "name": "Pine Springs Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Twenty walk-in tent sites and 13 paved RV spots at the foot of Guadalupe Peak, steps from the main trailhead. Open all year, but every site must be booked on Recreation.gov, up to six months out. Water and flush toilets, no showers or hookups.",
+        "address": "Pine Springs Campground, Salt Flat, TX 79847",
+        "locality": "Pine Springs",
+        "ids": {
+          "wikidata": "Q63438280"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dog-canyon-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8329,
+          31.995
+        ]
+      },
+      "properties": {
+        "name": "Dog Canyon Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A small, quiet campground in a forested canyon on the north side, reached by NM 137, about two hours by road from Pine Springs. Cooler in summer and sheltered from wind. Nine tent and four RV sites, all reservable. Wood and charcoal fires are banned.",
+        "address": "400 Pine Canyon Dr, Salt Flat, TX 79847",
+        "locality": "Dog Canyon",
+        "ids": {
+          "wikidata": "Q63565521"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hotel-el-capitan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.83051,
+          31.03982
+        ]
+      },
+      "properties": {
+        "name": "Hotel El Capitan",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 1930 hotel by architect Henry Trost, named for the park's landmark peak and restored to its period look, on Broadway in downtown Van Horn. The park has no lodging. It's about an hour's drive north on Highway 54, so fill the tank in town.",
+        "address": "100 E Broadway, Van Horn, TX 79855",
+        "locality": "Van Horn",
+        "sources": [
+          "frommers",
+          "texas-highways",
+          "tpw-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trinity-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.22912,
+          32.4191
+        ]
+      },
+      "properties": {
+        "name": "The Trinity Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Nine suites in Carlsbad's 1892 First National Bank, restored after 2007, with its own restaurant downstairs. A good base for both parks: Pine Springs is 56 miles southwest on US 62/180, past the last gas at Whites City.",
+        "address": "201 S Canal St, Carlsbad, NM 88220",
+        "locality": "Carlsbad",
+        "ids": {
+          "wikidata": "Q65119292"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "nm-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trinity-hotel-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.22912,
+          32.4191
+        ]
+      },
+      "properties": {
+        "name": "Trinity Hotel Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Italian-American dinners, steaks and a green chile cheeseburger at lunch, in the old bank lobby. Closed Sunday night and all day Monday. The park has no food at all, so stop on the way back or pick up picnic supplies in Carlsbad first.",
+        "address": "201 S Canal St, Carlsbad, NM 88220",
+        "locality": "Carlsbad",
+        "match": {
+          "query": "Trinity Hotel Restaurant"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "nm-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yellowbrix",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.22909,
+          32.42157
+        ]
+      },
+      "properties": {
+        "name": "YellowBrix",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A from-scratch kitchen with a full bar and patio in a yellow-brick house on Canal Street, open every day from breakfast until 9 pm, with live music most nights. Walk-ins are welcome, but book a table on a busy fall weekend.",
+        "address": "201 N Canal St, Carlsbad, NM 88220",
+        "locality": "Carlsbad",
+        "match": {
+          "query": "Yellow Brix Restaurant"
+        },
+        "sources": [
+          "fodors",
+          "nm-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pine-springs-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.82176,
+          31.89432
+        ]
+      },
+      "properties": {
+        "name": "Pine Springs Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Park headquarters, with a museum, a cashless park store, entrance passes and wilderness permits; open 8 am to 4 pm daily except three holidays. The park runs on Mountain Time and phones often show the wrong time, so plan by the clock on the wall.",
+        "address": "400 Pine Canyon, Salt Flat, TX 79847",
+        "locality": "Pine Springs",
+        "ids": {
+          "wikidata": "Q50286845"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pinery-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8172,
+          31.8941
+        ]
+      },
+      "properties": {
+        "name": "Pinery Station",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Stone walls of an 1858 Butterfield Overland Mail stage stop, reached by a paved, accessible 0.75-mile round trip from the visitor center. One of the few park trails open to leashed dogs. Please stay off the fragile ruins.",
+        "address": "Pinery Trail, Salt Flat, TX 79847",
+        "locality": "Pine Springs",
+        "ids": {
+          "wikidata": "Q7195556"
+        },
+        "match": {
+          "query": "Pinery Station Ruins"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "frijole-ranch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.8012,
+          31.9074
+        ]
+      },
+      "properties": {
+        "name": "Frijole Ranch",
+        "category": "museum",
+        "section": "see",
+        "notes": "An old ranch house under big shade trees, a mile and a half from the visitor center, now a small history museum open when staff are on hand. The grounds and picnic tables are always open; come at dawn or dusk with binoculars for birds and deer.",
+        "address": "100 Frijole Ranch Rd, Salt Flat, TX 79847",
+        "locality": "Frijole Ranch",
+        "match": {
+          "query": "Frijole Ranch Museum"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "el-capitan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.858,
+          31.8772
+        ]
+      },
+      "properties": {
+        "name": "El Capitan",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The sheer limestone prow at the south end of the range, 8,085 feet high, that drivers see for miles. No trail reaches the top; the best views are from US 62/180 near the park. Never stop on the highway shoulder.",
+        "address": "US-62/180, Salt Flat, TX 79847",
+        "locality": "Pine Springs",
+        "ids": {
+          "wikidata": "Q5350921"
+        },
+        "match": {
+          "skip": "A peak seen from the highway, not a stop; pinned at the summit"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mckittrick-canyon-contact-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.7521,
+          31.97749
+        ]
+      },
+      "properties": {
+        "name": "McKittrick Canyon Contact Station",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The day-use gateway to the canyon, staffed in spring and fall, with outdoor exhibits, water and restrooms. The highway gate opens at 8 am and is locked at 5 pm Mountain Time. In late October and early November the lot can fill, so arrive early or midweek.",
+        "address": "McKittrick Canyon Rd, Salt Flat, TX 79847",
+        "locality": "McKittrick Canyon",
+        "ids": {
+          "wikidata": "Q66314387"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "guadalupe-peak-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.82818,
+          31.89661
+        ]
+      },
+      "properties": {
+        "name": "Guadalupe Peak Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The climb to the top of Texas, 8,751 feet: 8.4 miles round trip and 3,000 feet up, six to eight hours for most people. Start at first light, carry a gallon of water, turn back in storms or strong wind, and pack out your waste.",
+        "address": "Pine Springs Trailhead, Salt Flat, TX 79847",
+        "locality": "Pine Springs",
+        "match": {
+          "query": "Guadalupe Peak Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "devils-hall",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.82818,
+          31.89661
+        ]
+      },
+      "properties": {
+        "name": "Devil's Hall",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4.2-mile round trip from Pine Springs: one mile of trail, then a rocky wash with boulder scrambling to a natural staircase and a narrow hallway of rock. Rated strenuous; skip the wash when it's wet. Fall color runs mid-October to mid-November, when the lot fills early.",
+        "address": "Pine Springs Trailhead, Salt Flat, TX 79847",
+        "locality": "Pine Springs",
+        "match": {
+          "skip": "Starts at Pine Springs; Apple's search returns Tennessee"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "smith-spring-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.80148,
+          31.90717
+        ]
+      },
+      "properties": {
+        "name": "Smith Spring Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.3-mile loop from Frijole Ranch, paved as far as Manzanita Spring, then climbing to a shady pocket of maples, madrones and a tiny waterfall at Smith Spring. One to two hours; good for birding at any season.",
+        "address": "Frijole Ranch Trailhead, Salt Flat, TX 79847",
+        "locality": "Frijole Ranch",
+        "match": {
+          "query": "Frijole Ranch Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mckittrick-canyon-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.75232,
+          31.97777
+        ]
+      },
+      "properties": {
+        "name": "McKittrick Canyon Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The canyon trail crosses the creek twice to Pratt Cabin, an oil geologist's 1930s stone retreat (4.8 miles round trip), then goes on to the Grotto picnic tables (7 miles). Famous for fall color; leave time to be out by the 5 pm gate.",
+        "address": "McKittrick Canyon Trailhead, Salt Flat, TX 79847",
+        "locality": "McKittrick Canyon",
+        "ids": {
+          "wikidata": "Q66314106"
+        },
+        "match": {
+          "query": "McKittrick Canyon Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "salt-basin-dunes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.00616,
+          31.92359
+        ]
+      },
+      "properties": {
+        "name": "Salt Basin Dunes",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "White gypsum dunes below the park's western cliffs, 3 to 4 miles round trip from a remote lot reached via FM 1576 and clay-surfaced Williams Road, which turns slick and unsafe after rain. No shade: go in the cool months or early morning.",
+        "address": "Salt Basin Dunes Trailhead, Williams Rd, Dell City, TX 79837",
+        "locality": "Salt Basin",
+        "match": {
+          "query": "Salt Basin Dunes Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

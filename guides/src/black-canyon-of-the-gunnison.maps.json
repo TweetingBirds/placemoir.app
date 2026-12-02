@@ -1,0 +1,107 @@
+{
+  "camp-robber": {
+    "address": "1515 Ogden Rd, Montrose, CO 81401, United States",
+    "appleMapsID": "ID1E251B70D348CF3",
+    "latitude": 38.451648,
+    "longitude": -107.865547,
+    "name": "Camp Robber"
+  },
+  "chasm-view-nature-trail": {
+    "address": "Chasm View Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "I2C9A25C6F30117CF",
+    "latitude": 38.584891,
+    "longitude": -107.708904,
+    "name": "Chasm View Nature Trail Trailhead"
+  },
+  "chasm-view-overlook": {
+    "address": "Chasm View Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "I912A2EED595B0299",
+    "latitude": 38.581472,
+    "longitude": -107.714381,
+    "name": "Chasm View Overlook"
+  },
+  "deadhorse-trail": {
+    "address": "Deadhorse Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "IBC778FC6593E606E",
+    "latitude": 38.562126,
+    "longitude": -107.676701,
+    "name": "Deadhorse Trailhead"
+  },
+  "north-rim-campground": {
+    "address": "Black Canyon Rd, Montrose, CO 81401, United States",
+    "appleMapsID": "I3A4EC87BFBB14CC3",
+    "latitude": 38.585183,
+    "longitude": -107.709428,
+    "name": "North Rim Campground"
+  },
+  "north-vista-trail": {
+    "address": "7295 Black Canyon Rd, Montrose, CO 81415, United States",
+    "appleMapsID": "I56EEF53B9C551B03",
+    "latitude": 38.586677,
+    "longitude": -107.705059,
+    "name": "North Vista Trailhead"
+  },
+  "oak-flat-loop-trail": {
+    "address": "Oak Flat Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "I720066A259C02F0A",
+    "latitude": 38.555016,
+    "longitude": -107.686915,
+    "name": "Oak Flat Loop Trailhead"
+  },
+  "painted-wall-overlook": {
+    "address": "Painted Wall Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "ICFC222309897B911",
+    "latitude": 38.580897,
+    "longitude": -107.718198,
+    "name": "Painted Wall"
+  },
+  "pulpit-rock-overlook": {
+    "address": "Rim Drive Rd, Montrose, CO 81401, United States",
+    "appleMapsID": "I973220E7E8B289C9",
+    "latitude": 38.565795,
+    "longitude": -107.699707,
+    "name": "Pulpit Rock Overlook"
+  },
+  "red-arrow-inn": {
+    "address": "1702 E Main St, Montrose, CO 81401, United States",
+    "appleMapsID": "I769966C538DD17BA",
+    "latitude": 38.487547,
+    "longitude": -107.861534,
+    "name": "Red Arrow Inn & Suites, a Travelodge by Wyndham"
+  },
+  "rim-rock-trail": {
+    "address": "Rim Rock Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "I17C851A137ED2B1B",
+    "latitude": 38.544704,
+    "longitude": -107.688715,
+    "name": "Rim Rock Trailhead"
+  },
+  "south-rim-campground": {
+    "address": "Montrose, CO 81401, United States",
+    "appleMapsID": "I81B8D6CBA669CEA9",
+    "latitude": 38.542946,
+    "longitude": -107.688485,
+    "name": "South Rim Campground"
+  },
+  "south-rim-visitor-center": {
+    "address": "S Rim to Visitors Center Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "I5B763C374FF77599",
+    "latitude": 38.554995,
+    "longitude": -107.686738,
+    "name": "South Rim Visitor Center"
+  },
+  "sunset-view-overlook": {
+    "address": "Sunset View Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "I779B823F39B2E5FA",
+    "latitude": 38.569258,
+    "longitude": -107.733543,
+    "name": "Sunset View"
+  },
+  "warner-point-trail": {
+    "address": "Warner Point Nature Trail, Montrose, CO 81401, United States",
+    "appleMapsID": "I9E059A5362232673",
+    "latitude": 38.56247,
+    "longitude": -107.741928,
+    "name": "Warner Point Nature Trail Trailhead"
+  }
+}

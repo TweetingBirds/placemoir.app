@@ -1,0 +1,65 @@
+{
+  "boca-chita-key-lighthouse": {
+    "address": "Miami-Dade County, FL, United States",
+    "appleMapsID": "IEA1E3E9F8C8195C7",
+    "latitude": 25.523897,
+    "longitude": -80.17522,
+    "name": "Boca Chita Key"
+  },
+  "chefs-on-the-run": {
+    "address": "10 E Mowry Dr, Homestead, FL 33030, United States",
+    "appleMapsID": "I674AF7D473C283B9",
+    "latitude": 25.469677,
+    "longitude": -80.476877,
+    "name": "Chefs on the Run Assorted Cuisine"
+  },
+  "convoy-point-jetty-trail": {
+    "address": "Miami-Dade County, FL, United States",
+    "appleMapsID": "I54E05E617AF387B1",
+    "latitude": 25.464709,
+    "longitude": -80.33403,
+    "name": "Convoy Point"
+  },
+  "dante-fascell-visitor-center": {
+    "address": "9700 SW 328th St, Homestead, FL 33033, United States",
+    "appleMapsID": "I2FDAEC9E6673EA75",
+    "latitude": 25.46435,
+    "longitude": -80.334908,
+    "name": "Dante Fascell Visitor Center"
+  },
+  "hidalgos-cafe": {
+    "address": "24961 S Dixie Hwy, Homestead, FL 33032, United States",
+    "appleMapsID": "I5F7C056CFAEBCE91",
+    "latitude": 25.534824,
+    "longitude": -80.412288,
+    "name": "Hidalgo's Cafeteria - Restaurant"
+  },
+  "robert-is-here": {
+    "address": "19200 SW 344th St, Homestead, FL 33034, United States",
+    "appleMapsID": "IF2BC12DF979E3097",
+    "latitude": 25.447499,
+    "longitude": -80.501772,
+    "name": "Robert Is Here Fruit Stand and Farm"
+  },
+  "schnebly-redlands-winery": {
+    "address": "30205 SW 217th Ave, Homestead, FL 33030, United States",
+    "appleMapsID": "I6C8D4746911E21B0",
+    "latitude": 25.485588,
+    "longitude": -80.540695,
+    "name": "Schnebly Redland's Winery"
+  },
+  "shivers-bbq": {
+    "address": "28001 S Dixie Hwy, Homestead, FL 33033, United States",
+    "appleMapsID": "I7DF27BEA3D3E6F8D",
+    "latitude": 25.506109,
+    "longitude": -80.439219,
+    "name": "Shiver's BBQ"
+  },
+  "taqueria-morelia": {
+    "address": "961 W Palm Dr, Florida City, FL 33034, United States",
+    "appleMapsID": "I4EFA8FAD686E9FE0",
+    "latitude": 25.447285,
+    "longitude": -80.492985,
+    "name": "Taqueria Morelia"
+  }
+}

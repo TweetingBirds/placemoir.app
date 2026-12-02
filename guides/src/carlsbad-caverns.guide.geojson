@@ -1,0 +1,410 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "carlsbad-caverns",
+    "status": "draft",
+    "kind": "park",
+    "name": "Carlsbad Caverns from the Big Room to the Bat Flight",
+    "description": "Two days at the edge of the Chihuahuan Desert: a timed entry into Carlsbad Cavern, the steep walk down through the Natural Entrance to the Big Room, the summer bat flight at dusk, and dinner in a restored 1892 bank in Carlsbad.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "New Mexico",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "guadalupe-mountains",
+      "white-sands"
+    ],
+    "sources": [
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "nm-magazine",
+        "name": "New Mexico Magazine (New Mexico Tourism Department)",
+        "url": "https://www.newmexicomagazine.org"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/cave/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "trinity-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.22912,
+          32.4191
+        ]
+      },
+      "properties": {
+        "name": "The Trinity Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A small boutique hotel in Carlsbad's 1892 First National Bank building, restored after 2007, with nine suites and its own restaurant. The park has no lodging or campground, and the visitor center is about 27 miles away by road, so leave early for your entry time.",
+        "address": "201 S Canal St, Carlsbad, NM 88220",
+        "locality": "Carlsbad",
+        "ids": {
+          "wikidata": "Q65119292"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "nm-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "trinity-hotel-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.22912,
+          32.4191
+        ]
+      },
+      "properties": {
+        "name": "Trinity Hotel Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Carlsbad's special-occasion dining room, with Italian-American dinners and breakfast and lunch from Tuesday to Saturday, plus Sunday brunch. It's closed Sunday night and all day Monday. Come at 4 pm for the free New Mexico wine tasting, Tuesday to Saturday.",
+        "address": "201 S Canal St, Carlsbad, NM 88220",
+        "locality": "Carlsbad",
+        "match": {
+          "query": "Trinity Hotel Restaurant"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "nm-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yellowbrix",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.22909,
+          32.42157
+        ]
+      },
+      "properties": {
+        "name": "YellowBrix",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A from-scratch kitchen on North Canal Street with a full bar, a dog-friendly patio and local musicians most nights. It's open every day until 9 pm (from 7 am on weekdays, 8 am on weekends). Walk-ins are welcome; for a big group, call 575-941-2749 first.",
+        "address": "201 N Canal St, Carlsbad, NM 88220",
+        "locality": "Carlsbad",
+        "match": {
+          "query": "Yellow Brix Restaurant"
+        },
+        "sources": [
+          "fodors",
+          "nm-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-chimney-bbq",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.22901,
+          32.42897
+        ]
+      },
+      "properties": {
+        "name": "Red Chimney Pit Bar-B-Q",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A family-run barbecue house in a log-cabin-style building on North Canal Street, smoking meat since 1954. It's open weekdays only, 11 am to 2 pm and 4:30 to 8:30 pm, so plan weekend meals elsewhere; dine in or take it to go.",
+        "address": "817 N Canal St, Carlsbad, NM 88220",
+        "locality": "Carlsbad",
+        "sources": [
+          "fodors",
+          "nm-magazine",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "carlsbad-caverns-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.44426,
+          32.17543
+        ]
+      },
+      "properties": {
+        "name": "Carlsbad Caverns Trading Company Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The only place to eat in the park, a simple counter past the gift shop in the visitor center with a short menu and drinks, open until 3 pm. Only plain water is allowed in the cave, so eat before or after your walk.",
+        "address": "727 Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad Caverns",
+        "match": {
+          "query": "Carlsbad Caverns Trading Company"
+        },
+        "sources": [
+          "nps",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "carlsbad-caverns-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.44426,
+          32.17543
+        ]
+      },
+      "properties": {
+        "name": "Carlsbad Caverns Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Buy your cavern ticket here (good for three days) even if you booked an entry time; then take the elevator down. Elevators run into the cavern 9:30 am to 2:30 pm and the last one up leaves at 4:45. Ask at the desk about walk-up King's Palace tours.",
+        "address": "727 Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad Caverns",
+        "ids": {
+          "wikidata": "Q50286888"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "big-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.44426,
+          32.17543
+        ]
+      },
+      "properties": {
+        "name": "Big Room",
+        "category": "landmark",
+        "section": "see",
+        "notes": "North America's largest single cave chamber by volume, on a mostly level 1.25-mile loop past formations and a 1924 explorers' rope ladder. A shortcut halves it. Part of the trail is wheelchair accessible. It's 56°F year round, so bring a light jacket.",
+        "address": "727 Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad Caverns",
+        "match": {
+          "skip": "Underground chamber reached by the visitor center elevators; pinned at the visitor center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bat-flight-amphitheater",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.44142,
+          32.17692
+        ]
+      },
+      "properties": {
+        "name": "Bat Flight Amphitheater",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Seats at the mouth of the cavern where a ranger talks before Brazilian free-tailed bats spiral out at dusk, every evening April to October; August and September are best. Free and first come. Phones and cameras are banned, so leave them in the car.",
+        "address": "Natural Entrance, Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad Caverns",
+        "ids": {
+          "wikidata": "Q96101502"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "walnut-canyon-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.43395,
+          32.18311
+        ]
+      },
+      "properties": {
+        "name": "Walnut Canyon Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A short paved path, about five minutes from a parking lot on the entrance road, to a view down into Walnut Canyon. The unpaved Walnut Canyon Desert Drive beyond the visitor center is still closed by 2022 flood damage, so this is the easy look.",
+        "address": "Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad Caverns",
+        "ids": {
+          "wikidata": "Q98271238"
+        },
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "skip": "Overlook; Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rattlesnake-springs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.46556,
+          32.11117
+        ]
+      },
+      "properties": {
+        "name": "Rattlesnake Springs",
+        "category": "park",
+        "section": "see",
+        "notes": "A shady green oasis of big cottonwoods in a separate corner of the park, about 15 miles from the visitor center, with picnic tables, birds and historic buildings. Open from half an hour before sunrise to half an hour after sunset; leashed pets are allowed.",
+        "address": "Rattlesnake Springs Picnic Area, Carlsbad, NM 88220",
+        "locality": "Rattlesnake Springs",
+        "ids": {
+          "wikidata": "Q105141395"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "natural-entrance-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.44104,
+          32.17706
+        ]
+      },
+      "properties": {
+        "name": "Natural Entrance Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Walk into the cave the way early explorers did: 1.25 miles of switchbacks dropping about 750 feet to the Big Room. Go down, not up, and ride the elevator back. Hiking in ends at 2:30 pm. Not advised for anyone with heart or breathing problems.",
+        "address": "Natural Entrance, Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad Caverns",
+        "ids": {
+          "wikidata": "Q96102312"
+        },
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chihuahuan-desert-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.4433,
+          32.1758
+        ]
+      },
+      "properties": {
+        "name": "Chihuahuan Desert Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A mostly paved half-mile walk by the visitor center with markers about desert plants, good while you wait for your entry time. It closes just before and during the evening bat flight program.",
+        "address": "Carlsbad Caverns Visitor Center, Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad Caverns",
+        "match": {
+          "query": "Chihuahuan Desert Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-guano-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.44104,
+          32.17706
+        ]
+      },
+      "properties": {
+        "name": "Old Guano Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The old road used to haul bat guano out of the cavern in the early 1900s, running 3.7 miles down the escarpment from the Natural Entrance to White's City, with mining ruins about a mile in. There is no water on the way, so carry plenty and set up a ride at the bottom.",
+        "address": "Natural Entrance, Carlsbad Caverns Hwy, Carlsbad, NM 88220",
+        "locality": "Carlsbad Caverns",
+        "match": {
+          "skip": "Apple pins the trail 3 km from the Natural Entrance"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

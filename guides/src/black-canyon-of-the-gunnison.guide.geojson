@@ -1,0 +1,473 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "black-canyon-of-the-gunnison",
+    "status": "draft",
+    "kind": "park",
+    "name": "Black Canyon of the Gunnison from the South Rim to the North Rim",
+    "description": "Two days on the rims of Colorado's deepest, darkest gorge: the overlooks of South Rim Drive, the steep road down to the river at East Portal, the quiet gravel North Rim above the Painted Wall, and dinner back in Montrose.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Colorado",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "mesa-verde",
+      "great-sand-dunes"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/blca/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "colorado-com",
+        "name": "Colorado Tourism Office (colorado.com)",
+        "url": "https://www.colorado.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "south-rim-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.688,
+          38.5445
+        ]
+      },
+      "properties": {
+        "name": "South Rim Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's year-round campground, on the rim before the visitor center. Every site is booked ahead on Recreation.gov. After the 2025 fire only 25 non-electric sites have reopened, and some burned areas stay closed. There's no water in winter, so bring your own.",
+        "address": "South Rim Rd, Montrose, CO 81401",
+        "locality": "South Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-rim-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.70943,
+          38.58518
+        ]
+      },
+      "properties": {
+        "name": "North Rim Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Thirteen first-come sites among pinyon and juniper near the North Rim Ranger Station, at the end of a long gravel road. It's cashless: download the Recreation.gov app before you lose signal and pay by Scan & Pay. The road is closed to cars in winter and early spring.",
+        "address": "North Rim Rd, Crawford, CO 81415",
+        "locality": "North Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-arrow-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.86165,
+          38.48757
+        ]
+      },
+      "properties": {
+        "name": "Red Arrow Inn & Suites",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A motel on Montrose's East Main Street, now a Travelodge by Wyndham, with a free grab-and-go breakfast from 6:30 am and guest laundry. Pets under 80 lb stay for a fee. The South Rim Visitor Center is about 14 miles away.",
+        "address": "1702 E Main St, Montrose, CO 81401",
+        "locality": "Montrose",
+        "sources": [
+          "fodors",
+          "frommers",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "camp-robber",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.86558,
+          38.45164
+        ]
+      },
+      "properties": {
+        "name": "Camp Robber",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Open in Montrose since 1994, this kitchen cooks Southwestern-leaning plates like green chile pistachio pork, and makes its own desserts. There's a big outdoor patio and a bar. Colorado's tourism office suggests it for lunch after the South Rim.",
+        "address": "1515 Ogden Rd, Montrose, CO 81401",
+        "locality": "Montrose",
+        "sources": [
+          "fodors",
+          "colorado-com",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-rim-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.6866,
+          38.555
+        ]
+      },
+      "properties": {
+        "name": "South Rim Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Open all year at Gunnison Point, with rangers, exhibits, the park film and wilderness permits. A short path leads to the Gunnison Point overlook and three trails start here. In winter the road past it is closed to cars; in summer the lot fills.",
+        "address": "9800 CO-347, Montrose, CO 81401",
+        "locality": "South Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pulpit-rock-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.69948,
+          38.56503
+        ]
+      },
+      "properties": {
+        "name": "Pulpit Rock Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A walk of about 130 yards on an unpaved path to a perch over the canyon. There's a vault toilet, and the Pulpit Rock picnic area has tables, so it makes a good lunch stop on South Rim Drive.",
+        "address": "South Rim Rd, Montrose, CO 81401",
+        "locality": "South Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chasm-view-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.71433,
+          38.58146
+        ]
+      },
+      "properties": {
+        "name": "Chasm View Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A short unpaved walk from South Rim Drive to a view straight down into the gorge. It's set back from the road, which keeps car headlights away, so the park suggests it for stargazing and night photography.",
+        "address": "South Rim Rd, Montrose, CO 81401",
+        "locality": "South Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "painted-wall-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.71821,
+          38.5809
+        ]
+      },
+      "properties": {
+        "name": "Painted Wall Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The view of Colorado's tallest cliff: the Painted Wall rises 2,250 feet from river to rim. Bring binoculars. It's a walk of about 200 yards from the lot on an unpaved path.",
+        "address": "South Rim Rd, Montrose, CO 81401",
+        "locality": "South Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunset-view-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.73306,
+          38.56861
+        ]
+      },
+      "properties": {
+        "name": "Sunset View Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Near the end of South Rim Drive, a wheelchair-accessible overlook with picnic tables and restrooms. As the name says, it's the place to be in the evening; stay on after dark, since the park lists it among its best stargazing spots.",
+        "address": "South Rim Rd, Montrose, CO 81401",
+        "locality": "South Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "east-portal-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.69243,
+          38.54013
+        ]
+      },
+      "properties": {
+        "name": "East Portal Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A paved, twisting 5.2-mile drop from the park entrance station to the Gunnison River, with grades up to 16%. Vehicles over 22 feet are banned, so use low gear. It's usually closed from November to April.",
+        "address": "East Portal Rd, Montrose, CO 81401",
+        "locality": "East Portal",
+        "match": {
+          "skip": "A road, not a single place; pinned at the turnoff by the entrance station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-rim-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.69691,
+          38.58608
+        ]
+      },
+      "properties": {
+        "name": "North Rim Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A gravel road along the North Rim, where the canyon walls drop almost straight down, with overlooks along the way. Allow two to three hours. It's reached from Crawford. There's no bridge across the canyon, so the drive from the South Rim takes 2 to 3 hours. Closed in winter.",
+        "address": "North Rim Rd, Crawford, CO 81415",
+        "locality": "North Rim",
+        "match": {
+          "skip": "A road, not a single place; pinned near the ranger station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rim-rock-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.68863,
+          38.54477
+        ]
+      },
+      "properties": {
+        "name": "Rim Rock Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A fairly level, rocky mile along the rim between the campground's Loop C and the visitor center. It now runs through heavily burned ground from the 2025 fire, so watch your footing. Dogs are allowed except in summer.",
+        "address": "South Rim Campground, Loop C, Montrose, CO 81401",
+        "locality": "South Rim",
+        "match": {
+          "query": "Rim Rock Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oak-flat-loop-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.68667,
+          38.555
+        ]
+      },
+      "properties": {
+        "name": "Oak Flat Loop Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.6-mile loop from the visitor center that drops below the rim through oak, aspen and Douglas fir without going all the way to the river. It's narrow above steep slopes; in snow, carry traction devices.",
+        "address": "South Rim Visitor Center, Montrose, CO 81401",
+        "locality": "South Rim",
+        "match": {
+          "query": "Oak Flat Loop Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "warner-point-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.74194,
+          38.56222
+        ]
+      },
+      "properties": {
+        "name": "Warner Point Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From High Point at the end of South Rim Drive, 0.8 mile each way to a view down to the river, with the San Juans to the south and the West Elks to the north. Pick up the trail guide at the trailhead. No cars reach it in winter.",
+        "address": "High Point, South Rim Rd, Montrose, CO 81401",
+        "locality": "South Rim",
+        "match": {
+          "query": "Warner Point Nature Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chasm-view-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.70889,
+          38.58472
+        ]
+      },
+      "properties": {
+        "name": "Chasm View Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.3-mile round trip from the end of the North Rim Campground loop to two rim views, the second taking in the Painted Wall and Serpent Point. Watch for swifts and swallows. Leashed dogs are allowed here.",
+        "address": "North Rim Campground, North Rim Rd, Crawford, CO 81415",
+        "locality": "North Rim",
+        "match": {
+          "query": "Chasm View Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-vista-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.705,
+          38.58667
+        ]
+      },
+      "properties": {
+        "name": "North Vista Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the North Rim Ranger Station, 1.6 miles each way to Exclamation Point, or 3.6 strenuous miles each way to Green Mountain for a wide view of the ranges around the canyon. Good birding in the pinyon and juniper.",
+        "address": "North Rim Ranger Station, North Rim Rd, Crawford, CO 81415",
+        "locality": "North Rim",
+        "match": {
+          "query": "North Vista Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "deadhorse-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.67653,
+          38.5623
+        ]
+      },
+      "properties": {
+        "name": "Deadhorse Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An old service road from near Kneeling Camel Overlook, 2.6 miles each way, with views of Deadhorse Gulch and down to East Portal. It's the one park trail open to day-use horseback riding. Park at the overlook.",
+        "address": "Kneeling Camel Overlook, North Rim Rd, Crawford, CO 81415",
+        "locality": "North Rim",
+        "match": {
+          "query": "Deadhorse Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

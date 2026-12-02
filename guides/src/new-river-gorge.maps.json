@@ -1,0 +1,135 @@
+{
+  "ace-adventure-resort": {
+    "address": "1 Concho Road, Minden, WV 25879, United States",
+    "appleMapsID": "I263D0D44F7ECD34F",
+    "latitude": 37.975047,
+    "longitude": -81.097438,
+    "name": "ACE Adventure Resort | Whitewater Rafting West Virginia"
+  },
+  "adventures-on-the-gorge": {
+    "address": "219 Chestnutburg Rd, Lansing, WV 25862, United Statess",
+    "appleMapsID": "IE46381E53CCD00C1",
+    "latitude": 38.085709,
+    "longitude": -81.07981,
+    "name": "Adventures on the Gorge"
+  },
+  "bridge-walk": {
+    "address": "57 Fayette Mine Rd, Lansing, WV 25862, United States",
+    "appleMapsID": "I64B6326735DFF8B5",
+    "latitude": 38.07237,
+    "longitude": -81.073328,
+    "name": "Bridge Walk"
+  },
+  "canyon-rim-visitor-center": {
+    "address": "162 Visitor Center Road, Lansing, WV 25862, United States",
+    "appleMapsID": "IA054A7AA38A9C590",
+    "latitude": 38.070068,
+    "longitude": -81.075733,
+    "name": "Canyon Rim Visitor Center"
+  },
+  "glade-creek-trail": {
+    "address": "Glade Creek Trail, Beaver, WV 25813, United States",
+    "appleMapsID": "I4F105D41C87E8E35",
+    "latitude": 37.82699,
+    "longitude": -81.010451,
+    "name": "Lower Glade Creek Trailhead"
+  },
+  "grandview": {
+    "address": "4700 Grandview Rd, Beaver, WV 25813, United States",
+    "appleMapsID": "I9EC4F4ABA21D34DC",
+    "latitude": 37.830478,
+    "longitude": -81.063343,
+    "name": "Grandview Visitor Center"
+  },
+  "grandview-rim-trail": {
+    "address": "Raleigh County, WV, United States",
+    "appleMapsID": "IC52C2BF04DDEA838",
+    "latitude": 37.83105,
+    "longitude": -81.06286,
+    "name": "Grandview Rim Trail"
+  },
+  "kaymoor-miners-trail": {
+    "address": "401–499 Kaymoor Rd, Fayetteville, WV 25840, United States",
+    "appleMapsID": "I692E9E1DDEA0F541",
+    "latitude": 38.045176,
+    "longitude": -81.067606,
+    "name": "Kaymoor Miners Trail"
+  },
+  "long-point-trail": {
+    "address": "Fayetteville, WV 25840, United States",
+    "appleMapsID": "IE4C07C3164FA3337",
+    "latitude": 38.041808,
+    "longitude": -81.078077,
+    "name": "Long Point Trail"
+  },
+  "meadow-creek-campground": {
+    "address": "774 South Riverside Road, Meadow Bridge, WV 25966, United States",
+    "appleMapsID": "I5FE74D16B18E696B",
+    "latitude": 37.797891,
+    "longitude": -80.921046,
+    "name": "Meadow Creek Campground"
+  },
+  "morris-harvey-house": {
+    "address": "201 W Maple Ave, Fayetteville, WV 25840, United States",
+    "appleMapsID": "I9F80FB20F597D4B3",
+    "latitude": 38.05178,
+    "longitude": -81.1045,
+    "name": "The Historic Morris Harvey House Inn"
+  },
+  "new-river-gorge-bridge": {
+    "address": "New River Gorge Bridge, WV, United States",
+    "appleMapsID": "IDDD7CA6F355466B9",
+    "latitude": 38.068806,
+    "longitude": -81.082896,
+    "name": "New River Gorge Bridge"
+  },
+  "pies-and-pints": {
+    "address": "219 W Maple Ave, Fayetteville, WV 25840, United States",
+    "appleMapsID": "I8E9259C1462F7482",
+    "latitude": 38.050786,
+    "longitude": -81.105639,
+    "name": "Pies & Pints"
+  },
+  "sandstone-falls": {
+    "address": ", Hinton, WV 25951, United States",
+    "appleMapsID": "IE79BD3B07A15D2C",
+    "latitude": 37.759213,
+    "longitude": -80.905145,
+    "name": "Sandstone Falls Boardwalk"
+  },
+  "sandstone-visitor-center": {
+    "address": "330 Meadow Creek Rd, Sandstone, WV 25985, United States",
+    "appleMapsID": "I2E9CC9F1C3DD8468",
+    "latitude": 37.783222,
+    "longitude": -80.897858,
+    "name": "Sandstone Visitor Center"
+  },
+  "secret-sandwich-society": {
+    "address": "103 Keller Ave, Fayetteville, WV 25840, United States",
+    "appleMapsID": "IE8AAE91411876791",
+    "latitude": 38.055509,
+    "longitude": -81.104599,
+    "name": "Secret Sandwich Society"
+  },
+  "stone-cliff-campground": {
+    "address": "Stone Cliff Campground, Thurmond, WV 25963, United States",
+    "appleMapsID": "IEE92118612B73313",
+    "latitude": 37.933583,
+    "longitude": -81.0634,
+    "name": "Stone Cliff Beach Campground"
+  },
+  "thurmond": {
+    "address": "County Route 25/2, Thurmond, WV 25936, United States",
+    "appleMapsID": "I5105FE3C7C8BFD18",
+    "latitude": 37.957154,
+    "longitude": -81.078772,
+    "name": "Thurmond Depot"
+  },
+  "wood-iron-eatery": {
+    "address": "129 S Court St, Unit A, Fayetteville, WV 25840, United States",
+    "appleMapsID": "IE7B59E97118407E4",
+    "latitude": 38.05285,
+    "longitude": -81.10301,
+    "name": "Wood Iron Eatery"
+  }
+}

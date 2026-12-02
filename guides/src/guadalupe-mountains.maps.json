@@ -1,0 +1,100 @@
+{
+  "dog-canyon-campground": {
+    "address": "400 Pine Canyon Dr, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I49E4110E18ECE500",
+    "latitude": 31.995002,
+    "longitude": -104.832938,
+    "name": "Dog Canyon Campground"
+  },
+  "frijole-ranch": {
+    "address": "100 Frijole Ranch Rd, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I614A571E1887C67D",
+    "latitude": 31.90739,
+    "longitude": -104.80118,
+    "name": "Frijole Ranch Museum"
+  },
+  "guadalupe-peak-trail": {
+    "address": "Van Horn, TX 79847, United States",
+    "appleMapsID": "I4DED790DE11D2352",
+    "latitude": 31.896643,
+    "longitude": -104.828255,
+    "name": "Guadalupe Peak Trail"
+  },
+  "hotel-el-capitan": {
+    "address": "100 E Broadway, Van Horn TX 79855, United States",
+    "appleMapsID": "I540FC1C64E9C2392",
+    "latitude": 31.039557,
+    "longitude": -104.830788,
+    "name": "Hotel El Capitan"
+  },
+  "mckittrick-canyon-contact-station": {
+    "address": "409 McKittrick Rd, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I498CB2FEDB08E0C5",
+    "latitude": 31.977618,
+    "longitude": -104.75215,
+    "name": "Mckittrick Canyon Contact Station"
+  },
+  "mckittrick-canyon-trail": {
+    "address": "409 McKittrick Rd, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I422CF4E202680D56",
+    "latitude": 31.977769,
+    "longitude": -104.752353,
+    "name": "McKittrick Canyon Trailhead"
+  },
+  "pine-springs-campground": {
+    "address": "400 Pine Canyon, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I76CEA514DAB0EB61",
+    "latitude": 31.895262,
+    "longitude": -104.826341,
+    "name": "Pine Springs Campground"
+  },
+  "pine-springs-visitor-center": {
+    "address": "400 Pine Canyon, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I49E6F66FC025BE04",
+    "latitude": 31.893622,
+    "longitude": -104.82206,
+    "name": "Pine Springs Visitor Center"
+  },
+  "pinery-station": {
+    "address": "Butterfield Stage Ruins Trail, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I8400F8F4A0863CB1",
+    "latitude": 31.89415,
+    "longitude": -104.817235,
+    "name": "Pinery Station Ruins"
+  },
+  "salt-basin-dunes": {
+    "address": "Dunes Trail, Salt Flat, TX 79847, United States",
+    "appleMapsID": "ICD6525849C02BF63",
+    "latitude": 31.923489,
+    "longitude": -105.006306,
+    "name": "Salt Basin Dunes Trailhead"
+  },
+  "smith-spring-loop": {
+    "address": "Foothills Trail, Salt Flat, TX 79847, United States",
+    "appleMapsID": "I9E104201459F2ABC",
+    "latitude": 31.907746,
+    "longitude": -104.801433,
+    "name": "Frijole Ranch Trailhead"
+  },
+  "trinity-hotel": {
+    "address": "201 S Canal St, Carlsbad, NM 88220, United States",
+    "appleMapsID": "I616855339C551D41",
+    "latitude": 32.419011,
+    "longitude": -104.22937,
+    "name": "The Trinity"
+  },
+  "trinity-hotel-restaurant": {
+    "address": "201 S Canal St, Carlsbad, NM 88220, United States",
+    "appleMapsID": "I616855339C551D41",
+    "latitude": 32.419011,
+    "longitude": -104.22937,
+    "name": "The Trinity"
+  },
+  "yellowbrix": {
+    "address": "201 N Canal St, Carlsbad, NM 88220, United States",
+    "appleMapsID": "IEBA96DEA32EEA532",
+    "latitude": 32.421758,
+    "longitude": -104.229339,
+    "name": "YellowBrix Restaurant"
+  }
+}

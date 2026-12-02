@@ -1,0 +1,680 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "new-river-gorge",
+    "status": "draft",
+    "kind": "park",
+    "name": "New River Gorge from the Bridge to Sandstone Falls",
+    "description": "A long weekend in West Virginia's gorge: the big steel arch from the Canyon Rim boardwalk, cliff-edge views on the Endless Wall, coal towns gone quiet at Thurmond and Nuttallburg, a raft trip on the Lower New, and pizza and beer in Fayetteville.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "West Virginia",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "shenandoah",
+      "blue-ridge-parkway"
+    ],
+    "sources": [
+      {
+        "id": "outside",
+        "name": "Outside",
+        "url": "https://www.outsideonline.com"
+      },
+      {
+        "id": "wv-tourism",
+        "name": "West Virginia Department of Tourism (state tourism office)",
+        "url": "https://wvtourism.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "local-palate",
+        "name": "The Local Palate",
+        "url": "https://thelocalpalate.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/neri/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "blue-ridge-outdoors",
+        "name": "Blue Ridge Outdoors",
+        "url": "https://www.blueridgeoutdoors.com"
+      },
+      {
+        "id": "wv-living",
+        "name": "WV Living",
+        "url": "https://wvliving.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "adventures-on-the-gorge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.079,
+          38.085
+        ]
+      },
+      "properties": {
+        "name": "Adventures on the Gorge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A big outfitter resort on the gorge rim just north of the bridge, with cabins and campsites and its own rafting, climbing and zip-line trips. Its restaurants are open to non-guests. Lodging check-in starts at 4 pm, and in season there are no early arrivals.",
+        "address": "219 Chestnutburg Rd, Lansing, WV 25862",
+        "locality": "Lansing",
+        "sources": [
+          "outside",
+          "wv-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ace-adventure-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.09745,
+          37.975
+        ]
+      },
+      "properties": {
+        "name": "ACE Adventure Resort",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A 1,500-acre outfitter base on the gorge's south side, with cabins, campsites, a spring-fed lake water park and more than 30 miles of hiking and biking trails. It runs its own guided rafting on the New and the Gauley, so you can book the trip and the bed in one place.",
+        "address": "1 Concho Rd, Minden, WV 25879",
+        "locality": "Minden",
+        "sources": [
+          "outside",
+          "wv-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "morris-harvey-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1046,
+          38.0531
+        ]
+      },
+      "properties": {
+        "name": "The Historic Morris Harvey House Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A bed and breakfast in a historic house in downtown Fayetteville, with Rosa's Speakeasy cocktail bar at the same address. Park once and walk to the town's restaurants. The inn and Rosa's close Dec 1-25, 2026 for renovations.",
+        "address": "201 W Maple Ave, Fayetteville, WV 25840",
+        "locality": "Fayetteville",
+        "sources": [
+          "local-palate",
+          "wv-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "stone-cliff-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06299,
+          37.93304
+        ]
+      },
+      "properties": {
+        "name": "Stone Cliff Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Seven tent-only walk-in sites, most of them on a sandy beach on the river near Thurmond. Like all the park's campgrounds it's free, primitive and first come, first served, with no drinking water, so bring your own and have a backup plan.",
+        "address": "WV-25, Thurmond, WV 25936",
+        "locality": "Thurmond",
+        "match": {
+          "query": "Stone Cliff Beach Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "meadow-creek-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.92105,
+          37.79789
+        ]
+      },
+      "properties": {
+        "name": "Meadow Creek Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Seventeen free, first-come sites in an open riverside field about a mile from Sandstone Visitor Center; expect train horns at night. The low railroad crossing on the way in isn't suitable for motorhomes, fifth wheels or travel trailers.",
+        "address": "774 South Riverside Rd, Sandstone, WV 25977",
+        "locality": "Sandstone",
+        "sources": [
+          "nps",
+          "wv-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cathedral-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.10321,
+          38.05232
+        ]
+      },
+      "properties": {
+        "name": "Cathedral Café",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "Breakfast, lunch, soups and house-made desserts served in a converted church on Court Street, the heart of downtown. A good first stop before a day in the gorge.",
+        "address": "134 S Court St, Fayetteville, WV 25840",
+        "locality": "Fayetteville",
+        "sources": [
+          "outside",
+          "local-palate",
+          "wv-tourism",
+          "blue-ridge-outdoors"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pies-and-pints",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.105,
+          38.053
+        ]
+      },
+      "properties": {
+        "name": "Pies & Pints",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The original of what is now a regional chain: stone-hearth pizza with unusual toppings and a long beer list. It opens at 11 every day and stays open later on Friday and Saturday; come before the post-river crowd.",
+        "address": "219 W Maple Ave, Fayetteville, WV 25840",
+        "locality": "Fayetteville",
+        "sources": [
+          "outside",
+          "local-palate",
+          "wv-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "secret-sandwich-society",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.10496,
+          38.05513
+        ]
+      },
+      "properties": {
+        "name": "Secret Sandwich Society",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Stacked sandwiches and burgers, with house-made pickles, chips and ketchup. Open daily from 11 am, an hour later on weekend nights. Park out front or on Court Street, not on the neighbors' side streets.",
+        "address": "103 Keller Ave, Fayetteville, WV 25840",
+        "locality": "Fayetteville",
+        "sources": [
+          "local-palate",
+          "wv-tourism",
+          "blue-ridge-outdoors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wood-iron-eatery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.10315,
+          38.05244
+        ]
+      },
+      "properties": {
+        "name": "Wood Iron Eatery",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A small coffeehouse in the historic Ankrom-Dickerson House on Court Street, with an espresso bar, breakfast, lunch and baked goods. Grab coffee and a pastry to go before an early hike.",
+        "address": "129 S Court St, Fayetteville, WV 25840",
+        "locality": "Fayetteville",
+        "sources": [
+          "wv-living",
+          "wv-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "canyon-rim-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.07583,
+          38.07003
+        ]
+      },
+      "properties": {
+        "name": "Canyon Rim Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start here: exhibits on the gorge's coal towns, an 11-minute film, and a back deck looking down the gorge. A boardwalk drops to two decks facing the bridge, and a ramp reaches the upper one. Open 9 to 5 daily except Thanksgiving, Christmas and New Year's.",
+        "address": "162 Visitor Center Rd, Lansing, WV 25862",
+        "locality": "Canyon Rim",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "new-river-gorge-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.08263,
+          38.06923
+        ]
+      },
+      "properties": {
+        "name": "New River Gorge Bridge",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A 3,030-foot steel arch carrying US 19 876 feet above the river. It's a highway, so you can walk across only on Bridge Day each October, when BASE jumpers leap from it. Other days, see it from Canyon Rim, Long Point or Fayette Station Road.",
+        "address": "US-19, Lansing, WV 25862",
+        "locality": "Canyon Rim",
+        "ids": {
+          "wikidata": "Q1982908"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bridge-walk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.08,
+          38.072
+        ]
+      },
+      "properties": {
+        "name": "Bridge Walk",
+        "category": "attraction",
+        "section": "see",
+        "notes": "The only way onto the bridge on a normal day: a guided walk along the maintenance catwalk under the deck, clipped to a safety line the whole way. Tours run all year, rain or shine; walkers must be 8 or older and at least 48 inches tall. Book ahead.",
+        "address": "57 Fayette Mine Rd, Lansing, WV 25862",
+        "locality": "Canyon Rim",
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fayette-station-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.07896,
+          38.06747
+        ]
+      },
+      "properties": {
+        "name": "Fayette Station Road",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The old way across: an 8-mile one-way road that winds down the gorge, crosses the river on a low bridge and climbs out again, passing under the big bridge three times. Allow 30 to 45 minutes; vehicles over 12 feet can't fit under a railroad bridge, and RVs are a bad idea.",
+        "address": "Fayette Station Rd, Fayetteville, WV 25840",
+        "locality": "Canyon Rim",
+        "ids": {
+          "wikidata": "Q105334709"
+        },
+        "match": {
+          "skip": "A one-way road, not a single place; pinned near the river crossing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thurmond",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.07879,
+          37.95712
+        ]
+      },
+      "properties": {
+        "name": "Thurmond Depot",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A restored railroad depot in a coal boomtown the trains left behind; Amtrak still stops here by reservation. The depot visitor center opens Memorial Day to Labor Day and some fall weekends, and is closed November through May.",
+        "address": "254 River Crest Rd, Thurmond, WV 25936",
+        "locality": "Thurmond",
+        "ids": {
+          "wikidata": "Q7799351"
+        },
+        "match": {
+          "query": "Thurmond Depot Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nuttallburg",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.03976,
+          38.05019
+        ]
+      },
+      "properties": {
+        "name": "Nuttallburg",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Ruins of a coal town and mine once leased by Henry Ford, with a tipple and conveyor still standing; it's one of the most complete coal sites in the country. The road in is steep, narrow, partly gravel and often one lane, so leave trailers and big rigs behind.",
+        "address": "Keeneys Creek Rd, Winona, WV 25942",
+        "locality": "Nuttallburg",
+        "ids": {
+          "wikidata": "Q7070566"
+        },
+        "sources": [
+          "nps"
+        ],
+        "match": {
+          "skip": "Apple's listing is 3 km off, on the rail trail"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grandview",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06581,
+          37.83302
+        ]
+      },
+      "properties": {
+        "name": "Grandview Main Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The deepest part of the gorge, seen from 1,400 feet above the river, with seven miles of the New in view on a clear day. Catawba rhododendrons bloom around mid-May. The area is open all year; its small visitor center opens Memorial Day through October.",
+        "address": "4700 Grandview Rd, Beaver, WV 25813",
+        "locality": "Grandview",
+        "match": {
+          "query": "Grandview Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sandstone-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.89778,
+          37.7832
+        ]
+      },
+      "properties": {
+        "name": "Sandstone Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's southern gateway right off I-64 at exit 139, with a tile floor map of the New River watershed, a 12-minute film and a native garden for monarchs. Open 9 to 5 daily except Thanksgiving, Christmas and New Year's; the lot closes at 5.",
+        "address": "330 Meadow Creek Rd, Meadow Bridge, WV 25976",
+        "locality": "Sandstone",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sandstone-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.90517,
+          37.75924
+        ]
+      },
+      "properties": {
+        "name": "Sandstone Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "The biggest falls on the New, spread across a river 1,500 feet wide. Boardwalks and bridges cross two islands to the views. Reach it on narrow River Road from Hinton, not suited to RVs over 25 feet. The water is swift and dangerous: stay on the boardwalk and wear a life jacket near it.",
+        "address": "New River Rd (WV-26), Hinton, WV 25951",
+        "locality": "Sandstone",
+        "ids": {
+          "wikidata": "Q124334210"
+        },
+        "match": {
+          "query": "Sandstone Falls Boardwalk"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lower-new-rafting",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.07707,
+          38.06475
+        ]
+      },
+      "properties": {
+        "name": "Lower New River whitewater",
+        "category": "other",
+        "section": "see",
+        "notes": "The big rapids, Class III to V, are in the lower gorge; the upper river is long pools and easier rapids. Licensed outfitters supply guides, gear and shuttles, and the season runs April through October. Go with a guide unless you are an experienced paddler.",
+        "address": "Fayette Station Rd, Fayetteville, WV 25840",
+        "locality": "Canyon Rim",
+        "match": {
+          "skip": "A river section, not a single place; pinned at the Fayette Station takeout"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "endless-wall-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.05631,
+          38.0628
+        ]
+      },
+      "properties": {
+        "name": "Endless Wall Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Forest, a creek crossing, then the cliff edge with the river almost 1,000 feet down; Diamond Point is the classic turnaround, about 2 miles round trip. The Fern Creek lot is small: if it's full, park at the Nuttall Trailhead half a mile on, never on the road.",
+        "address": "Fern Creek Trailhead, Lansing-Edmond Rd, Lansing, WV 25862",
+        "locality": "Canyon Rim",
+        "match": {
+          "skip": "Apple has no listing for the trail or the Fern Creek trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "long-point-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.07789,
+          38.04151
+        ]
+      },
+      "properties": {
+        "name": "Long Point Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A mostly gentle 1.6-mile walk through field and forest to a rock point with a head-on view of the bridge, with one steep pitch near the end. Bikes are allowed except on the last stretch. The point has unfenced drops, so keep a hand on kids.",
+        "address": "Newton Rd, Fayetteville, WV 25840",
+        "locality": "Fayetteville",
+        "match": {
+          "query": "Long Point Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grandview-rim-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06283,
+          37.83058
+        ]
+      },
+      "properties": {
+        "name": "Grandview Rim Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Grandview's longest trail, 1.6 miles one way from Main Overlook to Turkey Spur with gorge views along the rim and a few short steep hills near the end. Leave a car at Turkey Spur to skip the walk back; large vehicles don't suit that road.",
+        "address": "Main Overlook, Grandview Rd, Beaver, WV 25813",
+        "locality": "Grandview",
+        "match": {
+          "query": "Grandview Rim Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kaymoor-miners-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06757,
+          38.0452
+        ]
+      },
+      "properties": {
+        "name": "Kaymoor Miners Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep plunge of 900 feet: rocky switchbacks to the Kaymoor mine, then 821 wooden steps to coke ovens and the old town near river level. Every step back up is yours to climb, so save energy. The rail line at the bottom is active and private.",
+        "address": "Kaymoor Top, Kaymoor No. 1 Rd, Fayetteville, WV 25840",
+        "locality": "Fayetteville",
+        "match": {
+          "query": "Kaymoor Miners Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glade-creek-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.01054,
+          37.827
+        ]
+      },
+      "properties": {
+        "name": "Glade Creek Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A gently graded 5.6-mile old rail line beside a cascading creek with small falls and pools. Roadwork closes the gravel road to this lower trailhead through about March 2027; the upper end, off WV 9 near I-64 exit 129, needs a high-clearance 4WD. Check closures first.",
+        "address": "Glade Creek Rd, Prince, WV 25907",
+        "locality": "Grandview",
+        "match": {
+          "query": "Glade Creek Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
