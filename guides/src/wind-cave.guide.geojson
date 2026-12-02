@@ -1,0 +1,466 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "wind-cave",
+    "status": "draft",
+    "kind": "park",
+    "name": "Wind Cave from the Boxwork to the Bison Prairie",
+    "description": "Two days in the southern Black Hills: a ranger tour under the prairie through Wind Cave's boxwork, bison and prairie dogs on the grasslands above, short ridge walks, and dinner in Custer or a night at a historic lodge in Custer State Park next door.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "South Dakota",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "badlands"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/wica/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "recgov",
+        "name": "Recreation.gov",
+        "url": "https://www.recreation.gov"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "travel-sd",
+        "name": "Travel South Dakota (South Dakota Department of Tourism)",
+        "url": "https://www.travelsouthdakota.com"
+      },
+      {
+        "id": "tasting-table",
+        "name": "Tasting Table",
+        "url": "https://www.tastingtable.com"
+      },
+      {
+        "id": "james-beard",
+        "name": "James Beard Foundation Awards",
+        "url": "https://www.jamesbeard.org"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "elk-mountain-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.48925,
+          43.56579
+        ]
+      },
+      "properties": {
+        "name": "Elk Mountain Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only campground, open all year where pine forest meets prairie a mile north of the visitor center. Reserve and pay on Recreation.gov before you take a site, even same-day. October to May only sites 15-35 stay open, with no water and vault toilets. Card only.",
+        "address": "Elk Mountain Campground Rd, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "ids": {
+          "wikidata": "Q63607636"
+        },
+        "sources": [
+          "nps",
+          "recgov"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "state-game-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.3811,
+          43.7645
+        ]
+      },
+      "properties": {
+        "name": "State Game Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A 1920 stone-and-wood lodge in Custer State Park that was Calvin Coolidge's Summer White House in 1927, with historic rooms, newer wings and cabins by Coolidge Creek. Buffalo Safari Jeep tours start here. Dining runs early May to mid-October; Creekside Lodge next door is open all year.",
+        "address": "13389 US-16A, Custer, SD 57730",
+        "locality": "Custer State Park",
+        "ids": {
+          "wikidata": "Q106714477"
+        },
+        "sources": [
+          "official",
+          "fodors",
+          "travel-sd"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sylvan-lake-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5667,
+          43.8449
+        ]
+      },
+      "properties": {
+        "name": "Sylvan Lake Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A 1937 lodge and hillside cabins at about 6,145 feet, at the top of the Needles Highway in the northwest corner of Custer State Park. Lodge, store and dining room are open May through October. It sits on the far side of Custer State Park from Wind Cave, so pair it with a Needles day.",
+        "address": "24572 US Hwy 87, Custer, SD 57730",
+        "locality": "Custer State Park",
+        "ids": {
+          "wikidata": "Q106714926"
+        },
+        "sources": [
+          "official",
+          "fodors",
+          "travel-sd",
+          "tasting-table"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skogen-kitchen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.60064,
+          43.76683
+        ]
+      },
+      "properties": {
+        "name": "Skogen Kitchen",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A small chef-driven dinner spot off Custer's main street whose chef, Joseph Raney, was a James Beard Best Chef: Midwest semifinalist in 2023 and 2025. It serves dinner and requires a reservation, so book on Resy well before your trip.",
+        "address": "29 N 5th St, Custer, SD 57730",
+        "locality": "Custer",
+        "sources": [
+          "fodors",
+          "james-beard",
+          "travel-sd",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "purple-pie-place",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.60746,
+          43.76434
+        ]
+      },
+      "properties": {
+        "name": "Bobkat's Purple Pie Place",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "You can't miss the purple building at the west end of Custer's main street. Fruit pies by the slice or whole to take away, plus sundaes and simple lunches, and a pet-friendly patio. It's a summer-and-fall place, so don't plan on it in winter.",
+        "address": "19 Mt Rushmore Rd, Custer, SD 57730",
+        "locality": "Custer",
+        "sources": [
+          "tasting-table",
+          "fodors",
+          "travel-sd"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wind-cave-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.47832,
+          43.55656
+        ]
+      },
+      "properties": {
+        "name": "Wind Cave Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Every cave tour starts here, and tickets are card-only. Book Garden of Eden, Natural Entrance and Fairgrounds tours on Recreation.gov; about half the seats are sold same-day. Don't follow GPS to the park: many units send you to the wrong road. Winter hours are 8 to 4:30.",
+        "address": "26611 US Highway 385, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "ids": {
+          "wikidata": "Q71742084"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wind-cave-natural-entrance",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.47955,
+          43.55804
+        ]
+      },
+      "properties": {
+        "name": "Natural Entrance of Wind Cave",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The cave's largest natural opening, where rangers explain how Wind Cave got its name. The Natural Entrance Tour stops here, then heads into the middle level for boxwork. That tour is closed for winter and returns in May 2027; meanwhile take the Garden of Eden or Fairgrounds tour.",
+        "address": "Wind Cave Visitor Center Rd, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "ids": {
+          "wikidata": "Q9375154"
+        },
+        "match": {
+          "skip": "A cave opening reached on a ranger tour; no separate Apple Maps listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bison-flats",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.47881,
+          43.54332
+        ]
+      },
+      "properties": {
+        "name": "Bison Flats",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Open grassland south of the visitor center with a prairie dog town by the south junction of the visitor center road and US 385. The park's 400 to 450 bison graze on prairies like this. Stay at least 25 yards from all wildlife, and give bison far more room.",
+        "address": "US Highway 385, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "ids": {
+          "wikidata": "Q49586043"
+        },
+        "match": {
+          "skip": "A grassland area, not a single place; pinned at the Wikidata point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mammoth-site",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.48305,
+          43.42253
+        ]
+      },
+      "properties": {
+        "name": "The Mammoth Site",
+        "category": "museum",
+        "section": "see",
+        "notes": "An indoor, still-active Ice Age dig in Hot Springs, with self-guided tours past the Ice Age fossils. Open daily all year except four holidays; November through February it closes at 3:30. Hot Springs is about 15 minutes south of the park.",
+        "address": "1800 US 18 Bypass, Hot Springs, SD 57747",
+        "locality": "Hot Springs",
+        "ids": {
+          "wikidata": "Q14709758"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sylvan-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.56333,
+          43.8461
+        ]
+      },
+      "properties": {
+        "name": "Sylvan Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A small lake ringed by granite boulders at the top of the Needles Highway in Custer State Park. A mild one-mile shoreline trail threads behind the rocks. Park roads can close in bad weather; check South Dakota 511 before driving up.",
+        "address": "SD Highway 87, Custer, SD 57730",
+        "locality": "Custer State Park",
+        "ids": {
+          "wikidata": "Q7337114"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prairie-vista-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.47925,
+          43.55781
+        ]
+      },
+      "properties": {
+        "name": "Prairie Vista Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy one-mile loop over the grasslands from the visitor center or the picnic area just north of it, with signs along the way. One of only two park trails open to leashed pets, and a good way to fill time before a cave tour.",
+        "address": "Wind Cave Visitor Center, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "match": {
+          "query": "Prairie Vista Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elk-mountain-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.49494,
+          43.56563
+        ]
+      },
+      "properties": {
+        "name": "Elk Mountain Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile loop around the campground where forest and grassland meet, starting across from the amphitheater. Pets on leash are allowed. Walk it at dawn or dusk in September and October to hear elk bugling.",
+        "address": "Elk Mountain Campground, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "match": {
+          "query": "Elk Mountain Nature Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rankin-ridge-nature-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.48586,
+          43.62286
+        ]
+      },
+      "properties": {
+        "name": "Rankin Ridge Nature Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile loop on the park's highest ground, off Highway 87 toward Custer State Park. The fire tower is closed, but on clear days the east edge looks out as far as the Badlands. No RVs or trailers at the trailhead; use the pullout below and walk up.",
+        "address": "Rankin Ridge Rd, off SD Highway 87, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "match": {
+          "query": "Rankin Ridge Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wind-cave-canyon-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.46675,
+          43.55462
+        ]
+      },
+      "properties": {
+        "name": "Wind Cave Canyon Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An old road that follows Wind Cave Canyon 1.8 miles one way to the park boundary under limestone cliffs where swallows, wrens and owls nest. An easy walk; bring binoculars for woodpeckers in the dead trees. Park at the gravel lot on the east side of US 385.",
+        "address": "US Highway 385, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "match": {
+          "query": "Wind Cave Canyon Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cold-brook-canyon-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.49804,
+          43.53545
+        ]
+      },
+      "properties": {
+        "name": "Cold Brook Canyon Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.4-mile (one way) trail from US 385 about a mile south of the visitor center, out of ponderosa forest into prairie and through a prairie dog town, good for spotting falcons. Wear long pants and closed shoes for poison ivy and ticks.",
+        "address": "US Highway 385, Hot Springs, SD 57747",
+        "locality": "Wind Cave",
+        "match": {
+          "query": "Cold Brook Canyon Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

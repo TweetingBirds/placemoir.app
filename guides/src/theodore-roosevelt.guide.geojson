@@ -1,0 +1,551 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "theodore-roosevelt",
+    "status": "draft",
+    "kind": "park",
+    "name": "Theodore Roosevelt from the Badlands Loop to the Elkhorn Ranch",
+    "description": "Three days in the North Dakota badlands: bison along the reopened South Unit loop out of Medora, Roosevelt's cabin and his new presidential library, the quiet North Unit's river overlooks, and a long gravel drive to the Elkhorn Ranch site.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "North Dakota",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "badlands",
+      "wind-cave"
+    ],
+    "sources": [
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "travel-nd",
+        "name": "North Dakota Tourism (North Dakota Department of Commerce)",
+        "url": "https://www.ndtourism.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/thro/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "rough-riders-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.52446,
+          46.91479
+        ]
+      },
+      "properties": {
+        "name": "Rough Riders Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Medora's main hotel, open all year, built around an old boarding house with a historic wing of stair-only rooms and a newer wing. The lobby holds a big library of books by and about Roosevelt. Book through the Medora reservation center; it shuts briefly over Thanksgiving and Christmas.",
+        "address": "301 3rd Ave, Medora, ND 58645",
+        "locality": "Medora",
+        "sources": [
+          "official",
+          "fodors",
+          "frommers",
+          "travel-nd"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cottonwood-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.53127,
+          46.94993
+        ]
+      },
+      "properties": {
+        "name": "Cottonwood Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The South Unit's only campground, in cottonwoods by the Little Missouri about 5 miles from Medora. Open all year, but since May 2026 every site must be reserved on Recreation.gov, up to six months ahead. No hookups; drinking water and flush toilets are seasonal.",
+        "address": "Scenic Loop Dr, Medora, ND 58645",
+        "locality": "South Unit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "juniper-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.33316,
+          47.59525
+        ]
+      },
+      "properties": {
+        "name": "Juniper Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The North Unit's campground, 5 miles in from Highway 85 by the river. Open all year and reservation-only on Recreation.gov. It rarely fills, but cell service is weak, so book before you drive out. No hookups; water, flush toilets and a dump station in season.",
+        "address": "North Unit Scenic Dr, Watford City, ND 58854",
+        "locality": "North Unit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "theodores-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5242,
+          46.9149
+        ]
+      },
+      "properties": {
+        "name": "Theodore's Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The sit-down restaurant inside the Rough Riders Hotel and Medora's fine-dining room, with steaks, walleye and bison osso bucco. Open all year: breakfast Tuesday to Sunday, dinner Tuesday to Saturday. TR's Tavern in the hotel pours cocktails and local beer.",
+        "address": "310 Third St, Medora, ND 58645",
+        "locality": "Medora",
+        "match": {
+          "query": "Theodore's Dining Room"
+        },
+        "sources": [
+          "official",
+          "fodors",
+          "travel-nd"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pitchfork-steak-fondue",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.54556,
+          46.91444
+        ]
+      },
+      "properties": {
+        "name": "Pitchfork Steak Fondue",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A summer cookout on the Tjaden Terrace near the Medora Musical: steaks are speared on pitchforks and dunked in hot oil, then served with a buffet of western sides. It runs only in the Medora Musical season, roughly June to mid-September; buy tickets online and come before the show.",
+        "address": "3422 Chateau Rd, Medora, ND 58645",
+        "locality": "Medora",
+        "sources": [
+          "official",
+          "fodors",
+          "travel-nd"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-unit-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5262,
+          46.9165
+        ]
+      },
+      "properties": {
+        "name": "South Unit Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start at the park's main entrance in Medora for rangers, backcountry permits, a museum and the 17-minute park film. Roosevelt's Maltese Cross Cabin stands just outside and is open for self-guided visits all year. Use this street address in phone maps to find it.",
+        "address": "250 Main St, Medora, ND 58645",
+        "locality": "South Unit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-unit-scenic-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.48535,
+          46.93148
+        ]
+      },
+      "properties": {
+        "name": "South Unit Scenic Loop Drive",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A two-way paved loop through the badlands from Medora, fully open again since repairs ended in November 2025. Allow at least two hours; bison, wild horses and prairie dog towns are common along it. Snow and ice can close parts of it in winter, so check road status first.",
+        "address": "Scenic Loop Dr, Medora, ND 58645",
+        "locality": "South Unit",
+        "match": {
+          "skip": "A road, not a single place; pinned at Scoria Point Overlook"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "painted-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.38178,
+          46.89549
+        ]
+      },
+      "properties": {
+        "name": "Painted Canyon Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A rest area off I-94 with a sidewalk along the badlands rim and wide views over the South Unit. The building and shop close from late October to mid-June. It isn't a park entrance; the scenic drive starts in Medora, 7 miles west.",
+        "address": "I-94 Exit 32, Medora, ND 58645",
+        "locality": "South Unit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "theodore-roosevelt-presidential-library",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5486,
+          46.91677
+        ]
+      },
+      "properties": {
+        "name": "Theodore Roosevelt Presidential Library",
+        "category": "museum",
+        "section": "see",
+        "notes": "The new presidential library on the west edge of Medora, open since July 2026, with galleries on Roosevelt's life and a mile-long boardwalk outside. Plan about three and a half hours and buy timed tickets ahead. In winter it opens Wednesday to Sunday only.",
+        "address": "3410 Chateau Rd, Medora, ND 58645",
+        "locality": "Medora",
+        "ids": {
+          "wikidata": "Q104858042"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "north-unit-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.2601,
+          47.6
+        ]
+      },
+      "properties": {
+        "name": "North Unit Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A small contact station at the North Unit entrance on Highway 85, about 15 miles south of Watford City, with rangers, permits and the park film. Note that the North Unit runs on Central time, an hour ahead of Medora.",
+        "address": "208 Scenic Drive, Watford City, ND 58854",
+        "locality": "North Unit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "river-bend-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.37789,
+          47.60895
+        ]
+      },
+      "properties": {
+        "name": "River Bend Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The North Unit's signature view, high above a wide bend of the Little Missouri, about halfway along the scenic drive where it climbs out of the canyon. Scan the cliff edges for bighorn sheep.",
+        "address": "North Unit Scenic Dr, Watford City, ND 58854",
+        "locality": "North Unit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oxbow-overlook",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.44161,
+          47.60272
+        ]
+      },
+      "properties": {
+        "name": "Oxbow Overlook",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The end of the 14-mile North Unit road, looking out over the river and the wilderness beyond. The out-and-back drive takes at least an hour and a quarter round trip, and bison are often in sight from the road.",
+        "address": "North Unit Scenic Dr, Watford City, ND 58854",
+        "locality": "North Unit",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "elkhorn-ranch",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.62724,
+          47.23499
+        ]
+      },
+      "properties": {
+        "name": "Elkhorn Ranch Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Roosevelt's home ranch, where only foundation stones remain under the cottonwoods, reached by a 0.7-mile mowed path from the lot. Getting there means long gravel roads, the last 3 miles sometimes needing high clearance or 4WD, and no cell signal. Ask at a visitor center first.",
+        "address": "Forest Hwy 2, Medora, ND 58645",
+        "locality": "Elkhorn Ranch Unit",
+        "match": {
+          "skip": "Apple has no listing (returns one in Colorado)"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wind-canyon-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.48528,
+          46.98868
+        ]
+      },
+      "properties": {
+        "name": "Wind Canyon Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.4-mile loop past a wind-carved sandstone canyon to a high view over the Little Missouri, off the loop drive. Rangers rate it one of the best sunset spots in the South Unit.",
+        "address": "Scenic Loop Dr, Medora, ND 58645",
+        "locality": "South Unit",
+        "match": {
+          "query": "Wind Canyon Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "buck-hill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.38979,
+          46.92661
+        ]
+      },
+      "properties": {
+        "name": "Buck Hill",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A climb to the highest point you can reach in the park. It is only 0.2 mile round trip, but steep, and the view from the top takes in the badlands in every direction.",
+        "address": "Buck Hill Rd, Medora, ND 58645",
+        "locality": "South Unit",
+        "match": {
+          "query": "Buck Hill"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "boicourt-overlook-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.4054,
+          46.96301
+        ]
+      },
+      "properties": {
+        "name": "Boicourt Overlook Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 0.2-mile walk with a gentle grade to one of the finest views of the South Unit badlands. Come at sunset, when rangers say the light is best.",
+        "address": "Scenic Loop Dr, Medora, ND 58645",
+        "locality": "South Unit",
+        "match": {
+          "query": "Boicourt Overlook"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coal-vein-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.40189,
+          46.92449
+        ]
+      },
+      "properties": {
+        "name": "Coal Vein Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A self-guided loop of under a mile, with stairs, around a spot where a coal seam once burned underground; it has long since gone out. Pick up the trail brochure at the trailhead to follow the numbered posts.",
+        "address": "Coal Vein Rd, Medora, ND 58645",
+        "locality": "South Unit",
+        "match": {
+          "query": "Coal Vein Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "petrified-forest-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.58652,
+          46.99845
+        ]
+      },
+      "properties": {
+        "name": "Petrified Forest Loop",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Walk 1.5 miles out across the prairie to fields of petrified stumps, or do the full 10.4-mile loop. The trailhead is about 50 minutes from Medora on dirt roads; follow the park's new route from I-94 Exit 10. No shade, so carry plenty of water.",
+        "address": "Petrified Forest Trailhead, Medora, ND 58645",
+        "locality": "South Unit",
+        "match": {
+          "skip": "A trail loop; pinned at the NPS Petrified Forest - North point on the trail, about 1.5 mi from the trailhead, which has no NPS coordinate"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "caprock-coulee-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.3559,
+          47.60986
+        ]
+      },
+      "properties": {
+        "name": "Caprock Coulee Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The North Unit's best half-day walk: a self-guided nature trail through dry washes, then a 4.3-mile loop that climbs onto a grassy ridge with big views. From the same trailhead, the Buckhorn Trail leads to a prairie dog town.",
+        "address": "North Unit Scenic Dr, Watford City, ND 58854",
+        "locality": "North Unit",
+        "match": {
+          "query": "Caprock Coulee Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sperati-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.44161,
+          47.60272
+        ]
+      },
+      "properties": {
+        "name": "Sperati Point via Achenbach Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From Oxbow Overlook, an easy 1.5-mile round trip over rolling prairie to a point above the Little Missouri. The full Achenbach Trail beyond is an 18-mile wilderness route with two river crossings.",
+        "address": "Oxbow Overlook, North Unit Scenic Dr, Watford City, ND 58854",
+        "locality": "North Unit",
+        "match": {
+          "query": "Achenbach Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

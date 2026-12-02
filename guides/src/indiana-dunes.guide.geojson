@@ -1,0 +1,700 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "indiana-dunes",
+    "status": "draft",
+    "kind": "park",
+    "name": "Indiana Dunes from West Beach to Mount Baldy",
+    "description": "A weekend on Lake Michigan's southern shore, an hour from Chicago on the South Shore Line: stairs up the Dune Succession Trail, the three tall dunes of the state park, World's Fair houses in Beverly Shores, and ribs or Northern Italian in Porter and Chesterton.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Indiana",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "chicago"
+    ],
+    "sources": [
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/indu/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "indiana-dunes-tourism",
+        "name": "Indiana Dunes Tourism (Porter County tourism office)",
+        "url": "https://www.indianadunes.com"
+      },
+      {
+        "id": "in-dnr",
+        "name": "Indiana Department of Natural Resources (Indiana Dunes State Park)",
+        "url": "https://www.in.gov/dnr/state-parks/parks-lakes/indiana-dunes-state-park/"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com/travel"
+      },
+      {
+        "id": "the-manual",
+        "name": "The Manual",
+        "url": "https://www.themanual.com"
+      },
+      {
+        "id": "chicago-tribune",
+        "name": "Chicago Tribune",
+        "url": "https://www.chicagotribune.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "aarp",
+        "name": "AARP",
+        "url": "https://www.aarp.org/travel/"
+      },
+      {
+        "id": "visit-mc-laporte",
+        "name": "Visit Michigan City La Porte (La Porte County tourism office)",
+        "url": "https://michigancitylaporte.com"
+      },
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      },
+      {
+        "id": "midwest-living",
+        "name": "Midwest Living",
+        "url": "https://www.midwestliving.com"
+      },
+      {
+        "id": "wttw",
+        "name": "WTTW Check, Please!",
+        "url": "https://checkplease.wttw.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "dunewood-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.98378,
+          41.67196
+        ]
+      },
+      "properties": {
+        "name": "Dunewood Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The national park's campground: two loops of wooded sites with showers but no hookups, open April 1 to November 1. Every site must be booked on Recreation.gov, and bookings for the next season open each November 15. The Beverly Shores South Shore stop is a quarter mile away.",
+        "address": "1 Golf Wood Rd, Beverly Shores, IN 46301",
+        "locality": "Beverly Shores",
+        "sources": [
+          "nps",
+          "indiana-dunes-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indiana-dunes-state-park-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.047,
+          41.659
+        ]
+      },
+      "properties": {
+        "name": "Indiana Dunes State Park Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The state park's campground, run by Indiana DNR, with 140 sites on 50-amp electric, close to the beach and the big dune trails. Book early for summer. State park fees are separate: national park passes don't work here.",
+        "address": "1600 N 25 E, Chesterton, IN 46304",
+        "locality": "Indiana Dunes State Park",
+        "match": {
+          "query": "Indiana Dunes State Park Campground"
+        },
+        "sources": [
+          "in-dnr",
+          "natgeo",
+          "the-manual"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cypress-log-cabin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.00032,
+          41.68421
+        ]
+      },
+      "properties": {
+        "name": "Cypress Log Cabin",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The only lodging inside the park: a log house built of cypress for the 1933-34 Chicago World's Fair, now a short-term rental run by IN the Dunes under an Indiana Landmarks sublease. It sits among the other World's Fair houses near the lake. Book with the operator; there's no NPS reservation.",
+        "address": "Lake Front Dr, Beverly Shores, IN 46301",
+        "locality": "Beverly Shores",
+        "sources": [
+          "nps",
+          "indiana-dunes-tourism"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rileys-railhouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.05563,
+          41.6119
+        ]
+      },
+      "properties": {
+        "name": "Riley's Railhouse",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A bed and breakfast in an old freight station in downtown Chesterton, filled with railroad antiques, with some rooms in restored train cars. It's a treat for rail fans, and downtown restaurants and shops are a short walk.",
+        "address": "123 N 4th St, Chesterton, IN 46304",
+        "locality": "Chesterton",
+        "sources": [
+          "chicago-tribune",
+          "the-manual",
+          "indiana-dunes-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spring-house-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.08668,
+          41.61971
+        ]
+      },
+      "properties": {
+        "name": "Spring House Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A hotel in the woods in Porter, on the same road as the Bailly-Chellberg and Cowles Bog trailheads. Hot breakfast is included, and every room looks onto the trees rather than the highway.",
+        "address": "303 N Mineral Springs Rd, Porter, IN 46304",
+        "locality": "Porter",
+        "sources": [
+          "natgeo",
+          "indiana-dunes-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brewery-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.81627,
+          41.69068
+        ]
+      },
+      "properties": {
+        "name": "The Brewery Lodge & Supper Club",
+        "category": "inn",
+        "section": "stay",
+        "notes": "Twelve suites on more than 40 wooded acres outside Michigan City, with ponds, streams and a supper club in the main house that is open to the public. Walk-ins are welcome for dinner, but reserve on weekends.",
+        "address": "5727 N 600 W, Michigan City, IN 46360",
+        "locality": "Michigan City",
+        "sources": [
+          "the-manual",
+          "aarp",
+          "visit-mc-laporte",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wagners-ribs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.07686,
+          41.61779
+        ]
+      },
+      "properties": {
+        "name": "Wagner's Ribs",
+        "category": "barbecue",
+        "section": "eat",
+        "notes": "A family barbecue house in Porter since 1988, known above all for its oak-smoked ribs. You must be 21 to eat inside, so families should plan on carryout for a picnic in the park.",
+        "address": "361 Wagner Rd, Porter, IN 46304",
+        "locality": "Porter",
+        "sources": [
+          "timeout",
+          "midwest-living",
+          "indiana-dunes-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lucrezia-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.05176,
+          41.60743
+        ]
+      },
+      "properties": {
+        "name": "Lucrezia Café",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Northern Italian cooking from scratch on a corner of downtown Chesterton, open daily for lunch and dinner, with a patio in warm weather. Seating is first come, first served (no reservations), so arrive early on Friday and Saturday nights.",
+        "address": "428 S Calumet Rd, Chesterton, IN 46304",
+        "locality": "Chesterton",
+        "sources": [
+          "wttw",
+          "midwest-living",
+          "indiana-dunes-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "18th-street-brewery-miller",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.26884,
+          41.59932
+        ]
+      },
+      "properties": {
+        "name": "18th Street Brewery Miller Taproom",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A taproom and cocktail bar in Gary's lakeside Miller Beach neighborhood, a short walk from the Miller South Shore stop and a short drive from Miller Woods. Food comes from the Brasserie next door. Families can sit in the front room; it's closed Tuesdays.",
+        "address": "5725 Miller Ave, Gary, IN 46403",
+        "locality": "Miller Beach",
+        "match": {
+          "query": "18th Street Brewery"
+        },
+        "sources": [
+          "timeout",
+          "aarp",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zorn-brew-works",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.89225,
+          41.7146
+        ]
+      },
+      "properties": {
+        "name": "Zorn Brew Works",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A Michigan City brewery that revives a name first brewed in town in 1871, with a taproom and food. Open daily from 11 am to 11 pm, and live music is on its calendar; check the lineup if you want a quieter night.",
+        "address": "605 E 9th St, Michigan City, IN 46360",
+        "locality": "Michigan City",
+        "sources": [
+          "aarp",
+          "visit-mc-laporte",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dunes-pavilion",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.0636,
+          41.6627
+        ]
+      },
+      "properties": {
+        "name": "Dunes Pavilion",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The restored 1930 pavilion on the state park beach has a café, a rooftop bar and grill, and an ice cream window. It's seasonal, so off-season call or check its hours before you count on lunch; state park entry is a separate fee.",
+        "address": "1600 N 25 E, Chesterton, IN 46304",
+        "locality": "Indiana Dunes State Park",
+        "match": {
+          "query": "Jonna's Beach Cafe & Rooftop"
+        },
+        "sources": [
+          "in-dnr",
+          "indiana-dunes-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indiana-dunes-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.05376,
+          41.63335
+        ]
+      },
+      "properties": {
+        "name": "Indiana Dunes Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Start here for maps, two short orientation films, entrance passes (cash or card) and news on trail closures. It covers the state park and Porter County too. Open every day except Thanksgiving, Christmas and New Year's, with shorter hours from fall to spring.",
+        "address": "1215 IN-49, Porter, IN 46304",
+        "locality": "Porter",
+        "match": {
+          "skip": "Apple lists only the Indiana Dunes Tourism office in the same building"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.20775,
+          41.62293
+        ]
+      },
+      "properties": {
+        "name": "West Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The park's biggest beach lot, with about 600 spaces, year-round restrooms and summer showers. Lifeguards may not be on duty, and rip currents are real on Lake Michigan, so check the beach forecast. Open 6 am to 9 pm; in summer the kiosk sells passes, card only.",
+        "address": "376 N County Line Rd, Gary, IN 46403",
+        "locality": "West Beach",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "century-of-progress-homes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.00167,
+          41.68417
+        ]
+      },
+      "properties": {
+        "name": "Century of Progress Homes",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Five houses from the 1933 Chicago World's Fair, brought to Beverly Shores in 1935, including the Florida Tropical House. They're private homes, so look from Lake Front Drive. Indiana Landmarks runs one tour a year in late September that sells out fast.",
+        "address": "Lake Front Dr, Beverly Shores, IN 46301",
+        "locality": "Beverly Shores",
+        "match": {
+          "skip": "A historic district of private homes, not a single place; pinned at the district center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bailly-homestead-chellberg-farm",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.0895,
+          41.62468
+        ]
+      },
+      "properties": {
+        "name": "Bailly Homestead and Chellberg Farm",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A fur trader's homestead from the 1820s, now a National Historic Landmark, and a Swedish family's farm a short walk away through the woods. The lot north of US-20 has restrooms and water. Trail sections nearby may close for Marquette Greenway work; check alerts.",
+        "address": "Mineral Springs Rd, Porter, IN 46304",
+        "locality": "Porter",
+        "match": {
+          "query": "Bailly-Chellberg Lot (Main) Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "portage-lakefront",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.17838,
+          41.63099
+        ]
+      },
+      "properties": {
+        "name": "Portage Lakefront and Riverwalk",
+        "category": "beach",
+        "section": "see",
+        "notes": "A beach and pier walk at the mouth of Burns Waterway, with a pavilion that has restrooms and a seasonal snack bar. Part of the riverwalk along Burns Waterway is closed by erosion, but you can still reach the pier. Hours are cut to 8 am to 9 pm for now, and the gates lock at 9.",
+        "address": "100 Riverwalk Rd, Portage, IN 46368",
+        "locality": "Portage",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "indiana-dunes-state-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.06255,
+          41.65382
+        ]
+      },
+      "properties": {
+        "name": "Indiana Dunes State Park",
+        "category": "state-park",
+        "section": "see",
+        "notes": "Indiana's state park, founded in 1925 and run by Indiana DNR, sits inside the national park at the north end of IN-49, with over three miles of beach and dunes nearly 200 feet high. It has its own entry fee, and dogs aren't allowed on its beach.",
+        "address": "1600 N 25 E, Chesterton, IN 46304",
+        "locality": "Indiana Dunes State Park",
+        "sources": [
+          "in-dnr",
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dune-succession-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.20775,
+          41.62293
+        ]
+      },
+      "properties": {
+        "name": "Dune Succession Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.9-mile loop from the West Beach lot that climbs more than 270 stairs to a viewpoint over the lake and dunes. For a longer walk, add the Long Lake loop. The lot closes at 9 pm.",
+        "address": "376 N County Line Rd, Gary, IN 46403",
+        "locality": "West Beach",
+        "match": {
+          "query": "Dune Succession Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "three-dune-challenge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.059,
+          41.6575
+        ]
+      },
+      "properties": {
+        "name": "3 Dune Challenge (Trail 8)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The state park's rugged Trail 8, 1.5 miles over the tops of its three highest dunes in loose sand. It's a workout, so bring water and start early on summer days. You'll need the state park entry fee, not a national park pass.",
+        "address": "1600 N 25 E, Chesterton, IN 46304",
+        "locality": "Indiana Dunes State Park",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "in-dnr"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cowles-bog-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.08463,
+          41.64519
+        ]
+      },
+      "properties": {
+        "name": "Cowles Bog Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 4.7-mile hike through ponds, marshes and black oak savanna to a beach, in a National Natural Landmark named for ecologist Henry Cowles. Steep dune climbs make it rugged, and there's no water at the trailhead. Turn in at the gravel road before the Dune Acres guardhouse.",
+        "address": "1450 N Mineral Springs Rd, Dune Acres, IN 46304",
+        "locality": "Porter",
+        "match": {
+          "query": "Cowles Bog Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-h-douglas-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.26853,
+          41.60647
+        ]
+      },
+      "properties": {
+        "name": "Paul H. Douglas Trail (Miller Woods)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.4-mile beach trail from the Paul H. Douglas Center through rare black oak savanna and open dunes to the beach. Walk single file: poison ivy lines the path. The center has exhibits and live animals and is closed Mondays and Tuesdays.",
+        "address": "100 N Lake St, Gary, IN 46403",
+        "locality": "Miller Beach",
+        "match": {
+          "query": "Paul H. Douglas Center for Environmental Education"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-marsh-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.98661,
+          41.67483
+        ]
+      },
+      "properties": {
+        "name": "Great Marsh Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 1.3-mile walk beside the largest wetland in the Lake Michigan watershed, best for ducks, herons and beaver in spring and fall. It's often muddy and has no restrooms. A short paved path from the north lot leads to an accessible overlook.",
+        "address": "Broadway Ave, Beverly Shores, IN 46301",
+        "locality": "Beverly Shores",
+        "match": {
+          "query": "Great Marsh Trail South Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-baldy-beach-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.92991,
+          41.70685
+        ]
+      },
+      "properties": {
+        "name": "Mount Baldy Beach Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, steep path down loose sand to the beach below Mount Baldy, a dune that is always on the move. The summit is open only on ranger-led hikes. The only way back is uphill, so leave big coolers in the car.",
+        "address": "101 Rice St, Michigan City, IN 46360",
+        "locality": "Michigan City",
+        "match": {
+          "query": "Mount Baldy"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dune-ridge-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.00895,
+          41.67736
+        ]
+      },
+      "properties": {
+        "name": "Dune Ridge Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 0.7-mile lollipop loop from the Kemil Beach lot up a wooded dune with views over the wetlands to the south. Pair it with Kemil Beach, the one park beach open around the clock. The lot fills quickly on summer weekends.",
+        "address": "E State Park Rd, Beverly Shores, IN 46301",
+        "locality": "Beverly Shores",
+        "match": {
+          "query": "Dune Ridge Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
