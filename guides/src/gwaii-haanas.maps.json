@@ -1,0 +1,71 @@
+{
+  "daajing-giids-visitor-centre": {
+    "address": "3220 Wharf St, Daajin Giids BC V0T 1S0, Canada",
+    "appleMapsID": "I659AA3743E1AE8A6",
+    "latitude": 53.253688,
+    "longitude": -132.069559,
+    "name": "Daajing Giids Visitor Center"
+  },
+  "haida-gwaii-museum": {
+    "address": "2 Second Beach Road, Skidegate BC V0T 1S1, Canada",
+    "appleMapsID": "I46105CB63789440C",
+    "latitude": 53.24899,
+    "longitude": -131.997763,
+    "name": "Haida Gwaii Museum"
+  },
+  "haida-heritage-centre": {
+    "address": "2-2 Beach Rd, Skidegate BC V0T 1S1, Canada",
+    "appleMapsID": "IC0337C2E420EE91F",
+    "latitude": 53.248323,
+    "longitude": -131.997458,
+    "name": "Haida Heritage Centre"
+  },
+  "haida-house-at-tllaal": {
+    "address": "2087 Beitush Rd, Tlell BC V0T 1Y0, Canada",
+    "appleMapsID": "I2BF4CA7A5B04545F",
+    "latitude": 53.598838,
+    "longitude": -131.936351,
+    "name": "Haida House at Tllaal"
+  },
+  "jags-coffee-and-guest-rooms": {
+    "address": "100-Highway 16, Skidegate, BC V0T 1S1, Canada",
+    "appleMapsID": "IDA2DE445AE902CB7",
+    "latitude": 53.255639,
+    "longitude": -131.991208,
+    "name": "Jags Beanstalk"
+  },
+  "keenawaiis-kitchen": {
+    "address": "237 Trans Canada Highway 16, Sandspit BC V0T 1S1, Canada",
+    "appleMapsID": "IDBD5190620E1FF3E",
+    "latitude": 53.275923,
+    "longitude": -131.973479,
+    "name": "Keenawaii's Kitchen"
+  },
+  "moresby-camp": {
+    "address": "Moresby Camp, Skeena-Queen Charlotte BC, Canada",
+    "latitude": 53.053494,
+    "longitude": -132.033721,
+    "name": "Moresby Camp"
+  },
+  "premier-creek-lodging": {
+    "address": "3105 Oceanview Dr, Daajin Giids BC V0T 1S0, Canada",
+    "appleMapsID": "I8885D80FA0E7C129",
+    "latitude": 53.254797,
+    "longitude": -132.075479,
+    "name": "Premier Creek Lodging"
+  },
+  "sandspit-visitor-centre": {
+    "address": "Moresby Island, British Columbia, Canada",
+    "appleMapsID": "I2F3A03317D502006",
+    "latitude": 53.253317,
+    "longitude": -131.817701,
+    "name": "Sandspit Visitor Centre"
+  },
+  "skidegate-inlet-retreat": {
+    "address": "3105 2 Ave, Daajin Giids BC V0T 1S0, Canada",
+    "appleMapsID": "IDF75A0F4517A175D",
+    "latitude": 53.255742,
+    "longitude": -132.075134,
+    "name": "Skidegate Inlet Retreat"
+  }
+}

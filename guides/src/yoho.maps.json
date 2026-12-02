@@ -1,0 +1,120 @@
+{
+  "cathedral-mountain-lodge": {
+    "address": "1 Yoho Valley Rd, Field BC V0A 1G0, Canada",
+    "appleMapsID": "IB89A67CE489342F0",
+    "latitude": 51.42244,
+    "longitude": -116.435519,
+    "name": "Cathedral Mountain Lodge"
+  },
+  "emerald-basin-trail": {
+    "address": "Columbia Shuswap BC, Canada",
+    "appleMapsID": "I31F6585DE0F9C1D6",
+    "latitude": 51.451065,
+    "longitude": -116.532845,
+    "name": "Emerald Basin Trail"
+  },
+  "emerald-lake": {
+    "address": "Columbia Shuswap BC, Canada",
+    "appleMapsID": "I90BF67A87949F5B",
+    "latitude": 51.43993,
+    "longitude": -116.538544,
+    "name": "Emerald Lake Lodge"
+  },
+  "emerald-lake-lodge": {
+    "address": "Columbia Shuswap BC, Canada",
+    "appleMapsID": "I90BF67A87949F5B",
+    "latitude": 51.43993,
+    "longitude": -116.538544,
+    "name": "Emerald Lake Lodge"
+  },
+  "emerald-lakeshore-trail": {
+    "address": "Columbia Shuswap BC, Canada",
+    "latitude": 51.443208,
+    "longitude": -116.531531,
+    "name": "Emerald Lake"
+  },
+  "iceline-trail": {
+    "address": "Yoho Valley Rd, Field BC, Canada",
+    "appleMapsID": "I82F3B645CD07AB6F",
+    "latitude": 51.496868,
+    "longitude": -116.482823,
+    "name": "Iceline Trail"
+  },
+  "kicking-horse-campground": {
+    "address": "Yoho Valley Rd, Field BC VOA 1GO, Canada",
+    "appleMapsID": "I12CEF143EE5CBC35",
+    "latitude": 51.42333,
+    "longitude": -116.434661,
+    "name": "Kicking Horse"
+  },
+  "lake-ohara-lodge": {
+    "address": "Columbia Shuswap BC, Canada",
+    "appleMapsID": "I9F0C822479CE4644",
+    "latitude": 51.356387,
+    "longitude": -116.336718,
+    "name": "Lake O'Hara Lodge"
+  },
+  "mount-burgess-dining-room": {
+    "address": "Columbia Shuswap BC, Canada",
+    "appleMapsID": "I90BF67A87949F5B",
+    "latitude": 51.43993,
+    "longitude": -116.538544,
+    "name": "Emerald Lake Lodge"
+  },
+  "natural-bridge": {
+    "address": "Ch Emerald Lake Road, Field BC, Canada",
+    "appleMapsID": "I3DB01587A821E75",
+    "latitude": 51.381889,
+    "longitude": -116.530266,
+    "name": "Natural Bridge"
+  },
+  "spiral-tunnels-viewpoint": {
+    "address": "Trans Canada Highway, Field BC V0A 1G0, Canada",
+    "appleMapsID": "IA7033D7568DFC5DC",
+    "latitude": 51.431293,
+    "longitude": -116.402824,
+    "name": "Spiral Tunnels"
+  },
+  "takakkaw-falls": {
+    "address": "Yoho Valley Rd, Columbia Shuswap BC V0A 1G0, Canada",
+    "appleMapsID": "IF0A198FBAD5CF63C",
+    "latitude": 51.500063,
+    "longitude": -116.474133,
+    "name": "Takakkaw Falls"
+  },
+  "takakkaw-falls-campground": {
+    "address": "Yoho Valley Rd, Field BC VOA 1GO, Canada",
+    "appleMapsID": "I92D5A6D814E9A813",
+    "latitude": 51.50176,
+    "longitude": -116.487889,
+    "name": "Takakkaw Falls Campground"
+  },
+  "truffle-pigs-bistro": {
+    "address": "100 Centre St, Field BC V0A 1G0, Canada",
+    "appleMapsID": "I4D59B89C9D24A774",
+    "latitude": 51.394593,
+    "longitude": -116.490008,
+    "name": "Truffle Pigs Bistro"
+  },
+  "truffle-pigs-lodge": {
+    "address": "100 Centre St, Field BC V0A 1G0, Canada",
+    "appleMapsID": "I4D59B89C9D24A774",
+    "latitude": 51.394593,
+    "longitude": -116.490008,
+    "name": "Truffle Pigs Bistro"
+  },
+  "wapta-falls-trail": {
+    "address": "Parson BC, Canada",
+    "appleMapsID": "I3CFBC2D014FCE81E",
+    "latitude": 51.20429,
+    "longitude": -116.58536,
+    "name": "Wapta Falls Trail"
+  },
+  "yoho-visitor-centre": {
+    "address": "Trans Canada Highway, Field BC V0A 1G0, Canada",
+    "appleMapsID": "I8AE24138D6A006B1",
+    "latitude": 51.398007,
+    "longitude": -116.491835,
+    "name": "Yoho National Park Visitor Centre"
+  }
+}

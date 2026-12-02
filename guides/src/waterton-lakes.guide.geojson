@@ -1,0 +1,781 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "waterton-lakes",
+    "status": "draft",
+    "kind": "park",
+    "name": "Waterton Lakes from the Townsite to Red Rock Canyon",
+    "description": "Two or three days where the Alberta prairie runs into the Rockies: tea at the Prince of Wales Hotel, the climb up Bear's Hump, a boat to the Crypt Lake trail or across the border to Goat Haunt, and the parkways to Red Rock Canyon and Cameron Lake through country still regrowing after the 2017 Kenow Wildfire.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alberta",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "glacier",
+      "banff"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/ab/waterton",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "avenue",
+        "name": "Avenue Calgary",
+        "url": "https://www.avenuecalgary.com"
+      },
+      {
+        "id": "travel-alberta",
+        "name": "Travel Alberta",
+        "url": "https://www.travelalberta.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "prince-of-wales-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.904,
+          49.0589
+        ]
+      },
+      "properties": {
+        "name": "Prince of Wales Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The Great Northern Railway's 1927 hotel on a windy bluff over Upper Waterton Lake, now a National Historic Site. Open May to October only. Even if you sleep in town, walk up for the view from the lobby's tall lake windows.",
+        "address": "AB-5, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Prince of Wales Hotel"
+        },
+        "sources": [
+          "parks-canada",
+          "fodors",
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bayshore-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.90615,
+          49.05266
+        ]
+      },
+      "properties": {
+        "name": "Bayshore Inn Resort & Spa",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A family-run hotel and the only one in town right on the shore of Upper Waterton Lake, with its own spa and several restaurants under one roof. Open early May to mid-October; ask for a lakefront room with a balcony.",
+        "address": "111 Waterton Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waterton-glacier-suites",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.91,
+          49.053
+        ]
+      },
+      "properties": {
+        "name": "Waterton Glacier Suites",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "An all-suite hotel in the middle of the village, each suite with a fireplace. It stays open all year, which makes it one of the few winter bases in Waterton when most of the townsite shuts down.",
+        "address": "51-107 Windflower Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "northland-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.91649,
+          49.0501
+        ]
+      },
+      "properties": {
+        "name": "Northland Lodge",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A nine-room lodge at the quiet west edge of the village, close enough to Cameron Falls to hear it at night. Breakfast is coffee and homemade muffins with Saskatoon berry jam, best taken on the deck.",
+        "address": "408 Evergreen Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crandell-mountain-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.91148,
+          49.05522
+        ]
+      },
+      "properties": {
+        "name": "Crandell Mountain Lodge",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A country-style lodge from 1940 at the edge of the village, with fireplaces in the rooms but no TVs or air conditioning. Guests get passes to the pool and hot tub at Waterton Lakes Lodge, a short walk away.",
+        "address": "102 Mount View Rd, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "townsite-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.9095,
+          49.0486
+        ]
+      },
+      "properties": {
+        "name": "Townsite Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "246 sites at the south end of the village, from full hookups to walk-in tent sites, a few minutes on foot from the lake and Cameron Falls. Open May 1 to October 11, 2027. Bookings open January 20, 2027 at 8 am; July and August fill fast.",
+        "address": "4 Windflower Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "belly-river-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.685,
+          49.035
+        ]
+      },
+      "properties": {
+        "name": "Belly River Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "24 primitive first-come, first-served sites in aspen forest on the Chief Mountain Highway, 26 km from town and 5 km from the border crossing. There is no drinking water, so bring your own. Late May to early September; RVs up to 21 feet.",
+        "address": "AB-6, Waterton Park, AB T0K 2M0",
+        "locality": "Chief Mountain Highway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Belly River Campground"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "royal-stewart-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.904,
+          49.0589
+        ]
+      },
+      "properties": {
+        "name": "Royal Stewart Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Prince of Wales Hotel's dining room serves breakfast and dinner with a view down the lake. For a cheaper taste of the place, book afternoon tea by the lobby windows. Seasonal, like the hotel.",
+        "address": "AB-5, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Royal Stewart Dining Room"
+        },
+        "sources": [
+          "fodors",
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lakeside-chophouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.9066,
+          49.052
+        ]
+      },
+      "properties": {
+        "name": "Lakeside Chophouse",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Bayshore Inn's restaurant, with a lakefront dining room and patio a few steps from the water. It serves breakfast, lunch and dinner while the hotel is open, early May to mid-October. On a calm evening, take the patio.",
+        "address": "101-111 Waterton Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Lakeside Chophouse"
+        },
+        "sources": [
+          "fodors",
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "thirsty-bear",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.90615,
+          49.05266
+        ]
+      },
+      "properties": {
+        "name": "Thirsty Bear Kitchen + Bar",
+        "category": "bar",
+        "section": "eat",
+        "notes": "Waterton's only pub, at the Bayshore and marking 100 years in 2026, with Alberta craft beer on tap, pool tables and live music. It's 18 and over only, so families should eat elsewhere.",
+        "address": "111 Waterton Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Thirsty Bear Kitchen + Bar"
+        },
+        "sources": [
+          "fodors",
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wieners-of-waterton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.90782,
+          49.05203
+        ]
+      },
+      "properties": {
+        "name": "Wieners of Waterton",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A hot dog counter on Windflower Avenue with fresh-baked buns, locally made sausages, a falafel 'anti-dog', poutine and sweet potato fries. In winter it opens only Friday to Sunday, so check before you go.",
+        "address": "301 Windflower Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "avenue",
+          "fodors",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zums-eatery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.90714,
+          49.05114
+        ]
+      },
+      "properties": {
+        "name": "Zum's Eatery",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A long-running family diner on Waterton Avenue known for its fried chicken, with breakfast until 11:30, burgers and a kids' menu. Open daily from early May to early October; the owners are away the rest of the year.",
+        "address": "116 Waterton Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "avenue",
+          "travel-alberta",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waterton-lakes-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.9135,
+          49.052
+        ]
+      },
+      "properties": {
+        "name": "Waterton Lakes Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's centre in the village, opened in 2023 to replace the one lost in the 2017 Kenow Wildfire. Get passes, permits and trail reports, and see the exhibits made with Blackfoot nations. Open daily 9 to 4:30 except Christmas.",
+        "address": "404 Cameron Falls Dr, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cameron-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.91604,
+          49.05113
+        ]
+      },
+      "properties": {
+        "name": "Cameron Falls",
+        "category": "waterfall",
+        "section": "see",
+        "notes": "A waterfall at the west edge of the village, a few steps from the parking. Stand on the footbridge for the spray, or take the paths on either side up to views over Cameron Creek. In winter, don't go up Evergreen Avenue South past the falls: avalanche danger.",
+        "address": "Cameron Falls Dr, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "waterton-shoreline-cruise",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.90712,
+          49.05384
+        ]
+      },
+      "properties": {
+        "name": "Waterton Shoreline Cruise",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Boats from the marina run down Upper Waterton Lake to Goat Haunt in Montana, with a 30-minute stop (no passport needed if you stay by the dock), or just to the border. Tickets are sold in person only, up to three days ahead. Cards only, no cash.",
+        "address": "Waterton Marina, Mount View Rd, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Waterton Shoreline Cruise"
+        },
+        "sources": [
+          "parks-canada",
+          "official",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "entrance-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.84125,
+          49.11039
+        ]
+      },
+      "properties": {
+        "name": "Entrance Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The 8-km road from the Maskinonge wetlands to the village, along the chain of lakes with Mount Blakiston ahead. It's one of the best wildlife roads in the park; in winter, look for elk herds on the Blakiston Fan. A paved path runs alongside.",
+        "address": "AB-5, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A highway, not a single place; pinned at Maskinonge day use area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-rock-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.99983,
+          49.12045
+        ]
+      },
+      "properties": {
+        "name": "Red Rock Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "15 km up the Blakiston Valley through grassland and burned forest to Red Rock Canyon, with wildflowers in June. Open to cars from about May to late October; in winter you can walk, bike or ski it. It's narrow, and not good for big motorhomes.",
+        "address": "Red Rock Pkwy, Waterton Park, AB T0K 2M0",
+        "locality": "Red Rock Parkway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A road, not a single place; pinned at Lost Horse Creek day use area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "red-rock-canyon",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.02636,
+          49.13061
+        ]
+      },
+      "properties": {
+        "name": "Red Rock Canyon",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A small canyon cut through red and green argillite at the end of the Red Rock Parkway, with a 0.7-km paved loop (its upper bridge is closed). It's one of the busiest spots in the park: come before 10 am or after 4 pm on summer weekends.",
+        "address": "Red Rock Pkwy, Waterton Park, AB T0K 2M0",
+        "locality": "Red Rock Parkway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "akamina-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.033,
+          49.04096
+        ]
+      },
+      "properties": {
+        "name": "Akamina Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The winding road from the village to Cameron Lake, past trailheads and through the slopes the Kenow Wildfire burned in 2017. It's open all year, but in winter cars stop at Little Prairie and the last 3 km is for skis and snowshoes. Keep to 50 km/h.",
+        "address": "Akamina Pkwy, Waterton Park, AB T0K 2M0",
+        "locality": "Akamina Parkway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A road, not a single place; pinned at Little Prairie day use area"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cameron-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.045,
+          49.01965
+        ]
+      },
+      "properties": {
+        "name": "Cameron Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A subalpine lake at the end of the Akamina Parkway, under a headwall across the line in Glacier National Park. A 1.6-km trail runs along the west shore, and boats can be rented in summer. Boats from outside the park can't launch.",
+        "address": "Akamina Pkwy, Waterton Park, AB T0K 2M0",
+        "locality": "Akamina Parkway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Cameron Lake Day Use Area"
+        },
+        "sources": [
+          "parks-canada",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bison-paddock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.86065,
+          49.13209
+        ]
+      },
+      "properties": {
+        "name": "Bison Paddock Loop Road",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A short drive through fescue prairie in the paddock where the park has kept plains bison since 1952. The herd was moved out for the Kenow fire and returned in 2021. Stay in your car; no walkers or bikes allowed. Open spring to fall.",
+        "address": "Bison Paddock Loop Rd, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "travel-alberta"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bears-hump",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.9095,
+          49.0573
+        ]
+      },
+      "properties": {
+        "name": "Bear's Hump Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short, very steep climb, 2.8 km return with 225 m of gain, to a ledge over the village, the lakes and the mountains of Glacier. The trailhead is opposite the Prince of Wales Hotel turnoff. Its lot fills in summer, so walk up from town.",
+        "address": "Entrance Rd, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Bear's Hump Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bertha-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.9175,
+          49.048
+        ]
+      },
+      "properties": {
+        "name": "Bertha Falls and Bertha Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the lot 350 m south of Cameron Falls: 5.2 km return to Lower Bertha Falls, or 10.4 km and 460 m up to Bertha Lake. The Lakeshore Trail branches off to Goat Haunt. The trailhead is in an avalanche path, so check the advisory in winter.",
+        "address": "Evergreen Ave, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Lake; Apple lists only the lake, 3.3 km from the trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crypt-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.884,
+          49.037
+        ]
+      },
+      "properties": {
+        "name": "Crypt Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A full day, 17.2 km return and 675 m up, past waterfalls, through a tight tunnel and out onto a narrow ledge above a cliff. Start with the 15-minute boat from the marina; seats back are first come, first served, so don't miss the last boat. Check closures, which bears often trigger.",
+        "address": "Crypt Landing, Upper Waterton Lake, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Lake; Apple lists only the lake, 5 km from the trailhead"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "blakiston-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.02658,
+          49.12879
+        ]
+      },
+      "properties": {
+        "name": "Blakiston Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2-km return walk from the lower Red Rock Canyon lot to viewpoints over a waterfall. Cross both bridges past the kitchen shelter and turn right. Pair it with the canyon loop.",
+        "address": "Red Rock Pkwy, Waterton Park, AB T0K 2M0",
+        "locality": "Red Rock Parkway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Blakiston Falls Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "carthew-alderson-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.044,
+          49.0195
+        ]
+      },
+      "properties": {
+        "name": "Carthew-Alderson Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-way traverse of 20.1 km, about 8 hours, from Cameron Lake over the Summit past the Carthew Lakes and down to Cameron Falls in the village. Leave a car in town or arrange a ride to the start, and set off early.",
+        "address": "Cameron Lake, Akamina Pkwy, Waterton Park, AB T0K 2M0",
+        "locality": "Akamina Parkway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple's search returns it only on some runs"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prince-of-wales-loop",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.90367,
+          49.06335
+        ]
+      },
+      "properties": {
+        "name": "Prince of Wales Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 2-km loop around the hill below the Prince of Wales Hotel, with views of Upper and Middle Waterton lakes. Start at Linnet Lake, Emerald Bay or the hotel. Bears close it now and then, so check the bulletins first.",
+        "address": "Linnet Lake Day Use Area, AB-5, Waterton Park, AB T0K 2M0",
+        "locality": "Waterton Park",
+        "countryCode": "CA",
+        "match": {
+          "query": "Prince Of Wales Hill Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

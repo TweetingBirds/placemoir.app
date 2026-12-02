@@ -1,0 +1,759 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "yoho",
+    "status": "draft",
+    "kind": "park",
+    "name": "Yoho from Emerald Lake to Lake O'Hara",
+    "description": "Three days on the B.C. side of the Great Divide: a walk around Emerald Lake, the switchbacks up to Takakkaw Falls and the Iceline, a lottery seat on the bus to Lake O'Hara, and a guided climb to the half-billion-year-old fossils of the Burgess Shale, with dinner in the railway village of Field.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "British Columbia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "banff",
+      "jasper"
+    ],
+    "sources": [
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "avenue",
+        "name": "Avenue Calgary",
+        "url": "https://www.avenuecalgary.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "kootenay-rockies",
+        "name": "Kootenay Rockies Tourism",
+        "url": "https://kootenayrockies.com"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/bc/yoho",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "emerald-lake-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.53882,
+          51.43985
+        ]
+      },
+      "properties": {
+        "name": "Emerald Lake Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A hand-hewn timber lodge and fireplace cabins on the shore of Emerald Lake. It's an unplugged stay: Wi-Fi only in the main lodge, no TVs in rooms and no cell service. Overnight guests use their own lot 8 km up Emerald Lake Road, then phone the desk for the shuttle.",
+        "address": "1 Emerald Lake Rd, Field, BC V0A 1G0",
+        "locality": "Emerald Lake",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q111231380"
+        },
+        "sources": [
+          "fodors",
+          "avenue",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cathedral-mountain-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.43568,
+          51.4228
+        ]
+      },
+      "properties": {
+        "name": "Cathedral Mountain Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Log cabins with wood or gas fireplaces along the Kicking Horse River on Yoho Valley Road, east of Field, with continental breakfast in the rate, a riverside dining room and no TVs. A handy base for an early start up to Takakkaw Falls once the road opens in mid-June.",
+        "address": "1 Yoho Valley Rd, Field, BC V0A 1G0",
+        "locality": "Yoho Valley",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "kootenay-rockies"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "truffle-pigs-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.4858,
+          51.3967
+        ]
+      },
+      "properties": {
+        "name": "Truffle Pigs Lodge",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A small lodge in the middle of Field, attached to the village's favourite bistro. It's a short walk to the visitor centre, where the guided Mount Stephen fossil hike meets at 7 am, so you can sleep a little later.",
+        "address": "100 Centre St, Field, BC V0A 1G0",
+        "locality": "Field",
+        "countryCode": "CA",
+        "match": {
+          "query": "Truffle Pigs Bistro & Lodge"
+        },
+        "sources": [
+          "fodors",
+          "avenue",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-ohara-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.3352,
+          51.3567
+        ]
+      },
+      "properties": {
+        "name": "Lake O'Hara Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The 1920s lodge and lakeshore cabins at Lake O'Hara, open mid-June to early October and late January to early April. Meals and the lodge bus are in the rate; there's a three-night minimum and bookings are by phone only, so call a season ahead.",
+        "address": "Lake O'Hara, Yoho National Park, Field, BC V0A 1G0",
+        "locality": "Lake O'Hara",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kicking-horse-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.442,
+          51.4105
+        ]
+      },
+      "properties": {
+        "name": "Kicking Horse Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's biggest campground, 88 sites in the trees by the Kicking Horse River, 4 km east of Field at the bottom of Yoho Valley Road. Flush toilets, firewood and free evening talks; all sites are reservable, so book on launch day in January.",
+        "address": "Yoho Valley Rd, Field, BC V0A 1G0",
+        "locality": "Yoho Valley",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "takakkaw-falls-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.4835,
+          51.502
+        ]
+      },
+      "properties": {
+        "name": "Takakkaw Falls Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A walk-in tent campground about 300 m from the Takakkaw Falls lot, at the end of Yoho Valley Road. In 2026 it opened June 11 to October 12, with reservations from late June to mid-September. Pack light for the carry in.",
+        "address": "Takakkaw Falls Parking Lot, Yoho Valley Rd, Field, BC V0A 1G0",
+        "locality": "Yoho Valley",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "truffle-pigs-bistro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.4858,
+          51.3967
+        ]
+      },
+      "properties": {
+        "name": "Truffle Pigs Bistro",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Field's lively, pig-themed bistro, open year-round with an eclectic, meat-heavy menu. In summer (June to September) it's first come, first served, so arrive early; from October to May it takes reservations and serves dinner from 4 pm.",
+        "address": "100 Centre St, Field, BC V0A 1G0",
+        "locality": "Field",
+        "countryCode": "CA",
+        "match": {
+          "query": "Truffle Pigs Bistro & Lodge"
+        },
+        "sources": [
+          "fodors",
+          "avenue",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-burgess-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.53882,
+          51.43985
+        ]
+      },
+      "properties": {
+        "name": "Mount Burgess Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The main dining room at Emerald Lake Lodge, serving Canadian-inspired cooking with the lake and peaks outside the windows. Dinner runs 5 to 9 pm daily and breakfast is served too; reserve ahead, and remember lake parking is very limited for non-guests.",
+        "address": "1 Emerald Lake Rd, Field, BC V0A 1G0",
+        "locality": "Emerald Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Emerald Lake Lodge"
+        },
+        "sources": [
+          "fodors",
+          "avenue",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yoho-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.4919,
+          51.3978
+        ]
+      },
+      "properties": {
+        "name": "Yoho National Park Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's desk on the highway at Field, with passes, trail reports and a small Burgess Shale fossil display. Open May to mid-October; washrooms stay open all year. The Mount Stephen fossil hike meets here.",
+        "address": "5764 Trans-Canada Hwy, Field, BC V0A 1G0",
+        "locality": "Field",
+        "countryCode": "CA",
+        "match": {
+          "query": "Yoho National Park Visitor Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "natural-bridge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.5303,
+          51.3819
+        ]
+      },
+      "properties": {
+        "name": "Natural Bridge",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Where the Kicking Horse River has cut through a rock ledge and pours underneath it. A five-minute stop on the way to Emerald Lake; the road is open year-round, so it works in winter too. The Tally-Ho and Kicking Horse Fire Road trails start here.",
+        "address": "Emerald Lake Rd, Field, BC V0A 1G0",
+        "locality": "Emerald Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Natural Bridge"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emerald-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.5355,
+          51.44
+        ]
+      },
+      "properties": {
+        "name": "Emerald Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Yoho's best-known lake, a milky green under Mount Burgess. Parking is very tight, so come early or late. Private boats are banned through March 2027 to keep whirling disease out; the lakeside canoe rental, first come, first served, is the way onto the water.",
+        "address": "Emerald Lake Rd, Field, BC V0A 1G0",
+        "locality": "Emerald Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Emerald Lake"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "takakkaw-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.477,
+          51.4985
+        ]
+      },
+      "properties": {
+        "name": "Takakkaw Falls",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "One of Canada's tallest waterfalls, 384 m in total, with a flat 0.9-km path to the spray at its base. Yoho Valley Road is open mid-June to mid-October; vehicles over 7 m must back up the tight switchbacks and trailers aren't allowed. The lot fills early.",
+        "address": "Takakkaw Falls Parking Lot, Yoho Valley Rd, Field, BC V0A 1G0",
+        "locality": "Yoho Valley",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q572771"
+        },
+        "match": {
+          "query": "Takakkaw Falls"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spiral-tunnels-viewpoint",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.406,
+          51.4258
+        ]
+      },
+      "properties": {
+        "name": "Spiral Tunnels Lower Viewpoint",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A highway pull-off 7.5 km east of Field where you can watch long freight trains loop through the railway's corkscrew tunnels, up to 30 a day. Closed mid-October to mid-May; a second viewpoint is on Yoho Valley Road.",
+        "address": "Trans-Canada Hwy, Field, BC V0A 1G0",
+        "locality": "Kicking Horse Pass",
+        "countryCode": "CA",
+        "match": {
+          "query": "Spiral Tunnels Viewpoint"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-ohara",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.3304,
+          51.3559
+        ]
+      },
+      "properties": {
+        "name": "Lake O'Hara",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A high basin of lakes and larches reached by an 11-km road closed to cars. In 2026 bus seats were drawn by lottery, with applications in March, and ran June 19 to October 4 from the lot off Highway 1. The road is open to walkers, but bikes are banned.",
+        "address": "Lake O'Hara Rd, Field, BC V0A 1G0",
+        "locality": "Lake O'Hara",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q1801034"
+        },
+        "match": {
+          "skip": "A lake reached only by bus or an 11-km road walk; pinned at the lake"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "walcott-quarry",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.471,
+          51.4388
+        ]
+      },
+      "properties": {
+        "name": "Burgess Shale: Walcott Quarry",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The fossil bed where 500-million-year-old sea creatures were found with soft parts intact. You can only go with a Parks Canada guide: a hard 22-km, 11-hour day from the Yoho Lake/Iceline lot. Bookings open in January; the shorter Mount Stephen hike leaves from Field.",
+        "address": "Fossil Ridge, Yoho National Park, Field, BC V0A 1G0",
+        "locality": "Yoho Valley",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q7961353"
+        },
+        "match": {
+          "skip": "A restricted fossil site on a ridge, reached only on a guided hike"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kicking-horse-pass",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.283,
+          51.4528
+        ]
+      },
+      "properties": {
+        "name": "Kicking Horse Pass National Historic Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The pass on the Continental Divide that the railway and highway squeeze through, picked in the 1870s to tie B.C. to the rest of Canada. A paved trail from the Lake O'Hara lot reaches the Great Divide archway at 2.7 km, an easy ride on a bike.",
+        "address": "Hwy 1A, Field, BC V0A 1G0",
+        "locality": "Kicking Horse Pass",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q392154"
+        },
+        "match": {
+          "skip": "A mountain pass, not a single spot; pinned at the divide"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emerald-lakeshore-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.535,
+          51.4396
+        ]
+      },
+      "properties": {
+        "name": "Emerald Lakeshore Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 5.2-km loop around Emerald Lake, about two hours, with gravel on the lodge side and mud and roots on the east side. From November to June keep off the marked avalanche path on the far shore.",
+        "address": "Emerald Lake Parking Lot, Emerald Lake Rd, Field, BC V0A 1G0",
+        "locality": "Emerald Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Emerald Lake Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "emerald-basin-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.535,
+          51.4396
+        ]
+      },
+      "properties": {
+        "name": "Emerald Basin Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Along the lakeshore, then up through old hemlock and cedar to a rock amphitheatre hung with glaciers: 4.8 km each way, about 3.5 hours return. The fossil beds in the basin are closed to entry; stay on the trail. If the lake lot is full, park at the Burgess Pass trailhead.",
+        "address": "Emerald Lake Parking Lot, Emerald Lake Rd, Field, BC V0A 1G0",
+        "locality": "Emerald Lake",
+        "countryCode": "CA",
+        "match": {
+          "query": "Emerald Basin Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hamilton-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.535,
+          51.4396
+        ]
+      },
+      "properties": {
+        "name": "Hamilton Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep, steady 5.1-km climb from Emerald Lake to a tarn ringed by cliffs, 915 m up; allow five hours. Hamilton Falls, 0.8 km in, makes a short outing on its own.",
+        "address": "Emerald Lake Parking Lot, Emerald Lake Rd, Field, BC V0A 1G0",
+        "locality": "Emerald Lake",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Lake; Apple lists only the lake, 3.5 km from the trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yoho-valley-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.481,
+          51.499
+        ]
+      },
+      "properties": {
+        "name": "Yoho Valley Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the Takakkaw Falls lot up the Yoho River past Point Lace and Angel's Staircase falls to Laughing Falls at 4.5 km; carry on to Twin Falls for a full day. Mostly gentle valley walking, so it suits families who can turn back anywhere.",
+        "address": "Takakkaw Falls Parking Lot, Yoho Valley Rd, Field, BC V0A 1G0",
+        "locality": "Yoho Valley",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Yoho Valley Rd"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iceline-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.4815,
+          51.4935
+        ]
+      },
+      "properties": {
+        "name": "Iceline Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Yoho's signature day hike, across a high bench under the Emerald Glacier with Takakkaw Falls opposite. Loops of 17 to 20 km and about 1,000 m of climbing return by Celeste Lake or the Little Yoho Valley. Start early and check trail conditions for snow.",
+        "address": "Iceline Trailhead, Yoho Valley Rd, Field, BC V0A 1G0",
+        "locality": "Yoho Valley",
+        "countryCode": "CA",
+        "match": {
+          "query": "Iceline Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yoho-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.4815,
+          51.4935
+        ]
+      },
+      "properties": {
+        "name": "Yoho Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep climb to a quiet forest lake with Parks Canada red chairs facing Wapta Mountain's reflection: 4.9 km one way, about three hours return. It's also the start of the guided Walcott Quarry fossil hike.",
+        "address": "Iceline Trailhead, Yoho Valley Rd, Field, BC V0A 1G0",
+        "locality": "Yoho Valley",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Lake; Apple lists only the lake, 2 km from the trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wapta-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.558,
+          51.201
+        ]
+      },
+      "properties": {
+        "name": "Wapta Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A family walk to the widest falls on the Kicking Horse River, 2.2 km each way. The 2-km access road is closed to cars late October to late May. The turn is eastbound only: westbound, carry on to the Beaverfoot exit past the park boundary and come back.",
+        "address": "Wapta Falls Rd, Field, BC V0A 1G0",
+        "locality": "West Yoho",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wapta Falls Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sherbrooke-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.347,
+          51.443
+        ]
+      },
+      "properties": {
+        "name": "Sherbrooke Lake and Paget Lookout",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "One lot, two hikes: a forest walk to Sherbrooke Lake (4.3 km) or a steep climb to the old Paget fire lookout (3.5 km, 525 m up) over three valleys. The lot is on the westbound side 11 km east of Field; eastbound, turn at the Lake O'Hara road.",
+        "address": "Trans-Canada Hwy, Field, BC V0A 1G0",
+        "locality": "Kicking Horse Pass",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Lake; Apple lists only the lake, 3.3 km from the trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-oesa-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.323,
+          51.354
+        ]
+      },
+      "properties": {
+        "name": "Lake Oesa Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the east end of Lake O'Hara, switchbacks and stone steps climb 240 m in 3.2 km to a lake set in bare rock slabs. Higher routes can be snow-bound until late June; prime season is July to late September, for those with a bus seat or the 11-km walk in.",
+        "address": "Lake O'Hara Shoreline Trail, Field, BC V0A 1G0",
+        "locality": "Lake O'Hara",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Matched on the first run; on the rerun Apple returned it as \"Oesa Lake Trail\""
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-mcarthur-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.3375,
+          51.357
+        ]
+      },
+      "properties": {
+        "name": "Lake McArthur Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 8-km circuit from the Le Relais shelter through larch forest and meadows and over McArthur Pass to Lake McArthur. Skip the Odaray Highline side trail when you can: it crosses a grizzly corridor with a limit on groups each day. Le Relais takes cash only.",
+        "address": "Le Relais Day Shelter, Lake O'Hara, Field, BC V0A 1G0",
+        "locality": "Lake O'Hara",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

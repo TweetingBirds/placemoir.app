@@ -1,0 +1,99 @@
+{
+  "abandoned-rails-trail": {
+    "address": "Rogers Passage Summit Rd, Golden BC, Canada",
+    "appleMapsID": "I71AE1141F5B2B7D9",
+    "latitude": 51.301428,
+    "longitude": -117.520406,
+    "name": "Abandoned Rails"
+  },
+  "bear-creek-falls": {
+    "address": "Golden BC, Canada",
+    "appleMapsID": "I68257ECD0DF7EBA9",
+    "latitude": 51.353571,
+    "longitude": -117.435303,
+    "name": "Bear Creek Falls"
+  },
+  "cedar-house-chalets": {
+    "address": "735 Hefti Rd, Golden BC V0A 1H2, Canada",
+    "appleMapsID": "ICC8762C2C7105D49",
+    "latitude": 51.261928,
+    "longitude": -116.913317,
+    "name": "Cedar House Restaurant & Chalets"
+  },
+  "courthouse-inn-revelstoke": {
+    "address": "312 Kootenay St, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "IF27CBB2ACFAB88D6",
+    "latitude": 51.00398,
+    "longitude": -118.206893,
+    "name": "Courthouse Inn Revelstoke"
+  },
+  "ethos-cafe": {
+    "address": "612 Seventh St N, Golden BC V0A 1H2, Canada",
+    "appleMapsID": "IF0F7524D096E064",
+    "latitude": 51.3014,
+    "longitude": -116.9711,
+    "name": "Ethos"
+  },
+  "glacier-house-ruins": {
+    "address": "Columbia Shuswap BC, Canada",
+    "latitude": 51.260633,
+    "longitude": -117.492817,
+    "name": "Glacier House - Ruins"
+  },
+  "hemlock-grove-boardwalk": {
+    "address": "Golden BC V0A 1H0, Canada",
+    "appleMapsID": "I3E922D780BC1D6AA",
+    "latitude": 51.241515,
+    "longitude": -117.649107,
+    "name": "Hemlock Grove"
+  },
+  "illecillewaet-campground": {
+    "address": "Columbia Shuswap BC, Canada",
+    "appleMapsID": "IB79C09A0DC31FEB",
+    "latitude": 51.265446,
+    "longitude": -117.495378,
+    "name": "Illecillewaet Campground"
+  },
+  "island-restaurant-golden": {
+    "address": "101 10th Avenue, Golden BC V0A 1H0, Canada",
+    "appleMapsID": "I5104331A8F76DB1D",
+    "latitude": 51.298497,
+    "longitude": -116.964574,
+    "name": "The Island Restaurant"
+  },
+  "la-baguette-revelstoke": {
+    "address": "103-607 Victoria Road, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I348E31AA943E29C4",
+    "latitude": 51.002346,
+    "longitude": -118.199834,
+    "name": "La Baguette"
+  },
+  "loop-brook-campground": {
+    "address": "Golden, Columbia Shuswap BC, Canada",
+    "appleMapsID": "IAA5C44E8226E775",
+    "latitude": 51.256933,
+    "longitude": -117.538605,
+    "name": "Loop Brook Campground"
+  },
+  "old-school-eatery": {
+    "address": "616 Third St W, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I40495DC11F26750B",
+    "latitude": 51.001252,
+    "longitude": -118.202376,
+    "name": "Old School Eatery"
+  },
+  "quartermaster-eatery": {
+    "address": "111 First St W, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I151482767B891131",
+    "latitude": 50.998995,
+    "longitude": -118.195975,
+    "name": "Quartermaster Eatery"
+  },
+  "summit-station": {
+    "address": "9520 Trans-Canada Hwy, Rogers Pass, BC V0E 2S0, Canada",
+    "appleMapsID": "ID52CAC705DF43A00",
+    "latitude": 51.300663,
+    "longitude": -117.52116,
+    "name": "Rogers Pass Discovery Centre"
+  }
+}

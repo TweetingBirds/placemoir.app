@@ -1,0 +1,660 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "gulf-islands",
+    "status": "draft",
+    "kind": "park",
+    "name": "Gulf Islands from Sidney Spit to East Point",
+    "description": "Two or three days among the islands of the Salish Sea: the summer passenger ferry to the beaches of Sidney Spit, whales and sea lions from shore at East Point on Saturna, the climb up Mount Norman on Pender, and the old lighthouse over Active Pass on Mayne, each a BC Ferries hop from Swartz Bay.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "British Columbia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "pacific-rim",
+      "olympic"
+    ],
+    "sources": [
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "sgi",
+        "name": "Southern Gulf Islands Tourism",
+        "url": "https://southerngulfislands.com"
+      },
+      {
+        "id": "nuvo",
+        "name": "NUVO Magazine",
+        "url": "https://nuvomagazine.com"
+      },
+      {
+        "id": "bcliving",
+        "name": "BC Living",
+        "url": "https://bcliving.ca"
+      },
+      {
+        "id": "hellobc",
+        "name": "Destination BC (HelloBC)",
+        "url": "https://www.hellobc.com"
+      },
+      {
+        "id": "tourism-victoria",
+        "name": "Destination Greater Victoria",
+        "url": "https://www.tourismvictoria.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/bc/gulf",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "poets-cove-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.22755,
+          48.74566
+        ]
+      },
+      "properties": {
+        "name": "Poets Cove Resort & Spa",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A waterfront resort on Bedwell Harbour, South Pender: 22 lodge rooms, 15 cottages and 9 villas, with a marina, a spa and three places to eat. The Mount Norman trails start a short drive away. Off-season, ask which restaurants are open before you count on dinner.",
+        "address": "9801 Spalding Rd, Pender Island, BC",
+        "locality": "South Pender",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "sgi",
+          "nuvo"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "woods-on-pender",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.27569,
+          48.7682
+        ]
+      },
+      "properties": {
+        "name": "WOODS on Pender",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Refitted Airstream trailers, rustic cabins and a small motel among the trees of North Pender, a short drive from the Otter Bay ferry. Its own restaurant, Coffee + Kitchen, is on site; book a dinner table when you book the bed.",
+        "address": "4709 Canal Rd, Pender Island, BC",
+        "locality": "North Pender",
+        "countryCode": "CA",
+        "sources": [
+          "sgi",
+          "nuvo",
+          "bcliving"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mayne-island-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.25193,
+          48.8448
+        ]
+      },
+      "properties": {
+        "name": "Mayne Island Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Oceanfront cottages and villas, plus rooms in the 1912 Mayne Inn on the bluff over Bennett Bay, with an indoor pool and the new Arbutus Grill. The park's Campbell Point trail is close by. Walk-on guests can arrange a ferry pickup for a small fee.",
+        "address": "494 Arbutus Dr, Mayne Island, BC",
+        "locality": "Mayne Island",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "sgi",
+          "nuvo"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saturna-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.19908,
+          48.78689
+        ]
+      },
+      "properties": {
+        "name": "Saturna Lodge",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A small inn overlooking Boot Cove, a few minutes from the Lyall Harbour ferry landing. Saturna has only a handful of places to stay, so book early for summer, and phone ahead to ask whether the lodge is serving dinner before you count on it.",
+        "address": "130 Payne Rd, Saturna Island, BC",
+        "locality": "Saturna Island",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "sgi",
+          "hellobc"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sidney-pier-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.39479,
+          48.64945
+        ]
+      },
+      "properties": {
+        "name": "The Sidney Pier Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A waterfront hotel on Sidney's seafront with ocean-view rooms, suites with kitchens, a spa and 10 Acres at The Pier for dinner. A handy base the night before the Sidney Spit ferry or an early sailing from Swartz Bay.",
+        "address": "9805 Seaport Pl, Sidney, BC V8L 4X3",
+        "locality": "Sidney",
+        "countryCode": "CA",
+        "sources": [
+          "hellobc",
+          "tourism-victoria",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "prior-centennial-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.27293,
+          48.76692
+        ]
+      },
+      "properties": {
+        "name": "Prior Centennial Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Seventeen sites in a shady forest of cedar, fir and maple, a few minutes from the Otter Bay ferry, with potable water, pit toilets and fire pits. Open May 15 to September 30; sites fill in summer, so reserve with Parks Canada.",
+        "address": "5714 Canal Rd, Pender Island, BC V0N 2M1",
+        "locality": "North Pender",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "smonecten-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.42545,
+          48.67316
+        ]
+      },
+      "properties": {
+        "name": "SMONEĆTEN (McDonald) Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Forty-nine RV, tent and walk-in sites under tall cedars, a few minutes from Swartz Bay ferry terminal and right by the Lochside cycling trail to Victoria. Open May 15 to September 30 and not staffed; expect some highway noise. Reservations recommended.",
+        "address": "10740 McDonald Park Rd, North Saanich, BC V8L 5S5",
+        "locality": "Sidney",
+        "countryCode": "CA",
+        "match": {
+          "query": "Smoneçten Campground - Gulf Islands National Park Reserve"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "saturna-lighthouse-pub",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2015,
+          48.7976
+        ]
+      },
+      "properties": {
+        "name": "Saturna Lighthouse Pub",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The pub beside the ferry and public dock at Lyall Harbour, with local lamb and seafood on the menu and a patio for sunsets. It takes no reservations in summer; if you have a sailing to catch, phone in a takeout order.",
+        "address": "104 E Point Rd, Saturna, BC V0N 2Y0",
+        "locality": "Saturna Island",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "sgi",
+          "nuvo",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "coffee-kitchen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.2756,
+          48.76825
+        ]
+      },
+      "properties": {
+        "name": "Coffee + Kitchen",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The farm-to-table kitchen at WOODS, using greens from its own greenhouse: coffee and pastries Friday to Sunday mornings, dinner Friday to Sunday 5 to 7 pm. Only 22 seats inside, so reserve by email or text. Closed Dec 14, 2026 to Feb 26, 2027.",
+        "address": "4709 Canal Rd, Pender Island, BC",
+        "locality": "North Pender",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "sgi",
+          "bcliving",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunny-mayne-bakery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.29858,
+          48.85053
+        ]
+      },
+      "properties": {
+        "name": "Sunny Mayne Bakery Café",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "A family-run bakery and café for breakfast, lunch, baked goods and ice cream. Fill a bag here before heading out to Georgina Point or Bennett Bay, since the park has no food or drinking water at its day-use areas.",
+        "address": "472 Village Bay Rd, Mayne Island, BC",
+        "locality": "Mayne Island",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "sgi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mayne-island-brewing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.28879,
+          48.84863
+        ]
+      },
+      "properties": {
+        "name": "Mayne Island Brewing Company",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "A family brewery on the owners' wooded lot, pouring small-batch, bottle-conditioned ales and lagers in an outdoor tasting room, with charcuterie boards. It has no picnic licence, so leave outside food behind; groups of 12 or more call a week ahead.",
+        "address": "490 Fernhill Rd, Mayne Island, BC V0N 2J2",
+        "locality": "Mayne Island",
+        "countryCode": "CA",
+        "sources": [
+          "sgi",
+          "nuvo",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sidney-spit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.3299,
+          48.63547
+        ]
+      },
+      "properties": {
+        "name": "Sidney Spit",
+        "category": "beach",
+        "section": "see",
+        "notes": "Sandy beaches, forest trails and open fields at the north tip of Sidney Island, about 20 minutes by boat from Sidney. A reserved passenger ferry runs mid-May to early September. The island is closed Oct 15 to Feb 14, and there's no drinking water, so carry your own.",
+        "address": "Sidney Spit, Sidney Island, BC",
+        "locality": "Sidney Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Natural feature; Apple's listing is 5 km off"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "east-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.04472,
+          48.78444
+        ]
+      },
+      "properties": {
+        "name": "East Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Saturna's eastern tip, famed for watching orcas, porpoises, seals and sea lions from land; Steller sea lions gather here in fall and winter. Volunteers run the Saturna Heritage Centre in the old fog alarm building. Bring binoculars.",
+        "address": "East Point Rd, Saturna Island, BC",
+        "locality": "Saturna Island",
+        "countryCode": "CA",
+        "match": {
+          "query": "East Point Lighthouse"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-warburton-pike",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.17167,
+          48.77444
+        ]
+      },
+      "properties": {
+        "name": "Mount Warburton Pike",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The highest point in the Gulf Islands, at the top of a long, winding road, with what park staff call the best view in the islands. Drive up, or walk it for a hard climb, then carry on to East Point for whale watching if the ferry times allow.",
+        "address": "Mount Warburton Pike, Saturna Island, BC",
+        "locality": "Saturna Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A summit; Apple lists it at the top, not at a parking spot"
+        },
+        "sources": [
+          "parks-canada",
+          "sgi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "roesland",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.30944,
+          48.79417
+        ]
+      },
+      "properties": {
+        "name": "Roesland",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A cottage resort from the early 1900s, now park land. The 1908 Roe House holds the Pender Islands Museum, open by donation on weekends in spring and fall and Thursday to Sunday in summer. A 750-m trail leads to a viewpoint on Roe Islet, reachable only at low tide.",
+        "address": "2408 S Otter Bay Rd, Pender Island, BC",
+        "locality": "North Pender",
+        "countryCode": "CA",
+        "match": {
+          "query": "Pender Islands Museum"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "georgina-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.29167,
+          48.87333
+        ]
+      },
+      "properties": {
+        "name": "Georgina Point",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The lighthouse point on Active Pass, watched over by a light since 1885. It's a Whale Trail site and part of an Important Bird Area for black oystercatchers. Picnic here, but use a camp stove: fires and briquettes are banned.",
+        "address": "Georgina Point Rd, Mayne Island, BC",
+        "locality": "Mayne Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Georgina Point Rd"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mayne-japanese-garden",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.311,
+          48.8335
+        ]
+      },
+      "properties": {
+        "name": "Mayne Island Japanese Memorial Garden",
+        "category": "garden",
+        "section": "see",
+        "notes": "A garden in Dinner Bay Park, just outside the national park, set on land once farmed by Mayne's early Japanese settlers and dedicated to them. Winding paths lead through flowers and foliage. Open any time of year; pair it with Georgina Point for a half day on Mayne.",
+        "address": "Dinner Bay Park, Dinner Bay Rd, Mayne Island, BC",
+        "locality": "Mayne Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "sgi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "portland-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.37306,
+          48.72611
+        ]
+      },
+      "properties": {
+        "name": "Princess Margaret (Portland) Island",
+        "category": "park",
+        "section": "see",
+        "notes": "A boat-only island ringed by shell-midden beaches, with a 7-km perimeter trail and three first-come campgrounds. Park staff suggest paddling here from Fulford Harbour on Salt Spring. Check tides and weather first, or go with one of the park's licensed kayak guides.",
+        "address": "Portland Island, Southern Gulf Islands, BC",
+        "locality": "Portland Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An island reached only by water; pinned at its centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-norman",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.248,
+          48.7625
+        ]
+      },
+      "properties": {
+        "name": "Mount Norman Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A strenuous climb of 2.4 km each way through salal and second-growth forest to a boardwalk and viewing platform on the summit, 244 m up. Park at the Canal Road trailhead; there's no parking on Ainslie Point Road. Carry water.",
+        "address": "Canal Rd, Pender Island, BC",
+        "locality": "South Pender",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only the access road"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "campbell-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.247,
+          48.848
+        ]
+      },
+      "properties": {
+        "name": "Campbell Point Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A wide, nearly flat trail of about 800 m each way from Bennett Bay through remnant old-growth forest to the point, with views across to Georgeson Island. Make it a 40-minute loop; there's no drinking water at the trailhead.",
+        "address": "Bennett Bay Rd, Mayne Island, BC",
+        "locality": "Mayne Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "winter-cove",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.19639,
+          48.81167
+        ]
+      },
+      "properties": {
+        "name": "Winter Cove Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy 1.5-km loop from the Winter Cove day-use area through forest, wetland and salt marsh to a lookout over Boat Pass, where tidal currents run hard. Good for small children; the field by the start has picnic tables and ocean views.",
+        "address": "Winter Cove Rd, Saturna Island, BC",
+        "locality": "Saturna Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple lists only Winter Cove Rd"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "narvaez-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.11,
+          48.7765
+        ]
+      },
+      "properties": {
+        "name": "Narvaez Bay Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An old road drops 1.3 km from the lot at the end of Narvaez Bay Road to a quiet bay with seven walk-in campsites; at the headland, turn right for Echo Bay. The Monarch Head loop branches off and climbs 100 m to a view over Boundary Pass.",
+        "address": "Narvaez Bay Rd, Saturna Island, BC",
+        "locality": "Saturna Island",
+        "countryCode": "CA",
+        "match": {
+          "query": "Narvaez Bay Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

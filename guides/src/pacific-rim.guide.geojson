@@ -1,0 +1,859 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "pacific-rim",
+    "status": "draft",
+    "kind": "park",
+    "name": "Pacific Rim from Long Beach to the West Coast Trail",
+    "description": "Three days on Vancouver Island's outer coast: storm watching from the Kwisitis deck, boardwalks through old rainforest, a long walk on Long Beach, dinner in Tofino or Ucluelet, and the permits you need for the Broken Group Islands and the West Coast Trail.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "British Columbia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "olympic"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/bc/pacificrim",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "michelin",
+        "name": "MICHELIN Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "bcliving",
+        "name": "BC Living",
+        "url": "https://bcliving.ca"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "sunset",
+        "name": "Sunset",
+        "url": "https://www.sunset.com"
+      },
+      {
+        "id": "edible-vi",
+        "name": "Edible Vancouver Island",
+        "url": "https://ediblevancouverisland.ediblecommunities.com"
+      },
+      {
+        "id": "scout",
+        "name": "Scout Magazine",
+        "url": "https://scoutmagazine.ca"
+      },
+      {
+        "id": "western-living",
+        "name": "Western Living",
+        "url": "https://westernliving.ca"
+      },
+      {
+        "id": "enroute",
+        "name": "Air Canada enRoute",
+        "url": "https://enroute.aircanada.com"
+      },
+      {
+        "id": "c100b",
+        "name": "Canada's 100 Best Restaurants",
+        "url": "https://canadas100best.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "green-point-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.7219,
+          49.0563
+        ]
+      },
+      "properties": {
+        "name": "Green Point Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The only campground in the Long Beach Unit, on a bluff above the sand, 12 km north of the Tofino-Ucluelet junction. Drive-in sites with power, 20 walk-in tent sites and one oTENTik, with showers. Open May to mid-October; book ahead, stays are capped at 7 nights.",
+        "address": "2040 Pacific Rim Hwy, Tofino, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wickaninnish-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.899,
+          49.1232
+        ]
+      },
+      "properties": {
+        "name": "Wickaninnish Inn",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The inn on the rocks at the end of Chesterman Beach, built with storm watching in mind and home to The Pointe restaurant. The whole property shuts for its annual break from January 2 to February 12, 2027, so plan a winter stay around those dates.",
+        "address": "500 Osprey Ln, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "sources": [
+          "michelin",
+          "frommers",
+          "fodors",
+          "bcliving"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "long-beach-lodge-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.874,
+          49.105
+        ]
+      },
+      "properties": {
+        "name": "Long Beach Lodge Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Rooms, suites and cottages right on Cox Bay, the surf beach just north of the park, with the Great Room for meals by the fire. It takes a short winter break and reopens December 17; the Surf Club has a hot pool and cedar sauna for after the beach.",
+        "address": "1441 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "natgeo"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pacific-sands-beach-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.87265,
+          49.10641
+        ]
+      },
+      "properties": {
+        "name": "Pacific Sands Beach Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Beachfront suites on Cox Bay, every one with a full kitchen, which makes it an easy pick for families and groups who want to cook. A short drive north of the park's Radar Hill and Long Beach stops.",
+        "address": "1421 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "sunset"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "black-rock-oceanfront-resort",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.546,
+          48.937
+        ]
+      },
+      "properties": {
+        "name": "Black Rock Oceanfront Resort",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "Ucluelet's modern oceanfront resort, set on the rocks at the edge of town. A quieter base than Tofino for the southern half of the Long Beach Unit: Kwisitis, Florencia Bay and the Willowbrae trails are the closest park stops.",
+        "address": "596 Marine Dr, Ucluelet, BC V0R 3A0",
+        "locality": "Ucluelet",
+        "countryCode": "CA",
+        "sources": [
+          "michelin",
+          "frommers",
+          "fodors",
+          "edible-vi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-pointe-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.899,
+          49.1232
+        ]
+      },
+      "properties": {
+        "name": "The Pointe Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Wickaninnish Inn's dining room, with windows on three sides over the surf, and the special-occasion dinner of the coast. Book ahead, and note it closes with the inn from January 2 to February 12, 2027.",
+        "address": "500 Osprey Ln, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Pointe Restaurant Wickaninnish Inn"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "bcliving",
+          "scout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shelter-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.89813,
+          49.14981
+        ]
+      },
+      "properties": {
+        "name": "Shelter Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A long-running Tofino favourite, now on the waterfront at Tofino Resort + Marina looking over the inlet. Open daily from 7:30 am to 11 pm, so it works for breakfast before a park day or a late meal after one.",
+        "address": "634 Campbell St, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "western-living",
+          "natgeo",
+          "sunset"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wolf-in-the-fog",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.9058,
+          49.1532
+        ]
+      },
+      "properties": {
+        "name": "Wolf in the Fog",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Tofino's best-known dinner room, built on local fish and foraged ingredients, on Fourth Street in the middle of town. Open daily from 5 pm but closed January 1 to 28, 2027; reserve in summer and on storm-season weekends.",
+        "address": "150 Fourth St, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "sources": [
+          "enroute",
+          "c100b",
+          "scout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tacofino",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.8885,
+          49.129
+        ]
+      },
+      "properties": {
+        "name": "Tacofino",
+        "category": "food-truck",
+        "section": "eat",
+        "notes": "The original Tacofino truck, parked behind the surf shops south of town, where the chain began. It is takeout only, so grab fish tacos or a burrito for the beach and expect a line at lunch.",
+        "address": "1184 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "match": {
+          "query": "Tacofino Tofino"
+        },
+        "sources": [
+          "frommers",
+          "fodors",
+          "bcliving",
+          "scout"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wildside-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.8887,
+          49.1289
+        ]
+      },
+      "properties": {
+        "name": "Wildside Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A small seafood takeout with a few outdoor tables, next to Tacofino in the same cluster of shops. A good stop for fish and chips on the drive back from the park.",
+        "address": "1180 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-great-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.874,
+          49.105
+        ]
+      },
+      "properties": {
+        "name": "The Great Room at Long Beach Lodge",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Long Beach Lodge's dining room, with a big fireplace and tall windows over Cox Bay. Breakfast with a view of the surfers is the time to come; the lodge reopens after its winter break on December 17.",
+        "address": "1441 Pacific Rim Hwy, Tofino, BC V0R 2Z0",
+        "locality": "Tofino",
+        "countryCode": "CA",
+        "match": {
+          "query": "Long Beach Lodge Resort"
+        },
+        "sources": [
+          "frommers",
+          "bcliving",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pluvio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.54922,
+          48.94251
+        ]
+      },
+      "properties": {
+        "name": "Pluvio Restaurant + Rooms",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A small fine-dining restaurant with a handful of guest rooms on Ucluelet's main street, opened in 2019 by a former Wickaninnish Inn chef and his partner. Dinner 5 to 9 pm; closed Sundays and Mondays December 1 to 21, and January 1 to February 10, 2027. Book ahead.",
+        "address": "1714 Peninsula Rd, Ucluelet, BC V0R 3A0",
+        "locality": "Ucluelet",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "enroute",
+          "edible-vi"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kwisitis-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.6725,
+          49.0115
+        ]
+      },
+      "properties": {
+        "name": "Kwisitis Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's main visitor centre, at the south end of Wickaninnish Beach; its name means 'the other end of the beach' in Nuu-chah-nulth. Exhibits on the land and First Nations, and a deck for whales and storms. Winter hours to Feb 1: 9:30 to 4:30, Thursday to Monday.",
+        "address": "485 Wick Rd, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pacific-rim-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.59,
+          48.9935
+        ]
+      },
+      "properties": {
+        "name": "Pacific Rim Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The information centre at the Tofino-Ucluelet junction, run all year by Tourism Ucluelet with Parks Canada staff in season. Stop here first for a park pass, which must be displayed whenever you park in the Long Beach Unit.",
+        "address": "2791 Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
+        "locality": "Ucluelet",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wickaninnish-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.686,
+          49.0246
+        ]
+      },
+      "properties": {
+        "name": "Wickaninnish Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The long beach in front of Kwisitis, with washrooms and change rooms at the day-use area. November to March is storm season; watch from the Kwisitis deck or the shore south toward Lismer Beach, never from drift logs. Dogs are banned here and the dunes are closed.",
+        "address": "Wick Rd, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Wickaninnish Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "long-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.7605,
+          49.0656
+        ]
+      },
+      "properties": {
+        "name": "Long Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "The park's namesake stretch of sand north of Green Point, reached from the Long Beach North and South day-use areas, both with washrooms and change rooms. Wolves are active here: leave dogs at home and keep children close.",
+        "address": "Pacific Rim Hwy, Tofino, BC V0R 2Z0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Natural feature; Apple lists only the access road"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "incinerator-rock",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.76766,
+          49.07184
+        ]
+      },
+      "properties": {
+        "name": "Incinerator Rock Day Use Area",
+        "category": "beach",
+        "section": "see",
+        "notes": "The day-use area at the north end of Long Beach, popular with surfers, with washrooms and change rooms. Surf here only with a lesson or real experience: the water is 7 to 14 C all year and rip currents are common.",
+        "address": "Pacific Rim Hwy, Tofino, BC V0R 2Z0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "combers-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.7147,
+          49.0482
+        ]
+      },
+      "properties": {
+        "name": "Combers Beach",
+        "category": "beach",
+        "section": "see",
+        "notes": "A wide beach shorebirds like, reached by a 500-m trail and boardwalk from a big lot 3 km south of Green Point. Sandhill Creek can run deep, so cross near the ocean; in winter the bottom of the trail can be a steep bank of driftwood. No dogs.",
+        "address": "Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Combers Beach"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "florencia-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.6269,
+          48.9948
+        ]
+      },
+      "properties": {
+        "name": "Florencia Bay",
+        "category": "beach",
+        "section": "see",
+        "notes": "A sheltered crescent of sand south of Kwisitis, and one of the park's safe storm-watching lookouts. The Florencia Bay North lot is small and fills; if it's full, park at Kwisitis and walk the Nuu-chah-nulth Trail rather than on the narrow road.",
+        "address": "Wick Rd, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Florencia Bay"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "radar-hill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.8412,
+          49.085
+        ]
+      },
+      "properties": {
+        "name": "Radar Hill and Kapyong Memorial",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A wartime radar site at the park's north edge, now the highest lookout in the Long Beach Unit. A short, very steep paved path climbs past the 1998 cairn for the Korean War battle of Kapyong to a viewing deck; the turnoff is on Highway 4 at the park's north boundary.",
+        "address": "Radar Hill Rd, Tofino, BC V0R 2Z0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Radar Hill"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "broken-group-islands",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.33333,
+          48.9
+        ]
+      },
+      "properties": {
+        "name": "Broken Group Islands",
+        "category": "landmark",
+        "section": "see",
+        "notes": "More than 100 islands in Barkley Sound, in Tseshaht territory, reached only by boat; paddlers can launch from the Toquaht Nation's Secret Beach, closed in winter and spring. Camping is May 1 to Sept 30 with a reserved permit; bring all your water. qaaha (Willis Island) is closed.",
+        "address": "Barkley Sound, BC",
+        "locality": "Broken Group Islands",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An archipelago, not a single place; pinned at its centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rainforest-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.696,
+          49.04
+        ]
+      },
+      "properties": {
+        "name": "Rainforest Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Two 1-km boardwalk loops through giant cedar and hemlock, Trail A across the highway (use the push-button crosswalk) and Trail B behind the lot. Lots of stairs. The lot is tiny and closed to RVs: park at Combers and walk 2 km on the pathway.",
+        "address": "Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Rainforest Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shorepine-bog-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.6698,
+          49.0177
+        ]
+      },
+      "properties": {
+        "name": "Shorepine Bog Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 800-m boardwalk loop with no stairs through a bog of stunted, centuries-old pines. Access was limited by trail work in late 2026, so check trail conditions first. No dogs, no RV parking, no washroom.",
+        "address": "Wick Rd, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Shorepine Bog Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nuu-chah-nulth-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.6715,
+          49.011
+        ]
+      },
+      "properties": {
+        "name": "Nuu-chah-nulth Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 2.5-km trail from behind Kwisitis to Florencia Bay North, with signs on Nuu-chah-nulth ways of living with this coast, including hishuk ish ts'awalk, 'everything is one'. Expect mud, stairs and a steep ramp; some sections are in poor shape.",
+        "address": "485 Wick Rd, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Nuu-chah-nulth Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-beach-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.672,
+          49.0108
+        ]
+      },
+      "properties": {
+        "name": "South Beach Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 800-m walk from behind Kwisitis to a pebble beach where big waves and strong currents break close to shore. Come to watch and listen to the stones roll, not to swim.",
+        "address": "485 Wick Rd, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "South Beach Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "willowbrae-halfmoon-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.596,
+          48.982
+        ]
+      },
+      "properties": {
+        "name": "Willowbrae and Halfmoon Bay Trails",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The old Ucluelet-Tofino footpath through old-growth forest, with a branch down long stairs to quiet Halfmoon Bay, 1.8 km one way. The turn onto Willowbrae Road, 2 km south of the junction, is unsigned; park only on the right. In late 2026 access was limited, with some rough sections.",
+        "address": "Willowbrae Rd, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Willowbrae Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "apscciik-tasii",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.709,
+          49.047
+        ]
+      },
+      "properties": {
+        "name": "ʔapsčiik t̓ašii Pathway",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 25-km paved path for walkers and cyclists through the whole Long Beach Unit, built with the Tla-o-qui-aht and Yuułuʔiłʔatḥ; the name means 'going in the right direction on the path'. Best mid-April to mid-October; it isn't cleared in winter.",
+        "address": "Combers Beach parking, Pacific Rim Hwy, Ucluelet, BC V0R 3A0",
+        "locality": "Long Beach Unit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A 25-km pathway, not a single place; pinned at the Combers Beach lot"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west-coast-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.118,
+          48.792
+        ]
+      },
+      "properties": {
+        "name": "West Coast Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "75 km of ladders, mud and river crossings from Pachena Bay to Gordon River, 6 to 8 days. Open May 1 to Sept 30 by reservation only, with a briefing at Pachena Bay, Gordon River or Balaats'adt (Nitinaht Village) first. From Oct 7 to Apr 30 only Pachena Bay to km 8 is open, for day use.",
+        "address": "Pachena Bay, Bamfield, BC V0R 1B0",
+        "locality": "West Coast Trail Unit",
+        "countryCode": "CA",
+        "match": {
+          "query": "West Coast Trail Pachena Bay Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "keeha-beach-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -125.1711,
+          48.78594
+        ]
+      },
+      "properties": {
+        "name": "Keeha Beach Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rough, unmaintained 3.5-km route from the end of South Bamfield Road to a crescent beach with sea arches and tide pools. Register at the Pachena Bay orientation centre first; camping is May 1 to Sept 30 with a permit. Carry bear spray and treat all water.",
+        "address": "South Bamfield Rd, Bamfield, BC V0R 1B0",
+        "locality": "West Coast Trail Unit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Pinned at Keeha Beach; the trailhead lot has no Apple Maps listing we could confirm"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

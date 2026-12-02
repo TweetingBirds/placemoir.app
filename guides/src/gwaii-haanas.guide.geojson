@@ -1,0 +1,607 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "gwaii-haanas",
+    "status": "draft",
+    "kind": "park",
+    "name": "Gwaii Haanas from Skidegate to SG̱ang Gwaay",
+    "description": "A boat trip to the Islands of Beauty: start at the Haida Heritage Centre at Ḵay Llnagaay, sort out your reservation and orientation or a licensed tour operator, then travel south past the village sites at Ḵ’uuna, T’aanuu and Hlk’yah G̱awG̱a to the hot pools and the poles of SG̱ang Gwaay.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "British Columbia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "hellobc",
+        "name": "Destination BC (HelloBC)",
+        "url": "https://www.hellobc.com"
+      },
+      {
+        "id": "ghg",
+        "name": "Go Haida Gwaii",
+        "url": "https://www.gohaidagwaii.ca"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "itbc",
+        "name": "Indigenous Tourism BC",
+        "url": "https://www.indigenousbc.com"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "premier-creek-lodging",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.0755,
+          53.2548
+        ]
+      },
+      "properties": {
+        "name": "Premier Creek Lodging",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 1910 hotel on the Daajing Giids waterfront, the oldest on the islands. Every room has its own bathroom; some have kitchens and the oceanview suites look over the inlet. The harbour is a short walk away, handy if your boat or tour leaves from there.",
+        "address": "3105 Oceanview Dr, Daajing Giids, BC V0T 1S0",
+        "locality": "Daajing Giids",
+        "countryCode": "CA",
+        "sources": [
+          "hellobc",
+          "ghg",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skidegate-inlet-retreat",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.0751,
+          53.2557
+        ]
+      },
+      "properties": {
+        "name": "Skidegate Inlet Retreat",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Two Haida-owned suites on the hillside above Daajing Giids, each with two bedrooms with their own bathrooms, a full kitchen and a covered deck. Each sleeps four, so it suits a small group cooking for itself before or after a trip south.",
+        "address": "3105 2 Ave, Daajing Giids, BC V0T 1S0",
+        "locality": "Daajing Giids",
+        "countryCode": "CA",
+        "sources": [
+          "itbc",
+          "ghg",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haida-house-at-tllaal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.9362,
+          53.59955
+        ]
+      },
+      "properties": {
+        "name": "Haida House at Tllaal",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A Haida-owned lodge on the Tlell River, north of Skidegate on Graham Island's east coast, with Haida-guided outings. The lodge rooms reopen in spring 2027; the twelve two-bedroom oceanside cabins book by the night now. No pets, and no bank machine in Tlell.",
+        "address": "2087 Beitush Rd, Tlell, BC V0T 1Y0",
+        "locality": "Tllaal Tlell",
+        "countryCode": "CA",
+        "match": {
+          "query": "Haida House at Tllaal"
+        },
+        "sources": [
+          "afar",
+          "natgeo",
+          "itbc",
+          "ghg",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "moresby-camp",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.03502,
+          53.04971
+        ]
+      },
+      "properties": {
+        "name": "Moresby Camp",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A provincial recreation site with campsites, a shelter and the launch closest to Gwaii Haanas. Independent paddlers and boaters need a reservation and the online orientation first. The road in is an active logging road: headlights on, and get directions at a visitor centre.",
+        "address": "Moresby Camp, Cumshewa Inlet, Moresby Island, BC",
+        "locality": "K’il Kun Sandspit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Moresby Camp"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "keenawaiis-kitchen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.9735,
+          53.2759
+        ]
+      },
+      "properties": {
+        "name": "Keenawaii's Kitchen",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Chef Keenawaii Roberta Olson cooks multi-course Haida meals from island-grown and wild-harvested food in Skidegate, for two to 25 guests a sitting, all year. It runs on advance reservations only, so book before you fly or sail over.",
+        "address": "237 Trans Canada Highway 16, Skidegate, BC V0T 1S1",
+        "locality": "HlG̱aagilda Skidegate",
+        "countryCode": "CA",
+        "sources": [
+          "afar",
+          "itbc",
+          "ghg",
+          "hellobc"
+        ],
+        "match": {
+          "query": "Keenawaii's Kitchen"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jags-coffee-and-guest-rooms",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.00166,
+          53.24775
+        ]
+      },
+      "properties": {
+        "name": "Jags Coffee Shop & Guest Rooms",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A family-run oceanfront coffee shop and guest house in Skidegate, about a mile from the ferry and a short walk to the Heritage Centre. All-day breakfast, espresso and baking, 8 to 2 Monday to Friday only; it's closed weekends and public holidays.",
+        "address": "100 Hwy 16, Skidegate, BC V0T 1S1",
+        "locality": "HlG̱aagilda Skidegate",
+        "countryCode": "CA",
+        "match": {
+          "query": "Jags Beanstalk"
+        },
+        "sources": [
+          "natgeo",
+          "hellobc",
+          "itbc",
+          "ghg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haida-heritage-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.9975,
+          53.2483
+        ]
+      },
+      "properties": {
+        "name": "Haida Heritage Centre at Ḵay Llnagaay",
+        "category": "museum",
+        "section": "see",
+        "notes": "The Haida Nation's cultural centre on the old village site of Ḵay Llnagaay, Sea-Lion Town, with the Gwaii Haanas office in the complex. Open 10 to 5, Tuesday to Saturday from September to April and Monday to Saturday from May to August; daily cultural tours run June to August.",
+        "address": "2-2 Beach Rd, Skidegate, BC V0T 1S1",
+        "locality": "HlG̱aagilda Skidegate",
+        "countryCode": "CA",
+        "match": {
+          "query": "Haida Heritage Centre"
+        },
+        "sources": [
+          "official",
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haida-gwaii-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.9993,
+          53.2484
+        ]
+      },
+      "properties": {
+        "name": "Haida Gwaii Museum at Saahlinda Naay",
+        "category": "museum",
+        "section": "see",
+        "notes": "The museum inside the Heritage Centre complex, a good first stop before the village sites. Open 10 to 5, Tuesday to Saturday from September to April and Monday to Saturday from May to August. Closed statutory holidays and from December 25, 2026 to January 12, 2027.",
+        "address": "2 Second Beach Rd, Skidegate, BC V0T 1S1",
+        "locality": "HlG̱aagilda Skidegate",
+        "countryCode": "CA",
+        "match": {
+          "query": "Haida Gwaii Museum"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "daajing-giids-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.06995,
+          53.2538
+        ]
+      },
+      "properties": {
+        "name": "Daajing Giids Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The village visitor centre near the harbour, for trail conditions, logging-road advice and local services. It's closed November to March, opens part-week in spring and fall, and runs daily 10 to 4 in July and August; call 250-559-8316 off season.",
+        "address": "3220 Wharf St, Daajing Giids, BC V0T 1S0",
+        "locality": "Daajing Giids",
+        "countryCode": "CA",
+        "sources": [
+          "official",
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sandspit-visitor-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.8135,
+          53.254
+        ]
+      },
+      "properties": {
+        "name": "Sandspit Visitor Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A desk with a gift shop and trail maps inside the Sandspit airport terminal, where the Vancouver flights land. Hours change with the season, so call 250-637-5362 first. Ask here about the logging roads to Moresby Camp; a 20-minute ferry links Moresby and Graham islands.",
+        "address": "1 Airport Rd, Sandspit, BC V0T 1T0",
+        "locality": "K’il Kun Sandspit",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sandspit Visitor Centre"
+        },
+        "sources": [
+          "parks-canada",
+          "hellobc"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kuuna-llnagaay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.60806,
+          52.96444
+        ]
+      },
+      "properties": {
+        "name": "Ḵ’uuna Llnagaay (Skedans)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A village site on the northeast corner of Louise Island, once 26 to 30 longhouses. A few memorial and mortuary poles still stand among the house depressions. It sits outside the park reserve but inside the Haida Heritage Site, so the fees, orientation and rules apply.",
+        "address": "Louise Island, Haida Gwaii, BC",
+        "locality": "Gwaii Haanas",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat- or floatplane-access site with no street address; pinned from BC Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "taanuu-llnagaay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.61639,
+          52.76556
+        ]
+      },
+      "properties": {
+        "name": "T’aanuu Llnagaay (Tanu)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Little stands here now, but moss-covered house posts and deep house depressions show how the village was laid out. Haida Gwaii Watchmen live in a cabin nearby and can tell you about it. Pair it with the plant enclosures on neighbouring Kunga Island.",
+        "address": "Tanu Island, Haida Gwaii, BC",
+        "locality": "Gwaii Haanas",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat- or floatplane-access site with no street address; pinned from BC Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gandll-kin-gwaay-yaay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.44056,
+          52.57667
+        ]
+      },
+      "properties": {
+        "name": "G̱andll K’in Gwaay.yaay (Hotspring Island)",
+        "category": "landmark",
+        "section": "see",
+        "notes": "Hot water seeps from more than two dozen vents into three pools rebuilt in 2017, five years after an earthquake drained the old ones. Watchmen look after the site. No dogs or other pets, and no camping. Soak at your own risk: the water carries bacteria.",
+        "address": "Hotspring Island, Haida Gwaii, BC",
+        "locality": "Gwaii Haanas",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat- or floatplane-access site with no street address; pinned from BC Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kiid-xyangs-kiidaay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.35278,
+          52.36028
+        ]
+      },
+      "properties": {
+        "name": "Ḵ’iid Xyangs Ḵ’iidaay (Burnaby Narrows)",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A narrow passage known for the sea life you can see from a kayak as you float through. Camping is closed along both shores of the narrows, so plan your night's stop somewhere else.",
+        "address": "Burnaby Narrows, Haida Gwaii, BC",
+        "locality": "Gwaii Haanas",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat- or floatplane-access site with no street address; pinned from BC Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sgang-gwaay-llnagaay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.21694,
+          52.09917
+        ]
+      },
+      "properties": {
+        "name": "SG̱ang Gwaay Llnagaay (Nan Sdins)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The UNESCO World Heritage village on SG̱ang Gwaay, with standing and fallen poles and longhouse posts and beams. Check in with the Watchmen at their cabin first, stay on the paths, and keep boats out of the bay in front of the village. No camping.",
+        "address": "SG̱ang Gwaay (Anthony Island), Haida Gwaii, BC",
+        "locality": "Gwaii Haanas",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat- or floatplane-access site with no street address; pinned from BC Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hlkyah-gawga",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.45083,
+          52.69028
+        ]
+      },
+      "properties": {
+        "name": "Hlk’yah G̱awG̱a (Windy Bay)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A key site of the 1985 Haida stand against logging on Lyell Island that led to Gwaii Haanas; the Legacy Pole went up here in 2013. A trail follows Windy Bay Creek through old growth; ask the Watchmen and they may walk you to a Sitka spruce thought to be 800 to 900 years old.",
+        "address": "Windy Bay, Lyell Island, Haida Gwaii, BC",
+        "locality": "Gwaii Haanas",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Boat- or floatplane-access site with no street address; pinned from BC Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kangguu-gwaay-yaay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.57306,
+          52.76333
+        ]
+      },
+      "properties": {
+        "name": "K’angGuu Gwaay.yaay (Kunga Island) Plant Enclosures",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Fenced plots near T’aanuu that keep out introduced deer, showing how lush the forest floor should be. Land at the island's southwest corner and follow yellow markers: the enclosures are about 10 m and 150 m in. A marked route, not a maintained trail.",
+        "address": "Kunga Island, Haida Gwaii, BC",
+        "locality": "Gwaii Haanas",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Island with an unsigned route from the southwest beach; pinned at the island centre from BC Geographical Names"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gore-brook-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.0981,
+          53.2569
+        ]
+      },
+      "properties": {
+        "name": "Gore Brook Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 1.6-km rainforest walk behind the village, past old growth and the notches of springboard logging. Start from the top of 8th Street or 9th Street. Muddy, with narrow sidehill stretches later on; wear sturdy shoes and keep to the marked trail.",
+        "address": "8th St, Daajing Giids, BC V0T 1S0",
+        "locality": "Daajing Giids",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sleeping-beauty-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.21448,
+          53.2614
+        ]
+      },
+      "properties": {
+        "name": "Sleeping Beauty Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 5.5-km climb up Mount Raymond, about three hours in and out and 644 m up, with ropes and a ladder on the steep pitches and views over Bearskin Bay. Reach it on the Honna Forest Service Road; a high-clearance vehicle helps on the last stretch.",
+        "address": "Honna Forest Service Rd, Daajing Giids, BC V0T 1S0",
+        "locality": "Daajing Giids",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "haans-creek-loop-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.8688,
+          53.2373
+        ]
+      },
+      "properties": {
+        "name": "Haans Creek Loop Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.5-km loop near Sandspit through spruce and hemlock, beside a creek where pink, chum and coho salmon spawn in fall. Part of the Louise Dover Memorial Trail system. Wear rubber boots, and allow an extra hour to follow the stream to a lava pool with fossils.",
+        "address": "Louise Dover Memorial Trail, Sandspit, BC V0T 1T0",
+        "locality": "K’il Kun Sandspit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    }
+  ]
+}

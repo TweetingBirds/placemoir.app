@@ -1,0 +1,92 @@
+{
+  "east-point": {
+    "address": "Saturna BC, Canada",
+    "appleMapsID": "I20B89D7F3A85C939",
+    "latitude": 48.783057,
+    "longitude": -123.046113,
+    "name": "East Point"
+  },
+  "mayne-island-brewing": {
+    "address": "490 Fernhill Rd, Mayne BC V0N 2J2, Canada",
+    "appleMapsID": "IF74BDE0A060FC8E0",
+    "latitude": 48.848608,
+    "longitude": -123.28947,
+    "name": "Mayne Island Brewing Company"
+  },
+  "mayne-island-resort": {
+    "address": "494 Arbutus Dr, Mayne Island BC V0N 2J1, Canada",
+    "appleMapsID": "I64D989D43190840E",
+    "latitude": 48.844823,
+    "longitude": -123.252083,
+    "name": "Mayne Island Resort"
+  },
+  "narvaez-bay": {
+    "address": "Narvaez Bay, Canada",
+    "latitude": 48.776538,
+    "longitude": -123.099437,
+    "name": "Narvaez Bay"
+  },
+  "poets-cove-resort": {
+    "address": "9801 Spalding Rd, South Pender Island BC V0N 2M3, Canada",
+    "appleMapsID": "I88EFAD488467B105",
+    "latitude": 48.746756,
+    "longitude": -123.226926,
+    "name": "Poets Cove Resort & Spa"
+  },
+  "prior-centennial-campground": {
+    "address": "5714 Canal Rd, Pender Island BC V0N 2M1, Canada",
+    "appleMapsID": "IF70804ABB16CF681",
+    "latitude": 48.766084,
+    "longitude": -123.276205,
+    "name": "Prior Centennial Campground"
+  },
+  "roesland": {
+    "address": "2408 S Otter Bay Rd, Pender Island BC V0N 2M1, Canada",
+    "appleMapsID": "I6EBF38B9AEE051CB",
+    "latitude": 48.79417,
+    "longitude": -123.308898,
+    "name": "The Pender Islands Museum"
+  },
+  "saturna-lighthouse-pub": {
+    "address": "104 E Point Rd, Saturna BC V0N 2Y0, Canada",
+    "appleMapsID": "IF356992466C91AC5",
+    "latitude": 48.797624,
+    "longitude": -123.201504,
+    "name": "Saturna Lighthouse Pub"
+  },
+  "saturna-lodge": {
+    "address": "130 Payne Rd, Saturna Island BC V0N 2Y0, Canada",
+    "appleMapsID": "I6F1F53A4426B5A31",
+    "latitude": 48.786907,
+    "longitude": -123.199135,
+    "name": "Saturna Lodge"
+  },
+  "sidney-pier-hotel": {
+    "address": "9805 Seaport Pl, Sidney BC V8L 4X3, Canada",
+    "appleMapsID": "I557B2C87B4D369DA",
+    "latitude": 48.649377,
+    "longitude": -123.394821,
+    "name": "The Sidney Pier Hotel"
+  },
+  "smonecten-campground": {
+    "address": "10740 McDonald Park Rd, North Saanich BC V8L 5S5, Canada",
+    "appleMapsID": "I28ED6F95435DA2C4",
+    "latitude": 48.673889,
+    "longitude": -123.427277,
+    "name": "Smoneçten Campground - Gulf Islands National Park Reserve"
+  },
+  "sunny-mayne-bakery": {
+    "address": "472 Village Bay Rd, Mayne BC, Canada",
+    "appleMapsID": "I3E51E1F49D9695F5",
+    "latitude": 48.850456,
+    "longitude": -123.298622,
+    "name": "Sunny Mayne Bakery Cafe"
+  },
+  "woods-on-pender": {
+    "address": "4709 Canal Rd, Pender Island BC V0N 2M1, Canada",
+    "appleMapsID": "IA6A17C17D22F407F",
+    "latitude": 48.767925,
+    "longitude": -123.274637,
+    "name": "Woods On Pender"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "112-restaurant": {
+    "address": "112 1st St E, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I7A8ED6E764BFCD81",
+    "latitude": 50.998493,
+    "longitude": -118.194425,
+    "name": "112 Restaurant & Lounge"
+  },
+  "eleven-revelstoke-lodge": {
+    "address": "111 First St W, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "IF787F8EADC65921A",
+    "latitude": 50.999012,
+    "longitude": -118.195897,
+    "name": "Eleven Revelstoke Lodge"
+  },
+  "giant-cedars-boardwalk": {
+    "address": "Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I989F8BA21B38FB72",
+    "latitude": 51.106917,
+    "longitude": -117.906389,
+    "name": "Giant Cedars Boardwalk"
+  },
+  "old-school-eatery": {
+    "address": "616 Third St W, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I40495DC11F26750B",
+    "latitude": 51.001252,
+    "longitude": -118.202376,
+    "name": "Old School Eatery"
+  },
+  "quartermaster-eatery": {
+    "address": "111 First St W, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I151482767B891131",
+    "latitude": 50.998995,
+    "longitude": -118.195975,
+    "name": "Quartermaster Eatery"
+  },
+  "regent-hotel": {
+    "address": "112 First St E, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I1A5E9AD9CC0E0932",
+    "latitude": 50.998464,
+    "longitude": -118.194198,
+    "name": "Regent Hotel"
+  },
+  "skunk-cabbage-boardwalk": {
+    "address": "Skunk Cabbage Boardwalk, Revelstoke BC, Canada",
+    "latitude": 51.085836,
+    "longitude": -117.922309,
+    "name": "Skunk Cabbage Boardwalk"
+  },
+  "snowforest-campground": {
+    "address": "Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "I135D7957E85508F9",
+    "latitude": 51.016573,
+    "longitude": -118.202843,
+    "name": "Snowforest Campground"
+  },
+  "spilt-milk": {
+    "address": "101 Second St E, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "IEB9358C59DDD169E",
+    "latitude": 50.997978,
+    "longitude": -118.195911,
+    "name": "Spilt Milk"
+  },
+  "the-village-idiot": {
+    "address": "306 Mackenzie Ave, Revelstoke BC V0E 2S0, Canada",
+    "appleMapsID": "IA34D9967EECFEC98",
+    "latitude": 50.99788,
+    "longitude": -118.196189,
+    "name": "The Village Idiot"
+  }
+}

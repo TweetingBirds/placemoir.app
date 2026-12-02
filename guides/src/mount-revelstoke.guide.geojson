@@ -1,0 +1,514 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "mount-revelstoke",
+    "status": "draft",
+    "kind": "park",
+    "name": "Mount Revelstoke from the Meadows in the Sky to the Giant Cedars",
+    "description": "Two days above and beside a railway town on the Columbia: the drive up the Meadows in the Sky Parkway to summer wildflowers and a 1927 fire lookout, a day hike to Eva and Miller lakes, the old-growth boardwalks along the Trans-Canada, and dinner back in downtown Revelstoke.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "British Columbia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "glacier-canada"
+    ],
+    "sources": [
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "tourism-revelstoke",
+        "name": "Tourism Revelstoke",
+        "url": "https://seerevelstoke.com"
+      },
+      {
+        "id": "kootenay-rockies",
+        "name": "Kootenay Rockies Tourism",
+        "url": "https://www.kootenayrockies.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/bc/revelstoke",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "west-coast-traveller",
+        "name": "West Coast Traveller",
+        "url": "https://www.westcoasttraveller.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "eleven-revelstoke-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19597,
+          50.99905
+        ]
+      },
+      "properties": {
+        "name": "Eleven Revelstoke Lodge",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A dozen rooms in a 1911 brick building downtown, once the Explorers Society Hotel. Room-only stays run in summer (June 4 to Sept 28 in 2027); in winter it is a heli-ski lodge sold as packages. Breakfast at Quartermaster is included.",
+        "address": "111 1st St W, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "afar",
+          "tourism-revelstoke"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "regent-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19447,
+          50.99848
+        ]
+      },
+      "properties": {
+        "name": "Regent Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A family-run heritage hotel on First Street at Orton Avenue, in the middle of downtown, with the 112 Restaurant, a breakfast café and the River City Pub under one roof. Some rooms take pets. The parkway turnoff is a few minutes' drive away.",
+        "address": "112 1st St E, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "tourism-revelstoke",
+          "kootenay-rockies",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "snowforest-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20343,
+          51.01791
+        ]
+      },
+      "properties": {
+        "name": "Snowforest Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only frontcountry campground, 62 sites plus three MicrOcubes in cedar-hemlock forest at the foot of the parkway, with showers and power. Open late May to mid-October; tents aren't allowed for bear safety. Bookings open January 13, 2027.",
+        "address": "Meadows in the Sky Pkwy, Revelstoke, BC V0E 2S0",
+        "locality": "Meadows in the Sky Parkway",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "quartermaster-eatery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.196,
+          50.999
+        ]
+      },
+      "properties": {
+        "name": "Quartermaster Eatery",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The dinner splurge in town, at street level in Eleven Revelstoke Lodge, cooking from B.C. farms, ranches and fisheries on a menu that changes with the season. It's dinner only and reservations are recommended, so book before you head up the mountain.",
+        "address": "111 First St W, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "west-coast-traveller",
+          "tourism-revelstoke"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "112-restaurant",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19447,
+          50.99848
+        ]
+      },
+      "properties": {
+        "name": "112 Restaurant & Lounge",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An old-school dining room in the Regent Hotel, serving since 1978: steaks, braised bison and wild B.C. salmon, with live music some nights in the lounge. A good call for a sit-down dinner after a day on the summit.",
+        "address": "112 1st St E, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "match": {
+          "query": "112 Restaurant & Lounge"
+        },
+        "sources": [
+          "west-coast-traveller",
+          "tourism-revelstoke"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-village-idiot",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19624,
+          50.99793
+        ]
+      },
+      "properties": {
+        "name": "The Village Idiot",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Old ski gear on the walls, pizza and burgers on the menu and tables outside at this Mackenzie Avenue bar and grill. Loud and easygoing, and the place to take a hungry group straight off the trail.",
+        "address": "306 Mackenzie Ave, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "west-coast-traveller",
+          "tourism-revelstoke"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-school-eatery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20251,
+          51.0013
+        ]
+      },
+      "properties": {
+        "name": "Old School Eatery",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A restaurant in a schoolhouse about a century old, a few blocks west of downtown, with a menu that borrows from kitchens around the world. Dinner Tuesday to Saturday; reserve through OpenTable or by phone.",
+        "address": "616 3rd St W, Revelstoke, BC V0E 2S1",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "west-coast-traveller",
+          "tourism-revelstoke"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "spilt-milk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19591,
+          50.99794
+        ]
+      },
+      "properties": {
+        "name": "Spilt Milk",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "A downtown café and coffee roaster with Australian roots, known until recently as Dose Coffee. Come for breakfast or lunch, and pick up coffee and a sandwich before the long drive up the parkway.",
+        "address": "101 2nd St E, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "match": {
+          "query": "Spilt Milk Revelstoke"
+        },
+        "sources": [
+          "west-coast-traveller",
+          "tourism-revelstoke"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "meadows-in-the-sky-parkway",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.1905,
+          51.006
+        ]
+      },
+      "properties": {
+        "name": "Meadows in the Sky Parkway",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A paved road climbing 26 km from the Trans-Canada to Balsam Lake, with viewpoints on the way up. The top usually opens early July to late September. No vehicles over 7.9 m or trailers, no dogs past km 12; if parking is full, ride a licensed shuttle.",
+        "address": "Meadows in the Sky Pkwy, Revelstoke, BC V0E 2S0",
+        "locality": "Meadows in the Sky Parkway",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A road, not a single place; pinned near its start off the Trans-Canada"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mount-revelstoke-summit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.13917,
+          51.04694
+        ]
+      },
+      "properties": {
+        "name": "Mount Revelstoke Summit",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The flower meadows that led to the park's creation in 1914, at their best in August, plus a fire lookout built in 1927. Walk the last kilometre up from Balsam Lake by trail or road. The lookout trail has been closed for construction since July 2026; check before you go.",
+        "address": "Upper Summit Shelter, Meadows in the Sky Pkwy, Revelstoke, BC V0E 2S0",
+        "locality": "Mount Revelstoke Summit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A summit; Apple lists it at the top, not at the Balsam Lake parking"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nels-nelsen-historic-area",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.192,
+          51.008
+        ]
+      },
+      "properties": {
+        "name": "Nels Nelsen Historic Area",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The old ski jump where world records were set, 0.5 km up the parkway. Climb Nels' Knickers to the top of the jump; easy forest loops start here. It's open all year, the road is plowed to it in winter, and you can leave a trailer here.",
+        "address": "Meadows in the Sky Pkwy, Revelstoke, BC V0E 2S0",
+        "locality": "Meadows in the Sky Parkway",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q2399372"
+        },
+        "sources": [
+          "parks-canada"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parks-canada-office-revelstoke",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.19942,
+          50.99886
+        ]
+      },
+      "properties": {
+        "name": "Parks Canada Office, Revelstoke",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's year-round desk in town, for passes, trail news and backcountry permits. It keeps weekday office hours with a lunch break and closes on holidays; a pass machine outside works any time.",
+        "address": "301 3rd St W, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "giant-cedars-boardwalk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.90644,
+          51.10697
+        ]
+      },
+      "properties": {
+        "name": "Giant Cedars Boardwalk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short boardwalk with stairs loops through old-growth cedars, some more than 500 years old, 30 km east of town on the highway. Allow 15 minutes. It opens in late May and closes mid-October, and is under repair this off-season.",
+        "address": "Giant Cedars Day-use Area, Trans-Canada Hwy, Revelstoke, BC V0E 2S0",
+        "locality": "Trans-Canada Highway",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q124251443"
+        },
+        "match": {
+          "query": "Giant Cedars Boardwalk Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skunk-cabbage-boardwalk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.924,
+          51.095
+        ]
+      },
+      "properties": {
+        "name": "Skunk Cabbage Boardwalk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rebuilt boardwalk through wetland beside the Illecillewaet River, 1.2 km out and back, with three viewing platforms. It's 2 km before Giant Cedars on the drive east, so do both together. Same late-May to mid-October season, with picnic tables.",
+        "address": "Skunk Cabbage Day-use Area, Trans-Canada Hwy, Revelstoke, BC V0E 2S0",
+        "locality": "Trans-Canada Highway",
+        "countryCode": "CA",
+        "match": {
+          "query": "Skunk Cabbage Boardwalk Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "first-footsteps-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.1418,
+          51.0472
+        ]
+      },
+      "properties": {
+        "name": "First Footsteps Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 750-m loop through the summit meadows with artwork telling Secwepemc, Ktunaxa and Syilx stories, past a rock cleft that holds snow all year. Add the Koo Koo Sint loop for an easy hour on top. No dogs anywhere at the summit.",
+        "address": "Upper Summit Shelter, Meadows in the Sky Pkwy, Revelstoke, BC V0E 2S0",
+        "locality": "Mount Revelstoke Summit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eva-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.141,
+          51.0465
+        ]
+      },
+      "properties": {
+        "name": "Eva Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A rolling 14.2-km return from the summit shuttle stop over meadow and boulder fields to Eva Lake and a 1920s warden cabin; allow 5-7 hours. Usually snow-free mid-July to September. Eva Lake's four tent pads need a backcountry permit.",
+        "address": "Upper Summit Shelter, Meadows in the Sky Pkwy, Revelstoke, BC V0E 2S0",
+        "locality": "Mount Revelstoke Summit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Lake; Apple lists only the lake, 4.5 km from the trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "miller-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.10556,
+          51.07056
+        ]
+      },
+      "properties": {
+        "name": "Miller Lake",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A glacier-carved lake reached by a 400-m spur off the Eva Lake trail at km 5.4: 11.6 km return in all, 4-6 hours. A point out into the water makes the lunch spot. Cell service is very limited on these trails; carry bear spray.",
+        "address": "Eva Lake Trail, Meadows in the Sky Pkwy, Revelstoke, BC V0E 2S0",
+        "locality": "Mount Revelstoke Summit",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A lake, pinned at its centre; the walk starts at the summit, about 5 km away"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

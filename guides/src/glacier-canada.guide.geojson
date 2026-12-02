@@ -1,0 +1,589 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "glacier-canada",
+    "status": "draft",
+    "kind": "park",
+    "name": "Glacier National Park of Canada from Rogers Pass to the Great Glacier",
+    "description": "Two or three days in the snowiest pass on the Trans-Canada Highway: old-growth cedars on the Hemlock Grove boardwalk, the stone ruins of Glacier House, a climb toward the Illecillewaet Glacier or up Avalanche Crest, and dinner in the railway towns of Revelstoke and Golden.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "British Columbia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "mount-revelstoke",
+      "yoho",
+      "banff",
+      "kootenay"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/bc/glacier",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "avenue",
+        "name": "Avenue Calgary",
+        "url": "https://www.avenuecalgary.com"
+      },
+      {
+        "id": "hellobc",
+        "name": "Destination BC (HelloBC)",
+        "url": "https://www.hellobc.com"
+      },
+      {
+        "id": "tourism-revelstoke",
+        "name": "Tourism Revelstoke",
+        "url": "https://seerevelstoke.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "montecristo",
+        "name": "Montecristo Magazine",
+        "url": "https://montecristomagazine.com"
+      },
+      {
+        "id": "kootenay-rockies",
+        "name": "Kootenay Rockies Tourism",
+        "url": "https://kootenayrockies.com"
+      },
+      {
+        "id": "revelstoke-mountaineer",
+        "name": "Revelstoke Mountaineer",
+        "url": "https://revelstokemountaineer.com"
+      },
+      {
+        "id": "tourism-golden",
+        "name": "Tourism Golden",
+        "url": "https://www.tourismgolden.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "illecillewaet-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.50057,
+          51.26946
+        ]
+      },
+      "properties": {
+        "name": "Illecillewaet Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "Sixty unserviced sites 3 km west of the summit, at the foot of the park's main trail network, with flush toilets and food lockers. Open June 18 to October 11 in 2027. Half the sites can be booked once reservations open January 13, 2027; the rest are first come.",
+        "address": "Illecillewaet Valley Trailhead, Glacier National Park, BC V0E 2S0",
+        "locality": "Illecillewaet Valley",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "loop-brook-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.53871,
+          51.25675
+        ]
+      },
+      "properties": {
+        "name": "Loop Brook Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A smaller campground of 20 reservable, unserviced sites, entered past stone pillars that once carried the railway. Open June 25 to September 19 in 2027. Parts of the Loop Brook and 1885 trails nearby are closed after avalanche damage, so check the bulletins.",
+        "address": "Trans-Canada Hwy, Rogers Pass, BC V0E 2S0",
+        "locality": "Rogers Pass",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "courthouse-inn-revelstoke",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20693,
+          51.004
+        ]
+      },
+      "properties": {
+        "name": "Courthouse Inn",
+        "category": "inn",
+        "section": "stay",
+        "notes": "A renovated bed and breakfast in the old heart of Revelstoke, furnished with Canadian antiques and handcrafted beds. A three-course breakfast is included, a solid start before the 72-km drive east to Rogers Pass. Check-in runs 3 to 8 pm.",
+        "address": "312 Kootenay St, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "avenue",
+          "hellobc",
+          "tourism-revelstoke",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cedar-house-chalets",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.91259,
+          51.26282
+        ]
+      },
+      "properties": {
+        "name": "Cedar House Chalets",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "Private chalets in the trees a few minutes' drive south of Golden, each with its own hot tub, a fireplace and mountain views. The on-site restaurant is closed until further notice, so plan dinner in town.",
+        "address": "735 Hefti Rd, Golden, BC V0A 1H2",
+        "locality": "Golden",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "hellobc",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "quartermaster-eatery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.196,
+          50.999
+        ]
+      },
+      "properties": {
+        "name": "Quartermaster Eatery",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A three-floor restaurant inside Eleven Revelstoke Lodge downtown, with a seasonal menu built on BC farm produce and sustainably caught fish. It shuts for the shoulder seasons (this winter it reopens December 4, 2026), so check hours and book ahead.",
+        "address": "111 First St W, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "avenue",
+          "tourism-revelstoke",
+          "montecristo",
+          "kootenay-rockies"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "old-school-eatery",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.2024,
+          51.0013
+        ]
+      },
+      "properties": {
+        "name": "Old School Eatery",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Comfort food with flavours from around the world, served in Revelstoke's century-old Mountain View School. Dinner only, Tuesday to Saturday, 5 to 9 pm; book on OpenTable or by phone.",
+        "address": "616 Third St W, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "sources": [
+          "avenue",
+          "tourism-revelstoke",
+          "revelstoke-mountaineer",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "la-baguette-revelstoke",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.1998,
+          51.0023
+        ]
+      },
+      "properties": {
+        "name": "La Baguette",
+        "category": "bakery",
+        "section": "eat",
+        "notes": "A French and Québécois-style bakery café with fresh bread, pastries, coffee, sandwiches and gelato. Stock up here for a picnic at the pass, and fill the tank in town: there is no fuel at Rogers Pass.",
+        "address": "103-607 Victoria Road, Revelstoke, BC V0E 2S0",
+        "locality": "Revelstoke",
+        "countryCode": "CA",
+        "match": {
+          "query": "La Baguette Revelstoke"
+        },
+        "sources": [
+          "avenue",
+          "tourism-revelstoke"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "island-restaurant-golden",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.9646,
+          51.2985
+        ]
+      },
+      "properties": {
+        "name": "The Island Restaurant",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Mountain comfort food on a little island in the Kicking Horse River in downtown Golden, open daily from breakfast through dinner. Ask for the riverside patio in summer; gluten-free diners have plenty of choice.",
+        "address": "101 10th Avenue, Golden, BC V0A 1H0",
+        "locality": "Golden",
+        "countryCode": "CA",
+        "match": {
+          "query": "The Island Restaurant Golden"
+        },
+        "sources": [
+          "fodors",
+          "tourism-golden"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ethos-cafe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.9711,
+          51.3014
+        ]
+      },
+      "properties": {
+        "name": "Ethos Cafe",
+        "category": "cafe",
+        "section": "eat",
+        "notes": "An espresso bar in Golden with food made from local ingredients. Get coffee and something for the road here, and fill the tank in town: Rogers Pass is 80 km west and has no fuel.",
+        "address": "612 Seventh St N, Golden, BC V0A 1H2",
+        "locality": "Golden",
+        "countryCode": "CA",
+        "sources": [
+          "fodors",
+          "tourism-golden"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "summit-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.52116,
+          51.30126
+        ]
+      },
+      "properties": {
+        "name": "Summit Station",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The temporary visitor hub beside the Rogers Pass Centre, whose exhibits and theatre are closed during a two-year rebuild. Stop for park passes and permits, maps and washrooms. From December 3 to May 12 it's open 7:30 am to 4:30 pm; closed December 25.",
+        "address": "9520 Trans-Canada Hwy, Rogers Pass, BC V0E 2S0",
+        "locality": "Rogers Pass",
+        "countryCode": "CA",
+        "match": {
+          "query": "Rogers Pass Centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rogers-pass-summit",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.51554,
+          51.29007
+        ]
+      },
+      "properties": {
+        "name": "Rogers Pass Summit Monument and Memory Garden",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The picnic area at the top of the pass, where the Trans-Canada Highway was opened in 1962 and where Canada's worst avalanche killed 58 people in 1910. The monument and garden tell both stories; walk the Abandoned Rails trail from here.",
+        "address": "Trans-Canada Hwy, Rogers Pass, BC V0E 2S0",
+        "locality": "Rogers Pass",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q104978335"
+        },
+        "match": {
+          "skip": "Apple lists only Rogers Pass itself, 3.5 km away"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-house-ruins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.4938,
+          51.2645
+        ]
+      },
+      "properties": {
+        "name": "Glacier House Ruins",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Stone foundations of Glacier House, the railway's hotel and western Canada's first mountain resort. Its Swiss guides, hired from 1899, helped lay out the trails that still start here. Parks Canada interpreters lead summer walks through the ruins.",
+        "address": "Illecillewaet Valley Trailhead, Glacier National Park, BC V0E 2S0",
+        "locality": "Illecillewaet Valley",
+        "countryCode": "CA",
+        "match": {
+          "query": "Glacier House"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hemlock-grove-boardwalk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.6489,
+          51.24162
+        ]
+      },
+      "properties": {
+        "name": "Hemlock Grove Boardwalk",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 350-m ramped, barrier-free loop through old cedars and hemlocks, with Parks Canada red chairs halfway round. The trailhead closes for winter, usually from mid-October to June; the pavement to the boardwalk is rough with roots.",
+        "address": "Hemlock Grove Day Use Area, Trans-Canada Hwy, Glacier National Park, BC V0E 2S0",
+        "locality": "West Glacier",
+        "countryCode": "CA",
+        "match": {
+          "query": "Hemlock Grove Boardwalk"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bear-creek-falls",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.43522,
+          51.35341
+        ]
+      },
+      "properties": {
+        "name": "Bear Creek Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 1-km round trip that drops 95 m to a waterfall on Connaught Creek, 9 km east of the Rogers Pass Centre. Approach heading east: from Golden there's no left turn, so turn around at the Hermit trailhead. Closed in winter.",
+        "address": "Bear Creek Falls Picnic Area, Trans-Canada Hwy, Glacier National Park, BC V0E 2S0",
+        "locality": "East Glacier",
+        "countryCode": "CA",
+        "match": {
+          "query": "Bear Creek Falls Trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-glacier-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.4923,
+          51.2633
+        ]
+      },
+      "properties": {
+        "name": "Great Glacier Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An 8.4-km round trip up toward the Illecillewaet Glacier, which has shrunk about 1.5 km since the 1880s. You won't see the ice from the end, but you will see Mount Sir Donald. Start from the campground to save 2 km.",
+        "address": "Illecillewaet Valley Trailhead, Glacier National Park, BC V0E 2S0",
+        "locality": "Illecillewaet Valley",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple pins the trail 2 km from the trailhead"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "avalanche-crest-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.4923,
+          51.2633
+        ]
+      },
+      "properties": {
+        "name": "Avalanche Crest Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 10.2-km round trip, 795 m up, to an alpine basin above the highway and railway, one of the park's best views. It's snowbound much of the year; go in high summer and check the trail report first.",
+        "address": "Illecillewaet Valley Trailhead, Glacier National Park, BC V0E 2S0",
+        "locality": "Illecillewaet Valley",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "asulkan-valley-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.4923,
+          51.2633
+        ]
+      },
+      "properties": {
+        "name": "Asulkan Valley Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A valley walk past waterfalls that climbs a moraine to a view down on the Illecillewaet Glacier's lower tongue: 15.8 km round trip. Seasonal bridges come out from late September. Book the Alpine Club's Asulkan Cabin to stay overnight.",
+        "address": "Illecillewaet Valley Trailhead, Glacier National Park, BC V0E 2S0",
+        "locality": "Illecillewaet Valley",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "balu-pass-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.5225,
+          51.3005
+        ]
+      },
+      "properties": {
+        "name": "Balu Pass Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 12.8-km round trip through avalanche paths to alpine meadows, starting at the Rogers Pass Centre. Grizzlies feed here: from July 15 to September 30 you must hike in a group of four or more adults, and dogs are never allowed.",
+        "address": "Rogers Pass Centre, 9520 Trans-Canada Hwy, Rogers Pass, BC V0E 2S0",
+        "locality": "Rogers Pass",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "abandoned-rails-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.5195,
+          51.2995
+        ]
+      },
+      "properties": {
+        "name": "Abandoned Rails Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A flat 2.4-km round trip on the original 1885 rail grade between the Rogers Pass Centre and the summit monument, past the site of the 1910 avalanche. Trails are snowbound from about mid-October; from mid-November a Winter Permit is needed to go past the parking lots.",
+        "address": "Rogers Pass Centre, 9520 Trans-Canada Hwy, Rogers Pass, BC V0E 2S0",
+        "locality": "Rogers Pass",
+        "countryCode": "CA",
+        "match": {
+          "query": "Abandoned Rails Trail"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}
