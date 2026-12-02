@@ -1,0 +1,488 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "katmai",
+    "status": "draft",
+    "kind": "park",
+    "name": "Katmai from Brooks Falls to the Valley of Ten Thousand Smokes",
+    "description": "Fly in by floatplane to Brooks Camp for bear school, the Brooks Falls platforms in the July salmon run, a night at the lodge or behind the campground's electric fence, and the all-day bus to the ash fields of the Valley of Ten Thousand Smokes. Services run June 1 to mid-September.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alaska",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "denali",
+      "glacier-bay"
+    ],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/katm/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "brooks-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77821,
+          58.55545
+        ]
+      },
+      "properties": {
+        "name": "Brooks Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The only lodging at Brooks Camp, a fishing camp since 1950, with 16 rooms that each sleep four in two sets of bunks and have a private bath. Open June 1 to mid-September. Rooms go by a lottery each December, more than a year ahead; leftover June dates open to the public in February.",
+        "address": "Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "skip": "Apple lists only the Brooks Camp foot trail"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brooks-camp-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77753,
+          58.55979
+        ]
+      },
+      "properties": {
+        "name": "Brooks Camp Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "The park's only developed campground, on the Naknek Lake shore inside an electric fence, a third of a mile from the visitor center. Capped at 60 people a night, priced per person. Recreation.gov releases nights in blocks: May-June on Jan. 7, July-August on Feb. 7, September-October on March 7.",
+        "address": "Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brooks-lodge-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77821,
+          58.55545
+        ]
+      },
+      "properties": {
+        "name": "Brooks Lodge dining room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The only place to buy a meal at Brooks Camp: buffet breakfast, lunch and dinner in the main lodge, open to day visitors too, with a bar in the afternoon and evening. Buy meals ahead or on site, with smaller a la carte plates for light eaters. Outside, food is allowed only at picnic areas.",
+        "address": "Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "skip": "Apple lists only the Brooks Camp foot trail"
+        },
+        "sources": [
+          "concessioner",
+          "frommers"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brooks-camp-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77822,
+          58.55614
+        ]
+      },
+      "properties": {
+        "name": "Brooks Camp Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Every visitor's first stop, a short walk from the floatplane beach: the required bear safety talk, campground check-in and backcountry advice. Open daily from June 1 into late September. Stash food and spare gear in the caches outside before you head to the river.",
+        "address": "Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "king-salmon-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.66851,
+          58.68283
+        ]
+      },
+      "properties": {
+        "name": "King Salmon Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "An interagency center next to the King Salmon airport terminal, with exhibits, films and an Alaska Geographic bookstore. It opens in mid-May for the summer. Borrow a bear-resistant food canister here free before a backcountry trip.",
+        "address": "King Salmon Airport, King Salmon, AK 99613",
+        "locality": "King Salmon",
+        "match": {
+          "query": "King Salmon Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brooks-falls-platform",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.79176,
+          58.55486
+        ]
+      },
+      "properties": {
+        "name": "Brooks Falls Platform",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The two-tier deck beside the low falls where bears fish for leaping sockeye, best in July. It holds 40 people; when it fills, rangers keep a waitlist at the Treehouse and limit your time. From June 15 to Aug. 15 it closes from 10 pm to 7 am. Keep your voice low and flash off.",
+        "address": "Brooks Falls Trail, Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "query": "Brooks Falls"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "riffles-platform",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.79079,
+          58.55406
+        ]
+      },
+      "properties": {
+        "name": "Riffles Platform",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A platform about 100 yards below the falls, facing shallow rapids where mothers with cubs and younger bears fish away from the big males. No capacity or time limit and tripods are fine, so wait here when the Falls Platform is full.",
+        "address": "Brooks Falls Trail, Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "skip": "A viewing deck on the Brooks Falls boardwalk; no separate listing expected"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lower-river-platforms",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77868,
+          58.5532
+        ]
+      },
+      "properties": {
+        "name": "Lower River Platforms and Bridge",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Platforms on both sides of the elevated bridge at the river mouth, open any time with no limits. In September, when the bears move downstream to feed on spawned-out salmon, this is the best spot. Bears often hold up the bridge, so leave extra time to cross.",
+        "address": "Brooks River, Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "skip": "Platforms and a footbridge at the river mouth; no fitting listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brooks-camp-auditorium",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77898,
+          58.55634
+        ]
+      },
+      "properties": {
+        "name": "Brooks Camp Auditorium",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Where rangers give an illustrated evening talk every night in summer, about 45 minutes on Katmai's bears, volcanoes and people. Ask at the visitor center for the night's topic; it's a dry, warm way to end a wet day.",
+        "address": "Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "skip": "A small park building; Apple is unlikely to list it"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "valley-of-ten-thousand-smokes-tour",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77821,
+          58.55545
+        ]
+      },
+      "properties": {
+        "name": "Valley of Ten Thousand Smokes bus tour",
+        "category": "attraction",
+        "section": "see",
+        "notes": "The park's only road runs 23 miles from Brooks Camp to the ash valley left by the 1912 eruption. The tour leaves daily at 9 am from June 7 to Sept. 17 for about 7 hours, with a ranger and an optional hike to the valley floor. Book with Brooks Lodge; if you fly in that day, land before 9.",
+        "address": "Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "skip": "A bus tour, not a place; pinned at Brooks Lodge where it is booked"
+        },
+        "sources": [
+          "nps",
+          "concessioner"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "robert-f-griggs-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.38288,
+          58.36864
+        ]
+      },
+      "properties": {
+        "name": "Robert F. Griggs Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "A small overlook cabin at the end of the Valley road, with displays and a view across the ash plain toward the volcanoes. It's the tour's lunch stop and opens only while the tour is there, so bring water, rain gear and warm layers; high winds often sweep the valley.",
+        "address": "Valley of Ten Thousand Smokes Rd, King Salmon, AK 99613",
+        "locality": "Valley of Ten Thousand Smokes",
+        "match": {
+          "skip": "A remote overlook cabin with no listing; pinned at the NPS point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "katmai-air",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.66851,
+          58.68283
+        ]
+      },
+      "properties": {
+        "name": "Katmai Air",
+        "category": "airport",
+        "section": "see",
+        "notes": "Brooks Lodge's sister air service since 1974: a shuttle from the King Salmon airport to its Naknek River float base, then a 20-minute floatplane hop to Brooks. Weather can ground planes, so leave spare days. Air services in Anchorage and Homer also fly day trips in.",
+        "address": "King Salmon Airport, King Salmon, AK 99613",
+        "locality": "King Salmon",
+        "match": {
+          "skip": "Apple lists only the company's Anchorage office"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "brooks-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.78195,
+          58.55087
+        ]
+      },
+      "properties": {
+        "name": "Brooks Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Katmai's most popular trail: across the bridge and along the road, then through spruce forest to the falls and Riffles platforms, 1.2 miles from the visitor center. Bears often walk or nap right on the trail, so be ready to step aside, and never run.",
+        "address": "Lake Brooks Rd, Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "query": "Brooks Falls Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cultural-site-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77844,
+          58.55619
+        ]
+      },
+      "properties": {
+        "name": "Cultural Site Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A short walk from the visitor center past old house pits to a rebuilt semi-subterranean home, part of the Brooks River National Historic Landmark. In summer a ranger leads a cultural walk here at 2 pm; ask at the desk if it's running.",
+        "address": "Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "query": "Brooks Camp Cultural Site"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dumpling-mountain-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.77753,
+          58.55979
+        ]
+      },
+      "properties": {
+        "name": "Dumpling Mountain Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "From the campground, climb 800 feet in 1.5 miles to an overlook of Naknek Lake, Brooks River and Lake Brooks, or keep going about 2.5 more miles over tundra to the 2,440-foot summit. Pack rain gear even on a clear morning.",
+        "address": "Brooks Camp Campground, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "query": "Dumpling Mountain Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lake-brooks-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.79419,
+          58.54714
+        ]
+      },
+      "properties": {
+        "name": "Lake Brooks Road",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy mile on the gravel road from the South Platform to Lake Brooks, with a covered picnic area, food cache and vault toilet at the end. In August and September salmon spawn at the lake outlet and bears sometimes come to fish.",
+        "address": "Lake Brooks Rd, Brooks Camp, King Salmon, AK 99613",
+        "locality": "Brooks Camp",
+        "match": {
+          "skip": "A gravel road with no single trailhead; pinned at the Lake Brooks end"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukak-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.38288,
+          58.36864
+        ]
+      },
+      "properties": {
+        "name": "Ukak Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Starts on the steps of the Griggs Visitor Center and drops about 1.5 miles to Ukak Falls and the meeting of three rivers in an ash canyon. The ranger-led version on the bus tour is 3.4 miles round trip with 1,000 feet of climb back up.",
+        "address": "Valley of Ten Thousand Smokes Rd, King Salmon, AK 99613",
+        "locality": "Valley of Ten Thousand Smokes",
+        "match": {
+          "skip": "Remote trail at the end of the park road; no listing expected"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

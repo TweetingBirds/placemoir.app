@@ -1,0 +1,103 @@
+{
+  "boreal-forest-trail": {
+    "address": "Boreal Forest Trail, Gakona, AK 99586, United States",
+    "latitude": 62.022026,
+    "longitude": -145.364803,
+    "name": "Boreal Forest Trail"
+  },
+  "chitina-ranger-station": {
+    "address": "Main St, Gakona, AK 99586, United States",
+    "appleMapsID": "IFFE7C648CAB660F0",
+    "latitude": 61.515949,
+    "longitude": -144.438232,
+    "name": "Chitina Ranger Station"
+  },
+  "copper-river-princess": {
+    "address": "1 Brenwick Craig Road, Copper Center, AK 99573, United States",
+    "appleMapsID": "I10A7F72C7F5AEDB9",
+    "latitude": 61.954854,
+    "longitude": -145.340366,
+    "name": "Copper River Princess Wilderness Lodge"
+  },
+  "golden-saloon": {
+    "address": "Dan Creek Rd, Gakona, AK 99586, United States",
+    "appleMapsID": "I2803ED1672458544",
+    "latitude": 61.433025,
+    "longitude": -142.923417,
+    "name": "The Golden Saloon"
+  },
+  "kennecott-mill-tour": {
+    "address": "McCarthy, AK 99588, United States",
+    "appleMapsID": "I42901F8EDEE34B86",
+    "latitude": 61.431591,
+    "longitude": -142.926829,
+    "name": "St. Elias Alpine Guides"
+  },
+  "kennecott-mines": {
+    "address": "Kennicott, AK, United States",
+    "latitude": 61.486389,
+    "longitude": -142.886389,
+    "name": "Kennicott"
+  },
+  "kennecott-visitor-center": {
+    "address": "Kennicot Rd, Gakona, AK 99586, United States",
+    "appleMapsID": "ID1CF09E55498D6E0",
+    "latitude": 61.481262,
+    "longitude": -142.885258,
+    "name": "Kennecott Visitor Center"
+  },
+  "kennicott-glacier-lodge": {
+    "address": "15 Kennicott Millsite, Kennicott, AK 99588, United States",
+    "appleMapsID": "IDBADE53BEED44CAC",
+    "latitude": 61.481958,
+    "longitude": -142.885619,
+    "name": "Kennicott Glacier Lodge"
+  },
+  "ma-johnsons-hotel": {
+    "address": "101 Kennicott Ave, McCarthy, AK 99566, United States",
+    "appleMapsID": "I246D3C43627A9F74",
+    "latitude": 61.432699,
+    "longitude": -142.923047,
+    "name": "McCarthy Lodge and the Ma Johnson's Hotel"
+  },
+  "rambler-mine-trail": {
+    "address": "Rambler Mine Trail, Gakona, AK 99586, United States",
+    "latitude": 62.387196,
+    "longitude": -143.003989,
+    "name": "Rambler Mine Trail"
+  },
+  "root-glacier-trail": {
+    "address": "Root Glacier Trail, Gakona, AK 99586, United States",
+    "latitude": 61.500978,
+    "longitude": -142.895419,
+    "name": "Root Glacier Trail"
+  },
+  "salmon-and-bear": {
+    "address": "101 Kennicott Ave, McCarthy, AK 99566, United States",
+    "appleMapsID": "I246D3C43627A9F74",
+    "latitude": 61.432699,
+    "longitude": -142.923047,
+    "name": "McCarthy Lodge and the Ma Johnson's Hotel"
+  },
+  "slana-ranger-station": {
+    "address": "MI0-01–MI0-99 Nabesna Rd, Gakona, AK 99586, United States",
+    "appleMapsID": "I83D31DD4E06EB221",
+    "latitude": 62.709607,
+    "longitude": -143.981828,
+    "name": "Slana Ranger Station"
+  },
+  "the-potato": {
+    "address": "Dan Creek Rd, McCarthy, AK 99588, United States",
+    "appleMapsID": "IB67A4C2E0A732DD3",
+    "latitude": 61.43412,
+    "longitude": -142.920762,
+    "name": "The Potato"
+  },
+  "wrangell-st-elias-visitor-center": {
+    "address": "8 Richardson Hwy, Gakona, AK 99573, United States",
+    "appleMapsID": "I968710EE1C503EC9",
+    "latitude": 62.020046,
+    "longitude": -145.363444,
+    "name": "Wrangell - St. Elias Visitor Center"
+  }
+}

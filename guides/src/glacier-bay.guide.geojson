@@ -1,0 +1,518 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "glacier-bay",
+    "status": "draft",
+    "kind": "park",
+    "name": "Glacier Bay from Bartlett Cove to the Tidewater Ice",
+    "description": "Most people see Glacier Bay from a cruise ship deck, with rangers aboard for the day. Fly or ferry to Gustavus instead and you get Bartlett Cove: the park's only lodge, rainforest trails, the Huna Tribal House, kayaks, and the daily boat to the glaciers. Services run late May to early September.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alaska",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [],
+    "sources": [
+      {
+        "id": "concessioner",
+        "name": "Park lodging concessioner (official site)"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/glba/",
+        "license": "Public domain (U.S. Government work)"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "glacier-bay-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.88241,
+          58.45466
+        ]
+      },
+      "properties": {
+        "name": "Glacier Bay Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The park's only hotel, opened in 1966 under the spruce at Bartlett Cove, with the visitor center upstairs and the day boat at its dock. Open late May to early September (May 27 to Sept 7 in 2027). Guests ride the lodge shuttle from the Gustavus airport free.",
+        "address": "179 Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bartlett-cove-campground",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.8885,
+          58.4518
+        ]
+      },
+      "properties": {
+        "name": "Bartlett Cove Campground",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A free walk-in tent campground on the shore a quarter mile south of the dock, with bear-proof food caches, firewood and a warming shelter. No reservations: get a permit and a short orientation at the Visitor Information Station, then cook only below the high-tide line.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "query": "Bartlett Cove Campground"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bear-track-inn",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.64446,
+          58.43172
+        ]
+      },
+      "properties": {
+        "name": "Bear Track Inn",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A family-run log lodge outside Gustavus, open in summer, with 14 rooms that each have a private bath and two queens. Breakfast and dinner in its Excursion Restaurant come with the stay, plus a packed lunch, and the staff will set up glacier, whale or fishing trips for you.",
+        "address": "5021 Rink Creek Rd, Gustavus, AK 99826",
+        "locality": "Gustavus",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "annie-mae-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.76167,
+          58.40642
+        ]
+      },
+      "properties": {
+        "name": "Annie Mae Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A country-style lodge in a wildflower meadow on the Good River, now rented room by room to independent travelers: no meals, no transfers and no host on site. Deluxe rooms have a fridge, freezer and microwave, so stock up on groceries in town.",
+        "address": "2 Grandpa's Farm Rd, Gustavus, AK 99826",
+        "locality": "Gustavus",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fairweather-dining-room",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.88241,
+          58.45466
+        ]
+      },
+      "properties": {
+        "name": "Fairweather Dining Room",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The lodge restaurant and the only one in the park, serving breakfast, lunch and dinner in summer, with halibut and salmon on the menu and lunch out on the deck too. It's cash-free, so bring a card. There are no groceries in Bartlett Cove; shop in Gustavus.",
+        "address": "179 Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "query": "Fairweather Dining Room Glacier Bay Lodge"
+        },
+        "sources": [
+          "concessioner",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-bay-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.88241,
+          58.45466
+        ]
+      },
+      "properties": {
+        "name": "Glacier Bay National Park Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Upstairs in the lodge: exhibits on the park's natural and cultural history, an Alaska Geographic bookstore, and films and an evening ranger program in the auditorium. Rangers staff the desk at midday in summer, a good time to ask about wildlife sightings up-bay.",
+        "address": "179 Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "query": "Glacier Bay National Park Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "visitor-information-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.88516,
+          58.45432
+        ]
+      },
+      "properties": {
+        "name": "Visitor Information Station",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The small building at the head of the public dock where campers, kayakers and boaters get permits and the required orientation. From May through September every overnight backcountry user needs the free permit and orientation given here, and it lends bear-resistant food canisters at no charge.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "query": "Glacier Bay Visitor Information Station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "huna-tribal-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.88016,
+          58.45549
+        ]
+      },
+      "properties": {
+        "name": "Xunaa Shuká Hít (Huna Tribal House)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A cedar clan house on the Bartlett Cove shore, dedicated in 2016, the first permanent one in Glacier Bay since glaciers overran the Huna Lingít villages in the 1700s. Stop for the carved front and the Raven and Eagle totem poles; summer visitor hours let you see the carved screen inside.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "query": "Huna Tribal House"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-bay-day-tour",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.88585,
+          58.45456
+        ]
+      },
+      "properties": {
+        "name": "Glacier Bay Day Tour",
+        "category": "attraction",
+        "section": "see",
+        "notes": "The only scheduled day tour in the park: an eight-hour catamaran run from the lodge dock to Margerie or Johns Hopkins Glacier, narrated by a park ranger, with lunch included. It boards at 6:50 am in summer and also drops off kayakers and campers. Book ahead and bring warm layers.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "skip": "A boat tour, not a place; pinned at the Bartlett Cove dock where it boards"
+        },
+        "sources": [
+          "concessioner",
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "margerie-glacier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.0869,
+          59.03423
+        ]
+      },
+      "properties": {
+        "name": "Margerie Glacier",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A 21-mile tidewater glacier at the head of Tarr Inlet. Most visitors see it from a cruise ship: ships don't dock in the park, but rangers come aboard and ships stop about an hour at a glacier. Ask the onboard ranger desk when you'll arrive and be outside on deck.",
+        "address": "Tarr Inlet, Glacier Bay National Park, AK",
+        "locality": "Glacier Bay",
+        "match": {
+          "skip": "Reached only by boat; pinned at the glacier face"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "johns-hopkins-glacier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -137.12472,
+          58.83272
+        ]
+      },
+      "properties": {
+        "name": "Johns Hopkins Glacier",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A mile-wide ice face about 250 feet high at the end of a steep, mountain-walled fjord in the bay's far northwest. To protect harbor seals, cruise ships may enter the inlet only in late summer, so earlier in the season you'll likely view it from farther off.",
+        "address": "Johns Hopkins Inlet, Glacier Bay National Park, AK",
+        "locality": "Glacier Bay",
+        "match": {
+          "skip": "Reached only by boat; pinned at the glacier face"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-marble-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -136.04361,
+          58.64361
+        ]
+      },
+      "properties": {
+        "name": "South Marble Island",
+        "category": "landmark",
+        "section": "see",
+        "notes": "A small island northeast of Sitakaday Narrows where puffins and other seabirds nest and bachelor Steller sea lions haul out. The day boat stops close by; the island is closed to landing and boats must keep their distance, so bring binoculars.",
+        "address": "Glacier Bay National Park, AK",
+        "locality": "Glacier Bay",
+        "match": {
+          "skip": "An island seen only from boats; pinned at its center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "glacier-bay-sea-kayaks",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.8855,
+          58.4545
+        ]
+      },
+      "properties": {
+        "name": "Glacier Bay Sea Kayaks",
+        "category": "attraction",
+        "section": "see",
+        "notes": "The Bartlett Cove outfitter by the public dock, renting double sea kayaks by the half or full day and guiding trips along Lester Island and Point Gustavus. Book early in summer. Tides here swing up to 25 feet, so plan your paddle around a tide table.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "sources": [
+          "nps",
+          "concessioner"
+        ],
+        "match": {
+          "skip": "Apple has no listing"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "forest-loop-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.883,
+          58.4545
+        ]
+      },
+      "properties": {
+        "name": "Forest Loop Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A one-mile loop of dirt, gravel and boardwalk through spruce and hemlock rainforest, past ponds and down to the beach. Start in front of the lodge; in summer a ranger leads a 90-minute walk from the lodge doors at 1:30 pm. Wear boots, since it's often muddy.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "query": "Forest Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tlingit-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.883,
+          58.455
+        ]
+      },
+      "properties": {
+        "name": "Tlingit Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An easy half mile along the forested shore in front of the lodge, past a Lingít dugout canoe, a whale skeleton, native plant signs and the Huna Tribal House. Start at the Visitor Information Station by the dock.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "query": "Tlingit Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bartlett-river-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.876,
+          58.4505
+        ]
+      },
+      "properties": {
+        "name": "Bartlett River Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Four miles round trip, 4 to 5 hours, along an intertidal lagoon and through forest to the Bartlett River estuary. In late summer salmon run up the river and harbor seals follow; watch the beach for bears, moose and coyotes. A few spots turn muddy after rain.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "query": "Bartlett River Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bartlett-lake-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.876,
+          58.4505
+        ]
+      },
+      "properties": {
+        "name": "Bartlett Lake Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A full day, 8 miles round trip: leave the Bartlett River Trail at a signpost after about a quarter mile and climb over mossy moraine boulders to a quiet lake. It's less maintained and easy to lose, so watch the route and pack water, lunch and rain gear.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "skip": "Shares the Bartlett River trailhead; Apple lists the lake at its center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "point-gustavus-shore-walk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.88678,
+          58.45379
+        ]
+      },
+      "properties": {
+        "name": "Point Gustavus shore walk",
+        "category": "beach",
+        "section": "hike",
+        "notes": "Walk the beach south from the Bartlett Cove docks for an hour or all day; Point Gustavus is six miles one way. Low tide shows the most intertidal life, and you may hear humpback whales blow offshore. Check a tide table first, as the water rises fast.",
+        "address": "Bartlett Cove Rd, Gustavus, AK 99826",
+        "locality": "Bartlett Cove",
+        "match": {
+          "skip": "A shoreline walk with no trailhead; pinned at the Beach Trail start"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "lake-clark",
+    "status": "draft",
+    "kind": "park",
+    "name": "Lake Clark from Port Alsworth to the Cook Inlet Coast",
+    "description": "A fly-in park with no roads: a bush plane to Port Alsworth for the Tanalian trails, a floatplane to Dick Proenneke's cabin on Upper Twin Lake, and a beach landing at Silver Salmon Creek or Chinitna Bay to watch brown bears graze the sedge meadows. Most services run June to September.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alaska",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "katmai",
+      "kenai-fjords",
+      "denali"
+    ],
+    "sources": [
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "edible-alaska",
+        "name": "Edible Alaska",
+        "url": "https://ediblealaska.ediblecommunities.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "spokesman",
+        "name": "The Spokesman-Review",
+        "url": "https://www.spokesman.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/lacl/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "farm-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.319,
+          60.202
+        ]
+      },
+      "properties": {
+        "name": "Lake Clark Resort's Farm Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The Alsworth family's lodge on Hardenburg Bay since 1977, now 12 cabins run as Lake Clark Resort, a walk from park headquarters and the trailheads. Open June to September. Guests check in at Lake Clark Air on Merrill Field in Anchorage; book a year or more ahead.",
+        "address": "1006 Beaver Pond Rd, Port Alsworth, AK 99653",
+        "locality": "Port Alsworth",
+        "match": {
+          "query": "The Farm Lodge"
+        },
+        "sources": [
+          "official",
+          "natgeo",
+          "edible-alaska"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "redoubt-mountain-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.86377,
+          60.35956
+        ]
+      },
+      "properties": {
+        "name": "Redoubt Mountain Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The only lodge on nine-mile, glacier-fed Crescent Lake, reached by floatplane or helicopter, with Redoubt Volcano about 8 miles off. Guides take guests fishing, kayaking and bear viewing from boats; the park advises against walking the brushy shoreline here.",
+        "address": "Crescent Lake, Lake Clark National Park, AK",
+        "locality": "Crescent Lake",
+        "match": {
+          "query": "Redoubt Mountain Lodge"
+        },
+        "sources": [
+          "official",
+          "natgeo",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "silver-salmon-creek-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.66517,
+          59.98017
+        ]
+      },
+      "properties": {
+        "name": "Silver Salmon Creek Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "A fly-in lodge on the park's Cook Inlet coast, run by the same hosts since 1983, with guided bear viewing from June to mid-September. Packages include the small-plane flight from Anchorage or Soldotna. Weather can strand you a day, so the lodge suggests travel insurance.",
+        "address": "Silver Salmon Creek, Lake Clark National Park, AK",
+        "locality": "Cook Inlet coast",
+        "match": {
+          "skip": "Apple lists only a land parcel at Silver Salmon Creek"
+        },
+        "sources": [
+          "official",
+          "natgeo",
+          "spokesman"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "priest-rock-cabin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.177,
+          60.30933
+        ]
+      },
+      "properties": {
+        "name": "Priest Rock Public Use Cabin",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A historic log cabin on the north shore of Lake Clark, about 8 miles from Port Alsworth, sleeping up to six with a wood stove and outhouse. Reserve on Recreation.gov; reach it by boat or floatplane. Bring a stove, bedding and a way to treat lake water.",
+        "address": "Lake Clark, Port Alsworth, AK 99653",
+        "locality": "Lake Clark",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "joe-thompson-cabin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.0428,
+          60.34802
+        ]
+      },
+      "properties": {
+        "name": "Joe Thompson Public Use Cabin",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A two-room prospector's cabin on Lake Clark's north shore, 13 miles from Port Alsworth, with bunks for up to three. Book on Recreation.gov and arrange a boat or floatplane. The Portage Creek Trail starts at the door; bring your own sleeping pads.",
+        "address": "Lake Clark, Port Alsworth, AK 99653",
+        "locality": "Lake Clark",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hope-creek-campsite",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.8165,
+          60.6487
+        ]
+      },
+      "properties": {
+        "name": "Hope Creek Campsite",
+        "category": "campground",
+        "section": "stay",
+        "notes": "A few hardened tent sites across Hope Creek from the Proenneke cabin, first come, first served, with bear-proof food lockers and a 14-day limit. Camping inside the historic site is not allowed. Be ready to wade the creek to reach the cabin; high water can stop you.",
+        "address": "Upper Twin Lake, Port Alsworth, AK 99653",
+        "locality": "Twin Lakes",
+        "match": {
+          "skip": "Primitive tent sites with no listing expected"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "port-alsworth-visitor-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.32267,
+          60.19737
+        ]
+      },
+      "properties": {
+        "name": "Port Alsworth Visitor Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Midway up the easternmost runway, with exhibits, rangers, Tanalian trail maps and bear-resistant food containers to borrow. Open daily 9 to 4:30 in summer only; closed Sept. 17, 2026 to May 22, 2027, when staff at the headquarters next door help visitors.",
+        "address": "1 Park Place, Port Alsworth, AK 99653",
+        "locality": "Port Alsworth",
+        "match": {
+          "query": "Port Alsworth Visitor Center"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "proenneke-cabin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.81311,
+          60.64851
+        ]
+      },
+      "properties": {
+        "name": "Richard Proenneke's cabin",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "The log cabin Dick Proenneke built by hand on Upper Twin Lake, the one flying a flag. Summer visitors need a floatplane: about 30 minutes from Port Alsworth or an hour from Anchorage. Open late May to late September, 10 to 4 daily in 2026; eat outside, not in the cabin.",
+        "address": "Upper Twin Lake, Port Alsworth, AK 99653",
+        "locality": "Twin Lakes",
+        "match": {
+          "query": "Proenneke's Cabin"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "silver-salmon-creek",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.66517,
+          59.98017
+        ]
+      },
+      "properties": {
+        "name": "Silver Salmon Creek",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Wheeled planes land on the beach here, under an hour from Anchorage, Homer or Kenai. Bears graze the sedge meadows into midsummer, then fish the creek for coho. From Aug. 1 to Sept. 30 part of the meadow is closed off trail, so keep to the marked paths, and eat on the beach, not in the meadow.",
+        "address": "Silver Salmon Creek, Lake Clark National Park, AK",
+        "locality": "Cook Inlet coast",
+        "match": {
+          "skip": "A coastal area pinned at the NPS ranger station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "chinitna-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.11967,
+          59.8675
+        ]
+      },
+      "properties": {
+        "name": "Chinitna Bay",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "Salt marsh and tidal flats below Iliamna Volcano where you may see twenty brown bears at once. The sedge meadow north of the slough is closed May 1 to Aug. 31, and picnicking above the beach near Glacier Spit is banned June to August. Walk from the plane to the viewing sites on sand.",
+        "address": "Chinitna Bay, Lake Clark National Park, AK",
+        "locality": "Cook Inlet coast",
+        "match": {
+          "skip": "A bay; pinned at the eastern NPS bear viewing site"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "crescent-lake",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.85937,
+          60.35936
+        ]
+      },
+      "properties": {
+        "name": "Crescent Lake",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The park's busiest spot, a float-plane-only lake in the Chigmit Mountains with sockeye in July and coho from mid-August. There are no trails, and the brushy shore is a bear highway, so most people watch bears and fish from a guided boat or kayak.",
+        "address": "Crescent Lake, Lake Clark National Park, AK",
+        "locality": "Crescent Lake",
+        "match": {
+          "skip": "A lake; pinned at the NPS ranger station"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "natron-air",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.0345,
+          60.4775
+        ]
+      },
+      "properties": {
+        "name": "Natron Air",
+        "category": "airport",
+        "section": "see",
+        "notes": "A Soldotna Airport air taxi on the Kenai Peninsula whose bear tours cross Cook Inlet past Redoubt and Iliamna to a beach landing among the bears. It can also fly you to a Silver Salmon Creek lodge for longer stays. Tours run late May to mid-September.",
+        "address": "619 Funny River Rd, Soldotna, AK 99669",
+        "locality": "Soldotna",
+        "match": {
+          "query": "Natron Air"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "smokey-bay-air",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.465,
+          59.642
+        ]
+      },
+      "properties": {
+        "name": "Smokey Bay Air",
+        "category": "airport",
+        "section": "see",
+        "notes": "A Homer air service, flying year-round to Kachemak Bay villages, that offers bear viewing across Cook Inlet in Lake Clark or Katmai. The park lists it for wheeled trips to the coast. Ask which park the day's tour will visit before you book.",
+        "address": "2100 Kachemak Dr, Homer, AK 99603",
+        "locality": "Homer",
+        "match": {
+          "query": "Smokey Bay Air"
+        },
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tanalian-falls-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.3215,
+          60.194
+        ]
+      },
+      "properties": {
+        "name": "Tanalian Falls Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "About 4 miles round trip through birch and spruce to a 30-foot waterfall pouring over old lava, with a view of Lake Clark on the way. Push on into the wilderness to Kontrashibuna Lake, about 5.5 miles round trip. The trailhead is by the southern airstrip.",
+        "address": "Tanalian Trails, Port Alsworth, AK 99653",
+        "locality": "Port Alsworth",
+        "match": {
+          "query": "Tanalian Falls Trail / Kontrashibuna Lake Trail Trailhead"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beaver-pond-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.3215,
+          60.194
+        ]
+      },
+      "properties": {
+        "name": "Beaver Pond Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A 3.2-mile round trip through quiet birch past an old beaver pond with benches, where shorebirds nest in early summer. It's the gentler climb to Tanalian Falls; go up one trail and back the other for a loop.",
+        "address": "Tanalian Trails, Port Alsworth, AK 99653",
+        "locality": "Port Alsworth",
+        "match": {
+          "query": "Beaver Pond Trail"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tanalian-mountain-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.3215,
+          60.194
+        ]
+      },
+      "properties": {
+        "name": "Tanalian Mountain Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A steep 8.6-mile round trip from the Tanalian Falls trail through forest, alder and willow to tundra and a summit with views over Lake Clark. Allow at least eight hours. Watch for Dall sheep near the top and a USGS benchmark just before it.",
+        "address": "Tanalian Trails, Port Alsworth, AK 99653",
+        "locality": "Port Alsworth",
+        "match": {
+          "skip": "Shares the Tanalian trailhead; the summit listing would sit kilometres away"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "portage-creek-trail",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.0428,
+          60.34802
+        ]
+      },
+      "properties": {
+        "name": "Portage Creek Trail",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The park's other maintained trail, 3.25 miles and 1,850 feet up from the Joe Thompson cabin through spruce and birch to open tundra. Land on the beach by boat or floatplane. After the creek crossing keep left on the switchbacks; the land west of the cabin is private.",
+        "address": "Joe Thompson Cabin, Lake Clark, Port Alsworth, AK 99653",
+        "locality": "Lake Clark",
+        "match": {
+          "skip": "Remote trail from a lakeshore cabin; no listing expected"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}

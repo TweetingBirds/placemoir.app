@@ -1,0 +1,345 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "kobuk-valley",
+    "status": "draft",
+    "kind": "park",
+    "name": "Kobuk Valley from Kotzebue to the Great Sand Dunes",
+    "description": "A fly-in trip to a roadless Arctic park: a stop at the Northwest Arctic Heritage Center in Kotzebue, a bush plane to the Great Kobuk Sand Dunes, a float down the Kobuk River past Onion Portage, and a night on the shore of Kotzebue Sound.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Alaska",
+    "countries": [
+      "US"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "gates-of-the-arctic"
+    ],
+    "sources": [
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "nps",
+        "name": "National Park Service",
+        "url": "https://www.nps.gov/kova/",
+        "license": "Public domain (U.S. Government work)"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "nullagvik-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.6014,
+          66.8973
+        ]
+      },
+      "properties": {
+        "name": "Nullaġvik Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The NANA-owned hotel on Kotzebue's waterfront, whose Iñupiaq name means a place to sleep. There are 71 rooms and 4 suites, a restaurant and an observation room over the Sound. Park flights wait on the weather, so ask about extra nights when you book.",
+        "address": "308 Shore Ave, Kotzebue, AK 99752",
+        "locality": "Kotzebue",
+        "sources": [
+          "official",
+          "frommers",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "northwest-arctic-heritage-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.60511,
+          66.89254
+        ]
+      },
+      "properties": {
+        "name": "Northwest Arctic Heritage Center",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The park's visitor center and headquarters, five minutes' walk from the airport, with a free museum on Arctic wildlife and Iñupiaq life, films and wifi. Open weekdays all year. Ask rangers about routes and borrow a bear-resistant food container before you fly out.",
+        "address": "171 3rd Ave, Kotzebue, AK 99752",
+        "locality": "Kotzebue",
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sulianich-art-center",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.6015,
+          66.89352
+        ]
+      },
+      "properties": {
+        "name": "Sulianich Art Center",
+        "category": "gallery",
+        "section": "see",
+        "notes": "A nonprofit art center run with the Northwest Arctic Borough, selling work by artists from across Northwest Alaska. Open Tuesday to Saturday, 11 to 5:30; a good stop on a weather day.",
+        "address": "205 3rd Ave, Kotzebue, AK 99752",
+        "locality": "Kotzebue",
+        "sources": [
+          "nps",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kotzebue-air-taxis",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.599,
+          66.8847
+        ]
+      },
+      "properties": {
+        "name": "Air Taxis at Kotzebue",
+        "category": "airport",
+        "section": "see",
+        "notes": "Airlines fly in from Anchorage, and park-authorized charter pilots fly on to the park about 80 miles east. Flightseeing often runs $1,000 an hour or more, and a day trip with a landing on the dunes is the classic outing. Leave spare days for weather.",
+        "address": "Ralph Wien Memorial Airport, Kotzebue, AK 99752",
+        "locality": "Kotzebue",
+        "ids": {
+          "wikidata": "Q2061650"
+        },
+        "match": {
+          "query": "Ralph Wien Memorial Airport"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "great-kobuk-sand-dunes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.91306,
+          67.05389
+        ]
+      },
+      "properties": {
+        "name": "Great Kobuk Sand Dunes",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The largest active dunes in the Arctic, about 25 square miles of sand left by Ice Age glaciers, south of the Kobuk River. Planes on wheels land on the sand and you can camp anywhere flat. It can reach 100°F in summer; caribou tracks cross it in spring and fall.",
+        "address": "Kobuk Valley National Park, AK",
+        "locality": "Kobuk Valley",
+        "ids": {
+          "wikidata": "Q49033363"
+        },
+        "match": {
+          "skip": "A roadless dune field with no address; pinned at the Wikidata point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "onion-portage",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.298,
+          67.0969
+        ]
+      },
+      "properties": {
+        "name": "Onion Portage (Paatitaaq)",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A bend of the Kobuk downriver from Ambler where people have met to hunt migrating caribou for thousands of years; digs here found layers of cultures going back about 10,000 years. Caribou often swim the river around Labor Day. Give local hunters plenty of room.",
+        "address": "Kobuk River, Kobuk Valley National Park, AK",
+        "locality": "Kobuk Valley",
+        "ids": {
+          "wikidata": "Q7093921"
+        },
+        "match": {
+          "skip": "A remote riverside archeological district with no address; pinned at the Wikidata point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kiana",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -160.43,
+          66.9717
+        ]
+      },
+      "properties": {
+        "name": "Kiana",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The Iñupiaq village downriver from the park where most Kobuk floats end, with small scheduled planes back to Kotzebue. Supplies here are minimal, so carry what you need. People live here year-round, so respect their privacy and keep off private land.",
+        "address": "Kiana, AK 99749",
+        "locality": "Kiana",
+        "ids": {
+          "wikidata": "Q79730"
+        },
+        "match": {
+          "query": "Kiana, Alaska"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kobuk-river-to-the-dunes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.91306,
+          67.05389
+        ]
+      },
+      "properties": {
+        "name": "Kobuk River to the Great Kobuk Sand Dunes",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Land on the Kobuk in a float plane and walk about two miles of tundra up to the dunes, roughly four hours round trip. There is no marked route, so bring a map, compass and GPS. Near creeks, test the sand ahead with a pole: wet sand can turn to quicksand.",
+        "address": "Kobuk River, Kobuk Valley National Park, AK",
+        "locality": "Kobuk Valley",
+        "match": {
+          "skip": "A trail-less cross-country route; pinned at the dunes"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kobuk-river-float",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.86,
+          67.085
+        ]
+      },
+      "properties": {
+        "name": "Floating the Kobuk River",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A slow river: fly a folding canoe, kayak or raft to Ambler as cargo and float past Onion Portage to Kiana in about 5 to 7 days, camping on gravel bars. July to early September is best; ice can form by mid-September. Steer clear of cabins and camps on private land.",
+        "address": "Ambler, AK 99786",
+        "locality": "Ambler",
+        "match": {
+          "skip": "A multi-day river route; pinned at the put-in village of Ambler"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "baird-mountains",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.15,
+          67.18333
+        ]
+      },
+      "properties": {
+        "name": "Baird Mountains",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "Mountains north of the Kobuk River, where the ground is drier and walking easier than on the tundra below. Planes can't land up high, so ask your pilot about a lower landing spot or the river, then plan on slow going through tussocks and forest to the ridges.",
+        "address": "Kobuk Valley National Park, AK",
+        "locality": "Kobuk Valley",
+        "ids": {
+          "wikidata": "Q803921"
+        },
+        "match": {
+          "skip": "A mountain range with no trailhead; pinned at the Wikidata point"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kotzebue-loop-road",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -162.58333,
+          66.89722
+        ]
+      },
+      "properties": {
+        "name": "Kotzebue Loop Road",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "An eight-mile road loop out of town across the tundra, with walking along the beach and the shore of Kotzebue Sound and good birding; bring binoculars. Most land around town belongs to Native corporations, so ask before doing more than walking.",
+        "address": "Loop Rd, Kotzebue, AK 99752",
+        "locality": "Kotzebue",
+        "match": {
+          "skip": "A road loop with no single spot; pinned in town"
+        },
+        "sources": [
+          "nps"
+        ]
+      }
+    }
+  ]
+}
