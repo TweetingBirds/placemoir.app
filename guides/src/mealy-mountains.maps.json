@@ -1,0 +1,42 @@
+{
+  "goose-bay-airport": {
+    "address": "Happy Valley-Goose Bay NL A0P 1C0, Canada",
+    "appleMapsID": "I203FD0F50F006253",
+    "latitude": 53.313865,
+    "longitude": -60.412565,
+    "name": "Goose Bay Airport"
+  },
+  "labrador-interpretation-centre": {
+    "address": "2 Portage Rd, North West River NL A0P 1M0, Canada",
+    "appleMapsID": "I341CF2A97BB83EE6",
+    "latitude": 53.534422,
+    "longitude": -60.148979,
+    "name": "Labrador Interpretation Centre"
+  },
+  "mamattuk": {
+    "address": "2 Tenth St, Happy Valley-Goose Bay NL A0P 1C0, Canada",
+    "appleMapsID": "I380E7EAD89348A34",
+    "latitude": 53.298678,
+    "longitude": -60.322846,
+    "name": "Mamattuk"
+  },
+  "otter-creek-seaplane-base": {
+    "address": "Otter Creek, Happy Valley-Goose Bay NL, Canada",
+    "latitude": 53.351581,
+    "longitude": -60.417217,
+    "name": "Otter Creek"
+  },
+  "parks-canada-labrador-office": {
+    "address": "Happy Valley-Goose Bay NL, Canada",
+    "latitude": 53.297182,
+    "longitude": -60.33308,
+    "name": "Happy Valley-Goose Bay"
+  },
+  "royal-inn-and-suites": {
+    "address": "3 Royal St, Happy Valley-Goose Bay NL A0P 1C0, Canada",
+    "appleMapsID": "IA2A385D90F0D6955",
+    "latitude": 53.299456,
+    "longitude": -60.322606,
+    "name": "Royal Inn + Suites"
+  }
+}

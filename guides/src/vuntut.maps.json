@@ -1,0 +1,22 @@
+{
+  "john-tizya-centre": {
+    "address": "Main St, Old Crow YT, Canada",
+    "appleMapsID": "IEC5B77671957B193",
+    "latitude": 67.569972,
+    "longitude": -139.827821,
+    "name": "John Tizya Centre"
+  },
+  "old-crow-airport": {
+    "address": "Old Crow Airport, 1 Airport Road, Old Crow YT, Canada",
+    "appleMapsID": "I511F91A78D56E71D",
+    "latitude": 67.570072,
+    "longitude": -139.839909,
+    "name": "Old Crow Airport"
+  },
+  "old-crow-village": {
+    "address": "Old Crow YT, Canada",
+    "latitude": 67.568409,
+    "longitude": -139.835501,
+    "name": "Old Crow"
+  }
+}

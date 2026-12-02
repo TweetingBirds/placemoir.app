@@ -1,0 +1,50 @@
+{
+  "bar-kismet": {
+    "address": "2733 Agricola St, Halifax NS B3K 4E2, Canada",
+    "appleMapsID": "I372BD7B8AE7E4BFE",
+    "latitude": 44.657466,
+    "longitude": -63.596141,
+    "name": "Bar Kismet"
+  },
+  "bicycle-thief": {
+    "address": "1475 Lower Water St, Halifax NS B3J 3Z2, Canada",
+    "appleMapsID": "I4B5B91FBBAB6F0D9",
+    "latitude": 44.643621,
+    "longitude": -63.568482,
+    "name": "The Bicycle Thief"
+  },
+  "canso-islands-nhs": {
+    "address": "1465 Union St, Canso NS B0H 1H0, Canada",
+    "appleMapsID": "ID86FF6ADD8D95F99",
+    "latitude": 45.336068,
+    "longitude": -60.990493,
+    "name": "Canso Islands National Historic Site"
+  },
+  "muir-halifax": {
+    "address": "Halifax NS, Canada",
+    "latitude": 44.6456,
+    "longitude": -63.576193,
+    "name": "Halifax"
+  },
+  "museum-of-natural-history": {
+    "address": "1747 Summer St, Halifax NS B3H 3A6, Canada",
+    "appleMapsID": "I697E9AFA8836B017",
+    "latitude": 44.6456,
+    "longitude": -63.584913,
+    "name": "Museum of Natural History"
+  },
+  "sable-aviation-gateway-hangar": {
+    "address": "645 Pratt & Whitney Dr, Goffs NS B2T 0H4, Canada",
+    "appleMapsID": "IF98907D3614B5DFF",
+    "latitude": 44.871988,
+    "longitude": -63.532816,
+    "name": "Sable Aviation 44 60"
+  },
+  "the-halliburton": {
+    "address": "5184 Morris St, Halifax NS B3J 1B3, Canada",
+    "appleMapsID": "I9532C106E3C7037F",
+    "latitude": 44.641708,
+    "longitude": -63.570784,
+    "name": "The Halliburton"
+  }
+}

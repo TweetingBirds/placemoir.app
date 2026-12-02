@@ -1,0 +1,321 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "sirmilik",
+    "status": "draft",
+    "kind": "park",
+    "name": "Sirmilik from Pond Inlet to Bylot Island",
+    "description": "A trip to 'the place of glaciers' at the top of Baffin Island: fly to Pond Inlet, register at the Parks Canada office, then ride a licensed outfitter's snowmobile to the spring floe edge or a boat across Eclipse Sound to the glaciers of Bylot Island and the fiord of Oliver Sound.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Nunavut",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "auyuittuq"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nu/sirmilik",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "destination-nunavut",
+        "name": "Destination Nunavut",
+        "url": "https://destinationnunavut.ca"
+      },
+      {
+        "id": "natgeo",
+        "name": "National Geographic",
+        "url": "https://www.nationalgeographic.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "hamlet-pond-inlet",
+        "name": "Hamlet of Pond Inlet",
+        "url": "https://pondinlet.ca"
+      },
+      {
+        "id": "globe-and-mail",
+        "name": "The Globe and Mail",
+        "url": "https://www.theglobeandmail.com"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sauniq-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9595,
+          72.6992
+        ]
+      },
+      "properties": {
+        "name": "Sauniq Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The Tununiq Sauniq Co-op's Inns North hotel, with 26 rooms and an alcohol-free guest lounge. Meals in the dining room cost extra. Book by phone on 867-899-6500, and reserve before you buy flights.",
+        "address": "Pond Inlet, NU X0A 0S0",
+        "locality": "Pond Inlet",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sauniq Hotel"
+        },
+        "sources": [
+          "parks-canada",
+          "destination-nunavut",
+          "natgeo",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sirmilik-pond-inlet-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9595,
+          72.6992
+        ]
+      },
+      "properties": {
+        "name": "Sirmilik National Park Office, Pond Inlet",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Where every trip starts: the mandatory orientation and registration takes at least 90 minutes, and you pay park fees here. Call 867-899-8092 at least 48 hours ahead. Open weekdays 8:30 to 5 with a noon break; no orientations start after 3:30.",
+        "address": "Pond Inlet, NU X0A 0S0",
+        "locality": "Pond Inlet",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Government office with only a P.O. box address; pinned in the hamlet centre"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nattinnak-centre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9595,
+          72.6992
+        ]
+      },
+      "properties": {
+        "name": "Nattinnak Visitors Centre",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The hamlet's visitor centre, with a museum on Thule and Tuniit history, the Rebecca P. Idlout Library and Inuit carvings and wall hangings for sale. Drum dancing and throat singing shows are put on for cruise visitors. Call 867-899-8226 to check opening times.",
+        "address": "Pond Inlet, NU X0A 0S0",
+        "locality": "Pond Inlet",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "hamlet-pond-inlet",
+          "globe-and-mail"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tagak-outfitting",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9595,
+          72.6992
+        ]
+      },
+      "properties": {
+        "name": "Tagak Outfitting Services",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A Pond Inlet outfitter on Parks Canada's list, run by Sheatie Tagak, taking visitors to Bylot Island and the park by boat or snowmobile. Parks Canada lists 867-899-8932; confirm with park staff that the business licence is current before booking.",
+        "address": "Pond Inlet, NU X0A 0S0",
+        "locality": "Pond Inlet",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Home-based outfitter with a P.O. box address; pinned in the hamlet centre"
+        },
+        "sources": [
+          "parks-canada",
+          "destination-nunavut"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "floe-edge-eclipse-sound",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.61194,
+          72.63306
+        ]
+      },
+      "properties": {
+        "name": "Floe Edge and Eclipse Sound",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "From late April to early June, guided snowmobile trips run out to where the sea ice meets open water, for narwhal, beluga, seals, polar bears and birds. Ice pans kilometres wide can break off, even without wind; check your GPS position often.",
+        "address": "Eclipse Sound, Sirmilik National Park, NU",
+        "locality": "Pond Inlet",
+        "countryCode": "CA",
+        "match": {
+          "skip": "The floe edge moves every season; pinned in Eclipse Sound from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bylot-island",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.56667,
+          73.21667
+        ]
+      },
+      "properties": {
+        "name": "Bylot Island Migratory Bird Sanctuary",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The island across Eclipse Sound from Pond Inlet, with 16 glaciers and the world's largest greater snow goose colony on its southwest plain. Visitors must keep out of the goose habitat from May 1 to August 31, when researchers work there.",
+        "address": "Bylot Island, Sirmilik National Park, NU",
+        "locality": "Bylot Island",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q3423148"
+        },
+        "match": {
+          "skip": "A whole island; pinned at its centre from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "oliver-sound",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.90964,
+          72.28023
+        ]
+      },
+      "properties": {
+        "name": "Oliver Sound (Kangiqluruluk)",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A long fiord south of Pond Inlet with steep cliffs and valley glaciers near the shore. Its sheltered water clears of ice relatively early in summer, so it suits sea kayaking, but only for very experienced paddlers in dry suits. Cruise ships aren't allowed in.",
+        "address": "Oliver Sound, Sirmilik National Park, NU",
+        "locality": "Oliver Sound",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A fiord with no single spot; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sermilik-glacier",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.19722,
+          72.91111
+        ]
+      },
+      "properties": {
+        "name": "Sermilik Glacier",
+        "category": "landmark",
+        "section": "hike",
+        "notes": "The glacier Pond Inlet outfitters run to for a day or weekend trip, by boat in summer or snowmobile in spring. There are no marked routes; stay off the ice unless you're trained in crevasse rescue, and never ride a snowmobile onto Bylot's glaciers.",
+        "address": "Sermilik Glacier, Bylot Island, Sirmilik National Park, NU",
+        "locality": "Bylot Island",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q7454982"
+        },
+        "match": {
+          "skip": "A glacier in a roadless park; pinned from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mala-river-valley",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.61667,
+          72.96667
+        ]
+      },
+      "properties": {
+        "name": "Mala River Valley",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "A broad river valley on the Borden Peninsula, the park's western mainland, where hikers find high plateau and wide valleys. From June 1 to August 31 no motorized travel is allowed. Hire a local guide and don't disturb Inuit harvesting; the valley can close if caribou calving or hunting is affected.",
+        "address": "Mala River, Borden Peninsula, Sirmilik National Park, NU",
+        "locality": "Borden Peninsula",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22383886"
+        },
+        "match": {
+          "skip": "A river valley with no trailhead; pinned at the river mouth from the Canadian Geographical Names Database"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

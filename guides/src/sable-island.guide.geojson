@@ -1,0 +1,422 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "sable-island",
+    "status": "draft",
+    "kind": "park",
+    "name": "Sable Island from Halifax to the Dunes",
+    "description": "A day trip, if the weather allows, to the sandbar 290 km off Halifax: a flight from Stanfield to the south beach, a Parks Canada walk from Main Station, wild horses at the ponds, grey seals on the beaches, and a night back in Halifax with a museum gallery and harbourfront dinner.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Nova Scotia",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "kejimkujik",
+      "cape-breton-highlands"
+    ],
+    "sources": [
+      {
+        "id": "michelin",
+        "name": "MICHELIN Guide",
+        "url": "https://guide.michelin.com"
+      },
+      {
+        "id": "afar",
+        "name": "AFAR",
+        "url": "https://www.afar.com"
+      },
+      {
+        "id": "fodors",
+        "name": "Fodor's Travel",
+        "url": "https://www.fodors.com"
+      },
+      {
+        "id": "frommers",
+        "name": "Frommer's",
+        "url": "https://www.frommers.com"
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "timeout",
+        "name": "Time Out",
+        "url": "https://www.timeout.com"
+      },
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/ns/sable",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "muir-halifax",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.57164,
+          44.64804
+        ]
+      },
+      "properties": {
+        "name": "Muir, a Luxury Collection Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A 109-room harbourfront hotel in the Queen's Marque district, with the Drift restaurant, a wellness centre and custom-made furnishings. The night after a Sable trip, when flights often land after dark, it is an easy place to sleep near the water. Ask for a harbour-view room.",
+        "address": "1709 Lower Water St, Halifax, NS",
+        "locality": "Halifax",
+        "countryCode": "CA",
+        "match": {
+          "query": "Muir Halifax"
+        },
+        "sources": [
+          "michelin",
+          "afar",
+          "fodors"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "the-halliburton",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.5709,
+          44.64186
+        ]
+      },
+      "properties": {
+        "name": "The Halliburton",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "A boutique hotel in three joined heritage townhouses a short walk from the waterfront, with 29 rooms that differ in size and layout; some have wood-burning fireplaces or balconies over the garden courtyard. A quieter, smaller base than the big harbour hotels.",
+        "address": "5184 Morris St, Halifax, NS",
+        "locality": "Halifax",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bicycle-thief",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.57004,
+          44.64463
+        ]
+      },
+      "properties": {
+        "name": "The Bicycle Thief",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "An Italian-leaning restaurant and wine bar at Bishop's Landing on the waterfront, open daily from 11:30 am to 11 pm, with handmade pasta and plenty of local seafood. Book ahead for a celebration dinner once you are safely back from the island.",
+        "address": "1475 Lower Water St, Halifax, NS B3J 3Z2",
+        "locality": "Halifax",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "timeout",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bar-kismet",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.59633,
+          44.65742
+        ]
+      },
+      "properties": {
+        "name": "Bar Kismet",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "A small, family-run North End seafood restaurant and cocktail bar whose food, wine and cocktail menus change weekly. It opens Tuesday to Sunday from 5 pm and takes walk-ins. Plan it for a free evening rather than the night of a weather-dependent flight.",
+        "address": "2733 Agricola St, Halifax, NS",
+        "locality": "Halifax",
+        "countryCode": "CA",
+        "sources": [
+          "frommers",
+          "fodors",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sable-aviation-gateway-hangar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.53344,
+          44.87297
+        ]
+      },
+      "properties": {
+        "name": "Sable Aviation (Gateway Facilities Hangar)",
+        "category": "airport",
+        "section": "see",
+        "notes": "Where the fixed-wing day trips leave, beside Halifax Stanfield airport; the boarding lounge is at the far left of the building, with free short-term parking. Parks Canada sets the dates, on Saturdays with Sunday as backup, June to October. Seats sell fast, so email the day bookings open.",
+        "address": "645 Pratt and Whitney Dr, Goffs, NS B2T 0H4",
+        "locality": "Halifax Stanfield",
+        "countryCode": "CA",
+        "match": {
+          "query": "Sable Aviation"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "museum-of-natural-history",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.58498,
+          44.64555
+        ]
+      },
+      "properties": {
+        "name": "Museum of Natural History",
+        "category": "museum",
+        "section": "see",
+        "notes": "The Nova Scotia museum's Marine Gallery holds a permanent Sable Island exhibit on the island's horses, seals, birds and plants. Open daily 9:30 am to 4:30 pm. A good stop before you fly, or the backup plan when fog cancels the flight.",
+        "address": "1747 Summer St, Halifax, NS",
+        "locality": "Halifax",
+        "countryCode": "CA",
+        "match": {
+          "query": "Museum of Natural History Halifax"
+        },
+        "sources": [
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "canso-islands-nhs",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.99111,
+          45.33579
+        ]
+      },
+      "properties": {
+        "name": "Canso Islands National Historic Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "Canso is the closest mainland landfall to Sable, 161 km away, but a 4-hour drive from Halifax, so this is a detour, not a gateway. A visitor centre, open daily in summer, tells the story of an 18th-century fishing outpost, and a boat may run to Grassy Island. Call 902-366-3136 first.",
+        "address": "1465 Union St, Canso, NS B0H 1H0",
+        "locality": "Canso",
+        "countryCode": "CA",
+        "match": {
+          "query": "Canso Islands National Historic Site"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "main-station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.00318,
+          43.9322
+        ]
+      },
+      "properties": {
+        "name": "Main Station",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "The island's working hub and your arrival point, where visitors find a visitor centre with washrooms, drinking water, a picnic area, a gift shop and first aid. There is no cell service and no medical care, so tell staff your route and when you will be back before you head out.",
+        "address": "Main Station, Sable Island, NS",
+        "locality": "Sable Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Research station on a remote island with no public Apple Maps listing; pinned at the Parks Canada map label for Main Station"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gull-ponds",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.9677,
+          43.93233
+        ]
+      },
+      "properties": {
+        "name": "Gull Ponds",
+        "category": "landmark",
+        "section": "see",
+        "notes": "About 420 wild horses roam the island, and on its western half the bands drink at freshwater ponds like these, about 3 km east of Main Station. Stay at least 20 m from horses, never feed or pet them, and keep well away from foals. Binoculars help.",
+        "address": "Gull Ponds, Sable Island, NS",
+        "locality": "Sable Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Small ponds on a remote island with no Apple Maps listing; pinned at Gull East pond on the Parks Canada topo map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bald-dune",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -59.87334,
+          43.93461
+        ]
+      },
+      "properties": {
+        "name": "Bald Dune",
+        "category": "landmark",
+        "section": "see",
+        "notes": "In the island's eastern half, about 10 km east of Main Station, Bald Dune rises beside Iris Pond and is reached from North Beach; East Light is some 7 km farther east. It is a long trek over soft sand, so it suits a fully guided trip; ask your operator before you plan on it.",
+        "address": "Bald Dune, Sable Island, NS",
+        "locality": "Sable Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Remote dune with no Apple Maps listing; pinned at the Parks Canada topo map label"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "west-light-crossing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.02283,
+          43.93194
+        ]
+      },
+      "properties": {
+        "name": "West Light and Mummichug Ponds",
+        "category": "landmark",
+        "section": "hike",
+        "notes": "A short walk west of Main Station takes you past West Light to the crossing by Mummichug Ponds that links North and South Beach. Two Coastie phone cradles stand near West Light; take a photo for coastal research. Keep to horse paths and off steep dune slopes.",
+        "address": "West Light Crossing, Sable Island, NS",
+        "locality": "Sable Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Unmarked crossing on a remote island with no formal trails; pinned at West Light on the Parks Canada topo map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "main-station-crossing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.00591,
+          43.93335
+        ]
+      },
+      "properties": {
+        "name": "Main Station Crossing to North Beach",
+        "category": "landmark",
+        "section": "hike",
+        "notes": "The path from Main Station over the dunes to North Beach. There are no formal trails, just shifting sand, so plan on hours of slow walking. Carry lunch, water and dry layers in a waterproof pack, and watch for quicksand and unstable banks.",
+        "address": "Main Station Crossing, Sable Island, NS",
+        "locality": "Sable Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Unmarked dune crossing with no Apple Maps listing; pinned at its Main Station end on the Parks Canada topo map"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "south-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.00598,
+          43.92778
+        ]
+      },
+      "properties": {
+        "name": "South Beach",
+        "category": "beach",
+        "section": "hike",
+        "notes": "The long beach where the plane lands, a short walk south of Main Station. Grey seals haul out here to rest; summer numbers are far lower than in the winter pupping season, but they are still common. Give seals room, as they bite. Swimming isn't allowed; sharks hunt offshore.",
+        "address": "South Beach, Sable Island, NS",
+        "locality": "Sable Island",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A long beach with no single spot; pinned at the Parks Canada topo map label near Main Station"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "format": "placemoir-library",
+  "formatVersion": 1,
+  "exportedAt": "2026-11-29",
+  "generator": "Placemoir Field Guides",
+  "guide": {
+    "slug": "vuntut",
+    "title": "Vuntut from Old Crow to the British Mountains",
+    "author": "friends of Placemoir",
+    "language": "en",
+    "summary": "A trip to the Yukon's only fly-in community and the roadless park north of it: Air North to Old Crow, the John Tizya Centre and the Porcupine River with the Vuntut Gwitchin, then, for the self-reliant few, a permitted charter over Van Tat to the tundra valleys of the British Mountains.",
+    "sections": [
+      "Stay",
+      "See",
+      "Hike"
+    ],
+    "updatedAt": "2026-11-29",
+    "url": "https://placemoir.app/guides/vuntut/",
+    "kind": "park",
+    "region": "Yukon"
+  },
+  "places": [
+    {
+      "id": "guide:vuntut/josies-old-crow-adventures",
+      "name": "Josie's Old Crow Adventures",
+      "category": "hotel",
+      "address": "Old Crow, YT Y0B 1N0",
+      "locality": "Old Crow",
+      "country": "Canada",
+      "latitude": 67.56861,
+      "longitude": -139.83528,
+      "wantToGo": true,
+      "notes": "Paul and Bree Josie's Vuntut Gwitchin family business, Old Crow's only tour company per CBC in 2023, sells all-inclusive multi-day stays with meals at their home, a rustic cabin that was Edith Josie's, and dog-sledding and northern-lights outings. Call 867-966-3088 before you buy flights.",
+      "section": "Stay"
+    },
+    {
+      "id": "guide:vuntut/john-tizya-centre",
+      "name": "John Tizya Centre",
+      "category": "attraction",
+      "address": "Old Crow, YT Y0B 1N0",
+      "locality": "Old Crow",
+      "country": "Canada",
+      "latitude": 67.569972,
+      "longitude": -139.827821,
+      "wantToGo": true,
+      "notes": "The park's visitor centre in old downtown Old Crow, built with the Vuntut Gwitchin Government, with elders' recorded stories, bone and stone tools and Ice Age exhibits. Open weekdays 9 to noon and 1 to 4:30; call 867-966-3261 to book a tour. Overnight park visitors register and de-register here.",
+      "section": "See",
+      "appleMapsID": "IEC5B77671957B193"
+    },
+    {
+      "id": "guide:vuntut/old-crow-village",
+      "name": "Old Crow",
+      "category": "attraction",
+      "address": "Old Crow, YT Y0B 1N0",
+      "locality": "Old Crow",
+      "country": "Canada",
+      "latitude": 67.568409,
+      "longitude": -139.835501,
+      "wantToGo": true,
+      "notes": "The Vuntut Gwitchin village of about 300 where the Crow meets the Porcupine River, the Yukon's northernmost community, with log cabins and antler-hung smokehouses. Caribou Days fills the May long weekend with games and fiddle jigging. Stock up at the Northern Store: the park has no services.",
+      "section": "See"
+    },
+    {
+      "id": "guide:vuntut/old-crow-airport",
+      "name": "Old Crow Airport",
+      "category": "airport",
+      "address": "Old Crow, YT Y0B 1N0",
+      "locality": "Old Crow",
+      "country": "Canada",
+      "latitude": 67.570072,
+      "longitude": -139.839909,
+      "wantToGo": true,
+      "notes": "No road reaches Old Crow, so everyone arrives here: Air North flies in from Whitehorse, Dawson City and Inuvik. Any landing inside the park needs a Parks Canada permit applied for three months ahead, flown by an operator holding a park business licence.",
+      "section": "See",
+      "appleMapsID": "I511F91A78D56E71D"
+    },
+    {
+      "id": "guide:vuntut/van-tat-old-crow-flats",
+      "name": "Van Tat (Old Crow Flats)",
+      "category": "park",
+      "address": "Old Crow Flats, Vuntut National Park, YT",
+      "locality": "Vuntut National Park",
+      "country": "Canada",
+      "latitude": 68.06861,
+      "longitude": -139.85833,
+      "wantToGo": true,
+      "notes": "A Ramsar wetland of about 2,000 shallow lakes filling the park's southern third, used each year by about half a million birds, plus muskrat, moose and bears. It is the land that gives the Vuntut Gwitchin, 'people of the lakes', their name. Most visitors see it from a charter window.",
+      "section": "See"
+    },
+    {
+      "id": "guide:vuntut/old-crow-river",
+      "name": "Old Crow River",
+      "category": "park",
+      "address": "Old Crow River, Old Crow, YT Y0B 1N0",
+      "locality": "Old Crow",
+      "country": "Canada",
+      "latitude": 67.58012,
+      "longitude": -139.79992,
+      "wantToGo": true,
+      "notes": "The river that marks the park's southern edge and meets the Porcupine at the village; the park is about 190 km upriver by water against 50 km by air. Ask in Old Crow about hiring a boat, and remember every park water is closed to fishing.",
+      "section": "See"
+    },
+    {
+      "id": "guide:vuntut/british-mountains",
+      "name": "British Mountains",
+      "category": "park",
+      "address": "British Mountains, Vuntut National Park, YT",
+      "locality": "Vuntut National Park",
+      "country": "Canada",
+      "latitude": 68.3069,
+      "longitude": -140.048,
+      "wantToGo": true,
+      "notes": "Rolling peaks and tundra valleys over the park's northern two-thirds, with no trails, landing strips or facilities. Porcupine caribou pass through in spring and fall with grizzlies and wolves behind. Go June to August for 24-hour light, with a bug jacket, a satellite device and a backcountry permit.",
+      "section": "Hike"
+    }
+  ]
+}

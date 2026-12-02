@@ -1,0 +1,455 @@
+{
+  "type": "FeatureCollection",
+  "placemoirGuide": "0.2",
+  "guide": {
+    "id": "thaidene-nene",
+    "status": "draft",
+    "kind": "park",
+    "name": "Thaidene Nëné from Yellowknife to the East Arm",
+    "description": "A fly-in trip to the Land of the Ancestors on the East Arm of Great Slave Lake: register with Parks Canada in Yellowknife, take a floatplane over the cliffs and islands, stay with the Łutsël K'é Dene at Frontier Lodge, and, with a licensed guide, follow the old route over Pike's Portage toward the barrenlands.",
+    "author": {
+      "name": "friends of Placemoir"
+    },
+    "inLanguage": "en",
+    "dateModified": "2026-11-29",
+    "region": "Northwest Territories",
+    "countries": [
+      "CA"
+    ],
+    "sections": [
+      {
+        "id": "stay",
+        "name": "Stay"
+      },
+      {
+        "id": "eat",
+        "name": "Eat"
+      },
+      {
+        "id": "see",
+        "name": "See"
+      },
+      {
+        "id": "hike",
+        "name": "Hike"
+      }
+    ],
+    "related": [
+      "nahanni",
+      "wood-buffalo"
+    ],
+    "sources": [
+      {
+        "id": "parks-canada",
+        "name": "Parks Canada",
+        "url": "https://parks.canada.ca/pn-np/nt/thaidene-nene",
+        "license": "Open Government Licence – Canada",
+        "credit": "Contains information licensed under the Open Government Licence – Canada."
+      },
+      {
+        "id": "official",
+        "name": "Each place's official website"
+      },
+      {
+        "id": "nwt-tourism",
+        "name": "NWT Tourism (Spectacular NWT)",
+        "url": "https://spectacularnwt.com"
+      },
+      {
+        "id": "nnsl",
+        "name": "NNSL Media (Northern News Services)",
+        "url": "https://www.nnsl.com"
+      },
+      {
+        "id": "up-here",
+        "name": "Up Here",
+        "url": "https://uphere.ca"
+      },
+      {
+        "id": "cbc-north",
+        "name": "CBC North",
+        "url": "https://www.cbc.ca/news/canada/north"
+      }
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "frontier-lodge",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.70958,
+          62.42382
+        ]
+      },
+      "properties": {
+        "name": "Frontier Lodge",
+        "category": "lodge",
+        "section": "stay",
+        "notes": "The fishing lodge at the mouth of the Stark River, owned by the Łutsël K'é Dene First Nation and licensed to guide in the park. Packages include the charter from Yellowknife, meals with a shore lunch and a guide. Dates sell out a year or more ahead, so book early.",
+        "address": "Stark River, Łutsël K'é, NT",
+        "locality": "Łutsël K'é",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "official",
+          "nwt-tourism",
+          "nnsl"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "explorer-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.37267,
+          62.45758
+        ]
+      },
+      "properties": {
+        "name": "The Explorer Hotel",
+        "category": "hotel",
+        "section": "stay",
+        "notes": "The largest full-service hotel in the North, downtown and about 10 minutes from the airport, with a free airport shuttle, a restaurant and a lounge. A practical base the night before a floatplane; Frontier Lodge's hosts collect guests from their Yellowknife hotel on the morning they fly.",
+        "address": "4825 49th Ave, Yellowknife, NT X1A 2R3",
+        "locality": "Yellowknife",
+        "countryCode": "CA",
+        "sources": [
+          "nwt-tourism",
+          "up-here"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bullocks-bistro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.35007,
+          62.46478
+        ]
+      },
+      "properties": {
+        "name": "Bullock's Bistro",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "Yellowknife's best-known restaurant, in the old Weaver & Devore general store, a 1930s log building in Old Town, serving fish from Great Slave Lake. It opens for lunch and dinner most days and for dinner only on Sundays; check its site before you go, as hours can change.",
+        "address": "3534 Weaver Dr, Yellowknife, NT",
+        "locality": "Yellowknife",
+        "countryCode": "CA",
+        "sources": [
+          "nwt-tourism",
+          "up-here",
+          "cbc-north"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "woodyard-brewhouse",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.3536,
+          62.4617
+        ]
+      },
+      "properties": {
+        "name": "The Woodyard Brewhouse & Eatery",
+        "category": "brewery",
+        "section": "eat",
+        "notes": "The brewpub beside NWT Brewing Co.'s brewery at the Old Town end of Franklin Avenue, serving food and the house beers. When it's full, call 867-873-2337 to join the text waitlist. Minors are allowed only in set early hours.",
+        "address": "3905 Franklin Ave, Yellowknife, NT X1A 2S6",
+        "locality": "Yellowknife",
+        "countryCode": "CA",
+        "match": {
+          "query": "NWT Brewing Company"
+        },
+        "sources": [
+          "up-here",
+          "nwt-tourism",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "traders-grill",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.37267,
+          62.45758
+        ]
+      },
+      "properties": {
+        "name": "Trader's Grill",
+        "category": "restaurant",
+        "section": "eat",
+        "notes": "The Explorer Hotel's dining room, with windows over the northern landscape and northern dishes such as Arctic char. A comfortable dinner the night you land, or Sunday brunch while you wait out the weather.",
+        "address": "4825 49th Ave, Yellowknife, NT X1A 2R3",
+        "locality": "Yellowknife",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "up-here",
+          "nwt-tourism"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parks-canada-yellowknife-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.3707,
+          62.4547
+        ]
+      },
+      "properties": {
+        "name": "Thaidene Nëné National Park Reserve Office",
+        "category": "visitor-center",
+        "section": "see",
+        "notes": "Parks Canada's Yellowknife office, open weekdays 8:30 to 4:30 (867-445-2419). There are no services in the park itself. Every visitor must register online before entering; registration is free, and guided trips are registered by the operator.",
+        "address": "5101 50th Ave, Suite 220, Yellowknife, NT X1A 3Z4",
+        "locality": "Yellowknife",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lutsel-ke",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.73871,
+          62.40472
+        ]
+      },
+      "properties": {
+        "name": "Łutsël K'é",
+        "category": "landmark",
+        "section": "see",
+        "notes": "The only community on the East Arm, a Dene village of about 300 reached by a 45-minute scheduled flight from Yellowknife. Its Ni Hat'ni Dene guardians protect cultural sites and meet visitors on the land. Email manager@thaidenenene.ca before visiting, and hire a local guide.",
+        "address": "Łutsël K'é, NT",
+        "locality": "Łutsël K'é",
+        "countryCode": "CA",
+        "match": {
+          "skip": "A community, not a single place; pinned at the Wikidata point for the Łutsël K'é Dene First Nation"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ahmic-air",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.34745,
+          62.46725
+        ]
+      },
+      "properties": {
+        "name": "Ahmic Air",
+        "category": "attraction",
+        "section": "see",
+        "notes": "A licensed float and ski plane operator on Wiley Road at Back Bay in Old Town, flying two Beavers of up to six passengers. Its East Arm day tours can stop at Pike's Portage or Fort Reliance. Weather delays are normal, so keep a spare day.",
+        "address": "3502 Wiley Rd, Yellowknife, NT",
+        "locality": "Yellowknife",
+        "countryCode": "CA",
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "air-tindi-floatbase",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.34298,
+          62.46832
+        ]
+      },
+      "properties": {
+        "name": "Air Tindi Floatbase",
+        "category": "attraction",
+        "section": "see",
+        "notes": "Air Tindi's float dock in Old Town, licensed for drop-offs and a two-hour flightseeing loop over Thaidene Nëné. Its Twin Otters can carry three canoes inside, handy for paddling groups heading to the East Arm.",
+        "address": "23 Mitchell Dr, Yellowknife, NT X1A 2P3",
+        "locality": "Yellowknife",
+        "countryCode": "CA",
+        "match": {
+          "skip": "Apple has no listing"
+        },
+        "sources": [
+          "parks-canada",
+          "official"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "christie-bay",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.16876,
+          62.53378
+        ]
+      },
+      "properties": {
+        "name": "Christie Bay",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The open water west of Łutsël K'é, where Great Slave Lake, North America's deepest lake, drops to 614 m. Parts of Christie and McLeod Bays lie in the park: fishing there needs a Parks Canada permit, free for now but still required.",
+        "address": "Christie Bay, Great Slave Lake, NT",
+        "locality": "Thaidene Nëné National Park Reserve",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22497856"
+        },
+        "match": {
+          "skip": "A bay of Great Slave Lake; pinned from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fort-reliance",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.165,
+          62.7125
+        ]
+      },
+      "properties": {
+        "name": "Fort Reliance National Historic Site",
+        "category": "historic-site",
+        "section": "see",
+        "notes": "A historic site near the head of the East Arm, on Parks Canada's list of paddling destinations and a stop on some flightseeing tours. The nearby Kaché village site needs Łutsël K'é or Parks Canada staff or a licensed Indigenous guide, and the Lockhart River is closed to visitors.",
+        "address": "Charlton Bay, Great Slave Lake, NT",
+        "locality": "Thaidene Nëné National Park Reserve",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q5471902"
+        },
+        "match": {
+          "skip": "A fly-in historic site with no address; pinned at the Wikidata point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "utsingi-point",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.66873,
+          62.35055
+        ]
+      },
+      "properties": {
+        "name": "Bet'ósı̨ghı̨ (Utsingi Point)",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "A point on Great Slave Lake near the East Arm whose Dene name means the water is alive. It is a sacred place: travel past quietly, and stop to pay the water with something of value, such as tobacco, tea or spruce boughs, as a sign of respect.",
+        "address": "Utsingi Point, Great Slave Lake, NT",
+        "locality": "East Arm, Great Slave Lake",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22401110"
+        },
+        "match": {
+          "skip": "A peninsula with no address; pinned from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "taltheilei-narrows",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.51879,
+          62.58387
+        ]
+      },
+      "properties": {
+        "name": "Kʼáłdélé (Taltheilei Narrows)",
+        "category": "viewpoint",
+        "section": "see",
+        "notes": "The narrows at the western gate of the East Arm, whose Dene name means the place where the water never freezes. Families once lived in villages here because the fishing was good all year. Treat any old camp or village site you find with respect and leave it as it is.",
+        "address": "Taltheilei Narrows, Great Slave Lake, NT",
+        "locality": "East Arm, Great Slave Lake",
+        "countryCode": "CA",
+        "ids": {
+          "wikidata": "Q22461246"
+        },
+        "match": {
+          "skip": "A stretch of water with no address; pinned from the Canadian Geographical Names point"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pikes-portage",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.1186,
+          62.70047
+        ]
+      },
+      "properties": {
+        "name": "Kaché Kaɂá (Pike's Portage)",
+        "category": "trailhead",
+        "section": "hike",
+        "notes": "The old route from the East Arm toward Artillery Lake and the tundra, once travelled each fall to meet the migrating caribou. It is unmaintained and unmarked, so carry a map, GPS and satellite phone, and register first; a licensed guide is the easier way.",
+        "address": "Charlton Bay, Great Slave Lake, NT",
+        "locality": "Thaidene Nëné National Park Reserve",
+        "countryCode": "CA",
+        "match": {
+          "skip": "An unmarked backcountry route; pinned at the Charlton Bay point near its Great Slave Lake end"
+        },
+        "sources": [
+          "parks-canada"
+        ]
+      }
+    }
+  ]
+}

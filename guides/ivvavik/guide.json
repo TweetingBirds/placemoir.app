@@ -1,0 +1,128 @@
+{
+  "format": "placemoir-library",
+  "formatVersion": 1,
+  "exportedAt": "2026-11-29",
+  "generator": "Placemoir Field Guides",
+  "guide": {
+    "slug": "ivvavik",
+    "title": "Ivvavik from Sheep Creek to the Beaufort Sea",
+    "author": "friends of Placemoir",
+    "language": "en",
+    "summary": "A fly-in trip to the Yukon's North Slope: the mandatory orientation at the Parks Canada office in Inuvik, a Twin Otter over the Mackenzie Delta to Imnairvik (Sheep Creek Base Camp), ridge walks to the tors above the Firth River, and, for rafters, the canyons down to the Beaufort Sea and Herschel Island-Qikiqtaruk.",
+    "sections": [
+      "Stay",
+      "See",
+      "Hike"
+    ],
+    "updatedAt": "2026-11-29",
+    "url": "https://placemoir.app/guides/ivvavik/",
+    "kind": "park",
+    "region": "Yukon"
+  },
+  "places": [
+    {
+      "id": "guide:ivvavik/imnairvik-sheep-creek-base-camp",
+      "name": "Imnairvik (Sheep Creek Base Camp)",
+      "category": "hotel",
+      "address": "Imnairvik (Sheep Creek), Ivvavik National Park, YT",
+      "locality": "Ivvavik National Park",
+      "country": "Canada",
+      "latitude": 69.16142,
+      "longitude": -140.15636,
+      "wantToGo": true,
+      "notes": "Parks Canada's fly-in camp where Sheep Creek meets the Firth: prospector tents with beds, showers and a shared kitchen inside an electric bear fence, and an Inuvialuit cultural host. The 2026 week cost about $6,000 a head with the flight; bring all your food. Email the Inuvik office for 2027 dates.",
+      "section": "Stay"
+    },
+    {
+      "id": "guide:ivvavik/firth-river",
+      "name": "Firth River",
+      "category": "attraction",
+      "address": "Firth River, Ivvavik National Park, YT",
+      "locality": "Ivvavik National Park",
+      "country": "Canada",
+      "latitude": 69.15972,
+      "longitude": -140.14778,
+      "wantToGo": true,
+      "notes": "The park's great trip: 132 km of Class IV rapids and canyons from Margaret Lake to Nunaluk Spit on the Beaufort Sea, over one or two weeks. Go with a licensed outfitter unless you are an experienced rafter with a Parks Canada permit; by park order every party must run at least two boats.",
+      "section": "See"
+    },
+    {
+      "id": "guide:ivvavik/nunaluk-spit",
+      "name": "Nunaluk Spit",
+      "category": "attraction",
+      "address": "Nunaluk Spit, Ivvavik National Park, YT",
+      "locality": "Ivvavik National Park",
+      "country": "Canada",
+      "latitude": 69.57505,
+      "longitude": -139.66551,
+      "wantToGo": true,
+      "notes": "The gravel spit on the Beaufort Sea where Firth River trips end and the plane comes back for you. Pickups wait on Arctic weather, so carry at least two extra days of supplies. On the way down, Engigstciak rises from the coastal plain, a lookout hunters have used for over 9,000 years.",
+      "section": "See"
+    },
+    {
+      "id": "guide:ivvavik/komakuk-beach",
+      "name": "Komakuk Beach",
+      "category": "attraction",
+      "address": "Komakuk Beach, Ivvavik National Park, YT",
+      "locality": "Ivvavik National Park",
+      "country": "Canada",
+      "latitude": 69.60222,
+      "longitude": -140.15278,
+      "wantToGo": true,
+      "notes": "One of the park's five air access points, on the coast near the Alaska border, and a start for hikes across the coastal plain. Its landing strip is not maintained, so ask your charter about it, and bring the free aircraft landing permit you get when you register in Inuvik.",
+      "section": "See"
+    },
+    {
+      "id": "guide:ivvavik/herschel-island-qikiqtaruk",
+      "name": "Herschel Island-Qikiqtaruk Territorial Park",
+      "category": "attraction",
+      "address": "Pauline Cove, Herschel Island, YT",
+      "locality": "Herschel Island-Qikiqtaruk",
+      "country": "Canada",
+      "latitude": 69.57194,
+      "longitude": -138.91667,
+      "wantToGo": true,
+      "notes": "A Yukon territorial park off the coast past the Firth's mouth, where American whalers once based their ships and Inuvialuit have hunted and fished for thousands of years. Reach it by small plane from Inuvik or by boat, mid-June to mid-September; rangers issue camping permits. Allow for fog and ice.",
+      "section": "See"
+    },
+    {
+      "id": "guide:ivvavik/sheep-creek-route",
+      "name": "Sheep Creek Route",
+      "category": "park",
+      "address": "Imnairvik (Sheep Creek), Ivvavik National Park, YT",
+      "locality": "Ivvavik National Park",
+      "country": "Canada",
+      "latitude": 69.16142,
+      "longitude": -140.15636,
+      "wantToGo": true,
+      "notes": "An easy 5.5-km round trip from base camp up the Sheep Creek valley on an old mining trail, with almost no climbing; plan on four to six hours. Hikers leave the bear fence at their own risk, so go as a group.",
+      "section": "Hike"
+    },
+    {
+      "id": "guide:ivvavik/inspiration-point",
+      "name": "Inspiration Point Route",
+      "category": "park",
+      "address": "Imnairvik (Sheep Creek), Ivvavik National Park, YT",
+      "locality": "Ivvavik National Park",
+      "country": "Canada",
+      "latitude": 69.16142,
+      "longitude": -140.15636,
+      "wantToGo": true,
+      "notes": "A 3.8-km round trip from base camp with 368 m of climbing, about five hours, to a lookout over the camp and the Firth River valley. Like every walk here it follows an unmarked route and no one guides it, so study the topographic map first.",
+      "section": "Hike"
+    },
+    {
+      "id": "guide:ivvavik/halfway-to-heaven",
+      "name": "Halfway to Heaven Route",
+      "category": "park",
+      "address": "Imnairvik (Sheep Creek), Ivvavik National Park, YT",
+      "locality": "Ivvavik National Park",
+      "country": "Canada",
+      "latitude": 69.16142,
+      "longitude": -140.15636,
+      "wantToGo": true,
+      "notes": "The hardest of the base camp hikes: 11.4 km and 594 m up to three big tors, six to twelve hours. Look back through the 'window' in the leftmost tor. The hiking season runs mid-June to mid-August; late-season hikers should be ready for snow and fog.",
+      "section": "Hike"
+    }
+  ]
+}
