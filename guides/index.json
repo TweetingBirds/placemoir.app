@@ -1,7 +1,7 @@
 {
   "format": "placemoir-guides",
   "formatVersion": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-07",
   "guides": [
     {
       "slug": "atlanta",
@@ -44,6 +44,52 @@
       "url": "https://placemoir.app/guides/austin/",
       "guideURL": "https://placemoir.app/guides/austin/guide.json",
       "archiveURL": "https://placemoir.app/guides/austin/austin.placemoirarchive"
+    },
+    {
+      "slug": "big-bend",
+      "title": "Big Bend from the Chisos to the Rio Grande",
+      "summary": "Three days where the Rio Grande turns: a cool morning hike in the Chisos Mountains, the walk into Santa Elena Canyon, a soak in the hot spring on the riverbank, a rowboat to Boquillas, and dinner on a ghost-town porch in Terlingua or at a 1927 hotel in Marathon.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "park",
+      "region": "Texas",
+      "sections": [
+        "Stay",
+        "Eat",
+        "See",
+        "Hike"
+      ],
+      "placeCount": 28,
+      "latitude": 29.3546,
+      "longitude": -103.3125,
+      "updatedAt": "2026-12-07",
+      "url": "https://placemoir.app/guides/big-bend/",
+      "guideURL": "https://placemoir.app/guides/big-bend/guide.json",
+      "archiveURL": "https://placemoir.app/guides/big-bend/big-bend.placemoirarchive"
+    },
+    {
+      "slug": "biscayne",
+      "title": "Biscayne from Convoy Point to Boca Chita",
+      "summary": "A park that's 95% water, south of Miami: the visitor center and jetty walk at Convoy Point, a boat out to the lighthouse on Boca Chita Key or a night on Elliott Key, a shipwreck you can snorkel, and milkshakes and tacos in Homestead and Florida City.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "park",
+      "region": "Florida",
+      "sections": [
+        "Stay",
+        "Eat",
+        "See",
+        "Hike"
+      ],
+      "placeCount": 17,
+      "latitude": 25.483,
+      "longitude": -80.305,
+      "updatedAt": "2026-12-07",
+      "url": "https://placemoir.app/guides/biscayne/",
+      "guideURL": "https://placemoir.app/guides/biscayne/guide.json",
+      "archiveURL": "https://placemoir.app/guides/biscayne/biscayne.placemoirarchive"
     },
     {
       "slug": "blue-ridge-parkway",
@@ -188,6 +234,29 @@
       "url": "https://placemoir.app/guides/denver/",
       "guideURL": "https://placemoir.app/guides/denver/guide.json",
       "archiveURL": "https://placemoir.app/guides/denver/denver.placemoirarchive"
+    },
+    {
+      "slug": "everglades",
+      "title": "Everglades from Shark Valley to Flamingo",
+      "summary": "Three corners of the River of Grass that don't connect by road: the tram loop at Shark Valley, alligators on the Anhinga Trail and a night on Florida Bay at Flamingo, and stone crab and boat tours in Everglades City.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "park",
+      "region": "Florida",
+      "sections": [
+        "Stay",
+        "Eat",
+        "See",
+        "Hike"
+      ],
+      "placeCount": 30,
+      "latitude": 25.4818,
+      "longitude": -80.8702,
+      "updatedAt": "2026-12-07",
+      "url": "https://placemoir.app/guides/everglades/",
+      "guideURL": "https://placemoir.app/guides/everglades/guide.json",
+      "archiveURL": "https://placemoir.app/guides/everglades/everglades.placemoirarchive"
     },
     {
       "slug": "great-smoky-mountains",
@@ -410,6 +479,29 @@
       "url": "https://placemoir.app/guides/portland/",
       "guideURL": "https://placemoir.app/guides/portland/guide.json",
       "archiveURL": "https://placemoir.app/guides/portland/portland.placemoirarchive"
+    },
+    {
+      "slug": "saguaro",
+      "title": "Saguaro from the Tucson Mountains to the Rincons",
+      "summary": "Two or three days in the Sonoran Desert on both sides of Tucson: saguaro forests on the west side's dirt loop, petroglyphs at Signal Hill, sunset from Gates Pass, the paved Cactus Forest loop and ridge trails in the east, and Sonoran hot dogs and carne seca in the city between.",
+      "author": "friends of Placemoir",
+      "language": "en",
+      "country": "United States",
+      "kind": "park",
+      "region": "Arizona",
+      "sections": [
+        "Stay",
+        "Eat",
+        "See",
+        "Hike"
+      ],
+      "placeCount": 27,
+      "latitude": 32.2315,
+      "longitude": -110.9386,
+      "updatedAt": "2026-12-07",
+      "url": "https://placemoir.app/guides/saguaro/",
+      "guideURL": "https://placemoir.app/guides/saguaro/guide.json",
+      "archiveURL": "https://placemoir.app/guides/saguaro/saguaro.placemoirarchive"
     },
     {
       "slug": "salt-lake-city",

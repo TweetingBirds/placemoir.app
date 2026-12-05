@@ -1,7 +1,7 @@
 {
   "format": "placemoir-library",
   "formatVersion": 1,
-  "exportedAt": "2026-11-29",
+  "exportedAt": "2026-12-07",
   "generator": "Placemoir Field Guides",
   "guide": {
     "slug": "big-bend",
@@ -15,7 +15,7 @@
       "See",
       "Hike"
     ],
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-07",
     "url": "https://placemoir.app/guides/big-bend/",
     "kind": "park",
     "region": "Texas"

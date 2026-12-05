@@ -3,7 +3,7 @@
   "placemoirGuide": "0.2",
   "guide": {
     "id": "biscayne",
-    "status": "draft",
+    "status": "published",
     "kind": "park",
     "name": "Biscayne from Convoy Point to Boca Chita",
     "description": "A park that's 95% water, south of Miami: the visitor center and jetty walk at Convoy Point, a boat out to the lighthouse on Boca Chita Key or a night on Elliott Key, a shipwreck you can snorkel, and milkshakes and tacos in Homestead and Florida City.",
@@ -11,7 +11,7 @@
       "name": "friends of Placemoir"
     },
     "inLanguage": "en",
-    "dateModified": "2026-11-29",
+    "dateModified": "2026-12-07",
     "region": "Florida",
     "countries": [
       "US"
@@ -89,6 +89,7 @@
         "notes": "A grassy campground by the harbor on the park's most visited island, reached only by boat. Sites are first come, first served and paid on arrival in the Recreation.gov app. There's no drinking water, so bring all you need; pets aren't allowed on the island.",
         "address": "Boca Chita Key, Homestead, FL 33033",
         "locality": "Boca Chita Key",
+        "lastVerified": "2026-12-07",
         "match": {
           "skip": "Island campground reached only by boat; no street address"
         },
@@ -114,6 +115,7 @@
         "notes": "The campground on the bay side of the park's largest island, with cold showers, grills and 33 boat slips. No ferry runs here and no reservations are taken; pay in the Recreation.gov app when you land. Bugs bite all year and are worst in the warmer months.",
         "address": "Elliott Key, Homestead, FL 33033",
         "locality": "Elliott Key",
+        "lastVerified": "2026-12-07",
         "match": {
           "skip": "Island campground reached only by boat; no street address"
         },
@@ -139,6 +141,7 @@
         "notes": "A family fruit stand on the road west of Florida City since 1959, now a big open-air market with tropical fruit, jams and fresh fruit milkshakes. Open every day 9 am to 6 pm except Thanksgiving and Christmas. Stop for a shake on the drive back from the bay.",
         "address": "19200 SW 344th St, Homestead, FL 33034",
         "locality": "Homestead",
+        "lastVerified": "2026-12-07",
         "sources": [
           "infatuation",
           "gmcvb",
@@ -163,6 +166,7 @@
         "notes": "A log-cabin barbecue landmark on US-1 that has been smoking ribs since 1950, with a takeout window out front. Get the burnt ends. Order online for pickup and carry it to the picnic lawn next to the visitor center.",
         "address": "28001 S Dixie Hwy, Homestead, FL 33033",
         "locality": "Homestead",
+        "lastVerified": "2026-12-07",
         "sources": [
           "infatuation",
           "gmcvb",
@@ -187,6 +191,7 @@
         "notes": "A small Puerto Rican kitchen on Mowry Drive in Homestead, best for mofongo with broth on the side, plus a long list of thick burgers. Seating is a few tables and a back patio. A filling dinner after a day on the water; call ahead to check hours.",
         "address": "10 E Mowry Dr, Homestead, FL 33030",
         "locality": "Homestead",
+        "lastVerified": "2026-12-07",
         "sources": [
           "infatuation",
           "gmcvb"
@@ -210,6 +215,7 @@
         "notes": "The Florida City branch of a two-location Michoacán taqueria, tucked beside a gas station. Order carne asada tacos or the alambre, and go easy at the salsa bar: the hot ones are very hot.",
         "address": "961 W Palm Dr, Florida City, FL 33034",
         "locality": "Florida City",
+        "lastVerified": "2026-12-07",
         "sources": [
           "infatuation",
           "gmcvb"
@@ -233,6 +239,7 @@
         "notes": "Mexican cooking on US-1 north of Homestead, run by a family and busy from breakfast on. Fuel up on chilaquiles before a day on the bay, or come back hungry and split the stone-bowl molcajete.",
         "address": "24961 S Dixie Hwy, Homestead, FL 33032",
         "locality": "Homestead",
+        "lastVerified": "2026-12-07",
         "sources": [
           "infatuation",
           "gmcvb"
@@ -256,6 +263,7 @@
         "notes": "The southernmost winery in the continental US, making wine from tropical fruit, with a restaurant and a brewery taproom on the grounds. Tastings and tours are booked online; it's open late on Friday and Saturday nights.",
         "address": "30205 SW 217th Ave, Homestead, FL 33030",
         "locality": "Redland",
+        "lastVerified": "2026-12-07",
         "sources": [
           "gmcvb",
           "afar",
@@ -281,6 +289,7 @@
         "notes": "The park's only mainland stop, open daily 9 to 5, with a museum, an art gallery and binoculars to borrow. Boat, snorkel and paddle trips with the Biscayne National Park Institute leave from here; book ahead. There's no restaurant, so pack a picnic. Entry is free.",
         "address": "9700 SW 328th St, Homestead, FL 33033",
         "locality": "Convoy Point",
+        "lastVerified": "2026-12-07",
         "ids": {
           "wikidata": "Q36031715"
         },
@@ -307,6 +316,7 @@
         "notes": "A 65-foot ornamental lighthouse that Mark Honeywell built in the 1930s at the harbor mouth. Rangers sometimes open the deck for views to the Miami skyline. Get here on your own boat or an Institute cruise; docking costs $25 Friday to Monday and on federal holidays.",
         "address": "Boca Chita Key, Homestead, FL 33033",
         "locality": "Boca Chita Key",
+        "lastVerified": "2026-12-07",
         "ids": {
           "wikidata": "Q28919202"
         },
@@ -333,6 +343,7 @@
         "notes": "A few surviving houses on stilts over the seagrass flats south of Key Biscayne, where the first shack went up in the 1930s. See them from the water on a park-authorized tour; going inside the buildings needs a permit from the Stiltsville Trust.",
         "address": "Biscayne Bay, Key Biscayne, FL 33149",
         "locality": "North Bay",
+        "lastVerified": "2026-12-07",
         "ids": {
           "wikidata": "Q7617341"
         },
@@ -361,6 +372,7 @@
         "notes": "A steel schooner that ran aground on Long Reef on New Year's Day 1966, now in shallow water and the best snorkel wreck on the park's underwater Maritime Heritage Trail. Get there by your own boat; Institute snorkel trips from the visitor center visit a wreck on some days. Use reef-safe sunscreen.",
         "address": "Long Reef, Biscayne National Park, FL",
         "locality": "Offshore Reefs",
+        "lastVerified": "2026-12-07",
         "match": {
           "skip": "An underwater shipwreck; no map listing"
         },
@@ -386,6 +398,7 @@
         "notes": "Clear, shallow water near the old Jones family homestead on Porgy Key, now a National Register historic district. Paddle it for rays, upside-down jellyfish and wading birds, and keep 300 feet from the bird rookery. Kayaks aren't rented at the park; the Institute runs guided paddles.",
         "address": "Jones Lagoon, Biscayne National Park, FL",
         "locality": "South Bay",
+        "lastVerified": "2026-12-07",
         "match": {
           "skip": "A lagoon reached only by boat; no map listing"
         },
@@ -412,6 +425,7 @@
         "notes": "A 0.8-mile out-and-back walk on boardwalk and gravel from the visitor center along the bay. The NPS self-guided text has ten stations, but none are marked on the ground. Grounds open 7 am to 5:30 pm; king tides can flood the trail, so obey posted closures.",
         "address": "9700 SW 328th St, Homestead, FL 33033",
         "locality": "Convoy Point",
+        "lastVerified": "2026-12-07",
         "match": {
           "query": "Convoy Point"
         },
@@ -437,6 +451,7 @@
         "notes": "A one-mile loop through tropical hardwood forest from the campground, crossing from the bay side of the island to the ocean side and back. Bring strong bug spray: mosquitoes and no-see-ums are out all year.",
         "address": "Elliott Key, Homestead, FL 33033",
         "locality": "Elliott Key",
+        "lastVerified": "2026-12-07",
         "match": {
           "skip": "Island trail reached only by boat; pinned at the campground"
         },
@@ -462,6 +477,7 @@
         "notes": "A wide track running about six miles down the middle of Elliott Key through the maritime forest, a good way to see the island's habitats. Walking the whole island and back is about 14 miles; it can be overgrown, so carry plenty of water.",
         "address": "Elliott Key, Homestead, FL 33033",
         "locality": "Elliott Key",
+        "lastVerified": "2026-12-07",
         "match": {
           "skip": "A trail along the island; pinned at its middle"
         },
@@ -487,6 +503,7 @@
         "notes": "A half-mile path that starts just east of the restrooms and runs to the south end of the island, coming out near the pavilion. An easy stretch of the legs between the lighthouse and a picnic by the harbor.",
         "address": "Boca Chita Key, Homestead, FL 33033",
         "locality": "Boca Chita Key",
+        "lastVerified": "2026-12-07",
         "match": {
           "skip": "Island trail reached only by boat; no map listing"
         },
